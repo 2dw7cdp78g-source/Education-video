@@ -34,8 +34,9 @@ def narrate(lines, scene_of, chapter_scenes, cfg, out_wav):
     voice, lang = VOICES.get(cfg.get("voice", "george"), (cfg.get("voice"), cfg.get("lang", "en-us")))
     speed = cfg.get("speed", 0.95)
     k = _model()
-    sr, chunks, times, t = 24000, [], [], 0.6
-    chunks.append(np.zeros(int(sr * 0.6), dtype=np.float32))
+    lead = cfg.get("lead", 0.6)
+    sr, chunks, times, t = 24000, [], [], lead
+    chunks.append(np.zeros(int(sr * lead), dtype=np.float32))
     for i, l in enumerate(lines):
         audio, sr = k.create(l.get("say", l["en"]), voice=voice, speed=speed, lang=lang)
         audio = np.asarray(audio, dtype=np.float32)

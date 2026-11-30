@@ -566,3 +566,100 @@ def pyramid():
 
 
 ART.update({"slot": slot, "pyramid": pyramid})
+
+
+# ---------------------------------------------------------------- forest classroom with a drone passing overhead
+def school():
+    style = f"""
+    @keyframes fly {{ from {{ transform: translateX(-160px); }} to {{ transform: translateX(760px); }} }}
+    @keyframes prop {{ 0%,100% {{ transform: scaleX(1); }} 50% {{ transform: scaleX(.2); }} }}
+    @keyframes sway {{ 0%,100% {{ transform: rotate(-2deg); }} 50% {{ transform: rotate(2deg); }} }}
+    @keyframes chalk {{ from {{ stroke-dashoffset: 300; }} 60%,100% {{ stroke-dashoffset: 0; }} }}
+    @keyframes look {{ 0%,40%,100% {{ transform: translateY(0); }} 55%,85% {{ transform: translateY(-6px); }} }}
+    .dr {{ {A('fly', 5, timing='linear')} }}
+    .pr {{ {A('prop', .15, timing='linear', extra='transform-box:fill-box;transform-origin:center;')} }}
+    .tr {{ {A('sway', 4, extra='transform-origin:110px 520px;')} }} .tr2 {{ {A('sway', 4.6, .8, extra='transform-origin:500px 520px;')} }}
+    .ck {{ {A('chalk', 3, timing='ease-out')} }}
+    .kid {{ {A('look', 5)} }}
+    """
+    tree = lambda cls, x, s: (f"<g class='{cls}'><rect x='{x - 10}' y='{520 - 150 * s}' width='20' height='{150 * s}' fill='#5a3a2a'/>"
+                              f"<circle cx='{x}' cy='{520 - 190 * s}' r='{80 * s}' fill='#2f7d4f'/><circle cx='{x - 50 * s}' cy='{520 - 150 * s}' r='{55 * s}' fill='#3a9460'/>"
+                              f"<circle cx='{x + 55 * s}' cy='{520 - 150 * s}' r='{55 * s}' fill='#2a6e45'/></g>")
+    board = (f"<rect x='200' y='250' width='220' height='150' rx='8' fill='#24433a' stroke='#8a5a3a' stroke-width='10'/>"
+             f"<path class='ck' d='M225,300 h60 M225,330 h110 M225,360 h80' stroke='#fff' stroke-width='6' stroke-linecap='round' stroke-dasharray='300'/>"
+             f"<text x='380' y='305' font-size='34' font-weight='900' fill='{GOLD}' text-anchor='middle'>ABC</text>"
+             f"<rect x='300' y='400' width='12' height='120' fill='#8a5a3a'/>")
+    kids = "".join(f"<g class='kid' style='animation-delay:calc(var(--t0)*-1s + {i * .25}s)'>{_person(x, 505, .45, c)}</g>"
+                   for i, (x, c) in enumerate(((210, '#ffcf9a'), (270, '#ffd9b0'), (330, '#ffcf9a'), (390, '#ffd9b0'))))
+    drone = (f"<g class='dr'><rect x='0' y='96' width='90' height='22' rx='10' fill='{TEXT}'/><rect x='38' y='118' width='14' height='14' fill='{RED}'/>"
+             f"<line x1='10' y1='96' x2='10' y2='84' stroke='{TEXT}' stroke-width='5'/><line x1='80' y1='96' x2='80' y2='84' stroke='{TEXT}' stroke-width='5'/>"
+             f"<rect class='pr' x='-10' y='78' width='40' height='6' rx='3' fill='{TEXT}'/><rect class='pr' x='60' y='78' width='40' height='6' rx='3' fill='{TEXT}'/>"
+             f"<path d='M45,132 L5,250 L85,250 Z' fill='{RED}' opacity='.18'/></g>")
+    ground = f"<rect x='0' y='520' width='600' height='80' fill='#7a4a2a'/>"
+    return _svg(ground + tree('tr', 100, 1.1) + tree('tr2', 520, 1.0) + board + kids + drone, style)
+
+
+# ---------------------------------------------------------------- field clinic (inspired by the report's illustration)
+def clinic():
+    style = f"""
+    @keyframes beat {{ 0%,100% {{ transform: scale(1); }} 10% {{ transform: scale(1.25); }} 20% {{ transform: scale(1); }} 30% {{ transform: scale(1.18); }} }}
+    @keyframes ecg {{ from {{ stroke-dashoffset: 600; }} to {{ stroke-dashoffset: 0; }} }}
+    @keyframes flag {{ 0%,100% {{ transform: skewY(0); }} 50% {{ transform: skewY(-8deg); }} }}
+    .ht {{ {A('beat', 1.3, extra='transform-box:fill-box;transform-origin:center;')} }}
+    .ecg {{ {A('ecg', 2.2, timing='linear')} }}
+    .fl {{ {A('flag', 1.6, extra='transform-origin:300px 120px;')} }}
+    """
+    dome = lambda x: (f"<path d='M{x - 120},470 V390 Q{x - 120},270 {x},270 Q{x + 120},270 {x + 120},390 V470 Z' fill='#4a4a50' stroke='#d9d9df' stroke-width='8'/>"
+                      f"<rect x='{x - 40}' y='360' width='80' height='110' fill='#fff'/>"
+                      f"<circle cx='{x}' cy='320' r='24' fill='#fff'/><rect x='{x - 6}' y='306' width='12' height='28' fill='{RED}'/><rect x='{x - 14}' y='314' width='28' height='12' fill='{RED}'/>")
+    pole = f"<rect x='296' y='110' width='8' height='200' fill='#d9d9df'/><path class='fl' d='M304,118 Q360,108 400,140 Q350,150 304,170 Z' fill='#fff'/>"
+    ecg = (f"<path class='ecg' d='M20,540 H170 L190,500 L210,580 L230,520 L250,540 H350 L370,500 L390,580 L410,520 L430,540 H580' "
+           f"fill='none' stroke='{GOLD}' stroke-width='6' stroke-dasharray='600' stroke-linejoin='round'/>")
+    heart = f"<path class='ht' d='M520,190 c-20,-30 -70,-10 -50,30 l50,45 l50,-45 c20,-40 -30,-60 -50,-30 Z' fill='{RED}'/>"
+    family = _person(205, 445, .5, '#1a1a1e') + _person(240, 455, .34, '#1a1a1e')
+    return _svg(pole + dome(200) + dome(400) + family + ecg + heart + f"<rect x='60' y='470' width='480' height='10' fill='#d9d9df'/>", style)
+
+
+# ---------------------------------------------------------------- justice scales tipping (weapons vs law)
+def scales():
+    style = f"""
+    @keyframes tip {{ 0%,100% {{ transform: rotate(-9deg); }} 50% {{ transform: rotate(9deg); }} }}
+    @keyframes cnt {{ 0%,100% {{ transform: rotate(9deg); }} 50% {{ transform: rotate(-9deg); }} }}
+    .beam {{ {A('tip', 4, extra='transform-origin:300px 170px;')} }}
+    .pan {{ {A('cnt', 4, extra='transform-box:fill-box;transform-origin:50% 0%;')} }}
+    """
+    gun = f"<rect x='-42' y='36' width='70' height='14' rx='4' fill='{TEXT}'/><rect x='-6' y='48' width='14' height='26' rx='3' fill='{TEXT}'/>"
+    book = (f"<rect x='-40' y='26' width='80' height='54' rx='4' fill='{GOLD}'/><rect x='-2' y='26' width='4' height='54' fill='#7a4a12'/>"
+            f"<text x='0' y='64' font-size='22' font-weight='900' fill='#3a2406' text-anchor='middle'>LAW</text>")
+
+    def pan(x, content):
+        return (f"<g transform='translate({x} 170)'><g class='pan'><line x1='0' y1='0' x2='-60' y2='120' stroke='{TEXT}' stroke-width='4'/>"
+                f"<line x1='0' y1='0' x2='60' y2='120' stroke='{TEXT}' stroke-width='4'/>"
+                f"<path d='M-80,120 Q0,170 80,120 Z' fill='{LAND}' stroke='{TEXT}' stroke-width='5'/><g transform='translate(0 50)'>{content}</g></g></g>")
+    body = (f"<rect x='292' y='170' width='16' height='330' fill='{TEXT}'/><path d='M200,520 h200 l-30,-30 h-140 Z' fill='{TEXT}'/>"
+            f"<circle cx='300' cy='160' r='22' fill='{GOLD}'/>"
+            f"<g class='beam'><rect x='110' y='162' width='380' height='16' rx='8' fill='{TEXT}'/>{pan(120, gun)}{pan(480, book)}</g>")
+    return _svg(body, style)
+
+
+# ---------------------------------------------------------------- voices rising from the people
+def voices():
+    style = f"""
+    @keyframes rise {{ 0% {{ transform: translateY(40px) scale(.6); opacity: 0; }} 20% {{ opacity: 1; }} 80% {{ opacity: 1; }} 100% {{ transform: translateY(-200px) scale(1); opacity: 0; }} }}
+    @keyframes bob {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-8px); }} }}
+    .b1 {{ {A('rise', 4, 0, timing='ease-out')} }} .b2 {{ {A('rise', 4, 1, timing='ease-out')} }}
+    .b3 {{ {A('rise', 4, 2, timing='ease-out')} }} .b4 {{ {A('rise', 4, 3, timing='ease-out')} }}
+    """
+    crowd = "".join(f"<g style='animation:bob {1.6 + (i % 3) * .3:.1f}s ease-in-out infinite both;animation-delay:calc(var(--t0)*-1s + {i * .2:.1f}s)'>"
+                    f"{_person(x, 470 + (i % 2) * 20, .8 if i % 2 else .95, c)}</g>"
+                    for i, (x, c) in enumerate(((90, '#e3262f'), (170, '#ff8c1a'), (250, '#ffd9b0'), (330, '#ff8c1a'), (410, '#e3262f'), (490, '#ffd9b0'))))
+
+    def bubble(cls, x, y, txt, col):
+        return (f"<g class='{cls}'><rect x='{x - 70}' y='{y - 40}' width='140' height='70' rx='20' fill='{col}'/>"
+                f"<path d='M{x - 10},{y + 28} l-14,24 l30,-24 Z' fill='{col}'/>"
+                f"<text x='{x}' y='{y + 8}' font-size='30' font-weight='900' fill='#1a0d10' text-anchor='middle'>{txt}</text></g>")
+    return _svg(bubble('b1', 150, 300, 'LISTEN', '#fff7f0') + bubble('b2', 330, 260, 'HELP', '#ff8c1a') +
+                bubble('b3', 470, 320, 'JUSTICE', '#fff7f0') + bubble('b4', 260, 330, 'SCHOOL', '#ffd9b0') + crowd, style)
+
+
+ART.update({"school": school, "clinic": clinic, "scales": scales, "voices": voices})

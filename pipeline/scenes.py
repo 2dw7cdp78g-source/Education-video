@@ -67,6 +67,34 @@ h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif; font-weight: 900; te
 }
 
 
+THEMES["f2y"] = {
+    # Inspired by the F2Y report design: red map, orange sunset, charcoal stripes, full-colour photos
+    "colors": {"bg": "#170d10", "panel": "#26161b", "land": "#4a2f35", "land_line": "#170d10",
+               "neighbour": "#21141a", "neighbour_line": "#3a252b", "muted": "#f1cfc2", "gold": "#ff8c1a",
+               "red": "#e3262f", "text": "#fff7f0"},
+    "shade": "23,13,16",
+    "css": """
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-Black.otf'); font-weight: 900; }}
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-ExtraBold.otf'); font-weight: 800; }}
+h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif; font-weight: 900; letter-spacing: -.01em; }}
+.bgimg {{ filter: saturate(1.25) contrast(1.06) brightness(.98) !important; }}
+.amb {{ background: radial-gradient(circle at 80% 72%, rgba(255,140,26,.38), transparent 30%),
+        radial-gradient(circle at 18% 22%, rgba(227,38,47,.34), transparent 42%),
+        linear-gradient(155deg, #33111a 0%, #170d10 58%, #24100f 100%) !important; }}
+.kicker {{ color: #ff8c1a !important; letter-spacing: .22em !important; }}
+.hook {{ text-shadow: 0 4px 18px rgba(0,0,0,.8) !important; }}
+.hook span {{ background: #ff8c1a !important; color: #1a0d10 !important; }}
+.bars {{ position: absolute; left: -30px; bottom: 16px; display: flex; gap: 12px; transform: skewX(-38deg); z-index: 4; }}
+.bars i {{ display: block; width: 120px; height: 12px; background: #e3262f; }}
+.bars i:nth-child(2) {{ background: #ff8c1a; width: 70px; }}
+.bars i:nth-child(3) {{ background: #3a2a2e; width: 160px; }}
+.p {{ background: rgba(255,190,120,.6) !important; }}
+""",
+    "decor": "<div class='bars'><i></i><i></i><i></i></div>",
+    "art": {"GOLD": "#ff8c1a", "NAVY": "#170d10", "PANEL": "#26161b", "LAND": "#5a3a40", "LINE": "#6a4248", "RED": "#e3262f"},
+}
+
+
 def set_theme(name):
     """Switch colours/fonts for an episode. Art colours follow the theme too."""
     global SHADE, EXTRA_CSS
@@ -75,7 +103,7 @@ def set_theme(name):
     COLORS.clear(); COLORS.update(_DEFAULT); COLORS.update(t.get("colors", {}))
     SHADE = t.get("shade", "14,20,27")
     EXTRA_CSS = t.get("css", "").format(fonts=FONTS) if t.get("css") else ""
-    for k, v in {"GOLD": "#e8b04b", "NAVY": "#0e141b", "PANEL": "#16202b", "LAND": "#26384a", "LINE": "#2b3947",
+    for k, v in {"GOLD": "#e8b04b", "NAVY": "#0e141b", "PANEL": "#16202b", "LAND": "#26384a", "LINE": "#2b3947", "RED": "#d1495b",
                  **t.get("art", {})}.items():
         setattr(_art, k, v)
     THEME[0] = name or "default"
@@ -265,6 +293,7 @@ def page(orient, body, source="", hook="", brand=True, bg=None, seed=0, shade=No
     parts.append(person_card(v))
     if THEME[0] == "cinema" and not v:
         parts.append("<div class='lbx' style='top:0'></div><div class='lbx' style='bottom:0'></div>")
+    parts.append(THEMES.get(THEME[0], {}).get("decor", ""))
     parts.append("<div class='fade'></div></body></html>")
     return "".join(parts)
 
@@ -496,7 +525,7 @@ def scene_points(s, v, state):
     for i, it in enumerate(s["items"]):
         on, cur = i < shown, i == shown - 1
         rows.append(f"""<div class='{_new(cur)}' style='display:flex;gap:28px;align-items:flex-start;opacity:{1 if on else .14};margin-bottom:{26 if v else 34}px'>
-          <div class='badge' style='min-width:62px;height:62px;border-radius:14px;background:{COLORS['gold'] if cur else 'rgba(42,56,70,.9)'};color:{COLORS['bg'] if cur else COLORS['text']};font-weight:800;font-size:32px;display:flex;align-items:center;justify-content:center'>{i + 1}</div>
+          <div class='badge' style='min-width:62px;height:62px;border-radius:14px;background:{COLORS['gold'] if cur else COLORS['land']};color:{COLORS['bg'] if cur else COLORS['text']};font-weight:800;font-size:32px;display:flex;align-items:center;justify-content:center'>{i + 1}</div>
           <div style='font-size:{38 if v else 46}px;line-height:1.3;font-weight:{700 if cur else 500};padding-top:6px;text-shadow:0 3px 18px rgba(0,0,0,.6)'>{e(it)}</div></div>""")
     return f"""<div class='stage' style='display:flex;flex-direction:column;justify-content:center'><div class='kicker'>{e(s.get('kicker', ''))}</div>
       <h2 style='margin:16px 0 {40 if v else 54}px'>{e(s.get('heading', ''))}</h2>{''.join(rows)}</div>"""
@@ -585,7 +614,7 @@ def scene_flow(s, v, state):
     for i, it in enumerate(s["items"]):
         on, cur = i < shown, i == shown - 1
         col = COLORS.get(it.get("color", ""), it.get("color")) or ("#2a3846")
-        boxes.append(f"""<div class='{_new(cur).strip()} badge' style='opacity:{1 if on else .12};flex:1;background:rgba(22,32,43,.92);border:3px solid {COLORS['gold'] if cur else col};border-radius:24px;
+        boxes.append(f"""<div class='{_new(cur).strip()} badge' style='opacity:{1 if on else .12};flex:1;background:{COLORS['panel']};border:3px solid {COLORS['gold'] if cur else col};border-radius:24px;
             padding:{(12 if s.get('art') else 20) if v else (26 if s.get('art') else 38)}px;text-align:center'>
             <div style='font-size:{36 if v else 46}px;font-weight:800'>{e(it['title'])}</div>
             <div class='muted' style='font-size:{28 if v else 29}px;margin-top:12px;line-height:1.3'>{e(it.get('text', ''))}</div></div>""")
@@ -711,3 +740,63 @@ def scene_shot(s, v, state):
     if s.get("wide"):
         return css_ + left + f"<div style='position:absolute;right:70px;top:50%;transform:translateY(-50%) scale(.95)'><div style='position:relative'>{tag}{frame}</div></div>"
     return css_ + left + f"<div style='position:absolute;right:240px;top:40px'><div style='position:relative'>{tag}{frame}</div></div>"
+
+
+def _words(text, start=0.0, step=0.09):
+    """Kinetic words: each word pops in after the previous; *word* is highlighted."""
+    out, i = [], 0
+    for chunk in re.split(r"(\*[^*]+\*)", text):
+        if not chunk:
+            continue
+        hl = chunk.startswith("*")
+        for w in chunk.strip("*").split():
+            st = f"color:{COLORS['gold']};" if hl else ""
+            span = f"<span class='w' style='{st}animation-delay:{start + i * step:.2f}s'>{e(w)}</span>"
+            if out and not w[0].isalnum() and w[0] not in "\"'(":
+                out[-1] += span  # punctuation sticks to the previous word
+            else:
+                out.append(span)
+            i += 1
+    return " ".join(out), start + i * step
+
+
+def scene_hook(s, v, state):
+    """Scroll-stopping opener: huge kinetic words over a glowing Sagaing silhouette and orange sun."""
+    big, t = _words(s["big"])
+    sub, _ = _words(s.get("sub", ""), t + .15, .05) if s.get("sub") else ("", t)
+    mp = map_svg({"labels": False, "countries": False, "highlight": {"Sagaing": "red"}, "dim_others": True,
+                  "focus": (91.8, 20.6, 98.6, 27.8)}, 900, 1000)
+    css_ = (f"<style>.w{{display:inline-block}} body.enter .w{{animation:wpop .5s cubic-bezier(.2,.9,.3,1.35) both}}"
+            f"@keyframes wpop{{from{{opacity:0;transform:translateY(40px) scale(.7)}}}}"
+            f"@keyframes sunp{{0%,100%{{transform:scale(1)}}50%{{transform:scale(1.06)}}}}"
+            f".sun{{animation:sunp 3s ease-in-out infinite;animation-delay:calc(var(--t0)*-1s)}}</style>")
+    sun = (f"<div class='sun' style='position:absolute;{'left:290px;top:880px;width:500px;height:500px' if v else 'right:250px;top:560px;width:460px;height:460px'};"
+           f"border-radius:50%;background:radial-gradient(circle,#ffb347 0%,#ff8c1a 45%,#e3262f 100%);opacity:.85;filter:blur(1px)'></div>")
+    art = (f"<div class='mapbox' style='position:absolute;{'left:90px;top:520px;width:900px;height:1000px;opacity:.55' if v else 'right:60px;top:40px;width:900px;height:1000px;opacity:.9'}'>{mp}</div>")
+    kick = f"<div class='kicker' style='font-size:{30 if v else 28}px'>{e(s.get('kicker', ''))}</div>" if s.get("kicker") else ""
+    if v:
+        text = (f"<div style='position:absolute;left:60px;right:60px;top:330px;text-align:center'>{kick}"
+                f"<div style='font-family:InterDisplay,Inter,MM;font-weight:900;font-size:{s.get('size_v', 92)}px;line-height:1.02;margin-top:20px;text-shadow:0 6px 30px rgba(0,0,0,.7)'>{big}</div>"
+                f"<div style='font-size:38px;font-weight:700;margin-top:30px;color:{COLORS['muted']}'>{sub}</div></div>")
+    else:
+        text = (f"<div style='position:absolute;left:110px;top:0;bottom:120px;width:1080px;display:flex;flex-direction:column;justify-content:center'>{kick}"
+                f"<div style='font-family:InterDisplay,Inter,MM;font-weight:900;font-size:{s.get('size', 112)}px;line-height:1.0;margin-top:22px;text-shadow:0 6px 30px rgba(0,0,0,.7)'>{big}</div>"
+                f"<div style='font-size:40px;font-weight:700;margin-top:34px;color:{COLORS['muted']};max-width:1000px;line-height:1.3'>{sub}</div></div>")
+    return css_ + sun + art + text
+
+
+def scene_book(s, v, state):
+    """The research report: tilted cover with shadow, plus key facts."""
+    shown = len(s.get("items", [])) if state is None else state
+    rows = "".join(
+        f"<div class='{_new(i == shown - 1).strip()}' style='opacity:{1 if i < shown else .15};display:flex;gap:16px;align-items:center;margin-top:18px'>"
+        f"<span class='badge' style='min-width:16px;height:16px;border-radius:50%;background:{COLORS['gold']}'></span>"
+        f"<span style='font-size:{32 if v else 36}px;font-weight:600'>{e(it)}</span></div>" for i, it in enumerate(s.get("items", [])))
+    cover = (f"<div class='phonewrap' style='width:{400 if v else 470}px;height:{600 if v else 705}px;background:url(\"file://{s['src']}\") center/cover;"
+             f"border-radius:6px 16px 16px 6px;box-shadow:-18px 30px 80px rgba(0,0,0,.7), inset 8px 0 14px rgba(0,0,0,.35);"
+             f"transform:perspective(1400px) rotateY(-16deg) rotateZ(-2deg)'></div>")
+    text = (f"<div class='col'><div class='kicker'>{e(s.get('kicker', ''))}</div>"
+            f"<h2 style='margin-top:14px;font-size:{56 if v else 64}px'>{e(s.get('heading', ''))}</h2>{rows}</div>")
+    if v:
+        return f"<div class='stage' style='display:flex;flex-direction:column;align-items:center;gap:40px;text-align:left'>{cover}{text}</div>"
+    return f"<div class='stage' style='display:flex;align-items:center;gap:100px'>{cover}{text}</div>"
