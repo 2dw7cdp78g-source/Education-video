@@ -438,7 +438,7 @@ def main():
     for p in ep.get("people", {}).values():
         p["photo"] = str((ep_dir / p["photo"]).resolve())
     for sc in ep["scenes"]:
-        if sc["type"] == "shot":
+        if sc["type"] in ("shot", "book"):
             sc["src"] = str((ep_dir / sc["src"]).resolve())
     for f in (ep.get("thumbnail") or {}).get("faces", []):
         f["photo"] = str((ep_dir / f["photo"]).resolve())

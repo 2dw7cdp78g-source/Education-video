@@ -372,8 +372,7 @@ ep = {
     "scenes": S,
     "shorts": [{"id": s["id"], "hook": s["hook"], "scenes": [IDX[p] for p in s["parts"]], "caption": s["caption"],
                 "hashtags": s["hashtags"]} for s in SHORTS],
-    "thumbnail": {"kicker": "Myanmar · 2024 research", "text": "\"We fear|both sides\"", "size": 150,
-                  "bg": dict(bg("p02"), pos="70% 50%")},
+    "thumbnail": {"kicker": "Sagaing · Myanmar", "text": "\"We fear|both|sides\"", "size": 170, "sagaing": True},
     "sources": [
         "F2Y Research Team (2024). The Voice of the People in the Sagaing Unit Region: ground realities, challenges and the interim federal constitution. Authors: Maung Yel Hkawng, Ma Zin. F2Y (Federalism for Youth) Program.",
         "Interviews with 20 participants living inside Sagaing Region (15 men, 5 women), conducted online in 2024. Names withheld for safety.",

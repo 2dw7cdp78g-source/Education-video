@@ -639,7 +639,14 @@ def scene_flow(s, v, state):
 def thumbnail(t):
     big = e(t["text"]).replace("|", "<br>")
     CTX.clear()
-    if t.get("faces"):
+    if t.get("sagaing"):
+        mp = map_svg({"labels": False, "countries": False, "highlight": {"Sagaing": "red"}, "dim_others": True,
+                      "focus": (91.8, 20.6, 98.6, 27.8)}, 900, 1000)
+        art = (f"<div style='position:absolute;right:20px;top:20px;width:900px;height:1000px'>{mp}</div>"
+               f"<div style='position:absolute;right:150px;top:500px;width:500px;height:500px;border-radius:50%;mix-blend-mode:screen;opacity:.9;"
+               f"background:radial-gradient(circle,#ffc061 0%,#ff8c1a 50%,rgba(227,38,47,.6) 100%)'></div>")
+        body_extra = True
+    elif t.get("faces"):
         n = len(t["faces"])
         gray = "filter:grayscale(1) contrast(1.2);" if THEME[0] == "cinema" else ""
         panels = "".join(
@@ -650,7 +657,8 @@ def thumbnail(t):
         art = ""
     else:
         art = f"<div style='position:absolute;right:-40px;top:-30px;width:720px;height:1140px'>{map_svg({'labels': False, 'countries': False, 'highlight': t.get('highlight', {}), 'dim_others': False}, 720, 1140)}</div>"
-    grad = (f"linear-gradient(90deg,rgba({SHADE},1) 0%,rgba({SHADE},.96) 40%,rgba({SHADE},0) 47%)" if t.get("faces")
+    grad = ("linear-gradient(90deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 60%)" if t.get("sagaing") else
+            f"linear-gradient(90deg,rgba({SHADE},1) 0%,rgba({SHADE},.96) 40%,rgba({SHADE},0) 47%)" if t.get("faces")
             else f"linear-gradient(90deg,rgba({SHADE},.95) 0%,rgba({SHADE},.75) 45%,rgba({SHADE},0) 80%)")
     body = f"""{art}
       <div style='position:absolute;inset:0;background:{grad}'></div>
