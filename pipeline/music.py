@@ -89,3 +89,136 @@ def mix_under(voice_wav, music_wav, out_wav):
           "[v][duck]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.95[out]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(voice_wav), "-i", str(music_wav),
                     "-filter_complex", fc, "-map", "[out]", "-ar", "48000", "-ac", "2", str(out_wav)], check=True)
+
+
+# ---------------------------------------------------------------- "sorrow": solo piano + violin (+ cello), D minor, slow
+SORROW_BPM = 63
+SORROW_CHORDS = [  # (piano voicing, cello root)
+    (["D2", "A2", "D3", "F3", "A3"], "D3"), (["A#1", "F2", "A#2", "D3", "F3"], "A#2"),
+    (["F2", "C3", "F3", "A3", "C4"], "F2"), (["C2", "G2", "C3", "E3", "G3"], "C3"),
+    (["D2", "A2", "D3", "F3", "A3"], "D3"), (["G1", "D2", "G2", "A#2", "D3"], "G2"),
+    (["A#1", "F2", "A#2", "D3", "F3"], "A#2"), (["A1", "E2", "A2", "C#3", "E3"], "A2"),
+]
+# violin melody per chord: (note, beats); 8 beats per chord
+SORROW_MELODY = [
+    [("A4", 4), ("F4", 2), ("G4", 2)], [("F4", 6), ("D4", 2)],
+    [("A4", 4), ("C5", 2), ("A#4", 2)], [("G4", 6), ("E4", 2)],
+    [("F4", 3), ("E4", 1), ("D4", 4)], [("A#4", 4), ("A4", 2), ("G4", 2)],
+    [("F4", 4), ("D5", 4)], [("C#5", 4), ("E4", 2), ("A4", 2)],
+]
+
+
+def _piano(f, dur, vel=0.5):
+    """Additive piano: inharmonic partials, two detuned strings, brighter when struck harder."""
+    t = np.arange(int(dur * SR)) / SR
+    out = np.zeros_like(t)
+    B = 0.00035
+    for n in range(1, 11):
+        fn = n * f * np.sqrt(1 + B * n * n)
+        if fn > SR / 2.2:
+            break
+        amp = (1 / n ** (1.6 - vel * 0.6))
+        dec = np.exp(-t * (0.55 + 0.35 * n)) * 0.7 + 0.3 * np.exp(-t * (0.25 + 0.12 * n))
+        for det in (-0.00035, 0.00035):
+            out += amp * dec * np.sin(2 * np.pi * fn * (1 + det) * t + n)
+    out *= np.minimum(1, t / 0.004) * np.minimum(1, (dur - t) / 0.15)
+    return out * vel / 4
+
+
+def _bowed(f, dur, bright=1.0, rng=None):
+    """Additive bowed string: slow bow attack, delayed vibrato, body resonances, a little bow noise."""
+    rng = rng or np.random.default_rng(1)
+    t = np.arange(int(dur * SR)) / SR
+    vib_depth = 0.0045 * np.clip((t - 0.35) / 0.6, 0, 1)
+    vib = vib_depth * np.sin(2 * np.pi * 5.3 * t + rng.uniform(0, 6))
+    drift = 0.0008 * np.sin(2 * np.pi * 0.31 * t + rng.uniform(0, 6))
+    phase = 2 * np.pi * f * np.cumsum(1 + vib + drift) / SR
+    out = np.zeros_like(t)
+    for n in range(1, 16):
+        fn = n * f
+        if fn > 9000:
+            break
+        body = 1 + 1.6 * np.exp(-((fn - 450) / 220) ** 2) + 1.2 * np.exp(-((fn - 2600) / 700) ** 2)  # wood + bridge
+        out += (body / n ** (1.25 / bright)) * np.sin(n * phase)
+    bow = np.sin(np.pi * np.clip(t / dur, 0, 1)) ** 0.6  # swell over the note
+    env = np.minimum(1, t / 0.28) * np.minimum(1, (dur - t) / 0.35) * (0.75 + 0.25 * bow)
+    noise = rng.normal(0, 1, len(t))
+    noise = np.convolve(noise, np.ones(24) / 24, mode="same") * 0.004
+    return (out / 6 + noise) * env
+
+
+def compose_sorrow(seconds, seed=5):
+    """Original slow piece in D minor: piano arpeggios, a violin melody, cello roots. Returns stereo float array."""
+    rng = np.random.default_rng(seed)
+    beat = 60 / SORROW_BPM
+    chord_len = 8 * beat
+    n = int((seconds + 6) * SR)
+    L = np.zeros(n + int(12 * SR))
+    R = np.zeros_like(L)
+
+    def put(buf, x, start, g):
+        s = int(start * SR)
+        if s >= len(buf):
+            return
+        e = min(len(buf), s + len(x))
+        buf[s:e] += x[:e - s] * g
+
+    order = [0, 1, 2, 3, 4, 3, 2]  # arpeggio up and down (indexes into the voicing)
+    k = 0
+    while k * chord_len < seconds + 4:
+        cyc = ((k + 4) // 8) % 4    # 0 piano only, 1 + violin, 2 + violin high + cello, 3 piano only (breathe)
+        voicing, root = SORROW_CHORDS[k % 8]
+        t0 = k * chord_len
+        for j in range(16):        # eighth notes
+            note = voicing[order[j % len(order)] if j < 14 else 0]
+            v = rng.uniform(.30, .42) * (1.15 if j in (0, 8) else 1) * (0.85 if cyc == 3 else 1)
+            p = _piano(hz(note), 3.2, v)
+            put(L, p, t0 + j * beat / 2, 0.62)
+            put(R, p, t0 + j * beat / 2, 0.48)
+        if cyc in (0, 3):    # sparse high piano notes when the violin rests
+            for b, (m, _) in zip((0, 4), SORROW_MELODY[k % 8][:2]):
+                p = _piano(hz(m) * 2, 3.5, .28)
+                put(L, p, t0 + b * beat, .5)
+                put(R, p, t0 + b * beat, .55)
+        if cyc in (1, 2):
+            pos = 0
+            for m, beats in SORROW_MELODY[k % 8]:
+                f = hz(m) * (2 if cyc == 2 else 1)
+                d = beats * beat + 0.25
+                vl = _bowed(f, d, 1.0, rng)
+                put(L, vl, t0 + pos * beat, 0.34)
+                put(R, vl, t0 + pos * beat, 0.46)
+                pos += beats
+        if cyc == 2:
+            c = _bowed(hz(root) / 2, chord_len + 0.3, 0.8, rng)
+            put(L, c, t0, 0.30)
+            put(R, c, t0, 0.24)
+        k += 1
+    L, R = L[:n], R[:n]
+    peak = max(np.max(np.abs(L)), np.max(np.abs(R))) + 1e-9
+    return np.stack([L, R], axis=1) / peak * 0.8
+
+
+def _impulse(sec=3.2, seed=3):
+    """Synthetic concert-hall impulse response (stereo, decaying noise)."""
+    rng = np.random.default_rng(seed)
+    t = np.arange(int(sec * SR)) / SR
+    ir = rng.normal(0, 1, (len(t), 2)) * np.exp(-t * 6.9 / sec)[:, None]
+    ir[:int(0.012 * SR)] = 0
+    ir[0] = 1.0
+    return ir * 0.12
+
+
+def make_sorrow_bed(seconds, out_wav, level_lufs=-26):
+    import os
+    import soundfile as sf
+    st = compose_sorrow(seconds)
+    raw, irf = str(out_wav) + ".raw.wav", str(out_wav) + ".ir.wav"
+    sf.write(raw, st.astype(np.float32), SR)
+    sf.write(irf, _impulse().astype(np.float32), SR)
+    fc = (f"[0:a][1:a]afir=dry=10:wet=7[r];[r]highpass=f=45,lowpass=f=9000,"
+          f"afade=t=in:d=3,afade=t=out:st={max(0, seconds - 5):.2f}:d=5,loudnorm=I={level_lufs}:TP=-3:LRA=9[o]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-i", irf, "-filter_complex", fc, "-map", "[o]",
+                    "-ar", "48000", "-ac", "2", "-t", f"{seconds:.3f}", str(out_wav)], check=True)
+    os.remove(raw)
+    os.remove(irf)

@@ -1,14 +1,15 @@
 # Episode 05: Hooks and SEO
 
 ## Hook (first 3 seconds)
-- The voice starts at 0.15 s with a concrete human moment: "A man falls from a roof… the camp hospital closed the night before."
-- Big kinetic words: "A hospital closed **overnight**. 108,000 refugees. The world **looked away**."
+- The voice starts at 0.3 s with a concrete human moment: "A man falls from a roof… the camp hospital closed the night before."
+- Big words over a real photo of a Mae La family behind barbed wire: "A hospital closed **overnight**. 108,000 refugees, **forgotten**."
 - The hook works by contrast: one man's injury next to a world-scale war. That tension is the curiosity gap.
 
-## Design
-- New "border" palette: deep teal night, sunflower gold, coral, and Thailand in teal on the map with 9 glowing camp dots.
-- New animations: a spotlight swinging from the camps to a "breaking news" screen, the aid budget shrinking from $14B to $4B, an oil price line with a delayed cargo ship, a refugee ID card in front of locked WORK / STUDY / TRAVEL doors, and camp huts whose lights go out one by one.
-- Real photos: Mae La camp (2025), Um Piam camp, border-camp children, the Moei River, the Mae Sot border, the USAID sign (Feb 2025) and a resettled Karen family.
+## Design (storybook, sympathetic)
+- Mood: a soft, slow, low narrator voice; an original sad score for piano, violin and cello in D minor; muted dusk colours, serif titles and handwritten captions.
+- Cartoons explain key sentences: Mahn slipping from the roof; the clinic door closing with a "CLOSED" sign; a crowd glued to war news while the camp sits in the dark; HOSPITAL / FOOD / FLIGHTS balloons floating away; a family sharing an almost empty pot; a pregnant woman wading back across the river; workers leaving while the elderly and children stay behind; an hourglass with lights coming back on.
+- Real headlines (text only, no logos) pile up about the Iran war and bury the Human Rights Watch warning about the camps.
+- Real photos: Mae La (aid sacks, a family behind the fence, the hillside), Um Piam camp, border-camp children, the Moei River, the USAID sign and a resettled Karen family.
 
 ## SEO
 **Primary keywords:** Myanmar refugees, Thailand, Mae La camp, USAID cuts, Iran war, humanitarian aid
@@ -19,13 +20,10 @@
 
 **Shorts titles:**
 1. The hospital closed overnight: Myanmar refugees in Thailand #Myanmar
-2. $2.30 a month for food: what USAID cuts did #Refugees
-3. How the Iran war hits Myanmar's refugees #Iran #Myanmar
-4. Nowhere to go: refugees Thailand won't recognise #Myanmar
-5. It's not too late: 3 ways to help Myanmar's refugees #Refugees
+2. The world looked away: Myanmar's refugees and the Iran war #Refugees
 
 ## Posting
 - The Iran war is a trending topic, so post soon while searches are high.
-- Post the long video first, then one short a day. Link the long video in each short.
+- Post the long video first, then short 1 the next day and short 2 the day after. Link the long video in each short.
 - Pin a comment with the YRI article link and a question: "Should donors restore aid before the Iran war ends?"
 - Tag or share with refugee-rights organisations and diaspora groups. They often reshare work that cites their reports.

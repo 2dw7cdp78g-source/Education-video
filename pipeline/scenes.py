@@ -802,8 +802,11 @@ def scene_hook(s, v, state):
     """Scroll-stopping opener: huge kinetic words over a glowing Sagaing silhouette and orange sun."""
     big, t = _words(s["big"])
     sub, _ = _words(s.get("sub", ""), t + .15, .05) if s.get("sub") else ("", t)
-    mp = map_svg(s.get("map") or {"labels": False, "countries": False, "highlight": {"Sagaing": "red"}, "dim_others": True,
-                                  "focus": (91.8, 20.6, 98.6, 27.8)}, 900, 1000)
+    if s.get("plain"):
+        mp = ""
+    else:
+        mp = map_svg(s.get("map") or {"labels": False, "countries": False, "highlight": {"Sagaing": "red"}, "dim_others": True,
+                                      "focus": (91.8, 20.6, 98.6, 27.8)}, 900, 1000)
     css_ = (f"<style>.w{{display:inline-block}} body.enter .w{{animation:wpop .5s cubic-bezier(.2,.9,.3,1.35) both}}"
             f"@keyframes wpop{{from{{opacity:0;transform:translateY(40px) scale(.7)}}}}"
             f"@keyframes sunp{{0%,100%{{transform:scale(1)}}50%{{transform:scale(1.06)}}}}"
@@ -812,6 +815,8 @@ def scene_hook(s, v, state):
            f"border-radius:50%;background:radial-gradient(circle,#ffb347 0%,#ff8c1a 45%,#e3262f 100%);opacity:.85;filter:blur(1px)'></div>")
     mask = ";-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%)" if s.get("map") else ""
     art = (f"<div class='mapbox' style='position:absolute;{'left:90px;top:520px;width:900px;height:1000px;opacity:.55' if v else 'right:60px;top:40px;width:900px;height:1000px;opacity:.9'}{mask}'>{mp}</div>")
+    if s.get("plain"):
+        sun = art = ""
     kick = f"<div class='kicker' style='font-size:{30 if v else 28}px'>{e(s.get('kicker', ''))}</div>" if s.get("kicker") else ""
     if v:
         text = (f"<div style='position:absolute;left:60px;right:60px;top:330px;text-align:center'>{kick}"
@@ -839,3 +844,90 @@ def scene_book(s, v, state):
     if v:
         return f"<div class='stage' style='display:flex;flex-direction:column;align-items:center;gap:40px;text-align:left'>{cover}{text}</div>"
     return f"<div class='stage' style='display:flex;align-items:center;gap:100px'>{cover}{text}</div>"
+
+
+# ---------------------------------------------------------------- storybook cartoon: full-frame animated illustration + caption
+def scene_cartoon(s, v, state):
+    import cartoon
+    svg = cartoon.CARTOONS[s["cartoon"]]()
+    kick = f"<div class='kicker ckick'>{e(s.get('kicker', ''))}</div>" if s.get("kicker") else ""
+    head = f"<h2 class='chead'>{e(s.get('heading', ''))}</h2>" if s.get("heading") else ""
+    if v:
+        return (f"<div style='position:absolute;left:0;right:0;top:560px;height:608px;"
+                f"-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 8%,#000 92%,transparent 100%)'>{svg}</div>"
+                f"<div class='col' style='position:absolute;top:330px;left:60px;right:60px;text-align:center'>{kick}"
+                f"<h2 style='font-size:56px;margin-top:8px'>{e(s.get('heading', ''))}</h2></div>")
+    cap = ""
+    where = s.get("cap", "tl")
+    if (kick or head) and where != "none":
+        side = "left:70px" if where == "tl" else "right:70px"
+        cap = (f"<div class='col capcard' style='position:absolute;{side};top:70px;max-width:760px;padding:26px 34px 30px;"
+               f"background:rgba(20,22,30,.62);border-left:6px solid {COLORS['gold']};border-radius:6px;backdrop-filter:blur(3px)'>"
+               f"{kick}<h2 style='font-size:52px;margin-top:6px'>{e(s.get('heading', ''))}</h2></div>")
+    return f"<div style='position:absolute;inset:0'>{svg}</div>{cap}"
+
+
+# ---------------------------------------------------------------- headline wall: war headlines pile up and bury the refugee story
+def scene_headlines(s, v, state):
+    items = s["items"]
+    buried = s.get("buried")
+    css_ = ("<style>@keyframes hdrop{0%{opacity:0;transform:var(--r) translateY(-120px) scale(1.15)}"
+            "60%{opacity:1;transform:var(--r) translateY(8px) scale(.99)}100%{opacity:1;transform:var(--r)}}"
+            "@keyframes bury{0%{filter:none;opacity:1}100%{filter:grayscale(1) brightness(.6);opacity:.55}}"
+            ".hcard{position:absolute;background:#f3ede4;color:#1c1a18;border-radius:4px;box-shadow:0 18px 50px rgba(0,0,0,.55);"
+            "padding:20px 26px 24px;font-family:Lora,Georgia,serif}"
+            ".hcard .o{font-family:Inter,sans-serif;font-weight:800;font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:#a12a22;"
+            "border-bottom:2px solid #1c1a18;padding-bottom:8px;margin-bottom:12px;display:flex;justify-content:space-between}"
+            ".hcard .t{font-weight:700;line-height:1.15}</style>")
+    W = 1080 if v else 1920
+    pos_h = [(120, 150, -4), (1040, 120, 3), (560, 330, -2), (180, 560, 2), (1060, 520, -3), (620, 640, 4)]
+    pos_v = [(60, 380, -3), (300, 620, 3), (40, 860, -2), (320, 1080, 2), (80, 1300, -3), (300, 1520, 3)]
+    pos = pos_v if v else pos_h
+    out = [css_]
+    t0 = s.get("start", 0.4)
+    if buried:
+        bx, by = (140, 900) if v else (650, 420)
+        out.append(f"<div class='hcard' style='left:{bx}px;top:{by}px;width:{800 if v else 640}px;--r:rotate(0deg);z-index:1;"
+                   f"animation:hdrop .7s cubic-bezier(.2,.9,.3,1.1) both, bury 1.2s ease {t0 + 1.2 + .7 * len(items):.2f}s both;"
+                   f"animation-delay:calc(var(--t0)*-1s + {t0:.2f}s), calc(var(--t0)*-1s + {t0 + 1.2 + .7 * len(items):.2f}s)'>"
+                   f"<div class='o'><span>{e(buried['outlet'])}</span><span>{e(buried.get('date', ''))}</span></div>"
+                   f"<div class='t' style='font-size:{36 if v else 34}px'>{e(buried['text'])}</div></div>")
+        t0 += 1.4
+    for i, it in enumerate(items):
+        x, y, r = pos[i % len(pos)]
+        w = 760 if v else 760
+        out.append(f"<div class='hcard' style='left:{x}px;top:{y}px;width:{w}px;--r:rotate({r}deg);z-index:{2 + i};"
+                   f"animation:hdrop .6s cubic-bezier(.2,.9,.3,1.2) both;animation-delay:calc(var(--t0)*-1s + {t0 + .7 * i:.2f}s)'>"
+                   f"<div class='o'><span>{e(it['outlet'])}</span><span>{e(it.get('date', ''))}</span></div>"
+                   f"<div class='t' style='font-size:{40 if v else 40}px'>{e(it['text'])}</div></div>")
+    if s.get("note"):
+        out.append(f"<div class='kicker' style='position:absolute;{'top:300px;left:0;right:0;text-align:center' if v else 'left:80px;bottom:200px'};z-index:20;"
+                   f"font-size:{40 if v else 38}px;text-shadow:0 3px 14px #000'>{e(s['note'])}</div>")
+    return "".join(out)
+
+
+THEMES["sorrow"] = {
+    # Storybook dusk: muted blue-violet night, candle gold, rose; serif headings, handwritten kickers, softened photos
+    "colors": {"bg": "#141821", "panel": "#1f2533", "land": "#3a4254", "land_line": "#141821",
+               "neighbour": "#1a1f2b", "neighbour_line": "#2b3243", "muted": "#cfc7bb", "gold": "#e8b46a",
+               "red": "#c96a6a", "teal": "#6f9aa8", "text": "#f3ede4"},
+    "shade": "20,24,33",
+    "css": """
+@font-face {{ font-family: Lora; src: url('file://{fonts}/lora-latin-600-normal.woff2'); font-weight: 600; }}
+@font-face {{ font-family: Lora; src: url('file://{fonts}/lora-latin-700-normal.woff2'); font-weight: 700 900; }}
+@font-face {{ font-family: Lora; src: url('file://{fonts}/lora-latin-400-italic.woff2'); font-style: italic; }}
+@font-face {{ font-family: Caveat; src: url('file://{fonts}/caveat-latin-700-normal.woff2'); font-weight: 700; }}
+h1, h2 {{ font-family: Lora, Georgia, MM, serif !important; font-weight: 700 !important; letter-spacing: 0 !important; text-transform: none !important; }}
+.kicker {{ font-family: Caveat, Lora, MM, cursive !important; text-transform: none !important; letter-spacing: .01em !important;
+  font-size: 46px !important; color: #e8b46a !important; font-weight: 700 !important; }}
+.bgimg {{ filter: saturate(.72) sepia(.14) brightness(.9) contrast(1.04) !important; }}
+.amb {{ background: radial-gradient(circle at 75% 30%, rgba(232,180,106,.14), transparent 40%),
+        radial-gradient(circle at 20% 75%, rgba(111,154,168,.16), transparent 45%),
+        linear-gradient(160deg, #1d2232 0%, #141821 60%, #1b1720 100%) !important; }}
+.vignette {{ background: radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.7) 100%) !important; }}
+.hook {{ font-family: Lora, Georgia, MM, serif !important; font-weight: 700 !important; }}
+.hook span {{ background: none !important; color: #e8b46a !important; padding: 0 !important; }}
+.p {{ background: rgba(255,230,190,.45) !important; }}
+""",
+    "art": {"GOLD": "#e8b46a", "NAVY": "#141821", "PANEL": "#1f2533", "LAND": "#3a4254", "LINE": "#2f3647", "RED": "#c96a6a"},
+}

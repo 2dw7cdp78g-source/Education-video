@@ -461,10 +461,10 @@ def main():
     src = join_audio(found, work / "narration_joined.wav") if found else None
     if use_ai:
         import tts
-        print(f"Generating AI narration (voice: {ep['ai_voice'].get('voice')})")
+        print(f"Generating AI narration (voice: {ep['ai_voice'].get('blend') or ep['ai_voice'].get('voice')})")
         audio = out_dir / "narration_ai.wav"
         chapters = {i for i, sc in enumerate(ep["scenes"]) if sc["type"] == "chapter"}
-        key = hashlib.sha1(json.dumps([[l.get("say", l["en"]), l["scene"]] for l in lines] + [ep["ai_voice"], sorted(chapters)]).encode()).hexdigest()
+        key = hashlib.sha1(json.dumps([[l.get("say", l["en"]), l["scene"], l.get("pause", 0)] for l in lines] + [ep["ai_voice"], sorted(chapters)]).encode()).hexdigest()
         cache = out_dir / "narration_ai.json"
         if audio.exists() and cache.exists() and json.loads(cache.read_text()).get("key") == key:
             c = json.loads(cache.read_text())
@@ -490,7 +490,10 @@ def main():
         bed = out_dir / "music_bed.wav"
         mixed = out_dir / "narration_music.wav"
         print("Composing background music and mixing it under the voice")
-        music.make_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -28))
+        if ep["music"].get("style") == "sorrow":
+            music.make_sorrow_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -26))
+        else:
+            music.make_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -28))
         music.mix_under(audio, bed, mixed)
         audio = mixed
     write_srt(out_dir / "en.srt", items, "en")

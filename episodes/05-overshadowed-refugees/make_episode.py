@@ -337,27 +337,101 @@ add("end", {"type": "text", "kicker": "Conclusion", "heading": "108,000 people a
                   say="There are still one hundred and eight thousand people in those camps. It is not too late to make different choices."),
             ]})
 
+# ------------------------------------------------------------------ storybook re-cut (sad, sympathetic style)
+# The narration above stays the same; scenes are regrouped into cartoons, real headlines and softened photos.
+CAMP_FAMILY, AID_SACKS, MAE_LA_HILL, UM_PIAM_FENCE = "r3_01", "r3_00", "r3_02", "r3_03"
+UM_PIAM_HILL, UM_PIAM_VIEW, DWELLING = "r3_05", "r3_07", "r3_09"
+OLD = {n: S[i] for n, i in IDX.items()}
+
+
+def take(n, **kw):
+    d = dict(OLD[n])
+    d.update(kw)
+    return d
+
+
+def ls(n, a=0, b=None):
+    return OLD[n]["lines"][a:b]
+
+
+def cart(name, kicker, heading, lines):
+    return {"type": "cartoon", "cartoon": name, "kicker": kicker, "heading": heading, "lines": lines}
+
+
+def chap(num, title, line, k):
+    return {"type": "chapter", "number": str(num), "title": title, "bg": bg(k, .72), "lines": [line]}
+
+
+WAR_HEADLINES = [  # real headlines, 28 February 2026 (text only, no logos)
+    {"outlet": "AP News", "date": "Feb 28, 2026", "text": "What to know about the new US-Israel attacks on Iran"},
+    {"outlet": "Christian Science Monitor", "date": "Feb 28, 2026", "text": "Israel and US launch strikes on Iran, pushing Middle East into new conflict"},
+    {"outlet": "Semafor", "date": "Feb 28, 2026", "text": "US, Israel launch strikes on Iran as nuclear talks falter"},
+    {"outlet": "The Jakarta Post", "date": "Feb 28, 2026", "text": "US and Israel launch strikes against Iran"},
+    {"outlet": "Al Jazeera", "date": "Feb 28, 2026", "text": "US, Israel bomb Iran: A timeline of talks and threats leading up to attacks"},
+]
+REFUGEE_HEADLINES = [
+    {"outlet": "Global Voices", "date": "Feb 4, 2025", "text": "Refugee hospitals on the Thai-Myanmar border affected by US aid freeze"},
+    {"outlet": "Radio Free Asia", "date": "May 7, 2025", "text": "Myanmar's ethnic Karen face food shortages amid aid cuts to camps on Thai border"},
+    {"outlet": "Human Rights Watch", "date": "Aug 11, 2025", "text": "Thailand: Aid Cuts Put Myanmar Refugees at Grave Risk"},
+]
+
+NEW = [
+    ("open", take("open", plain=True, bg=bg(CAMP_FAMILY, .66, "70% center"), kicker="Mae La refugee camp, Thailand",
+                  big="A hospital closed *overnight*. 108,000 refugees, *forgotten*.",
+                  sub="Myanmar's refugees in Thailand, and the war that made the world look away", size=96, size_v=78)),
+    ("title", take("title", bg=bg(MAE_LA_HILL, .55))),
+    ("article", OLD["article"]),
+    ("map", OLD["map"]),
+    ("h1", chap(1, "The night the hospital closed", ls("h1")[0], UM_PIAM_HILL)),
+    ("roof", cart("roof", "Mae La camp", "Mahn fell from a roof", ls("mahn", 0, 2))),
+    ("closed", cart("closed", "That same night", "The hospital had shut its doors", ls("mahn", 2, 4))),
+    ("camps", take("camps", bg=bg(UM_PIAM_VIEW, .6))),
+    ("headlines", {"type": "headlines", "note": "February 2026: the world looks away", "items": WAR_HEADLINES,
+                   "buried": {"outlet": "Human Rights Watch", "date": "Aug 11, 2025",
+                              "text": "Thailand: Aid Cuts Put Myanmar Refugees at Grave Risk"},
+                   "lines": ls("spotlight", 0, 2)}),
+    ("tvwall", cart("tvwall", "Every screen, every phone", "…but not the camps", ls("spotlight", 2, 4))),
+    ("h2", chap(2, "The lifelines were cut", ls("h2")[0], DWELLING)),
+    ("usaid", OLD["usaid"]),
+    ("balloons", dict(cart("balloons", "In the camps", "Hospitals. Food. Flights.", ls("impacts", 0, 3)), cap="tr")),
+    ("river", cart("river", "No health care left", "She crossed back to give birth",
+                   ls("impacts", 3) + [L("Back across the border, to the country she had fled.",
+                                         "သူမ ထွက်ပြေးလာခဲ့သော နိုင်ငံဆီသို့ နယ်စပ်ကို ပြန်ဖြတ်ခဲ့ရသည်။")])),
+    ("resettle", OLD["resettle"]),
+    ("warnings", {"type": "headlines", "note": "The warnings were there", "items": REFUGEE_HEADLINES,
+                  "lines": [L("Reporters and rights groups warned what these cuts would mean.",
+                              "သတင်းထောက်များနှင့် လူ့အခွင့်အရေးအဖွဲ့များက ဤဖြတ်တောက်မှုများ၏ အကျိုးဆက်ကို သတိပေးခဲ့ကြသည်။"),
+                            L("But their stories were small, and they were quickly forgotten.",
+                              "သို့သော် ထိုသတင်းများမှာ သေးငယ်ပြီး မကြာမီ မေ့ပျောက်ခံခဲ့ရသည်။")]}),
+    ("food", take("food", bg=bg(AID_SACKS, .62))),
+    ("bowl", cart("bowl", "Human Rights Watch, 2025", "“You can't buy anything with that.”", ls("quote"))),
+    ("h3", chap(3, "Then came the war", ls("h3")[0], MOEI2)),
+    ("timeline", OLD["timeline"]),
+    ("oil", OLD["oil"]),
+    ("money", OLD["money"]),
+    ("window", take("window", bg=bg(UM_PIAM_FENCE, .6))),
+    ("already", OLD["already"]),
+    ("h4", chap(4, "Nowhere to go", ls("h4")[0], BRIDGE)),
+    ("nolegal", OLD["nolegal"]),
+    ("noreturn", OLD["noreturn"]),
+    ("card", OLD["card"]),
+    ("work", cart("work", "2026 · A new policy", "Allowed to work, but who is left behind?", ls("work"))),
+    ("h5", chap(5, "There is still time", ls("h5")[0], CLASS)),
+    ("recs", take("recs", bg=bg(KIDS, .62))),
+    ("end", dict(cart("hope", "Conclusion", "108,000 people are still there", ls("end")), cap="none")),
+]
+S = [sc for _, sc in NEW]
+IDX = {n: i for i, (n, _) in enumerate(NEW)}
+
 SHORTS = [
-    {"id": "short-01-hospital-closed", "parts": ["h1", "mahn", "camps", "spotlight"],
+    {"id": "short-01-hospital-closed", "parts": ["roof", "closed", "camps", "usaid", "balloons", "bowl"],
      "hook": "The hospital closed *overnight*",
-     "caption": "A man falls from a roof in Mae La camp. The hospital that would have saved him closed the night before.",
-     "hashtags": ["#Myanmar", "#Refugees", "#Thailand", "#MaeLa", "#HumanRights"]},
-    {"id": "short-02-aid-cuts", "parts": ["h2", "usaid", "impacts", "food", "quote"],
-     "hook": "$2.30 a *month* for food",
-     "caption": "After USAID was gutted, food aid stopped for 80% of camp families on the Thai-Myanmar border.",
-     "hashtags": ["#Myanmar", "#USAID", "#Refugees", "#AidCuts", "#Thailand"]},
-    {"id": "short-03-iran-war", "parts": ["h3", "timeline", "oil", "money", "window"],
-     "hook": "How the Iran war hits *Myanmar's refugees*",
-     "caption": "Oil prices, shipping delays and $37 billion in war spending: the hidden cost for 108,000 refugees.",
-     "hashtags": ["#Myanmar", "#Iran", "#Refugees", "#Humanitarian", "#WorldNews"]},
-    {"id": "short-04-trapped", "parts": ["h4", "nolegal", "noreturn", "card", "work"],
-     "hook": "*Nowhere* to go",
-     "caption": "Not refugees in Thailand's law, unable to go home to Myanmar. Life with a card that opens no doors.",
-     "hashtags": ["#Myanmar", "#Refugees", "#Thailand", "#Statelessness", "#HumanRights"]},
-    {"id": "short-05-what-can-be-done", "parts": ["h5", "recs", "end"],
-     "hook": "It's *not too late*",
-     "caption": "Three things donors and Thailand can do for Myanmar's refugees now, without waiting for the Iran war to end.",
-     "hashtags": ["#Myanmar", "#Refugees", "#Thailand", "#Advocacy", "#HumanRights"]},
+     "caption": "A man falls from a roof in Mae La camp. The hospital that would have treated him closed the night before. 108,000 Myanmar refugees in Thailand are losing everything.",
+     "hashtags": ["#Myanmar", "#Refugees", "#Thailand", "#MaeLa", "#USAID"]},
+    {"id": "short-02-world-looked-away", "parts": ["headlines", "tvwall", "card", "end"],
+     "hook": "The world *looked away*",
+     "caption": "When the US-Iran war began, every screen turned to the Middle East. 108,000 Myanmar refugees in Thailand were forgotten.",
+     "hashtags": ["#Myanmar", "#Refugees", "#Iran", "#Thailand", "#HumanRights"]},
 ]
 
 ep = {
@@ -365,16 +439,18 @@ ep = {
     "title": "Overshadowed and Underfunded",
     "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
     "short_endcard_title": "Overshadowed and Underfunded",
-    "theme": "border",
-    "music": {"level_lufs": -27},
+    "theme": "sorrow",
+    "music": {"style": "sorrow", "level_lufs": -25},
     "subtitle_scale": 1.15,
     "subtitle_my_scale": 1.33,
-    "ai_voice": {"voice": "george", "speed": 1.12, "gap_scale": 0.75, "lead": 0.15},
+    "ai_voice": {"voice": "soft", "blend": {"am_michael": 0.6, "am_onyx": 0.4}, "lang": "en-us", "speed": 0.88,
+                 "gap_scale": 1.15, "lead": 0.3,
+                 "fx": "highpass=f=70,lowpass=f=7600,equalizer=f=200:t=q:w=1:g=2,aecho=0.8:0.5:40|75:0.12|0.07"},
     "people": {},
     "scenes": S,
     "shorts": [{"id": s["id"], "hook": s["hook"], "scenes": [IDX[p] for p in s["parts"]], "caption": s["caption"],
                 "hashtags": s["hashtags"]} for s in SHORTS],
-    "thumbnail": {"kicker": "Myanmar refugees · Thailand", "text": "108,000|forgotten", "size": 170, "bg": bg(MAE_LA)},
+    "thumbnail": {"kicker": "Myanmar refugees · Thailand", "text": "108,000|forgotten", "size": 170, "bg": bg(CAMP_FAMILY, .3, "center 30%")},
     "sources": [
         "Maung Yel Hkawng. \"Overshadowed and underfunded: How the US-Iran War is Accelerating the Erasure of Myanmar Political Refugees in Thailand.\" Op-ed, YCU Research Institute (YRI), Bangkok. https://yri-mm.org/overshadowed-and-underfunded-how-the-us-iran-war-is-accelerating-the-erasure-of-myanmar-political-refugees-in-thailand/",
         "Alternatives Humanitaires. \"Aid Interrupted: What Myanmar's Crisis Reveals about Humanitarian System's Fragility.\" 13 Nov 2025.",
@@ -386,7 +462,8 @@ ep = {
         "OHCHR. \"Myanmar: Four Years On, Coup Leaders Ramp Up Violations to Unprecedented Levels, UN Finds.\" 31 Jan 2025.",
         "Refugees International. \"Humanitarian and Displacement Implications of the U.S./Israel-Iran War.\" 20 Mar 2026.",
         "Vigersky, Sam. \"The Iran War's Forgotten Front: Global Food Insecurity and the Limits of U.S. Aid.\" Council on Foreign Relations, 12 May 2026.",
-        "Map data: Natural Earth (public domain). Camp locations approximate.",
+        "Headlines shown on screen (text only): AP News, Christian Science Monitor, Semafor, The Jakarta Post, Al Jazeera (28 Feb 2026); Global Voices (4 Feb 2025), Radio Free Asia (7 May 2025), Human Rights Watch (11 Aug 2025).",
+        "Map data: Natural Earth (public domain). Camp locations approximate. Cartoons and music: original.",
     ],
     "upload": {
         "titles": [
