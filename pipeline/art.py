@@ -663,3 +663,132 @@ def voices():
 
 
 ART.update({"school": school, "clinic": clinic, "scales": scales, "voices": voices})
+
+
+# ---------------------------------------------------------------- the spotlight swings away from the camp to a distant war
+def spotlight():
+    style = f"""
+    @keyframes swing {{ 0%,15% {{ transform: rotate(-24deg); }} 45%,100% {{ transform: rotate(26deg); }} }}
+    @keyframes dim {{ 0%,15% {{ opacity: 1; }} 45%,100% {{ opacity: .25; }} }}
+    @keyframes lit {{ 0%,15% {{ opacity: .2; }} 45%,100% {{ opacity: 1; }} }}
+    @keyframes blinkr {{ 0%,49% {{ opacity: 1; }} 50%,100% {{ opacity: .2; }} }}
+    .beam {{ {A('swing', 6, extra='transform-origin:300px 40px;')} }}
+    .camp {{ {A('dim', 6)} }} .tv {{ {A('lit', 6)} }} .rec {{ {A('blinkr', 1, timing='linear')} }}
+    """
+    beam = (f"<defs><linearGradient id='bm' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#fff6d6' stop-opacity='.9'/>"
+            f"<stop offset='1' stop-color='{GOLD}' stop-opacity='.15'/></linearGradient></defs>"
+            f"<g class='beam'><path d='M290,40 L190,560 L410,560 L310,40 Z' fill='url(#bm)'/></g>"
+            f"<rect x='270' y='14' width='60' height='40' rx='10' fill='{TEXT}'/>")
+    tent = lambda x, s: (f"<path d='M{x - 60 * s},{520} L{x},{520 - 80 * s} L{x + 60 * s},{520} Z' fill='{GOLD}' stroke='{NAVY}' stroke-width='4'/>"
+                         f"<path d='M{x - 12 * s},520 L{x},{520 - 34 * s} L{x + 12 * s},520 Z' fill='{NAVY}'/>")
+    camp = f"<g class='camp'>{tent(70, 1)}{tent(160, .8)}{tent(110, .6)}<text x='110' y='575' font-size='24' font-weight='800' fill='{TEXT}' text-anchor='middle'>CAMPS</text></g>"
+    tv = (f"<g class='tv'><rect x='400' y='380' width='180' height='130' rx='12' fill='{PANEL}' stroke='{TEXT}' stroke-width='6'/>"
+          f"<rect x='418' y='398' width='144' height='94' rx='4' fill='{RED}'/>"
+          f"<text x='490' y='444' font-size='26' font-weight='900' fill='#fff' text-anchor='middle'>BREAKING</text>"
+          f"<text x='490' y='474' font-size='22' font-weight='800' fill='#fff' text-anchor='middle'>NEWS</text>"
+          f"<circle class='rec' cx='550' cy='410' r='7' fill='#fff'/><rect x='470' y='510' width='40' height='20' fill='{TEXT}'/></g>")
+    return _svg(camp + tv + beam + f"<rect x='20' y='530' width='560' height='6' fill='{LINE}'/>", style)
+
+
+# ---------------------------------------------------------------- aid budget shrinking: $14B -> $4B
+def budget():
+    style = f"""
+    @keyframes shrink {{ 0%,20% {{ transform: scaleY(1); }} 55%,100% {{ transform: scaleY(.29); }} }}
+    @keyframes fall {{ 0% {{ transform: translateY(-60px); opacity: 0; }} 15% {{ opacity: 1; }} 100% {{ transform: translateY(420px); opacity: 0; }} }}
+    @keyframes show {{ 0%,50% {{ opacity: 0; }} 60%,100% {{ opacity: 1; }} }}
+    .bar {{ {A('shrink', 6, extra='transform-origin:390px 500px;')} }}
+    .c1 {{ {A('fall', 2.4, 0, timing='ease-in')} }} .c2 {{ {A('fall', 2.4, .8, timing='ease-in')} }} .c3 {{ {A('fall', 2.4, 1.6, timing='ease-in')} }}
+    .lab {{ {A('show', 6)} }}
+    """
+    coin = lambda cls, x: (f"<g class='{cls}'><circle cx='{x}' cy='120' r='22' fill='{GOLD}' stroke='{NAVY}' stroke-width='4'/>"
+                           f"<text x='{x}' y='130' font-size='26' font-weight='900' fill='{NAVY}' text-anchor='middle'>$</text></g>")
+    bars = (f"<rect x='110' y='140' width='160' height='360' rx='10' fill='{LINE}'/>"
+            f"<text x='190' y='120' font-size='40' font-weight='900' fill='{MUTED}' text-anchor='middle'>$14B</text>"
+            f"<rect class='bar' x='310' y='140' width='160' height='360' rx='10' fill='{GOLD}'/>"
+            f"<text class='lab' x='390' y='370' font-size='48' font-weight='900' fill='{TEXT}' text-anchor='middle'>$4B</text>"
+            f"<text x='190' y='550' font-size='26' font-weight='800' fill='{MUTED}' text-anchor='middle'>BEFORE</text>"
+            f"<text x='390' y='550' font-size='26' font-weight='800' fill='{GOLD}' text-anchor='middle'>2025</text>")
+    return _svg(bars + coin('c1', 360) + coin('c2', 420) + coin('c3', 330) + f"<rect x='80' y='500' width='440' height='6' fill='{TEXT}'/>", style)
+
+
+# ---------------------------------------------------------------- oil price up, ship slowed, aid truck costs more
+def oil():
+    style = f"""
+    @keyframes up {{ from {{ stroke-dashoffset: 520; }} 70%,100% {{ stroke-dashoffset: 0; }} }}
+    @keyframes sail {{ 0% {{ transform: translateX(-40px); }} 100% {{ transform: translateX(60px); }} }}
+    @keyframes wave {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(6px); }} }}
+    @keyframes pop {{ 0%,60% {{ transform: scale(0); }} 75% {{ transform: scale(1.2); }} 85%,100% {{ transform: scale(1); }} }}
+    .ln {{ {A('up', 4, timing='ease-out')} }} .ship {{ {A('sail', 8, timing='linear', it='infinite alternate')} }}
+    .wv {{ {A('wave', 2)} }} .ar {{ {A('pop', 4, extra='transform-box:fill-box;transform-origin:center;')} }}
+    """
+    chart = (f"<rect x='60' y='60' width='480' height='260' rx='16' fill='{PANEL}' stroke='{LINE}' stroke-width='3'/>"
+             f"<text x='90' y='105' font-size='26' font-weight='800' fill='{MUTED}'>OIL PRICE</text>"
+             f"<path class='ln' d='M90,280 L170,262 L240,270 L300,230 L360,200 L420,150 L500,100' fill='none' stroke='{RED}' stroke-width='8' "
+             f"stroke-dasharray='520' stroke-linecap='round' stroke-linejoin='round'/>"
+             f"<g class='ar'><path d='M480,96 l34,-6 l-12,32 Z' fill='{RED}'/></g>")
+    barrel = (f"<g transform='translate(470,150)'><rect x='0' y='0' width='0' height='0'/></g>")
+    ship = (f"<g class='ship'><path d='M130,440 L380,440 L350,490 L160,490 Z' fill='{GOLD}' stroke='{NAVY}' stroke-width='4'/>"
+            f"<rect x='180' y='400' width='50' height='40' fill='{RED}'/><rect x='235' y='400' width='50' height='40' fill='{TEXT}'/>"
+            f"<rect x='290' y='400' width='50' height='40' fill='{MUTED}'/><rect x='320' y='370' width='30' height='30' fill='{TEXT}'/></g>")
+    sea = f"<g class='wv'><path d='M20,500 q40,-18 80,0 t80,0 t80,0 t80,0 t80,0 t80,0 t80,0 V600 H20 Z' fill='{LINE}'/></g>"
+    clock = (f"<circle cx='500' cy='400' r='44' fill='{NAVY}' stroke='{TEXT}' stroke-width='6'/>"
+             f"<path d='M500,400 V368 M500,400 L524,412' stroke='{TEXT}' stroke-width='6' stroke-linecap='round'/>"
+             f"<text x='500' y='478' font-size='22' font-weight='800' fill='{TEXT}' text-anchor='middle'>DELAYS</text>")
+    return _svg(chart + barrel + ship + sea + clock, style)
+
+
+# ---------------------------------------------------------------- a refugee ID card in front of locked doors
+def refcard():
+    style = f"""
+    @keyframes float {{ 0%,100% {{ transform: translateY(0) rotate(-4deg); }} 50% {{ transform: translateY(-14px) rotate(-2deg); }} }}
+    @keyframes shake {{ 0%,80%,100% {{ transform: rotate(0); }} 84% {{ transform: rotate(-10deg); }} 88% {{ transform: rotate(10deg); }} 92% {{ transform: rotate(-6deg); }} }}
+    @keyframes x {{ 0%,40% {{ opacity: 0; transform: scale(.4); }} 50%,100% {{ opacity: 1; transform: scale(1); }} }}
+    .card {{ {A('float', 4, extra='transform-origin:300px 200px;')} }}
+    .lk1 {{ {A('shake', 2.5, 0, extra='transform-box:fill-box;transform-origin:50% 0;')} }}
+    .lk2 {{ {A('shake', 2.5, .8, extra='transform-box:fill-box;transform-origin:50% 0;')} }}
+    .lk3 {{ {A('shake', 2.5, 1.6, extra='transform-box:fill-box;transform-origin:50% 0;')} }}
+    .x1 {{ {A('x', 3, 0, extra='transform-box:fill-box;transform-origin:center;')} }}
+    .x2 {{ {A('x', 3, .8, extra='transform-box:fill-box;transform-origin:center;')} }}
+    .x3 {{ {A('x', 3, 1.6, extra='transform-box:fill-box;transform-origin:center;')} }}
+    """
+    card = (f"<g class='card'><rect x='150' y='90' width='300' height='190' rx='18' fill='#e9f2f7' stroke='{GOLD}' stroke-width='6'/>"
+            f"<rect x='150' y='90' width='300' height='46' rx='18' fill='#2a7fc1'/><rect x='150' y='118' width='300' height='18' fill='#2a7fc1'/>"
+            f"<text x='300' y='122' font-size='24' font-weight='900' fill='#fff' text-anchor='middle' letter-spacing='2'>REFUGEE ID</text>"
+            f"<rect x='175' y='160' width='80' height='96' rx='8' fill='#b8c7d1'/>{_person(215, 220, .55, '#6c7f8c')}"
+            + "".join(f"<rect x='275' y='{y}' width='{w}' height='14' rx='7' fill='#b8c7d1'/>" for y, w in ((170, 150), (200, 120), (230, 140)))
+            + "</g>")
+
+    def door(x, lab, i):
+        return (f"<rect x='{x}' y='340' width='130' height='190' rx='8' fill='{PANEL}' stroke='{LINE}' stroke-width='4'/>"
+                f"<text x='{x + 65}' y='575' font-size='24' font-weight='800' fill='{TEXT}' text-anchor='middle'>{lab}</text>"
+                f"<g class='lk{i}'><path d='M{x + 50},430 v-18 a15,15 0 0,1 30,0 v18' fill='none' stroke='{GOLD}' stroke-width='6'/>"
+                f"<rect x='{x + 40}' y='428' width='50' height='40' rx='6' fill='{GOLD}'/></g>"
+                f"<g class='x{i}'><path d='M{x + 30},360 l70,70 M{x + 100},360 l-70,70' stroke='{RED}' stroke-width='10' stroke-linecap='round'/></g>")
+    return _svg(card + door(40, 'WORK', 1) + door(235, 'STUDY', 2) + door(430, 'TRAVEL', 3), style)
+
+
+# ---------------------------------------------------------------- camp at night: lights going out one by one
+def camplights():
+    style = f"""
+    @keyframes out {{ 0%,30% {{ opacity: 1; }} 40%,100% {{ opacity: .08; }} }}
+    @keyframes tw {{ 0%,100% {{ opacity: .3; }} 50% {{ opacity: 1; }} }}
+    .o1 {{ {A('out', 8, 0)} }} .o2 {{ {A('out', 8, -1.2)} }} .o3 {{ {A('out', 8, -2.4)} }} .o4 {{ {A('out', 8, -3.6)} }} .o5 {{ {A('out', 8, -4.8)} }}
+    .s1 {{ {A('tw', 2.2)} }} .s2 {{ {A('tw', 3, .7)} }}
+    """
+    hills = (f"<path d='M0,330 Q120,220 240,300 T480,260 T600,300 V600 H0 Z' fill='{LINE}'/>"
+             f"<path d='M0,400 Q150,330 300,390 T600,370 V600 H0 Z' fill='{PANEL}'/>")
+    stars = "".join(f"<circle class='s{1 + i % 2}' cx='{x}' cy='{y}' r='3' fill='{TEXT}'/>" for i, (x, y) in
+                    enumerate(((60, 80), (150, 140), (260, 60), (380, 110), (470, 50), (540, 150), (320, 170))))
+    moon = f"<circle cx='480' cy='110' r='36' fill='{GOLD}' opacity='.8'/><circle cx='496' cy='98' r='32' fill='{NAVY}'/>"
+
+    def hut(x, y, i, cross=False):
+        c = (f"<rect x='{x + 34}' y='{y - 52}' width='12' height='32' fill='{RED}'/><rect x='{x + 24}' y='{y - 42}' width='32' height='12' fill='{RED}'/>"
+             if cross else "")
+        return (f"<path d='M{x - 10},{y} L{x + 40},{y - 40} L{x + 90},{y} Z' fill='#5b4a3a'/>"
+                f"<rect x='{x}' y='{y}' width='80' height='60' fill='#3d3128'/>{c}"
+                f"<rect class='o{i}' x='{x + 26}' y='{y + 16}' width='28' height='24' fill='{GOLD}'/>")
+    huts = hut(40, 450, 1) + hut(160, 420, 2, True) + hut(290, 460, 3) + hut(400, 430, 4) + hut(500, 470, 5)
+    return _svg(f"<rect width='600' height='600' fill='{NAVY}'/>" + stars + moon + hills + huts, style)
+
+
+ART.update({"spotlight": spotlight, "budget": budget, "oil": oil, "refcard": refcard, "camplights": camplights})

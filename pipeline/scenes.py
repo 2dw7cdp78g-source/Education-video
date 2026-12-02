@@ -95,6 +95,33 @@ h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif; font-weight: 900; le
 }
 
 
+THEMES["border"] = {
+    # Thai-Myanmar border camps: deep teal night, sunflower gold, coral alerts, teal for Thailand
+    "colors": {"bg": "#0b1a22", "panel": "#12303b", "land": "#35525c", "land_line": "#0b1a22",
+               "neighbour": "#10262e", "neighbour_line": "#24434d", "muted": "#cfe6ea", "gold": "#ffc23d",
+               "red": "#ff5a4e", "teal": "#2ec4b6", "text": "#f6fbfb"},
+    "shade": "11,26,34",
+    "css": """
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-Black.otf'); font-weight: 900; }}
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-ExtraBold.otf'); font-weight: 800; }}
+h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif; font-weight: 900; letter-spacing: -.01em; }}
+.bgimg {{ filter: saturate(1.2) contrast(1.05) !important; }}
+.amb {{ background: radial-gradient(circle at 78% 70%, rgba(255,194,61,.30), transparent 32%),
+        radial-gradient(circle at 18% 22%, rgba(46,196,182,.30), transparent 42%),
+        linear-gradient(155deg, #0f2e38 0%, #0b1a22 58%, #1a1a10 100%) !important; }}
+.kicker {{ color: #ffc23d !important; letter-spacing: .22em !important; }}
+.hook {{ text-shadow: 0 4px 18px rgba(0,0,0,.8) !important; }}
+.hook span {{ background: #ffc23d !important; color: #0b1a22 !important; }}
+.bars {{ position: absolute; left: -30px; bottom: 16px; display: flex; gap: 12px; transform: skewX(-38deg); z-index: 4; }}
+.bars i {{ display: block; width: 120px; height: 12px; background: #2ec4b6; }}
+.bars i:nth-child(2) {{ background: #ffc23d; width: 70px; }}
+.bars i:nth-child(3) {{ background: #ff5a4e; width: 160px; }}
+.p {{ background: rgba(255,214,120,.6) !important; }}
+""",
+    "decor": "<div class='bars'><i></i><i></i><i></i></div>",
+    "art": {"GOLD": "#ffc23d", "NAVY": "#0b1a22", "PANEL": "#12303b", "LAND": "#3d5c66", "LINE": "#2d4d57", "RED": "#ff5a4e"},
+}
+
 def set_theme(name):
     """Switch colours/fonts for an episode. Art colours follow the theme too."""
     global SHADE, EXTRA_CSS
@@ -352,7 +379,9 @@ def map_svg(scene, w, h, focus=None):
     for f in neighbours["features"]:
         if f["properties"]["iso"] == "MMR":
             continue
-        out.append(f"<path d='{path(f['geometry'])}' fill='{COLORS['neighbour']}' stroke='{COLORS['neighbour_line']}' stroke-width='2'/>")
+        ch = scene.get("country_hl", {}).get(f["properties"]["name"])
+        fill = COLORS.get(ch, ch) if ch else COLORS['neighbour']
+        out.append(f"<path class='{'hl' if ch else ''}' d='{path(f['geometry'])}' fill='{fill}' fill-opacity='{scene.get('country_opacity', .55) if ch else 1}' stroke='{COLORS['neighbour_line']}' stroke-width='2'/>")
     if scene.get("countries", True):
         for name, (lo, la) in COUNTRY_POS.items():
             x, y = P(lo, la)
@@ -389,11 +418,12 @@ def map_svg(scene, w, h, focus=None):
     for m in scene.get("markers", []):
         x, y = P(m["lon"], m["lat"])
         col = COLORS.get(m.get("color", "gold"), m.get("color"))
-        r = min(13, max(9, s * 0.14))
+        r = m.get("r") or min(13, max(9, s * 0.14))
         out.append(f"<circle class='ring' cx='{x:.0f}' cy='{y:.0f}' r='{r:.0f}' fill='none' stroke='{col}' stroke-width='3'/>")
         out.append(f"<circle cx='{x:.0f}' cy='{y:.0f}' r='{r:.0f}' fill='{col}' stroke='#0e141b' stroke-width='4'/>")
         dx = m.get("dx", 1)
-        out.append(f"<text x='{x + dx*min(24, max(18, s*0.25)):.0f}' y='{y + 9:.0f}' fill='#fff' font-size='{min(38, max(22, s*0.34)):.0f}' font-weight='800' text-anchor='{'start' if dx > 0 else 'end'}' paint-order='stroke' stroke='#0e141b' stroke-width='6'>{e(m['name'])}</text>")
+        if m.get("name"):
+          out.append(f"<text x='{x + dx*min(24, max(18, s*0.25)):.0f}' y='{y + 9:.0f}' fill='#fff' font-size='{min(38, max(22, s*0.34)):.0f}' font-weight='800' text-anchor='{'start' if dx > 0 else 'end'}' paint-order='stroke' stroke='#0e141b' stroke-width='6'>{e(m['name'])}</text>")
     out.append("</svg>")
     return "".join(out)
 
@@ -639,9 +669,9 @@ def scene_flow(s, v, state):
 def thumbnail(t):
     big = e(t["text"]).replace("|", "<br>")
     CTX.clear()
-    if t.get("sagaing"):
-        mp = map_svg({"labels": False, "countries": False, "highlight": {"Sagaing": "red"}, "dim_others": True,
-                      "focus": (91.8, 20.6, 98.6, 27.8)}, 900, 1000)
+    if t.get("sagaing") or t.get("map"):
+        mp = map_svg(t.get("map") or {"labels": False, "countries": False, "highlight": {"Sagaing": "red"}, "dim_others": True,
+                                      "focus": (91.8, 20.6, 98.6, 27.8)}, 900, 1000)
         art = (f"<div style='position:absolute;right:20px;top:20px;width:900px;height:1000px'>{mp}</div>"
                f"<div style='position:absolute;right:150px;top:500px;width:500px;height:500px;border-radius:50%;mix-blend-mode:screen;opacity:.9;"
                f"background:radial-gradient(circle,#ffc061 0%,#ff8c1a 50%,rgba(227,38,47,.6) 100%)'></div>")
@@ -657,7 +687,7 @@ def thumbnail(t):
         art = ""
     else:
         art = f"<div style='position:absolute;right:-40px;top:-30px;width:720px;height:1140px'>{map_svg({'labels': False, 'countries': False, 'highlight': t.get('highlight', {}), 'dim_others': False}, 720, 1140)}</div>"
-    grad = ("linear-gradient(90deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 60%)" if t.get("sagaing") else
+    grad = ("linear-gradient(90deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 60%)" if t.get("sagaing") or t.get("map") else
             f"linear-gradient(90deg,rgba({SHADE},1) 0%,rgba({SHADE},.96) 40%,rgba({SHADE},0) 47%)" if t.get("faces")
             else f"linear-gradient(90deg,rgba({SHADE},.95) 0%,rgba({SHADE},.75) 45%,rgba({SHADE},0) 80%)")
     body = f"""{art}
@@ -772,15 +802,16 @@ def scene_hook(s, v, state):
     """Scroll-stopping opener: huge kinetic words over a glowing Sagaing silhouette and orange sun."""
     big, t = _words(s["big"])
     sub, _ = _words(s.get("sub", ""), t + .15, .05) if s.get("sub") else ("", t)
-    mp = map_svg({"labels": False, "countries": False, "highlight": {"Sagaing": "red"}, "dim_others": True,
-                  "focus": (91.8, 20.6, 98.6, 27.8)}, 900, 1000)
+    mp = map_svg(s.get("map") or {"labels": False, "countries": False, "highlight": {"Sagaing": "red"}, "dim_others": True,
+                                  "focus": (91.8, 20.6, 98.6, 27.8)}, 900, 1000)
     css_ = (f"<style>.w{{display:inline-block}} body.enter .w{{animation:wpop .5s cubic-bezier(.2,.9,.3,1.35) both}}"
             f"@keyframes wpop{{from{{opacity:0;transform:translateY(40px) scale(.7)}}}}"
             f"@keyframes sunp{{0%,100%{{transform:scale(1)}}50%{{transform:scale(1.06)}}}}"
             f".sun{{animation:sunp 3s ease-in-out infinite;animation-delay:calc(var(--t0)*-1s)}}</style>")
     sun = (f"<div class='sun' style='position:absolute;{'left:290px;top:880px;width:500px;height:500px' if v else 'right:250px;top:560px;width:460px;height:460px'};"
            f"border-radius:50%;background:radial-gradient(circle,#ffb347 0%,#ff8c1a 45%,#e3262f 100%);opacity:.85;filter:blur(1px)'></div>")
-    art = (f"<div class='mapbox' style='position:absolute;{'left:90px;top:520px;width:900px;height:1000px;opacity:.55' if v else 'right:60px;top:40px;width:900px;height:1000px;opacity:.9'}'>{mp}</div>")
+    mask = ";-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%)" if s.get("map") else ""
+    art = (f"<div class='mapbox' style='position:absolute;{'left:90px;top:520px;width:900px;height:1000px;opacity:.55' if v else 'right:60px;top:40px;width:900px;height:1000px;opacity:.9'}{mask}'>{mp}</div>")
     kick = f"<div class='kicker' style='font-size:{30 if v else 28}px'>{e(s.get('kicker', ''))}</div>" if s.get("kicker") else ""
     if v:
         text = (f"<div style='position:absolute;left:60px;right:60px;top:330px;text-align:center'>{kick}"
