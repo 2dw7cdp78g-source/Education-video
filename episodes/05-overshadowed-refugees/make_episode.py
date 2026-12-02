@@ -443,6 +443,7 @@ ep = {
     "music": {"style": "sorrow", "level_lufs": -25},
     "subtitle_scale": 1.15,
     "subtitle_my_scale": 1.33,
+    "subtitle_v_margins": [560, 330],
     "ai_voice": {"voice": "soft", "blend": {"am_michael": 0.6, "am_onyx": 0.4}, "lang": "en-us", "speed": 0.88,
                  "gap_scale": 1.15, "lead": 0.3,
                  "fx": "highpass=f=70,lowpass=f=7600,equalizer=f=200:t=q:w=1:g=2,aecho=0.8:0.5:40|75:0.12|0.07"},

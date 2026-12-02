@@ -10,6 +10,10 @@
  },
  "subtitle_scale": 1.15,
  "subtitle_my_scale": 1.33,
+ "subtitle_v_margins": [
+  560,
+  330
+ ],
  "ai_voice": {
   "voice": "soft",
   "blend": {

@@ -162,11 +162,12 @@ def write_srt(path, items, key):
             f.write(f"{n}\n{ts_srt(a)} --> {ts_srt(b - 0.04)}\n{l[key]}\n\n")
 
 
-def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None):
+def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None):
     my_scale = my_scale or scale
     if vertical:
         W, H = 1080, 1920
-        st = [("EN", "Inter", round(56 * scale), 1, 2, 640), ("MY", "Noto Sans Myanmar", round(52 * my_scale), 0, 2, 400)]
+        en_v, my_v = v_margins or (640, 400)
+        st = [("EN", "Inter", round(56 * scale), 1, 2, en_v), ("MY", "Noto Sans Myanmar", round(52 * my_scale), 0, 2, my_v)]
     else:
         W, H = 1920, 1080
         st = [("EN", "Inter", round(44 * scale), 1, 2, 150), ("MY", "Noto Sans Myanmar", round(48 * my_scale), 0, 2, 56)]
@@ -191,6 +192,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     with open(path, "w", encoding="utf-8") as f:
         f.write(hdr)
         for a, b, l in items:
+            if vertical and english and burmese and l.get("my"):
+                # one event, English stacked directly on the Burmese: libass can never shove them apart
+                f.write(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b - 0.04)},MY,,70,70,0,,"
+                        f"{{\\rEN}}{esc(l['en'])}\\N{{\\fs22}} \\N{{\\rMY}}{esc(l['my'])}\n")
+                continue
             if english:
                 f.write(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b - 0.04)},EN,,0,0,0,,{esc(l['en'])}\n")
             if burmese and l.get("my"):
@@ -335,7 +341,7 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
     if english is None:
         english = vertical or ep.get("burn_english_long", False)
     write_ass(ass, items, vertical, english=english, scale=ep.get("subtitle_scale", 1.0),
-              my_scale=ep.get("subtitle_my_scale"))
+              my_scale=ep.get("subtitle_my_scale"), v_margins=ep.get("subtitle_v_margins"))
     out = out_dir / f"{name}.mp4"
     assemble(files, audio, ass, out, fast, audio_filter)
     return out

@@ -853,9 +853,9 @@ def scene_cartoon(s, v, state):
     kick = f"<div class='kicker ckick'>{e(s.get('kicker', ''))}</div>" if s.get("kicker") else ""
     head = f"<h2 class='chead'>{e(s.get('heading', ''))}</h2>" if s.get("heading") else ""
     if v:
-        return (f"<div style='position:absolute;left:0;right:0;top:560px;height:608px;"
+        return (f"<div style='position:absolute;left:0;right:0;top:400px;height:608px;"
                 f"-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 8%,#000 92%,transparent 100%)'>{svg}</div>"
-                f"<div class='col' style='position:absolute;top:330px;left:60px;right:60px;text-align:center'>{kick}"
+                f"<div class='col' style='position:absolute;top:200px;left:60px;right:60px;text-align:center'>{kick}"
                 f"<h2 style='font-size:56px;margin-top:8px'>{e(s.get('heading', ''))}</h2></div>")
     cap = ""
     where = s.get("cap", "tl")
@@ -881,12 +881,12 @@ def scene_headlines(s, v, state):
             ".hcard .t{font-weight:700;line-height:1.15}</style>")
     W = 1080 if v else 1920
     pos_h = [(120, 150, -4), (1040, 120, 3), (560, 330, -2), (180, 560, 2), (1060, 520, -3), (620, 640, 4)]
-    pos_v = [(60, 380, -3), (300, 620, 3), (40, 860, -2), (320, 1080, 2), (80, 1300, -3), (300, 1520, 3)]
+    pos_v = [(60, 290, -3), (260, 430, 3), (40, 570, -2), (280, 710, 2), (70, 850, -3), (260, 990, 3)]
     pos = pos_v if v else pos_h
     out = [css_]
     t0 = s.get("start", 0.4)
     if buried:
-        bx, by = (140, 900) if v else (650, 420)
+        bx, by = (140, 760) if v else (650, 420)
         out.append(f"<div class='hcard' style='left:{bx}px;top:{by}px;width:{800 if v else 640}px;--r:rotate(0deg);z-index:1;"
                    f"animation:hdrop .7s cubic-bezier(.2,.9,.3,1.1) both, bury 1.2s ease {t0 + 1.2 + .7 * len(items):.2f}s both;"
                    f"animation-delay:calc(var(--t0)*-1s + {t0:.2f}s), calc(var(--t0)*-1s + {t0 + 1.2 + .7 * len(items):.2f}s)'>"
@@ -901,7 +901,7 @@ def scene_headlines(s, v, state):
                    f"<div class='o'><span>{e(it['outlet'])}</span><span>{e(it.get('date', ''))}</span></div>"
                    f"<div class='t' style='font-size:{40 if v else 40}px'>{e(it['text'])}</div></div>")
     if s.get("note"):
-        out.append(f"<div class='kicker' style='position:absolute;{'top:300px;left:0;right:0;text-align:center' if v else 'left:80px;bottom:200px'};z-index:20;"
+        out.append(f"<div class='kicker' style='position:absolute;{'top:215px;left:0;right:0;text-align:center' if v else 'left:80px;bottom:200px'};z-index:20;"
                    f"font-size:{40 if v else 38}px;text-shadow:0 3px 14px #000'>{e(s['note'])}</div>")
     return "".join(out)
 
