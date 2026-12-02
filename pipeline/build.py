@@ -323,11 +323,14 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
         files.append(mp4)
         if mp4.exists() and sigf.exists() and sigf.read_text() == sig:
             continue  # unchanged since the last build: reuse the rendered segment
-        sigf.write_text(sig)
+        sigf.unlink(missing_ok=True)  # the marker is written only after this segment has rendered
         jobs.append({"html": str(htmlp), "mp4": str(mp4), "w": W, "h": H, "dur": frames / FPS, "fps": FPS,
-                     "preset": "ultrafast" if fast else "veryfast", "sig": str(sigf)})
+                     "preset": "ultrafast" if fast else "veryfast", "sig": str(sigf), "sigval": sig})
     print(f"  [{name}] rendering {len(jobs)} of {len(files)} animated segments (rest unchanged) ...", flush=True)
     render_parallel(jobs, work, name)
+    for j in jobs:  # mark as done only now, so an interrupted build never reuses a stale segment
+        if Path(j["mp4"]).exists():
+            Path(j["sig"]).write_text(j["sigval"])
     ass = work / f"{name}.ass"
     if english is None:
         english = vertical or ep.get("burn_english_long", False)
