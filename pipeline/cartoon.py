@@ -427,3 +427,335 @@ def hope():
 
 CARTOONS = {"roof": roof, "closed": closed, "tvwall": tvwall, "balloons": balloons, "bowl": bowl,
             "river": river, "work": work, "hope": hope}
+
+
+# ================================================================ Episode 06: "Illegal by force, not by choice"
+def _room(wall="#1e2233", floor="#2a2620", y=640):
+    return f"<rect width='1600' height='900' fill='{wall}'/><rect y='{y}' width='1600' height='{900 - y}' fill='{floor}'/>"
+
+
+# ---------------------------------------------------------------- 9. A recurring nightmare of arrest and deportation
+def nightmare():
+    style = STAR_CSS + f"""
+    @keyframes breathe {{ 0%,100% {{ transform: scaleY(1); }} 50% {{ transform: scaleY(1.05); }} }}
+    @keyframes z {{ 0% {{ transform: translate(0,0); opacity: 0; }} 20% {{ opacity: 1; }} 100% {{ transform: translate(50px,-110px); opacity: 0; }} }}
+    @keyframes dream {{ 0%,8% {{ opacity: 0; transform: scale(.5); }} 16%,72% {{ opacity: 1; transform: scale(1); }} 77%,100% {{ opacity: 0; transform: scale(1.12); }} }}
+    @keyframes drive {{ 0%,18% {{ transform: translateX(0); }} 70%,100% {{ transform: translateX(-170px); }} }}
+    @keyframes siren {{ 0%,49% {{ fill: #e04a4a; }} 50%,100% {{ fill: #4a7ae0; }} }}
+    @keyframes sleep {{ 0%,75% {{ opacity: 1; }} 76%,100% {{ opacity: 0; }} }}
+    @keyframes wake {{ 0%,75% {{ opacity: 0; }} 77%,100% {{ opacity: 1; }} }}
+    @keyframes shake {{ 0%,100% {{ transform: translateX(0); }} 25% {{ transform: translateX(-3px); }} 75% {{ transform: translateX(3px); }} }}
+    @keyframes drip {{ 0%,78% {{ opacity: 0; transform: translateY(0); }} 84% {{ opacity: 1; }} 100% {{ opacity: 0; transform: translateY(46px); }} }}
+    .dr {{ {A('dream', 13, .3, it='1', extra='transform-box:fill-box;transform-origin:10% 100%;')} }}
+    .car {{ {A('drive', 13, .3, it='1')} }}
+    .sir {{ {A('siren', .5, timing='step-end')} }}
+    .bl {{ {A('breathe', 3.2, extra='transform-box:fill-box;transform-origin:50% 100%;')} }}
+    .zz0 {{ {A('z', 3)} }} .zz1 {{ {A('z', 3, 1)} }} .zz2 {{ {A('z', 3, 2)} }}
+    .slp {{ {A('sleep', 13, .3, timing='linear', it='1')} }} .awk {{ {A('wake', 13, .3, timing='linear', it='1')} }}
+    .shk {{ {A('shake', .22)} }} .dp {{ {A('drip', 13, .3, it='1')} }}
+    """
+    st = f"stroke='{INK}' stroke-width='4' stroke-linejoin='round'"
+    room = _room("#1c2134", "#2b2520", 650)
+    window = (f"<rect x='1230' y='130' width='250' height='240' fill='#0d1222' {st}/>"
+              f"<circle cx='1400' cy='200' r='34' fill='#f3dfa8' opacity='.85'/>"
+              f"<path d='M1355,130 V370 M1230,250 H1480' stroke='{INK}' stroke-width='8'/>"
+              f"<path d='M1230,370 L1080,650 L1630,650 L1480,370 Z' fill='#f3dfa8' opacity='.05'/>")
+    clock = (f"<circle cx='1530' cy='470' r='0' fill='none'/>")
+    mat = f"<rect x='560' y='648' width='620' height='34' rx='10' fill='#6a5a7a' {st}/>"
+    pillow = f"<ellipse cx='640' cy='640' rx='70' ry='26' fill='#e8e2d6' {st}/>"
+    sleeper = person("#5b7fa6", "#6a4b8a", arms=["M-40,-222 Q-44,-190 -38,-156", "M40,-222 Q44,-190 38,-156"])
+    lying = f"<g transform='translate(910,628) rotate(-90) scale(.9)'>{sleeper}</g>"
+    blanket = f"<g class='bl'><path d='M712,596 Q730,580 770,584 L1130,590 Q1160,596 1160,630 L1160,662 L712,662 Z' fill='#4f6a9a' {st}/></g>"
+    zz = "".join(f"<text class='zz{i}' x='{640 + 30 * i}' y='{560 - 20 * i}' font-size='{34 + 8 * i}' font-weight='900' fill='#c9d6ff'>z</text>" for i in range(3))
+    sleep_g = f"<g class='slp'>{pillow}{lying}{blanket}{zz}</g>"
+    # the dream: a van with a siren drives toward a "MYANMAR" sign
+    d = "<clipPath id='bub'><ellipse cx='560' cy='290' rx='330' ry='170'/></clipPath>"
+    bubble = (f"<g class='dr'><circle cx='640' cy='520' r='14' fill='#e8e2d6' opacity='.9'/><circle cx='610' cy='480' r='22' fill='#e8e2d6' opacity='.9'/>"
+              f"<ellipse cx='560' cy='290' rx='330' ry='170' fill='#e8e2d6' {st}/>"
+              f"<g clip-path='url(#bub)'><rect x='200' y='330' width='740' height='140' fill='#b9b0a2'/>"
+              f"<path d='M200,372 H940' stroke='#f3ede4' stroke-width='6' stroke-dasharray='30 24'/>"
+              f"<rect x='415' y='240' width='12' height='95' fill='#5a4130'/><rect x='335' y='196' width='170' height='48' rx='6' fill='#c0392b' {st}/>"
+              f"<text x='420' y='230' font-size='26' font-weight='900' fill='#fff' text-anchor='middle'>MYANMAR</text>"
+              f"<g class='car'><rect x='640' y='280' width='200' height='76' rx='14' fill='#f6f2ea' {st}/>"
+              f"<rect x='660' y='292' width='60' height='34' rx='5' fill='#7a8a9a' {st}/>"
+              f"<circle cx='680' cy='300' r='0'/><rect class='sir' x='720' y='262' width='40' height='18' rx='6' fill='#e04a4a' {st}/>"
+              f"<rect x='640' y='322' width='200' height='12' fill='#4a7ae0'/>"
+              f"<circle cx='680' cy='358' r='20' fill='{INK}'/><circle cx='800' cy='358' r='20' fill='{INK}'/></g></g></g>")
+    awake = person("#5b7fa6", "#6a4b8a", arms=["M-44,-222 Q-10,-170 30,-196", "M44,-222 Q10,-170 -30,-196"])
+    wake_g = (f"<g class='awk'><g class='shk'>{at(770, 690, .78, awake)}</g>"
+              f"<path d='M690,600 Q760,586 840,592 L1160,600 L1160,662 L690,662 Z' fill='#4f6a9a' {st}/>"
+              f"<g class='dp'><path d='M830,440 q8,14 0,22 q-8,-8 0,-22 Z' fill='#9fd0ff' {st}/></g>"
+              f"<text x='850' y='410' font-size='70' font-weight='900' fill='#ffd36a' stroke='{INK}' stroke-width='3'>!</text></g>")
+    return _svg(room + window + clock + mat + sleep_g + bubble + wake_g, style, d)
+
+
+# ---------------------------------------------------------------- 10. Too afraid to walk to the corner of the road
+def corner():
+    d, sky = night_sky("#3b3d5e", "#c98a6a", stars=False)
+    style = f"""
+    @keyframes peek {{ 0%,15% {{ transform: translateX(0); }} 30%,45% {{ transform: translateX(46px); }} 60%,100% {{ transform: translateX(0); }} }}
+    @keyframes tremble {{ 0%,100% {{ transform: translateX(0); }} 25% {{ transform: translateX(-2px); }} 75% {{ transform: translateX(2px); }} }}
+    @keyframes step {{ 0%,20% {{ opacity: 0; }} 30%,55% {{ opacity: .9; }} 70%,100% {{ opacity: 0; }} }}
+    @keyframes blink {{ 0%,49% {{ fill: #e04a4a; }} 50%,100% {{ fill: #4a7ae0; }} }}
+    @keyframes glow {{ 0%,100% {{ opacity: .35; }} 50% {{ opacity: .7; }} }}
+    .pk {{ {A('peek', 8, .4)} }} .tr {{ {A('tremble', .2)} }}
+    .f0 {{ {A('step', 8, .4)} }} .f1 {{ {A('step', 8, .7)} }} .f2 {{ {A('step', 8, 1.0)} }} .f3 {{ {A('step', 8, 1.3)} }}
+    .bk {{ {A('blink', .6, timing='step-end')} }} .gl {{ {A('glow', 2.4)} }}
+    """
+    st = f"stroke='{INK}' stroke-width='4' stroke-linejoin='round'"
+    ground = (f"<rect y='690' width='1600' height='70' fill='#8a8070'/><rect y='760' width='1600' height='140' fill='#3e3c3a'/>"
+              f"<path d='M0,830 H1600' stroke='#d8d0c0' stroke-width='6' stroke-dasharray='50 40'/>")
+    house = (f"<rect x='0' y='300' width='480' height='390' fill='#8a6a5a' {st}/><path d='M-20,310 L240,170 L500,310 Z' fill='#6a4a3e' {st}/>"
+             f"<rect x='300' y='450' width='130' height='240' fill='#1a1512' {st}/>"
+             f"<rect x='60' y='400' width='150' height='120' fill='#f0c070' {st}/><path d='M135,400 V520 M60,460 H210' stroke='{INK}' stroke-width='6'/>")
+    teacher = person("#c0566a", "#3f5a7a", female=True, arms=["M-44,-222 Q-30,-180 10,-176", "M44,-222 Q40,-190 20,-180"])
+    books = f"<rect x='-26' y='-200' width='60' height='40' rx='4' fill='#e0a43a' {st}/>"
+    t = f"<g class='pk'><g class='tr'>{at(365, 700, .62, teacher + books)}</g></g>"
+    frame = f"<rect x='430' y='440' width='50' height='250' fill='#8a6a5a' {st}/>"
+    shop = (f"<rect x='1170' y='380' width='360' height='310' fill='#a69a86' {st}/>"
+            f"<path d='M1150,380 h400 l-30,70 h-340 Z' fill='#d65a5a' {st}/>"
+            + "".join(f"<path d='M{1150 + 50 * i},380 l-4,70' stroke='#f3ede4' stroke-width='14'/>" for i in range(1, 8))
+            + f"<rect class='gl' x='1210' y='480' width='280' height='150' fill='#ffd98a' {st}/>"
+              f"<text x='1350' y='572' font-size='44' font-weight='900' fill='{INK}' text-anchor='middle'>SHOP</text>")
+    path = (f"<path d='M500,725 H1150' stroke='#f3ede4' stroke-width='5' stroke-dasharray='4 18' stroke-linecap='round' opacity='.8'/>"
+            f"<rect x='690' y='600' width='240' height='56' rx='28' fill='rgba(20,22,30,.7)'/>"
+            f"<text x='810' y='638' font-size='28' font-weight='800' fill='#f3ede4' text-anchor='middle'>just to the corner</text>")
+    feet = "".join(f"<g class='f{i}'><ellipse cx='{530 + 46 * i}' cy='{718 + (i % 2) * 12}' rx='14' ry='7' fill='#f3ede4'/></g>" for i in range(4))
+    pole = (f"<rect x='1010' y='470' width='14' height='220' fill='#555' {st}/><rect x='960' y='430' width='120' height='50' rx='8' fill='#f6f2ea' {st}/>"
+            f"<text x='1020' y='463' font-size='19' font-weight='900' fill='{INK}' text-anchor='middle'>CHECKPOINT</text>"
+            f"<circle class='bk' cx='1017' cy='410' r='14' fill='#e04a4a' {st}/>")
+    return _svg(sky + ground + shop + path + feet + pole + house + t + frame, style, d)
+
+
+# ---------------------------------------------------------------- 11. The passport obstacle course
+def passport():
+    d, sky = night_sky("#55607a", "#b9a998", stars=False)
+    style = f"""
+    @keyframes walk {{ 0% {{ transform: translateX(0); }} 40%,100% {{ transform: translateX(210px); }} }}
+    @keyframes bob {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-6px); }} }}
+    @keyframes shutter {{ 0%,10% {{ transform: scaleY(.04); }} 30%,100% {{ transform: scaleY(1); }} }}
+    @keyframes rattle {{ 0%,100% {{ transform: rotate(0); }} 25% {{ transform: rotate(-6deg); }} 75% {{ transform: rotate(6deg); }} }}
+    @keyframes cross {{ 0%,35% {{ opacity: 0; transform: scale(1.6); }} 42%,100% {{ opacity: 1; transform: scale(1); }} }}
+    @keyframes q {{ 0%,45% {{ opacity: 0; }} 55%,100% {{ opacity: 1; }} }}
+    .wk {{ {A('walk', 10, .3, it='1')} }} .bb {{ {A('bob', .55)} }}
+    .sh {{ {A('shutter', 10, .3, it='1', extra='transform-origin:0 470px;')} }}
+    .lk0 {{ {A('rattle', .9, extra='transform-box:fill-box;transform-origin:50% 0;')} }} .lk1 {{ {A('rattle', .9, .3, extra='transform-box:fill-box;transform-origin:50% 0;')} }}
+    .lk2 {{ {A('rattle', .9, .6, extra='transform-box:fill-box;transform-origin:50% 0;')} }}
+    .px {{ {A('cross', 10, .3, it='1', extra='transform-box:fill-box;transform-origin:center;')} }} .qq {{ {A('q', 10, .3, it='1')} }}
+    """
+    st = f"stroke='{INK}' stroke-width='4' stroke-linejoin='round'"
+    ground = f"<rect y='700' width='1600' height='200' fill='#6e6656'/><path d='M0,760 H1600' stroke='#857c6a' stroke-width='60'/>"
+
+    def gate(x, top, bottom, k):
+        return (f"<rect x='{x}' y='560' width='18' height='160' fill='#5a5a5a' {st}/><rect x='{x + 182}' y='560' width='18' height='160' fill='#5a5a5a' {st}/>"
+                f"<rect x='{x - 6}' y='600' width='212' height='26' fill='#f3ede4' {st}/>"
+                + "".join(f"<rect x='{x - 6 + 42 * i}' y='600' width='21' height='26' fill='#c0392b'/>" for i in range(5))
+                + f"<g class='lk{k}'><path d='M{x + 88},622 v-16 a12,12 0 0 1 24,0 v16' fill='none' stroke='{INK}' stroke-width='6'/>"
+                  f"<rect x='{x + 82}' y='620' width='36' height='32' rx='5' fill='#e8b46a' {st}/></g>"
+                  f"<rect x='{x - 20}' y='470' width='240' height='80' rx='10' fill='#2a2f40' {st}/>"
+                  f"<text x='{x + 100}' y='503' font-size='22' font-weight='900' fill='#f3ede4' text-anchor='middle'>{top}</text>"
+                  f"<text x='{x + 100}' y='533' font-size='22' font-weight='900' fill='#e8b46a' text-anchor='middle'>{bottom}</text>")
+    gates = gate(420, "NAY PYI TAW", "APPROVAL", 0) + gate(700, "POLICE &amp;", "OFFICE LETTERS", 1) + gate(980, "PARENTS'", "LETTER", 2)
+    booth = (f"<rect x='1270' y='300' width='300' height='400' fill='#9aa3ad' {st}/><rect x='1250' y='270' width='340' height='60' fill='#5d6d7e' {st}/>"
+             f"<text x='1420' y='312' font-size='30' font-weight='900' fill='#fff' text-anchor='middle'>PASSPORTS</text>"
+             f"<rect x='1300' y='370' width='240' height='200' fill='#1b1712' {st}/>"
+             f"<g class='sh'><rect x='1300' y='370' width='240' height='200' fill='#b5bdc6' {st}/>"
+             + "".join(f"<path d='M1300,{390 + 20 * i} H1540' stroke='#8a939c' stroke-width='3'/>" for i in range(9))
+             + f"<rect x='1320' y='440' width='200' height='56' rx='6' fill='#c0392b' {st}/>"
+               f"<text x='1420' y='478' font-size='28' font-weight='900' fill='#fff' text-anchor='middle'>SUSPENDED</text></g>")
+    book = (f"<rect x='1370' y='120' width='100' height='130' rx='10' fill='#7a2a2a' {st}/><circle cx='1420' cy='170' r='22' fill='none' stroke='#e8b46a' stroke-width='4'/>"
+            f"<text x='1420' y='228' font-size='14' font-weight='900' fill='#e8b46a' text-anchor='middle'>PASSPORT</text>"
+            f"<g class='px'><path d='M1350,110 L1490,260 M1490,110 L1350,260' stroke='#e04a4a' stroke-width='16' stroke-linecap='round'/></g>")
+    p = person("#5b7fa6", "#6a4b8a", arms=["M-44,-222 Q-64,-190 -60,-150", "M44,-222 Q70,-200 70,-160"])
+    walker = f"<g class='wk'><g class='bb'>{at(150, 760, .58, p)}</g></g>"
+    q = f"<g class='qq'><text x='370' y='520' font-size='80' font-weight='900' fill='#ffd36a' stroke='{INK}' stroke-width='3'>?</text></g>"
+    return _svg(sky + hills("#6f7486", "#636878", 560) + ground + gates + booth + book + walker + q, style, d)
+
+
+# ---------------------------------------------------------------- 12. The CI centre: a database check, a name on a wanted list
+def cicentre():
+    style = f"""
+    @keyframes scan {{ 0% {{ transform: translateY(0); }} 100% {{ transform: translateY(180px); }} }}
+    @keyframes hit {{ 0%,55% {{ opacity: 0; }} 58%,100% {{ opacity: 1; }} }}
+    @keyframes scanbar {{ 0%,55% {{ opacity: 1; }} 57%,100% {{ opacity: 0; }} }}
+    @keyframes stamp {{ 0%,62% {{ opacity: 0; transform: translateY(-160px) scale(1.4); }} 66% {{ opacity: 1; transform: translateY(0) scale(1); }} 100% {{ opacity: 1; }} }}
+    @keyframes leave {{ 0%,78% {{ transform: translateX(0); }} 100% {{ transform: translateX(-230px); }} }}
+    @keyframes blink {{ 0%,49% {{ opacity: 1; }} 50%,100% {{ opacity: .3; }} }}
+    .sc {{ {A('scan', 1.4, timing='linear', it='4', extra='')} }} .sb {{ {A('scanbar', 10, .3, timing='linear', it='1')} }}
+    .ht {{ {A('hit', 10, .3, timing='linear', it='1')} }} .hb {{ {A('blink', .6, timing='step-end')} }}
+    .stp {{ {A('stamp', 10, .3, timing='ease-in', it='1', extra='transform-box:fill-box;transform-origin:center;')} }}
+    .lv {{ {A('leave', 10, .3, it='1')} }}
+    """
+    st = f"stroke='{INK}' stroke-width='4' stroke-linejoin='round'"
+    room = _room("#2e3a4a", "#3a3530", 700)
+    monitor = (f"<rect x='960' y='90' width='560' height='360' rx='16' fill='#14181f' {st}/>"
+               f"<rect x='980' y='110' width='520' height='320' fill='#0d2a2a'/>"
+               f"<text x='1000' y='150' font-size='24' font-weight='900' fill='#7fe0c0'>DATABASE CHECK</text>"
+               + "".join(f"<rect x='1000' y='{180 + 40 * i}' width='{300 + (i * 53) % 140}' height='18' rx='4' fill='#3a6a64'/>" for i in range(6))
+               + f"<g class='sb'><g class='sc'><rect x='985' y='172' width='510' height='34' fill='#7fe0c0' opacity='.25'/></g></g>"
+                 f"<g class='ht'><g class='hb'><rect x='985' y='292' width='510' height='34' fill='#c0392b'/>"
+                 f"<text x='1240' y='317' font-size='22' font-weight='900' fill='#fff' text-anchor='middle'>MATCH · WANTED LIST</text></g></g>"
+                 f"<rect x='1220' y='450' width='40' height='40' fill='#14181f'/>")
+    clerk = at(1240, 650, .62, person("#3e4a5c", "#2e3644", skin=SKIN3, mood="neutral"))
+    counter = (f"<rect x='620' y='600' width='980' height='120' fill='#6a5a4a' {st}/>"
+               f"<rect x='620' y='590' width='980' height='22' fill='#8a7a64' {st}/>"
+               f"<text x='1110' y='675' font-size='30' font-weight='900' fill='#f3ede4' text-anchor='middle' letter-spacing='2'>CERTIFICATE OF IDENTITY (CI)</text>")
+    glass = f"<rect x='1050' y='330' width='380' height='262' fill='#bfe0ff' opacity='.12' stroke='#9fc0dd' stroke-width='4'/>"
+    form = (f"<rect x='760' y='545' width='140' height='50' fill='#f6f2ea' {st} transform='rotate(-4 830 570)'/>"
+            f"<g class='stp'><g transform='rotate(-10 830 560)'><rect x='740' y='520' width='180' height='70' rx='8' fill='none' stroke='#c0392b' stroke-width='8'/>"
+            f"<text x='830' y='570' font-size='40' font-weight='900' fill='#c0392b' text-anchor='middle'>DENIED</text></g></g>")
+    appl = person("#7aa86a", "#5a4a6a", arms=["M-44,-222 Q-64,-190 -60,-150", "M44,-222 Q90,-200 120,-190"])
+    applicant = f"<g class='lv'>{at(600, 840, .85, appl)}</g>"
+    queue = at(190, 840, .7, person("#c0566a", "#3f6a5a", female=True)) + at(370, 840, .75, person("#e0a43a", "#4f86b8"))
+    return _svg(room + monitor + glass + clerk + counter + form + queue + applicant, style)
+
+
+# ---------------------------------------------------------------- 13. Always watched: eyes open in every window
+def watched():
+    d, sky = night_sky("#0f1426", "#2a2f4a")
+    style = STAR_CSS + f"""
+    @keyframes open {{ 0% {{ transform: scaleY(0); }} 100% {{ transform: scaleY(1); }} }}
+    @keyframes look {{ 0%,100% {{ transform: translateX(-8px); }} 50% {{ transform: translateX(8px); }} }}
+    @keyframes walk {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-520px); }} }}
+    @keyframes bob {{ 0%,100% {{ transform: translateY(0); }} 50% {{ transform: translateY(-6px); }} }}
+    @keyframes pan {{ 0%,100% {{ transform: rotate(-14deg); }} 50% {{ transform: rotate(14deg); }} }}
+    @keyframes ph {{ 0%,100% {{ opacity: .5; }} 50% {{ opacity: 1; }} }}
+    .wk {{ {A('walk', 16, .3, timing='linear', it='1')} }} .bb {{ {A('bob', .6)} }} .lk {{ {A('look', 4)} }} .ph {{ {A('ph', 1.6)} }}
+    .cam {{ {A('pan', 5, extra='transform-box:fill-box;transform-origin:0% 50%;')} }}
+    """ + "".join(f".e{i} {{ {A('open', .5, .6 + 1.1 * i, it='1', extra='transform-box:fill-box;transform-origin:center;')} }}" for i in range(8))
+    st = f"stroke='{INK}' stroke-width='4' stroke-linejoin='round'"
+    blds, eyes = "", ""
+    xs = [(0, 300, 300), (300, 220, 380), (520, 280, 260), (800, 240, 360), (1040, 300, 300), (1340, 260, 340)]
+    k = 0
+    for i, (x, w, top) in enumerate(xs):
+        blds += f"<rect x='{x}' y='{top}' width='{w}' height='{700 - top}' fill='{['#232842', '#1d2238'][i % 2]}' stroke='#11141f' stroke-width='4'/>"
+        for wy in range(top + 50, 600, 130):
+            for wx in range(x + 40, x + w - 60, 110):
+                lit = (wx + wy) % 3 == 0
+                blds += f"<rect x='{wx}' y='{wy}' width='70' height='70' fill='{'#3a3f5c' if not lit else '#5a5468'}' stroke='#11141f' stroke-width='3'/>"
+                if k < 8 and (wx * 7 + wy) % 5 in (0, 2):
+                    eyes += (f"<g class='e{k}'><path d='M{wx + 8},{wy + 35} Q{wx + 35},{wy + 12} {wx + 62},{wy + 35} Q{wx + 35},{wy + 58} {wx + 8},{wy + 35} Z' fill='#f3ede4'/>"
+                             f"<g class='lk'><circle cx='{wx + 35}' cy='{wy + 35}' r='10' fill='{INK}'/></g></g>")
+                    k += 1
+    ground = f"<rect y='700' width='1600' height='200' fill='#1a1c26'/><rect y='690' width='1600' height='20' fill='#2a2c38'/>"
+    cams = "".join(f"<rect x='{x}' y='420' width='12' height='280' fill='#444a5a'/><g class='cam'><rect x='{x + 6}' y='410' width='70' height='34' rx='6' fill='#cfd6dd' {st}/>"
+                   f"<circle cx='{x + 70}' cy='427' r='8' fill='#e04a4a'/></g>" for x in (420, 1130))
+    walker = person("#4a5a6a", "#3a3a4a", scarf="#2e3644", arms=["M-44,-222 Q-64,-190 -60,-150", "M44,-222 Q50,-200 30,-190"])
+    glow = "<g class='ph'><circle cx='1218' cy='672' r='26' fill='#9fd0ff' opacity='.5'/></g>"
+    w = f"<g class='wk'><g class='bb'>{at(1200, 790, .55, walker)}</g>{glow}</g>"
+    return _svg(sky + blds + eyes + ground + cams + w, style, d)
+
+
+# ---------------------------------------------------------------- 14. Punishment by proxy: the family back home pays
+def proxy():
+    d, sky = night_sky("#141a2c", "#3b3552")
+    style = STAR_CSS + f"""
+    @keyframes knock {{ 0%,100% {{ transform: translateX(0); }} 20% {{ transform: translateX(-6px); }} 40% {{ transform: translateX(6px); }} 60% {{ transform: translateX(-4px); }} }}
+    @keyframes kt {{ 0%,30% {{ opacity: 0; transform: scale(.6); }} 34%,48% {{ opacity: 1; transform: scale(1); }} 52%,100% {{ opacity: 0; }} }}
+    @keyframes nail {{ 0%,50% {{ opacity: 0; transform: translateY(-40px) rotate(-12deg); }} 58%,100% {{ opacity: 1; transform: translateY(0) rotate(-3deg); }} }}
+    @keyframes paper {{ 0% {{ transform: translate(0,-300px) rotate(0); opacity: 0; }} 10% {{ opacity: 1; }} 100% {{ transform: translate(var(--dx),0) rotate(var(--r)); opacity: 1; }} }}
+    @keyframes sig {{ 0%,100% {{ opacity: .15; }} 50% {{ opacity: .8; }} }}
+    @keyframes ph {{ 0%,100% {{ opacity: .4; }} 50% {{ opacity: 1; }} }}
+    .dr {{ {A('knock', .5, 3, it='6')} }} .kt {{ {A('kt', 10, .3, it='1', extra='transform-box:fill-box;transform-origin:center;')} }}
+    .nl {{ {A('nail', 10, .3, it='1', extra='transform-box:fill-box;transform-origin:center;')} }}
+    .p1 {{ --dx: -30px; --r: -18deg; {A('paper', 2, 6.5, timing='ease-out', it='1', extra='transform-box:fill-box;transform-origin:center;')} }} .p2 {{ --dx: 40px; --r: 12deg; {A('paper', 2, 7.2, timing='ease-out', it='1', extra='transform-box:fill-box;transform-origin:center;')} }}
+    .s0 {{ {A('sig', 2)} }} .s1 {{ {A('sig', 2, .4)} }} .s2 {{ {A('sig', 2, .8)} }} .ph {{ {A('ph', 1.6)} }}
+    """
+    st = f"stroke='{INK}' stroke-width='4' stroke-linejoin='round'"
+    ground = f"<rect y='720' width='1600' height='180' fill='#24261f'/>"
+    divide = (f"<path d='M640,900 Q700,800 660,720 Q620,640 700,560' fill='none' stroke='#3e5a8a' stroke-width='60' opacity='.7'/>"
+              f"<path d='M640,900 Q700,800 660,720 Q620,640 700,560' fill='none' stroke='#5a78a8' stroke-width='6' stroke-dasharray='14 16'/>")
+
+    def post(x, label):
+        return (f"<rect x='{x + 74}' y='600' width='12' height='120' fill='#5a4130'/><rect x='{x}' y='566' width='160' height='46' rx='6' fill='#e8e2d6' {st}/>"
+                f"<text x='{x + 80}' y='598' font-size='24' font-weight='900' fill='{INK}' text-anchor='middle'>{label}</text>")
+    son = person("#5b7fa6", "#6a4b8a", arms=["M-44,-222 Q-60,-190 -30,-170", "M44,-222 Q70,-230 40,-262"])
+    left = (at(330, 770, .62, son) + "<g class='ph'><rect x='336' y='592' width='22' height='36' rx='4' fill='#9fd0ff'/></g>"
+            + post(80, "THAILAND")
+            + "".join(f"<path class='s{i}' d='M{420 + 40 * i},{560 - 10 * i} q30,-30 0,-60' fill='none' stroke='#9fd0ff' stroke-width='6' stroke-linecap='round' transform='rotate(40 {420 + 40 * i} {530})'/>" for i in range(3)))
+    house = (f"<rect x='860' y='420' width='420' height='300' fill='#7a5a3a' {st}/><path d='M830,430 L1070,280 L1310,430 Z' fill='#5a4130' {st}/>"
+             f"<g class='dr'><rect x='980' y='560' width='110' height='160' fill='#4a3020' {st}/><circle cx='1070' cy='645' r='7' fill='#e8b46a'/></g>"
+             f"<rect x='1140' y='500' width='100' height='80' fill='#f0c070' {st}/>"
+             f"<g class='kt'><text x='930' y='540' font-size='40' font-weight='900' fill='#ffd36a' stroke='{INK}' stroke-width='2' transform='rotate(-12 930 540)'>KNOCK</text>"
+             f"<text x='1110' y='520' font-size='40' font-weight='900' fill='#ffd36a' stroke='{INK}' stroke-width='2' transform='rotate(10 1110 520)'>KNOCK</text></g>"
+             f"<g class='nl'><rect x='880' y='450' width='130' height='90' fill='#f6f2ea' {st}/>"
+             f"<text x='945' y='482' font-size='18' font-weight='900' fill='#c0392b' text-anchor='middle'>NOTICE</text>"
+             f"<text x='945' y='508' font-size='15' font-weight='800' fill='{INK}' text-anchor='middle'>PROPERTY TO</text>"
+             f"<text x='945' y='528' font-size='15' font-weight='800' fill='{INK}' text-anchor='middle'>BE SEIZED</text></g>")
+    papers = "".join(f"<g class='p{i}'><rect x='{x}' y='700' width='90' height='60' fill='#f6f2ea' {st}/>"
+                     f"<text x='{x + 45}' y='738' font-size='16' font-weight='900' fill='{INK}' text-anchor='middle'>LAWSUIT</text></g>"
+                     for i, x in ((1, 1300), (2, 1400)))
+    father = person("#8a8a8a", "#5a4a6a", hair="#c8c4bc", arms=["M-44,-222 Q-64,-190 -60,-150", "M44,-222 Q80,-260 46,-286"])
+    mother = person("#9a6a8a", "#4a5a4a", hair="#c8c4bc", female=True, arms=["M-44,-222 Q-60,-190 -70,-120", "M44,-222 Q64,-190 60,-150"])
+    cane = "<line x1='-70' y1='-120' x2='-80' y2='0' stroke='#6a4b30' stroke-width='8'/>"
+    parents = at(1380, 780, .55, father) + at(1500, 780, .52, mother + cane)
+    return _svg(sky + hills("#262b3e", "#1f2333", 600) + ground + divide + left + post(1430, "MYANMAR") + house + papers + parents, style, d)
+
+
+# ---------------------------------------------------------------- 15. Sent back across the water, toward the frontline
+def deport():
+    d, sky = night_sky("#5a5a78", "#c9a088", stars=False)
+    style = f"""
+    @keyframes sail {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-640px); }} }}
+    @keyframes rock {{ 0%,100% {{ transform: rotate(-2deg); }} 50% {{ transform: rotate(2deg); }} }}
+    @keyframes rip {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-160px); }} }}
+    @keyframes point {{ 0%,100% {{ transform: translateX(0); }} 50% {{ transform: translateX(-10px); }} }}
+    @keyframes bird {{ from {{ transform: translateX(0); }} to {{ transform: translateX(-1800px); }} }}
+    .boat {{ {A('sail', 14, .3, timing='ease-in-out', it='1')} }} .rk {{ {A('rock', 2.2, extra='transform-box:fill-box;transform-origin:50% 100%;')} }}
+    .rip {{ {A('rip', 3, timing='linear')} }} .pt {{ {A('point', 1.4)} }} .bd {{ {A('bird', 20, timing='linear')} }}
+    """
+    d += "<clipPath id='sea'><rect x='0' y='560' width='1600' height='340'/></clipPath>"
+    st = f"stroke='{INK}' stroke-width='4' stroke-linejoin='round'"
+    sea = (f"<rect y='560' width='1600' height='340' fill='#3f5a7a'/><g clip-path='url(#sea)'><g class='rip'>"
+           + "".join(f"<path d='M{x},{y} q30,-8 60,0 t60,0' fill='none' stroke='#7a98bf' stroke-width='3' opacity='.6'/>" for x in range(0, 1800, 170) for y in (600, 660, 740, 820))
+           + "</g></g>")
+    left_shore = f"<path d='M0,520 L330,520 Q380,600 300,640 L0,660 Z' fill='#4a5038' {st}/>"
+    right_shore = f"<path d='M1600,520 L1300,520 L1280,600 L1600,600 Z' fill='#5a5a48' {st}/><rect x='1180' y='590' width='200' height='18' fill='#8a6a4a' {st}/>"
+    truck = (f"<rect x='40' y='410' width='190' height='100' rx='10' fill='#4f5f3a' {st}/><rect x='230' y='440' width='70' height='70' rx='8' fill='#5d6d48' {st}/>"
+             f"<circle cx='90' cy='515' r='22' fill='{INK}'/><circle cx='250' cy='515' r='22' fill='{INK}'/>")
+    sign = (f"<rect x='150' y='280' width='12' height='130' fill='#5a4130'/><g class='pt'><path d='M60,240 H240 V300 H60 L20,270 Z' fill='#c0392b' {st}/>"
+            f"<text x='140' y='280' font-size='26' font-weight='900' fill='#fff' text-anchor='middle'>FRONTLINE</text></g>")
+
+    def label(x, y, t):
+        return f"<rect x='{x - 100}' y='{y - 34}' width='200' height='48' rx='6' fill='#e8e2d6' {st}/><text x='{x}' y='{y}' font-size='26' font-weight='900' fill='{INK}' text-anchor='middle'>{t}</text>"
+    labels = label(1470, 490, "RANONG") + label(260, 590, "KAWTHAUNG")
+    men = "".join(at(1230 + 50 * i, 640, .3, person(c, "#4a4a5a")) for i, c in enumerate(("#5b7fa6", "#7aa86a", "#c06a4a", "#e0a43a")))
+    hull = f"<path d='M1180,630 L1450,630 L1420,690 Q1300,705 1200,690 Z' fill='#8a6a4a' {st}/><rect x='1430' y='590' width='12' height='60' fill='#5a4130'/>"
+    boat = f"<g class='boat'><g class='rk'>{men}{hull}</g></g>"
+    birds = "<g class='bd'>" + "".join(f"<path d='M{1650 + 60 * i},{120 + 30 * (i % 2)} q15,-14 30,0 q15,-14 30,0' fill='none' stroke='#3a3a4a' stroke-width='4'/>" for i in range(3)) + "</g>"
+    return _svg(sky + hills("#7d7a8a", "#6a687a", 520) + sea + left_shore + right_shore + truck + sign + labels + boat + birds, style, d)
+
+
+# ---------------------------------------------------------------- 16. Lanterns rise over Chiang Mai; one stays tied down
+def lantern():
+    d, sky = night_sky("#0c1024", "#2e2a48")
+    style = STAR_CSS + f"""
+    @keyframes rise {{ 0% {{ transform: translate(0,0); opacity: 0; }} 8% {{ opacity: 1; }} 100% {{ transform: translate(var(--dx),-900px); opacity: .9; }} }}
+    @keyframes tug {{ 0%,100% {{ transform: translateY(0) rotate(-3deg); }} 50% {{ transform: translateY(-26px) rotate(3deg); }} }}
+    @keyframes flick {{ 0%,100% {{ opacity: .85; }} 50% {{ opacity: 1; }} }}
+    @keyframes look {{ 0%,100% {{ transform: rotate(0); }} 50% {{ transform: rotate(-6deg); }} }}
+    .tg {{ {A('tug', 2.6, extra='transform-box:fill-box;transform-origin:50% 100%;')} }} .fk {{ {A('flick', .9)} }}
+    """ + "".join(f".l{i} {{ --dx: {(-1) ** i * (30 + 17 * i)}px; {A('rise', 9 + i % 4, .2 + 1.1 * i, timing='linear')} }}" for i in range(9))
+    st = f"stroke='{INK}' stroke-width='4' stroke-linejoin='round'"
+
+    def lamp(x, y, s=1.0):
+        return (f"<path d='M{x - 30 * s},{y - 70 * s} Q{x},{y - 90 * s} {x + 30 * s},{y - 70 * s} L{x + 24 * s},{y} L{x - 24 * s},{y} Z' fill='#f0a04a' stroke='#8a4a1a' stroke-width='3'/>"
+                f"<ellipse cx='{x}' cy='{y - 6 * s}' rx='{14 * s}' ry='{6 * s}' fill='#ffe58a'/>"
+                f"<circle cx='{x}' cy='{y - 40 * s}' r='{70 * s}' fill='#ffb85a' opacity='.12'/>")
+    flying = "".join(f"<g class='l{i}'>{lamp(140 + 160 * i, 880, .8 + .1 * (i % 3))}</g>" for i in range(9))
+    wall = (f"<rect y='600' width='1600' height='300' fill='#5a3a2a' {st}/>"
+            + "".join(f"<rect x='{x}' y='570' width='60' height='40' fill='#5a3a2a' {st}/>" for x in range(20, 1600, 120))
+            + "".join(f"<path d='M0,{y} H1600' stroke='#4a2e22' stroke-width='3'/>" for y in range(640, 900, 40))
+            + f"<rect x='690' y='640' width='220' height='260' fill='#2a1a14' {st}/>")
+    p = person("#5b7fa6", "#6a4b8a", arms=["M-44,-222 Q-64,-190 -60,-150", "M44,-222 Q80,-280 70,-330"])
+    who = at(1080, 900, .6, p)
+    tied = (f"<g class='tg'>{lamp(1150, 470, 1.2)}</g>"
+            f"<path d='M1150,470 Q1130,560 1124,690' fill='none' stroke='#e8e2d6' stroke-width='3'/>"
+            f"<path d='M1124,690 Q1180,760 1230,840' fill='none' stroke='#e8e2d6' stroke-width='3'/>"
+            f"<ellipse cx='1250' cy='850' rx='70' ry='40' fill='#7a7a7a' {st}/>"
+            f"<text x='1250' y='858' font-size='20' font-weight='900' fill='#f3ede4' text-anchor='middle'>NO PAPERS</text>")
+    return _svg(sky + flying + wall + tied + who, style, d)
+
+
+CARTOONS.update({"nightmare": nightmare, "corner": corner, "passport": passport, "cicentre": cicentre,
+                 "watched": watched, "proxy": proxy, "deport": deport, "lantern": lantern})
