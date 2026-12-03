@@ -409,7 +409,7 @@ SHORTS = [
      "hook": "She escaped. She is *still* not free",
      "caption": "She fled Myanmar's junta to Thailand. Now she is too scared to walk to the corner of the road.",
      "hashtags": ["#Myanmar", "#Thailand", "#HumanRights", "#CDM", "#TransnationalRepression"]},
-    {"id": "short-02-papers-trap", "parts": ["passport", "ci", "realname", "ninety"],
+    {"id": "short-02-papers-trap", "parts": ["passport", "ci", "ninety"],
      "hook": "No passport. No papers. *No way out*",
      "caption": "Why Myanmar's political exiles in Thailand can't get legal papers: suspended passports, wanted lists and junta-run CI centres.",
      "hashtags": ["#Myanmar", "#Thailand", "#Passport", "#Refugees", "#HumanRights"]},
