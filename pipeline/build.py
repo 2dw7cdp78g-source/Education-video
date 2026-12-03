@@ -499,7 +499,9 @@ def main():
         bed = out_dir / "music_bed.wav"
         mixed = out_dir / "narration_music.wav"
         print("Composing background music and mixing it under the voice")
-        if ep["music"].get("style") == "sorrow":
+        if ep["music"].get("style") == "pulse":
+            music.make_pulse_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -27))
+        elif ep["music"].get("style") == "sorrow":
             music.make_sorrow_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -26))
         else:
             music.make_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -28))

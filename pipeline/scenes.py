@@ -302,7 +302,7 @@ def page(orient, body, source="", hook="", brand=True, bg=None, seed=0, shade=No
                     f"rgba({SHADE},{dark - .15}) 45%, rgba({SHADE},{min(1, dark + .3)}) 70%, rgba({SHADE},.95) 100%)")
         else:
             grad = (shade or f"linear-gradient(90deg, rgba({SHADE},{min(1, dark + .3)}) 0%, rgba({SHADE},{dark}) 50%, rgba({SHADE},{max(0, dark - .25)}) 100%)")
-            grad += ", linear-gradient(0deg, rgba({SHADE},.85) 0%, rgba({SHADE},0) 30%)"
+            grad += f", linear-gradient(0deg, rgba({SHADE},.85) 0%, rgba({SHADE},0) 30%)"
         parts.append(f"<div class='shade' style='background:{grad}'></div><div class='vignette'></div>")
     else:
         parts.append("<div class='amb'></div><div class='vignette'></div>")
@@ -931,3 +931,170 @@ h1, h2 {{ font-family: Lora, Georgia, MM, serif !important; font-weight: 700 !im
 """,
     "art": {"GOLD": "#e8b46a", "NAVY": "#141821", "PANEL": "#1f2533", "LAND": "#3a4254", "LINE": "#2f3647", "RED": "#c96a6a"},
 }
+
+
+THEMES["pop"] = {
+    # Edu-tainment documentary: full-bleed colour photos, bold display type, yellow marker highlights, handwritten notes,
+    # tape-label captions. No panels, no bullet lists: one idea on screen at a time.
+    "colors": {"bg": "#101317", "panel": "#1b2027", "land": "#3a4250", "land_line": "#101317",
+               "neighbour": "#181c22", "neighbour_line": "#2a303a", "muted": "#d3d8de", "gold": "#ffc93c",
+               "red": "#ff5a5f", "teal": "#3ec7c2", "text": "#fbfaf7"},
+    "shade": "12,14,18",
+    "css": """
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-Black.otf'); font-weight: 900; }}
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-ExtraBold.otf'); font-weight: 800; }}
+@font-face {{ font-family: Caveat; src: url('file://{fonts}/caveat-latin-700-normal.woff2'); font-weight: 700; }}
+h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif !important; font-weight: 900 !important; letter-spacing: -.01em !important; }}
+.kicker {{ font-family: Caveat, Inter, MM, cursive !important; text-transform: none !important; letter-spacing: .01em !important;
+  font-size: 50px !important; color: #ffc93c !important; font-weight: 700 !important; }}
+.bgimg {{ filter: saturate(1.08) contrast(1.06) brightness(.95) !important; }}
+.amb {{ background: radial-gradient(circle at 78% 28%, rgba(255,201,60,.16), transparent 38%),
+        radial-gradient(circle at 18% 78%, rgba(62,199,194,.14), transparent 44%),
+        linear-gradient(160deg, #1a1f27 0%, #101317 60%, #19141a 100%) !important; }}
+.hook {{ font-family: InterDisplay, Inter, MM, sans-serif !important; font-weight: 900 !important; text-shadow: 0 4px 18px rgba(0,0,0,.85) !important; }}
+.hook span {{ background: #ffc93c !important; color: #101317 !important; }}
+.capcard {{ background: #ffc93c !important; border-left: none !important; border-radius: 3px !important; backdrop-filter: none !important;
+  transform: rotate(-1.6deg); padding: 14px 26px 18px !important; box-shadow: 0 14px 40px rgba(0,0,0,.45); max-width: 700px !important; }}
+.capcard .kicker {{ color: #3a2a00 !important; font-size: 38px !important; }}
+.capcard h2 {{ color: #101317 !important; font-size: 42px !important; text-shadow: none !important; line-height: 1.08 !important; }}
+.p {{ background: rgba(255,225,150,.5) !important; }}
+""",
+    "art": {"GOLD": "#e8b46a", "NAVY": "#141821", "PANEL": "#1f2533", "LAND": "#3a4254", "LINE": "#2f3647", "RED": "#c96a6a"},
+}
+
+
+# ---------------------------------------------------------------- story: full-bleed photo, one beat per narration line
+def _swords(text, d0=0.0, step=0.07):
+    """Kinetic words for story beats; *word* gets a yellow marker stroke that draws in."""
+    out, i = [], 0
+    for chunk in re.split(r"(\*[^*]+\*)", text):
+        if not chunk:
+            continue
+        hl = chunk.startswith("*")
+        for w in chunk.strip("*").split():
+            d = d0 + i * step
+            inner = f"<span class='mk' style='--d:{d + .25:.2f}s'>{e(w)}</span>" if hl else e(w)
+            span = f"<span class='w' style='--d:{d:.2f}s'>{inner}</span>"
+            if out and not w[0].isalnum() and w[0] not in "\"'(“$฿":
+                out[-1] += span
+            else:
+                out.append(span)
+            i += 1
+    return " ".join(out), d0 + i * step
+
+
+def _beat(b, v, go):
+    C = COLORS
+    kick = f"<div class='skick fu' style='--d:0s'>{e(b['kick'])}</div>" if b.get("kick") else ""
+    t_end = 0.25
+    body = ""
+    if "big" in b:
+        n = len(b["big"])
+        size = b.get("size") or ((96 if n < 34 else 80 if n < 60 else 66) if v else (118 if n < 30 else 98 if n < 52 else 80))
+        words, t_end = _swords(b["big"], .1)
+        body = f"<div class='sbig' style='font-size:{size}px'>{words}</div>"
+    elif "count" in b:
+        to, frm = int(b["count"]), int(b.get("from", 0))
+        num = f"<span class='cnt' style='--from:{frm};--to:{to};--n:{to}'></span>"
+        body = (f"<div class='snum'><span class='pre'>{e(b.get('pre', ''))}</span>{num}<span class='suf'>{e(b.get('suf', ''))}</span></div>"
+                f"<div class='slabel fu' style='--d:.5s'>{e(b.get('label', ''))}</div>")
+        t_end = .7
+    elif "value" in b:
+        body = (f"<div class='snum pp' style='color:{C.get(b.get('color', 'gold'), b.get('color'))}'>{e(b['value'])}</div>"
+                f"<div class='slabel fu' style='--d:.4s'>{e(b.get('label', ''))}</div>")
+        t_end = .6
+    elif "dots" in b:
+        lit, groups = b.get("lit", len(b["dots"])), b["dots"]
+        dots, k = [], 0
+        for gi, (cnt, col, _lab) in enumerate(groups):
+            for _ in range(cnt):
+                on = gi < lit
+                c = C.get(col, col) if on else "rgba(255,255,255,.42)"
+                anim = " dp" if (gi == lit - 1 or lit == 0 or b.get("all_pop")) else ""
+                dots.append(f"<i class='{anim.strip()}' style='background:{c};--d:{.1 + (k % 60) * .025:.3f}s'></i>")
+                k += 1
+        leg = "".join(f"<span class='{'fu' if gi == lit - 1 else ''}' style='--d:.5s'><i style='background:{C.get(col, col)}'></i>{e(lab)}</span>"
+                      for gi, (cnt, col, lab) in enumerate(groups) if gi < lit and lab)
+        body = (f"<div class='sbig' style='font-size:{78 if v else 92}px'>{_swords(b.get('title', ''), .05)[0]}</div>"
+                f"<div class='sdots' style='--cols:{b.get('cols', 9 if v else 14)}'>{''.join(dots)}</div>"
+                f"<div class='sleg'>{leg}</div>")
+        t_end = .6
+    elif "bars" in b:
+        mx = max(x[2] for x in b["bars"])
+        rows = "".join(
+            f"<div class='sbar'><div class='sbl'>{e(lab)}</div><div class='sbt'><div class='sbf' style='width:{val / mx * 100:.1f}%;"
+            f"background:{C.get(col, col)};--d:{.15 + i * .45:.2f}s'></div><div class='sbv fu' style='--d:{.6 + i * .45:.2f}s;color:{C.get(col, col)}'>{e(txt)}</div></div></div>"
+            for i, (lab, txt, val, col) in enumerate(b["bars"]))
+        body = f"<div class='sbars'>{rows}</div>"
+        t_end = 1.2
+    elif "quote" in b:
+        words, t_end = _swords(b["quote"], .15, .05)
+        body = (f"<div class='squote'><span class='qm'>“</span>{words}</div>"
+                f"<div class='swho fu' style='--d:{t_end + .1:.2f}s'>— {e(b.get('who', ''))}</div>")
+    small = f"<div class='ssmall fu' style='--d:{t_end + .15:.2f}s'>{e(b['small'])}</div>" if b.get("small") else ""
+    return f"<div class='beat{' go' if go else ''}'>{kick}{body}{small}</div>"
+
+
+def scene_story(s, v, state):
+    beats = s["items"]
+    i = (len(beats) if state is None else max(1, state)) - 1
+    go = bool(CTX.get("new") or CTX.get("enter"))
+    C = COLORS
+    align = "center" if v else "left"
+    box = ("left:64px;right:64px;top:250px;bottom:690px;align-items:center;text-align:center" if v else
+           f"left:120px;right:{s.get('right', 560)}px;top:120px;bottom:250px;align-items:flex-start;text-align:left")
+    tag = f"<div class='stag'>{e(s['tag'])}</div>" if s.get("tag") else ""
+    css_ = f"""<style>
+.story {{ position:absolute; {box}; display:flex; flex-direction:column; justify-content:center; }}
+.beat {{ display:flex; flex-direction:column; align-items:{'center' if v else 'flex-start'}; position:relative; }}
+.beat::before {{ content:''; position:absolute; z-index:-1; inset:{'-120px -140px' if v else '-140px -260px -140px -220px'};
+  background:radial-gradient(ellipse closest-side, rgba({SHADE},.72), rgba({SHADE},.45) 55%, rgba({SHADE},0)); }}
+.story {{ z-index:1; }}
+.stag {{ position:absolute; {'top:150px;left:0;right:0;text-align:center' if v else 'top:96px;left:120px'}; font-family:Caveat,Inter,MM,cursive;
+  font-size:{44 if v else 44}px; font-weight:700; color:{C['gold']}; text-shadow:0 3px 14px rgba(0,0,0,.8); }}
+.skick {{ font-family:Caveat,Inter,MM,cursive; font-weight:700; font-size:{50 if v else 54}px; color:{C['gold']}; margin-bottom:6px;
+  text-shadow:0 3px 14px rgba(0,0,0,.8); transform:rotate(-1.5deg); }}
+.sbig {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:900; line-height:1.02; letter-spacing:-.015em;
+  text-shadow:0 6px 34px rgba(0,0,0,.75), 0 2px 6px rgba(0,0,0,.6); max-width:{950 if v else 1250}px; }}
+.sbig .w, .squote .w {{ display:inline-block; }}
+.mk {{ position:relative; display:inline-block; color:#101317; text-shadow:none; padding:0 .08em; z-index:0; }}
+.mk::before {{ content:''; position:absolute; left:-.04em; right:-.04em; top:.12em; bottom:.02em; background:{C['gold']}; z-index:-1;
+  transform:skewX(-6deg) rotate(-1deg); border-radius:4px; transform-origin:left; }}
+.ssmall {{ font-size:{38 if v else 40}px; font-weight:600; line-height:1.3; color:#eef1f4; margin-top:26px; max-width:{900 if v else 1100}px;
+  text-shadow:0 3px 18px rgba(0,0,0,.85); }}
+.snum {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:900; font-size:{220 if v else 260}px; line-height:.95; color:{C['gold']};
+  letter-spacing:-.04em; text-shadow:0 10px 50px rgba(0,0,0,.6); }}
+.snum .pre, .snum .suf {{ font-size:.55em; vertical-align:.32em; }}
+.cnt {{ counter-reset:n var(--n); }} .cnt::after {{ content:counter(n); }}
+.slabel {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:800; font-size:{52 if v else 58}px; line-height:1.1; margin-top:14px;
+  max-width:{950 if v else 1150}px; text-shadow:0 4px 24px rgba(0,0,0,.8); }}
+.sdots {{ display:grid; grid-template-columns:repeat(var(--cols), {40 if v else 44}px); gap:{14 if v else 16}px; margin-top:34px; }}
+.sdots i {{ width:{40 if v else 44}px; height:{40 if v else 44}px; border-radius:50%; display:block; box-shadow:0 4px 14px rgba(0,0,0,.45); }}
+.sleg {{ display:flex; flex-wrap:wrap; gap:16px 34px; margin-top:30px; font-size:{36 if v else 38}px; font-weight:700; {'justify-content:center;' if v else ''}
+  text-shadow:0 3px 14px rgba(0,0,0,.85); }}
+.sleg i {{ display:inline-block; width:26px; height:26px; border-radius:50%; margin-right:12px; vertical-align:-3px; }}
+.sbars {{ width:{940 if v else 1180}px; }}
+.sbar {{ margin-bottom:36px; text-align:left; }}
+.sbl {{ font-size:{38 if v else 40}px; font-weight:700; margin-bottom:12px; text-shadow:0 3px 14px rgba(0,0,0,.85); }}
+.sbt {{ display:flex; align-items:center; gap:24px; }}
+.sbf {{ height:{70 if v else 78}px; border-radius:6px; transform-origin:left; box-shadow:0 8px 30px rgba(0,0,0,.45); }}
+.sbv {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:900; font-size:{64 if v else 74}px; white-space:nowrap; text-shadow:0 4px 20px rgba(0,0,0,.8); }}
+.squote {{ font-family:Caveat,Inter,MM,cursive; font-weight:700; font-size:{s.get('qsize', 84 if v else 96)}px; line-height:1.08; max-width:{960 if v else 1250}px;
+  text-shadow:0 5px 26px rgba(0,0,0,.85); position:relative; }}
+.qm {{ font-family:Caveat,cursive; color:{C['gold']}; font-size:1.5em; line-height:0; vertical-align:-.32em; margin-right:.06em; }}
+.swho {{ font-size:{34 if v else 34}px; font-weight:700; color:{C['gold']}; margin-top:24px; text-shadow:0 3px 14px rgba(0,0,0,.85); }}
+.go .w {{ animation:swp .5s cubic-bezier(.2,.9,.3,1.35) both; animation-delay:var(--d); }}
+.go .mk::before {{ animation:mkin .45s cubic-bezier(.3,.8,.3,1) both; animation-delay:var(--d); }}
+.go .fu {{ animation:sfu .6s cubic-bezier(.2,.8,.2,1) both; animation-delay:var(--d); }}
+.go .pp {{ animation:pop .7s cubic-bezier(.2,.9,.3,1.25) both; }}
+.go .cnt {{ animation:count 1.5s .1s cubic-bezier(.15,.8,.25,1) both; }}
+.go .snum {{ animation:pop .6s cubic-bezier(.2,.9,.3,1.25) both; }}
+.go .dp {{ animation:dpop .45s cubic-bezier(.2,.9,.3,1.5) both; animation-delay:var(--d); }}
+.go .sbf {{ animation:grow .9s cubic-bezier(.2,.8,.2,1) both; animation-delay:var(--d); }}
+.go .skick {{ animation:sfu .5s both; }}
+@keyframes swp {{ from {{ opacity:0; transform:translateY(.45em) scale(.8); }} }}
+@keyframes mkin {{ from {{ transform:skewX(-6deg) rotate(-1deg) scaleX(0); }} }}
+@keyframes sfu {{ from {{ opacity:0; transform:translateY(26px); }} }}
+@keyframes dpop {{ 0% {{ opacity:0; transform:scale(0); }} 70% {{ transform:scale(1.25); }} }}
+</style>"""
+    return css_ + tag + f"<div class='story'>{_beat(beats[i], v, go)}</div>"

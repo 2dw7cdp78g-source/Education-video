@@ -222,3 +222,91 @@ def make_sorrow_bed(seconds, out_wav, level_lufs=-26):
                     "-ar", "48000", "-ac", "2", "-t", f"{seconds:.3f}", str(out_wav)], check=True)
     os.remove(raw)
     os.remove(irf)
+
+
+# ---------------------------------------------------------------- "pulse": light documentary groove, D minor, 92 BPM
+# Soft kick, shaker, plucked ostinato, round bass and a pad. Curious and moving forward, never cheerful.
+PULSE_BPM = 92
+PULSE_CHORDS = [  # (root for bass, ostinato notes)
+    ("D2", ["D4", "F4", "A4", "C5"]), ("A#1", ["D4", "F4", "A#4", "A4"]),
+    ("F2", ["C4", "F4", "A4", "G4"]), ("C2", ["C4", "E4", "G4", "D5"]),
+]
+
+
+def _kick(dur=0.32):
+    t = np.arange(int(dur * SR)) / SR
+    f = 46 + 70 * np.exp(-t * 30)
+    return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 11)
+
+
+def _shaker(rng, dur=0.07):
+    t = np.arange(int(dur * SR)) / SR
+    x = rng.normal(0, 1, len(t))
+    x = np.diff(x, prepend=0)  # crude high-pass
+    return x * np.exp(-t * 60) * 0.5
+
+
+def _bass(f, dur):
+    t = np.arange(int(dur * SR)) / SR
+    x = sum(np.sin(2 * np.pi * f * k * t) / k ** 1.6 for k in range(1, 6))
+    return x * np.minimum(1, t / 0.01) * np.exp(-t * 1.4) * np.minimum(1, (dur - t) / 0.05)
+
+
+def compose_pulse(seconds, seed=9):
+    rng = np.random.default_rng(seed)
+    np.random.seed(seed)
+    beat = 60 / PULSE_BPM
+    bar = 4 * beat
+    n = int((seconds + 6) * SR)
+    L = np.zeros(n + int(12 * SR))
+    R = np.zeros_like(L)
+
+    def put(x, start, gl, gr):
+        s = int(start * SR)
+        if s >= len(L):
+            return
+        e = min(len(L), s + len(x))
+        L[s:e] += x[:e - s] * gl
+        R[s:e] += x[:e - s] * gr
+
+    kick = _kick()
+    k = 0
+    while k * bar < seconds + 4:
+        root, notes = PULSE_CHORDS[k % 4]
+        t0 = k * bar
+        sec = k % 16
+        breakdown = sec in (14, 15)
+        put(_pad([hz(x) for x in notes[:3]], bar + 2.5) * 0.9, t0, .5, .5)
+        if not breakdown:
+            b = _bass(hz(root), 2 * beat)
+            put(b, t0, .55, .55)
+            put(b, t0 + 2 * beat, .45, .45)
+        for j in range(16 if not breakdown else 8):  # sixteenth-note pluck ostinato, ping-pong
+            f = hz(notes[(j * 3) % 4]) * (2 if j % 8 == 6 else 1)
+            v = rng.uniform(.09, .14) * (1.3 if j % 4 == 0 else 1)
+            p = _pluck(f, 1.2) * v
+            put(p, t0 + j * beat / 4 * (2 if breakdown else 1), .75 if j % 2 else .35, .35 if j % 2 else .75)
+        if k >= 2 and not breakdown:
+            for bt in range(4):
+                put(kick, t0 + bt * beat, .42 if bt % 2 == 0 else .26, .42 if bt % 2 == 0 else .26)
+                put(_shaker(rng), t0 + bt * beat + beat / 2, .07, .1)
+                put(_shaker(rng), t0 + bt * beat + beat * .75, .035, .05)
+        k += 1
+    L, R = L[:n], R[:n]
+    peak = max(np.max(np.abs(L)), np.max(np.abs(R))) + 1e-9
+    return np.stack([L, R], axis=1) / peak * 0.8
+
+
+def make_pulse_bed(seconds, out_wav, level_lufs=-27):
+    import os
+    import soundfile as sf
+    st = compose_pulse(seconds)
+    raw, irf = str(out_wav) + ".raw.wav", str(out_wav) + ".ir.wav"
+    sf.write(raw, st.astype(np.float32), SR)
+    sf.write(irf, _impulse(1.6).astype(np.float32), SR)
+    fc = (f"[0:a][1:a]afir=dry=10:wet=3[r];[r]highpass=f=35,lowpass=f=10000,"
+          f"afade=t=in:d=2,afade=t=out:st={max(0, seconds - 4):.2f}:d=4,loudnorm=I={level_lufs}:TP=-3:LRA=7[o]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-i", irf, "-filter_complex", fc, "-map", "[o]",
+                    "-ar", "48000", "-ac", "2", "-t", f"{seconds:.3f}", str(out_wav)], check=True)
+    os.remove(raw)
+    os.remove(irf)

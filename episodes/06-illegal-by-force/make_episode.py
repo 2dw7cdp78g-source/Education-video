@@ -1,6 +1,7 @@
 """Episode 06: Illegal by force, not by choice (Maung Yel Hkawng & Jesua Lynn, Asia Democracy Chronicles). Builds episode.json.
 
-Storybook style (sorrow theme, sad voice, piano and violin score), like Episode 05.
+Edu-tainment style ("pop" theme): full-bleed photos with one kinetic idea at a time (story scenes), animated counters,
+dot grids and bars, tape-label cartoon captions, a brisk narrator and a light documentary groove.
 Interviewees stay anonymous, as in the article. Nothing violent is shown; cartoons use symbols only.
 """
 import json
@@ -49,8 +50,13 @@ def cart(name, kicker, heading, lines, **kw):
     return d
 
 
+WORD = {1: "one", 2: "two", 3: "three", 4: "four", 5: "five", 6: "six"}
+
+
 def chap(num, title, line, k):
-    return {"type": "chapter", "number": str(num), "title": title, "bg": bg(k, .72), "lines": [line]}
+    """Chapter break: handwritten 'Part one' and a big kinetic title over a photo (no numbered slide)."""
+    return {"type": "story", "reveal": True, "items": [{"kick": f"Part {WORD[num]}", "big": title}], "bg": bg(k, .45),
+            "brand": False, "lines": [line]}
 
 
 NEW = []
@@ -401,6 +407,101 @@ add("end", cart("lantern", "Conclusion", "Illegal by force, not by choice", [
       "၎င်းတို့သည် စစ်ကောင်စီလက်မှ လွတ်မြောက်ခဲ့ကြသည်။ သို့သော် ပြန်ပို့ခံရမည်ကို မကြောက်ရဘဲ နေထိုင်နိုင်သည့်တိုင်အောင် ၎င်းတို့ လွတ်လပ်ခြင်း မရှိသေးပါ။"),
 ], cap="none"))
 
+# ------------------------------------------------------------------ restyle: text slides become story beats (same narration)
+SC = dict(NEW)
+
+
+def story(name, beats, k, dim=.55, pos=None, **kw):
+    d = {"type": "story", "reveal": True, "items": beats, "bg": bg(k, round(dim * .7, 2), pos), "lines": SC[name]["lines"]}
+    d.update(kw)
+    SC[name].clear()
+    SC[name].update(d)
+
+
+_tl = SC["title"]["lines"]
+SC["title"].clear()
+SC["title"].update({"type": "hook", "brand": False, "plain": True, "bg": bg(BRIDGE, .6), "kicker": "Asia Democracy Chronicles",
+                    "big": "Illegal by *force*, not by choice", "sub": "By Maung Yel Hkawng & Jesua Lynn", "size": 104, "size_v": 84,
+                    "lines": _tl})
+story("reach", [
+    {"big": "Limited reach does not mean limited *threat*"},
+    {"kick": "Mae Sot · Chiang Mai", "big": "Exiles say the junta is *watching*",
+     "small": "Activists and CDM participants describe how it monitors opponents in Thailand"},
+    {"kick": "There's a name for it", "big": "Transnational *repression*", "small": "နိုင်ငံဖြတ်ကျော် ဖိနှိပ်မှု"},
+], MAE_SOT, .5)
+story("ties", [
+    {"kick": "After Min Aung Hlaing's visit", "big": "Bangkok and Nay Pyi Taw grow *closer*"},
+    {"big": "More *accommodating* than ever", "small": "That is how many exiles now see Thai authorities"},
+    {"big": "No papers. *Constant* worry."},
+], BORDER_POST, .55)
+story("coup", [
+    {"kick": "Before 2021", "big": "People were *already* fleeing", "small": "Fighting between the military and ethnic armed groups"},
+    {"kick": "February 2021", "big": "A coup, then a *civil war*"},
+    {"big": "Even *more* people fled", "small": "Many of them ended up in Thailand"},
+], MOEI, .5)
+DOTS = [[1, "teal", "Refugee camps"], [17, "gold", "Registered workers"], [23, "red", "Undocumented"]]
+story("numbers", [
+    {"dots": DOTS, "lit": 0, "title": "*4.1 million* in Thailand", "small": "Each dot is about 100,000 people"},
+    {"dots": DOTS, "lit": 1, "title": "*110,000* in nine camps"},
+    {"dots": DOTS, "lit": 2, "title": "*1.7 million* registered"},
+    {"dots": DOTS, "lit": 3, "title": "The rest: *undocumented*", "small": "Many fled in a hurry and left their papers behind"},
+], MAE_LA_HILL, .62)
+story("figures", [
+    {"kick": "2025 arrivals", "count": 49, "suf": "%", "label": "of short-term arrivals had no official documents"},
+    {"kick": "Staying a year or more", "count": 28, "suf": "%", "label": "had no official documents"},
+    {"kick": "Why they came", "count": 55, "suf": "%", "label": "of long-term arrivals came to find work"},
+    {"kick": "Families split", "count": 15, "suf": "%", "label": "left their children behind in Myanmar"},
+], CAMP_FAMILY, .62, "center 30%")
+story("wage", [
+    {"kick": "What long-term migrants expect", "count": 499, "from": 0, "pre": "฿", "label": "a day, about $15"},
+    {"kick": "Per day", "bars": [["Expected in Thailand", "$15", 15, "gold"], ["Myanmar minimum wage", "$3.70", 3.7, "red"]]},
+    {"big": "The hard part isn't work. It's *papers*."},
+], MAE_SOT_BORDER, .6)
+story("nolegal", [
+    {"kick": "Thailand never signed", "big": "The 1951 Refugee *Convention*", "small": "Like most of Southeast Asia"},
+    {"big": "No valid visa? You can be *deported*", "small": "Even if UNHCR registered you as an asylum seeker"},
+    {"big": "Thailand's own screening system? *Same.*", "small": "The National Screening Mechanism"},
+    {"big": "And a visa needs a *passport*"},
+], BORDER_POST, .55)
+story("barriers", [
+    {"kick": "Hurdle 1", "big": "Household *registration* papers"},
+    {"kick": "Hurdle 2", "big": "Relatives in government? *Extra* checks"},
+    {"kick": "Hurdle 3", "big": "ID says journalist? *Refused*", "small": "Even if you have changed jobs"},
+    {"kick": "Hurdle 4 · Chiang Mai consulate", "big": "*Four* letters of support",
+     "small": "Local police, local office, a serving civil servant, and your parents"},
+], CHIANG_MAI, .58)
+story("smoke", [
+    {"kick": "Many believe", "big": "A tool to *smoke out* critics"},
+    {"kick": "Staff linked to the embassies", "big": "Technology and *databases*", "small": "to spot people seen as politically sensitive"},
+    {"kick": "One student, not even in the CDM", "big": "Denied over *Facebook* posts", "small": "and articles he wrote for news outlets"},
+    {"quote": "I'm not that well-known.", "who": "The student, after an embassy worker told him why, unofficially"},
+], CHIANG_MAI, .7)
+story("pink", [
+    {"kick": "The pink card", "big": "A route to *legal* work", "small": "A temporary Thai registration, tied to a work permit"},
+    {"big": "Built for *manual* jobs", "small": "One of the few routes to lawful residence and work"},
+    {"kick": "Human Rights Watch, 2025", "big": "Often *fake*", "small": "which exposes holders to arrest"},
+], MAE_SOT, .6)
+story("realname", [
+    {"kick": "A former student leader, 24", "big": "On the junta's *wanted list*"},
+    {"quote": "I can't use my real name anymore, so I don't have a legal document.", "who": "Former student leader"},
+], MOEI, .66)
+story("ninety", [
+    {"kick": "A police officer who joined the CDM", "big": "“They call themselves the *government*…”"},
+    {"count": 90, "suf": "%", "label": "of activists can't get a passport or CI"},
+], BRIDGE, .62)
+story("frontline", [
+    {"big": "What if they're *sent back*?"},
+    {"kick": "At the very least", "big": "Forced to fight for the army they *fled*"},
+    {"kick": "August 23 · Sagaing bridge checkpoint", "count": 18, "label": "young men returning from Thailand, pulled from a vehicle",
+     "small": "Source: Progressive Voice"},
+    {"big": "Taken into *forced* military service"},
+], SAGAING, .55)
+story("returns", [
+    {"kick": "January to July 2026", "count": 808, "pre": "+", "label": "more forced back, at least"},
+    {"kick": "Fortify Rights estimate, since December 2023", "value": "4,571", "label": "people forced back from Thailand",
+     "small": "Many face detention, torture and conscription"},
+], KAWTHAUNG, .6)
+
 S = [sc for _, sc in NEW]
 IDX = {n: i for i, (n, _) in enumerate(NEW)}
 
@@ -413,7 +514,11 @@ SHORTS = [
      "hook": "No passport. No papers. *No way out*",
      "caption": "Why Myanmar's political exiles in Thailand can't get legal papers: suspended passports, wanted lists and junta-run CI centres.",
      "hashtags": ["#Myanmar", "#Thailand", "#Passport", "#Refugees", "#HumanRights"]},
-    {"id": "short-03-sent-back", "parts": ["frontline", "deport", "returns"],
+    {"id": "short-03-punished-by-proxy", "parts": ["threat2", "proxy"],
+     "hook": "They can't reach him. So they reach his *family*",
+     "caption": "When Myanmar's junta can't catch an exile in Thailand, it goes after the family back home. This is punishment by proxy.",
+     "hashtags": ["#Myanmar", "#Thailand", "#HumanRights", "#TransnationalRepression", "#Family"]},
+    {"id": "short-04-sent-back", "parts": ["frontline", "deport", "returns"],
      "hook": "Sent back to the *frontline*",
      "caption": "Thousands of Myanmar nationals have been forced back from Thailand, where many face conscription and torture (Fortify Rights).",
      "hashtags": ["#Myanmar", "#Thailand", "#Deportation", "#Conscription", "#HumanRights"]},
@@ -424,14 +529,14 @@ ep = {
     "title": "Illegal by force, not by choice",
     "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
     "short_endcard_title": "Illegal by force, not by choice",
-    "theme": "sorrow",
-    "music": {"style": "sorrow", "level_lufs": -25},
+    "theme": "pop",
+    "music": {"style": "pulse", "level_lufs": -27},
     "subtitle_scale": 1.15,
     "subtitle_my_scale": 1.33,
     "subtitle_v_margins": [560, 330],
-    "ai_voice": {"voice": "soft", "blend": {"am_michael": 0.6, "am_onyx": 0.4}, "lang": "en-us", "speed": 0.88,
-                 "gap_scale": 1.15, "lead": 0.3,
-                 "fx": "highpass=f=70,lowpass=f=7600,equalizer=f=200:t=q:w=1:g=2,aecho=0.8:0.5:40|75:0.12|0.07"},
+    "ai_voice": {"voice": "soft", "blend": {"am_michael": 0.6, "am_onyx": 0.4}, "lang": "en-us", "speed": 1.06,
+                 "gap_scale": 0.8, "lead": 0.15,
+                 "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"},
     "people": {},
     "scenes": S,
     "shorts": [{"id": s["id"], "hook": s["hook"], "scenes": [IDX[p] for p in s["parts"]], "caption": s["caption"],

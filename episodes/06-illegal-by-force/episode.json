@@ -3,10 +3,10 @@
  "title": "Illegal by force, not by choice",
  "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
  "short_endcard_title": "Illegal by force, not by choice",
- "theme": "sorrow",
+ "theme": "pop",
  "music": {
-  "style": "sorrow",
-  "level_lufs": -25
+  "style": "pulse",
+  "level_lufs": -27
  },
  "subtitle_scale": 1.15,
  "subtitle_my_scale": 1.33,
@@ -21,10 +21,10 @@
    "am_onyx": 0.4
   },
   "lang": "en-us",
-  "speed": 0.88,
-  "gap_scale": 1.15,
-  "lead": 0.3,
-  "fx": "highpass=f=70,lowpass=f=7600,equalizer=f=200:t=q:w=1:g=2,aecho=0.8:0.5:40|75:0.12|0.07"
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
  },
  "people": {},
  "scenes": [
@@ -59,18 +59,20 @@
    ]
   },
   {
-   "type": "title",
-   "kicker": "Analysis · Asia Democracy Chronicles",
-   "title": "Illegal by force, not by choice",
-   "subtitle": "Myanmar nationals escaping political persecution find that their ordeal continues in Thailand",
-   "byline": "By Maung Yel Hkawng & Jesua Lynn",
+   "type": "hook",
    "brand": false,
+   "plain": true,
    "bg": {
     "src": "images/r1_22.jpg",
     "credit": "Lerdsuwa / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Thai-Myanmar friendship bridge.jpg by Lerdsuwa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Thai-Myanmar_friendship_bridge.jpg",
     "dim": 0.6
    },
+   "kicker": "Asia Democracy Chronicles",
+   "big": "Illegal by *force*, not by choice",
+   "sub": "By Maung Yel Hkawng & Jesua Lynn",
+   "size": 104,
+   "size_v": 84,
    "lines": [
     {
      "en": "Illegal by force, not by choice. For Myanmar nationals escaping political persecution, the ordeal continues in Thailand.",
@@ -189,15 +191,21 @@
    ]
   },
   {
-   "type": "chapter",
-   "number": "1",
-   "title": "The fear that crossed the border",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "Part one",
+     "big": "The fear that crossed the border"
+    }
+   ],
    "bg": {
     "src": "images/maesot_border.jpg",
     "credit": "咽頭べさ / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Thailand, Burma Mae Sot border.jpg by 咽頭べさ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thailand,_Burma_Mae_Sot_border.jpg",
-    "dim": 0.72
+    "dim": 0.45
    },
+   "brand": false,
    "lines": [
     {
      "en": "Part one: the fear that crossed the border.",
@@ -206,18 +214,28 @@
    ]
   },
   {
-   "type": "text",
-   "kicker": "Limited reach, not limited threat",
-   "heading": "Watched from across the border",
-   "body": "Activists say the junta has found ways to monitor its opponents in Mae Sot and Chiang Mai.",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Limited reach does not mean limited *threat*"
+    },
+    {
+     "kick": "Mae Sot · Chiang Mai",
+     "big": "Exiles say the junta is *watching*",
+     "small": "Activists and CDM participants describe how it monitors opponents in Thailand"
+    },
+    {
+     "kick": "There's a name for it",
+     "big": "Transnational *repression*",
+     "small": "နိုင်ငံဖြတ်ကျော် ဖိနှိပ်မှု"
+    }
+   ],
    "bg": {
     "src": "images/maesot_town.jpg",
     "credit": "Mozhar / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Mae Sot, Mae Sot District, Tak 63110, Thailand - panoramio (1).jpg by Mozhar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mae_Sot,_Mae_Sot_District,_Tak_63110,_Thailand_-_panoramio_(1).jpg",
-    "dim": 0.58
-   },
-   "art": {
-    "name": "eye"
+    "dim": 0.35
    },
    "lines": [
     {
@@ -236,15 +254,26 @@
    ]
   },
   {
-   "type": "text",
-   "kicker": "Bangkok and Nay Pyi Taw",
-   "heading": "Closer ties, deeper fear",
-   "body": "After Min Aung Hlaing's visit to Thailand, many believe Thai authorities are more accommodating to the junta than ever.",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "After Min Aung Hlaing's visit",
+     "big": "Bangkok and Nay Pyi Taw grow *closer*"
+    },
+    {
+     "big": "More *accommodating* than ever",
+     "small": "That is how many exiles now see Thai authorities"
+    },
+    {
+     "big": "No papers. *Constant* worry."
+    }
+   ],
    "bg": {
     "src": "images/border_post.jpg",
     "credit": "Slleong / CC0 (Wikimedia Commons)",
     "credit_full": "Chiang Saen Immigration Myanmar Crossing 3.jpg by Slleong, CC0, https://commons.wikimedia.org/wiki/File:Chiang_Saen_Immigration_Myanmar_Crossing_3.jpg",
-    "dim": 0.6
+    "dim": 0.39
    },
    "lines": [
     {
@@ -302,15 +331,21 @@
    "cap": "tr"
   },
   {
-   "type": "chapter",
-   "number": "2",
-   "title": "Why so many are here",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "Part two",
+     "big": "Why so many are here"
+    }
+   ],
    "bg": {
     "src": "images/r1_23.jpg",
     "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "The road to Myawaddy through the Dawna Mountains 40.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:The_road_to_Myawaddy_through_the_Dawna_Mountains_40.jpg",
-    "dim": 0.72
+    "dim": 0.45
    },
+   "brand": false,
    "lines": [
     {
      "en": "Part two: why so many have fled to Thailand.",
@@ -319,15 +354,28 @@
    ]
   },
   {
-   "type": "text",
-   "kicker": "Since February 2021",
-   "heading": "A coup, then a civil war",
-   "body": "The military has used brutal force against anyone who dares to defy it, armed or not.",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "Before 2021",
+     "big": "People were *already* fleeing",
+     "small": "Fighting between the military and ethnic armed groups"
+    },
+    {
+     "kick": "February 2021",
+     "big": "A coup, then a *civil war*"
+    },
+    {
+     "big": "Even *more* people fled",
+     "small": "Many of them ended up in Thailand"
+    }
+   ],
    "bg": {
     "src": "images/r1_17.jpg",
     "credit": "Manop / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Moei River.jpg by Manop, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Moei_River.jpg",
-    "dim": 0.58
+    "dim": 0.35
    },
    "lines": [
     {
@@ -346,26 +394,102 @@
    ]
   },
   {
-   "type": "points",
-   "kicker": "Myanmar nationals in Thailand",
-   "heading": "About 4.1 million people",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "dots": [
+      [
+       1,
+       "teal",
+       "Refugee camps"
+      ],
+      [
+       17,
+       "gold",
+       "Registered workers"
+      ],
+      [
+       23,
+       "red",
+       "Undocumented"
+      ]
+     ],
+     "lit": 0,
+     "title": "*4.1 million* in Thailand",
+     "small": "Each dot is about 100,000 people"
+    },
+    {
+     "dots": [
+      [
+       1,
+       "teal",
+       "Refugee camps"
+      ],
+      [
+       17,
+       "gold",
+       "Registered workers"
+      ],
+      [
+       23,
+       "red",
+       "Undocumented"
+      ]
+     ],
+     "lit": 1,
+     "title": "*110,000* in nine camps"
+    },
+    {
+     "dots": [
+      [
+       1,
+       "teal",
+       "Refugee camps"
+      ],
+      [
+       17,
+       "gold",
+       "Registered workers"
+      ],
+      [
+       23,
+       "red",
+       "Undocumented"
+      ]
+     ],
+     "lit": 2,
+     "title": "*1.7 million* registered"
+    },
+    {
+     "dots": [
+      [
+       1,
+       "teal",
+       "Refugee camps"
+      ],
+      [
+       17,
+       "gold",
+       "Registered workers"
+      ],
+      [
+       23,
+       "red",
+       "Undocumented"
+      ]
+     ],
+     "lit": 3,
+     "title": "The rest: *undocumented*",
+     "small": "Many fled in a hurry and left their papers behind"
+    }
+   ],
    "bg": {
     "src": "images/r3_02.jpg",
     "credit": "Mikhail Esteves from Bangalore, India / CC BY 2.0 (Wikimedia Commons)",
     "credit_full": "Mae La refugee camp2.jpg by Mikhail Esteves from Bangalore, India, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mae_La_refugee_camp2.jpg",
-    "dim": 0.64
+    "dim": 0.43
    },
-   "reveal": true,
-   "reveal_at": [
-    1,
-    2,
-    3
-   ],
-   "items": [
-    "About 110,000 live in nine refugee camps",
-    "About 1.7 million are registered migrant workers",
-    "The rest are undocumented"
-   ],
    "lines": [
     {
      "en": "Some 4.1 million Myanmar nationals are now in Thailand.",
@@ -389,29 +513,41 @@
    ]
   },
   {
-   "type": "points",
-   "kicker": "January – December 2025",
-   "heading": "Fast figures on Myanmar migrants",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "2025 arrivals",
+     "count": 49,
+     "suf": "%",
+     "label": "of short-term arrivals had no official documents"
+    },
+    {
+     "kick": "Staying a year or more",
+     "count": 28,
+     "suf": "%",
+     "label": "had no official documents"
+    },
+    {
+     "kick": "Why they came",
+     "count": 55,
+     "suf": "%",
+     "label": "of long-term arrivals came to find work"
+    },
+    {
+     "kick": "Families split",
+     "count": 15,
+     "suf": "%",
+     "label": "left their children behind in Myanmar"
+    }
+   ],
    "bg": {
     "src": "images/r3_01.jpg",
     "credit": "Mikhail Esteves from Bangalore, India / CC BY 2.0 (Wikimedia Commons)",
     "credit_full": "Mae La refugee camp.jpg by Mikhail Esteves from Bangalore, India, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mae_La_refugee_camp.jpg",
-    "dim": 0.7,
+    "dim": 0.43,
     "pos": "center 30%"
    },
-   "reveal": true,
-   "reveal_at": [
-    0,
-    1,
-    2,
-    3
-   ],
-   "items": [
-    "49% of short-term arrivals: no official documents",
-    "28% of long-term arrivals: no official documents",
-    "55% of long-term arrivals came to find work",
-    "15% left their children behind in Myanmar"
-   ],
    "lines": [
     {
      "en": "Figures for 2025, published by Asia Democracy Chronicles, show that 49 percent of short-term arrivals had no official documents.",
@@ -434,16 +570,42 @@
    ]
   },
   {
-   "type": "stat",
-   "kicker": "The pull of work",
-   "value": "฿499",
-   "label": "a day: the wage long-term migrants expect (about $15)",
-   "detail": "Myanmar's minimum wage: MMK 7,800 a day (about $3.70)",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "What long-term migrants expect",
+     "count": 499,
+     "from": 0,
+     "pre": "฿",
+     "label": "a day, about $15"
+    },
+    {
+     "kick": "Per day",
+     "bars": [
+      [
+       "Expected in Thailand",
+       "$15",
+       15,
+       "gold"
+      ],
+      [
+       "Myanmar minimum wage",
+       "$3.70",
+       3.7,
+       "red"
+      ]
+     ]
+    },
+    {
+     "big": "The hard part isn't work. It's *papers*."
+    }
+   ],
    "bg": {
     "src": "images/maesot_border.jpg",
     "credit": "咽頭べさ / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Thailand, Burma Mae Sot border.jpg by 咽頭べさ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thailand,_Burma_Mae_Sot_border.jpg",
-    "dim": 0.66
+    "dim": 0.42
    },
    "lines": [
     {
@@ -463,15 +625,21 @@
    ]
   },
   {
-   "type": "chapter",
-   "number": "3",
-   "title": "The passport obstacle course",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "Part three",
+     "big": "The passport obstacle course"
+    }
+   ],
    "bg": {
     "src": "images/chiangmai_gate.jpg",
     "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Tha Phae Gate 1.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tha_Phae_Gate_1.jpg",
-    "dim": 0.72
+    "dim": 0.45
    },
+   "brand": false,
    "lines": [
     {
      "en": "Part three: the passport obstacle course.",
@@ -480,15 +648,31 @@
    ]
   },
   {
-   "type": "text",
-   "kicker": "No refugee status",
-   "heading": "Without a visa, anyone can be deported",
-   "body": "Thailand has not signed the 1951 Refugee Convention. Even asylum seekers registered with UNHCR can be detained and deported.",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "Thailand never signed",
+     "big": "The 1951 Refugee *Convention*",
+     "small": "Like most of Southeast Asia"
+    },
+    {
+     "big": "No valid visa? You can be *deported*",
+     "small": "Even if UNHCR registered you as an asylum seeker"
+    },
+    {
+     "big": "Thailand's own screening system? *Same.*",
+     "small": "The National Screening Mechanism"
+    },
+    {
+     "big": "And a visa needs a *passport*"
+    }
+   ],
    "bg": {
     "src": "images/border_post.jpg",
     "credit": "Slleong / CC0 (Wikimedia Commons)",
     "credit_full": "Chiang Saen Immigration Myanmar Crossing 3.jpg by Slleong, CC0, https://commons.wikimedia.org/wiki/File:Chiang_Saen_Immigration_Myanmar_Crossing_3.jpg",
-    "dim": 0.6
+    "dim": 0.39
    },
    "lines": [
     {
@@ -537,28 +721,34 @@
    ]
   },
   {
-   "type": "points",
-   "kicker": "More hurdles",
-   "heading": "What applicants may be asked for",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "Hurdle 1",
+     "big": "Household *registration* papers"
+    },
+    {
+     "kick": "Hurdle 2",
+     "big": "Relatives in government? *Extra* checks"
+    },
+    {
+     "kick": "Hurdle 3",
+     "big": "ID says journalist? *Refused*",
+     "small": "Even if you have changed jobs"
+    },
+    {
+     "kick": "Hurdle 4 · Chiang Mai consulate",
+     "big": "*Four* letters of support",
+     "small": "Local police, local office, a serving civil servant, and your parents"
+    }
+   ],
    "bg": {
     "src": "images/chiangmai_gate.jpg",
     "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Tha Phae Gate 1.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tha_Phae_Gate_1.jpg",
-    "dim": 0.66
+    "dim": 0.41
    },
-   "reveal": true,
-   "reveal_at": [
-    0,
-    1,
-    2,
-    3
-   ],
-   "items": [
-    "Household registration documents",
-    "Extra checks if relatives are civil servants",
-    "Refusal if your ID card says journalist or civil servant",
-    "In Chiang Mai: letters from police, local office, a civil servant and parents"
-   ],
    "lines": [
     {
      "en": "Applicants may need to submit household registration documents.",
@@ -579,11 +769,33 @@
    ]
   },
   {
-   "type": "quote",
-   "text": "I'm not that well-known.",
-   "who": "A Myanmar student whose passport application was denied",
-   "art": {
-    "name": "eye"
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "Many believe",
+     "big": "A tool to *smoke out* critics"
+    },
+    {
+     "kick": "Staff linked to the embassies",
+     "big": "Technology and *databases*",
+     "small": "to spot people seen as politically sensitive"
+    },
+    {
+     "kick": "One student, not even in the CDM",
+     "big": "Denied over *Facebook* posts",
+     "small": "and articles he wrote for news outlets"
+    },
+    {
+     "quote": "I'm not that well-known.",
+     "who": "The student, after an embassy worker told him why, unofficially"
+    }
+   ],
+   "bg": {
+    "src": "images/chiangmai_gate.jpg",
+    "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Tha Phae Gate 1.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tha_Phae_Gate_1.jpg",
+    "dim": 0.49
    },
    "lines": [
     {
@@ -606,15 +818,21 @@
    ]
   },
   {
-   "type": "chapter",
-   "number": "4",
-   "title": "The papers that never come",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "Part four",
+     "big": "The papers that never come"
+    }
+   ],
    "bg": {
     "src": "images/maesot_border.jpg",
     "credit": "咽頭べさ / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Thailand, Burma Mae Sot border.jpg by 咽頭べさ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thailand,_Burma_Mae_Sot_border.jpg",
-    "dim": 0.72
+    "dim": 0.45
    },
+   "brand": false,
    "lines": [
     {
      "en": "Part four: the papers that never come.",
@@ -623,30 +841,30 @@
    ]
   },
   {
-   "type": "flow",
-   "kicker": "The pink card",
-   "heading": "A route to legal work, with traps",
+   "type": "story",
    "reveal": true,
-   "reveal_at": [
-    0,
-    1,
-    2
-   ],
    "items": [
     {
-     "title": "Pink card",
-     "text": "Thai registration tied to a work permit"
+     "kick": "The pink card",
+     "big": "A route to *legal* work",
+     "small": "A temporary Thai registration, tied to a work permit"
     },
     {
-     "title": "Manual work",
-     "text": "Meant for blue-collar, low-skilled jobs"
+     "big": "Built for *manual* jobs",
+     "small": "One of the few routes to lawful residence and work"
     },
     {
-     "title": "Often fake",
-     "text": "Many turn out to be fraudulent (HRW, 2025)",
-     "color": "red"
+     "kick": "Human Rights Watch, 2025",
+     "big": "Often *fake*",
+     "small": "which exposes holders to arrest"
     }
    ],
+   "bg": {
+    "src": "images/maesot_town.jpg",
+    "credit": "Mozhar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Mae Sot, Mae Sot District, Tak 63110, Thailand - panoramio (1).jpg by Mozhar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mae_Sot,_Mae_Sot_District,_Tak_63110,_Thailand_-_panoramio_(1).jpg",
+    "dim": 0.42
+   },
    "lines": [
     {
      "en": "Many Myanmar nationals try instead to get a so-called pink card: a temporary Thai registration, tied to a work permit.",
@@ -686,14 +904,23 @@
    ]
   },
   {
-   "type": "quote",
-   "text": "I can't use my real name anymore, so I don't have a legal document.",
-   "who": "A former student leader, 24, on the junta's wanted list",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "A former student leader, 24",
+     "big": "On the junta's *wanted list*"
+    },
+    {
+     "quote": "I can't use my real name anymore, so I don't have a legal document.",
+     "who": "Former student leader"
+    }
+   ],
    "bg": {
     "src": "images/r1_17.jpg",
     "credit": "Manop / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Moei River.jpg by Manop, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Moei_River.jpg",
-    "dim": 0.7
+    "dim": 0.46
    },
    "lines": [
     {
@@ -708,16 +935,24 @@
    ]
   },
   {
-   "type": "stat",
-   "kicker": "A former police officer, now in the CDM",
-   "value": "90%",
-   "label": "of activists cannot get a passport or CI",
-   "detail": "“They call themselves the government…”",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "A police officer who joined the CDM",
+     "big": "“They call themselves the *government*…”"
+    },
+    {
+     "count": 90,
+     "suf": "%",
+     "label": "of activists can't get a passport or CI"
+    }
+   ],
    "bg": {
     "src": "images/r1_22.jpg",
     "credit": "Lerdsuwa / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Thai-Myanmar friendship bridge.jpg by Lerdsuwa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Thai-Myanmar_friendship_bridge.jpg",
-    "dim": 0.7
+    "dim": 0.43
    },
    "lines": [
     {
@@ -732,15 +967,21 @@
    ]
   },
   {
-   "type": "chapter",
-   "number": "5",
-   "title": "Threats from across the border",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "Part five",
+     "big": "Threats from across the border"
+    }
+   ],
    "bg": {
     "src": "images/chiangmai_gate.jpg",
     "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Tha Phae Gate 1.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tha_Phae_Gate_1.jpg",
-    "dim": 0.72
+    "dim": 0.45
    },
+   "brand": false,
    "lines": [
     {
      "en": "Part five: threats from across the border.",
@@ -880,15 +1121,21 @@
    "cap": "tr"
   },
   {
-   "type": "chapter",
-   "number": "6",
-   "title": "No warm welcome at home",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "Part six",
+     "big": "No warm welcome at home"
+    }
+   ],
    "bg": {
     "src": "images/sagaing_bridges.jpg",
     "credit": "Lim Yang from Shanghai, China / CC BY 2.0 (Wikimedia Commons)",
     "credit_full": "Ava and Sagaing bridges.jpg by Lim Yang from Shanghai, China, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Ava_and_Sagaing_bridges.jpg",
-    "dim": 0.72
+    "dim": 0.45
    },
+   "brand": false,
    "lines": [
     {
      "en": "Part six: no warm welcome at home.",
@@ -897,15 +1144,31 @@
    ]
   },
   {
-   "type": "text",
-   "kicker": "August 23 · Sagaing bridge checkpoint",
-   "heading": "18 young men, taken into forced military service",
-   "body": "They were returning from Thailand (Progressive Voice).",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "What if they're *sent back*?"
+    },
+    {
+     "kick": "At the very least",
+     "big": "Forced to fight for the army they *fled*"
+    },
+    {
+     "kick": "August 23 · Sagaing bridge checkpoint",
+     "count": 18,
+     "label": "young men returning from Thailand, pulled from a vehicle",
+     "small": "Source: Progressive Voice"
+    },
+    {
+     "big": "Taken into *forced* military service"
+    }
+   ],
    "bg": {
     "src": "images/sagaing_bridges.jpg",
     "credit": "Lim Yang from Shanghai, China / CC BY 2.0 (Wikimedia Commons)",
     "credit_full": "Ava and Sagaing bridges.jpg by Lim Yang from Shanghai, China, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Ava_and_Sagaing_bridges.jpg",
-    "dim": 0.6
+    "dim": 0.39
    },
    "lines": [
     {
@@ -951,16 +1214,27 @@
    "cap": "tr"
   },
   {
-   "type": "stat",
-   "kicker": "Fortify Rights, August 2026",
-   "value": "4,571",
-   "label": "estimated forced returns from Thailand since December 2023",
-   "detail": "Including at least 808 between January and 7 July 2026",
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "kick": "January to July 2026",
+     "count": 808,
+     "pre": "+",
+     "label": "more forced back, at least"
+    },
+    {
+     "kick": "Fortify Rights estimate, since December 2023",
+     "value": "4,571",
+     "label": "people forced back from Thailand",
+     "small": "Many face detention, torture and conscription"
+    }
+   ],
    "bg": {
     "src": "images/kawthaung.jpg",
     "credit": "Kyaw_Zin_Win(KT) / CC BY 4.0 (Wikimedia Commons)",
     "credit_full": "Kawthoung.jpg by Kyaw_Zin_Win(KT), CC BY 4.0, https://commons.wikimedia.org/wiki/File:Kawthoung.jpg",
-    "dim": 0.64
+    "dim": 0.42
    },
    "lines": [
     {
@@ -1033,7 +1307,23 @@
    ]
   },
   {
-   "id": "short-03-sent-back",
+   "id": "short-03-punished-by-proxy",
+   "hook": "They can't reach him. So they reach his *family*",
+   "scenes": [
+    27,
+    28
+   ],
+   "caption": "When Myanmar's junta can't catch an exile in Thailand, it goes after the family back home. This is punishment by proxy.",
+   "hashtags": [
+    "#Myanmar",
+    "#Thailand",
+    "#HumanRights",
+    "#TransnationalRepression",
+    "#Family"
+   ]
+  },
+  {
+   "id": "short-04-sent-back",
    "hook": "Sent back to the *frontline*",
    "scenes": [
     30,
