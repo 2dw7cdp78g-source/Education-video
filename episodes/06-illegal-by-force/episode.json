@@ -36,7 +36,7 @@
     "src": "images/maesot_town.jpg",
     "credit": "Mozhar / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Mae Sot, Mae Sot District, Tak 63110, Thailand - panoramio (1).jpg by Mozhar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mae_Sot,_Mae_Sot_District,_Tak_63110,_Thailand_-_panoramio_(1).jpg",
-    "dim": 0.66
+    "dim": 0.42
    },
    "kicker": "Mae Sot, Thailand",
    "big": "She escaped Myanmar. She is *still* not free.",
@@ -66,7 +66,7 @@
     "src": "images/r1_22.jpg",
     "credit": "Lerdsuwa / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Thai-Myanmar friendship bridge.jpg by Lerdsuwa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Thai-Myanmar_friendship_bridge.jpg",
-    "dim": 0.6
+    "dim": 0.42
    },
    "kicker": "Asia Democracy Chronicles",
    "big": "Illegal by *force*, not by choice",
@@ -1018,7 +1018,7 @@
     "src": "images/maesot_border.jpg",
     "credit": "咽頭べさ / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Thailand, Burma Mae Sot border.jpg by 咽頭べさ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thailand,_Burma_Mae_Sot_border.jpg",
-    "dim": 0.82
+    "dim": 0.6
    },
    "reveal": true,
    "reveal_at": [
@@ -1274,7 +1274,7 @@
  "shorts": [
   {
    "id": "short-01-still-not-free",
-   "hook": "She escaped. She is *still* not free",
+   "hook": "Escaped. *Still* not free",
    "scenes": [
     7,
     8,
@@ -1291,7 +1291,7 @@
   },
   {
    "id": "short-02-papers-trap",
-   "hook": "No passport. No papers. *No way out*",
+   "hook": "No papers. *No way out*",
    "scenes": [
     16,
     21,
@@ -1308,7 +1308,7 @@
   },
   {
    "id": "short-03-punished-by-proxy",
-   "hook": "They can't reach him. So they reach his *family*",
+   "hook": "They went after his *family*",
    "scenes": [
     27,
     28

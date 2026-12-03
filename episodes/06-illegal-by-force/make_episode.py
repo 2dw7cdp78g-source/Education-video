@@ -67,7 +67,7 @@ def add(name, scene):
 
 
 # ------------------------------------------------------------------ cold open
-add("open", {"type": "hook", "brand": False, "plain": True, "bg": bg(MAE_SOT, .66), "kicker": "Mae Sot, Thailand",
+add("open", {"type": "hook", "brand": False, "plain": True, "bg": bg(MAE_SOT, .42), "kicker": "Mae Sot, Thailand",
              "big": "She escaped Myanmar. She is *still* not free.",
              "sub": "Myanmar's political exiles in Thailand, and the fear that followed them", "size": 96, "size_v": 80,
              "lines": [
@@ -323,7 +323,7 @@ add("watched", cart("watched", "A Myanmar activist", "“I always feel like I'm 
       "သို့သော် အိမ်ထဲတွင် နေခြင်းက ခြိမ်းခြောက်မှုများကို မကာကွယ်နိုင်ပါ။ ၎င်းတို့သည် ဝိုးတဝါး ခြိမ်းခြောက်မှုမှသည် တိုက်ရိုက် သတ်မည်ဟူသော ခြိမ်းခြောက်မှုအထိ ဆိုရှယ်မီဒီယာမှတစ်ဆင့် ရောက်ရှိလာကြသည်။"),
 ]))
 add("threat", {"type": "phone", "kicker": "Last August", "heading": "A message to the CDM teacher",
-               "caption": "Sent from an anonymous account", "bg": bg(MAE_SOT_BORDER, .82),
+               "caption": "Sent from an anonymous account", "bg": bg(MAE_SOT_BORDER, .6),
                "reveal": True, "reveal_at": [1, 2, 3],
                "messages": [{"text": "I know you're in Thailand. Don't think your teaching job will go well for you."},
                             {"text": "A death sentence is waiting for you."},
@@ -420,7 +420,7 @@ def story(name, beats, k, dim=.55, pos=None, **kw):
 
 _tl = SC["title"]["lines"]
 SC["title"].clear()
-SC["title"].update({"type": "hook", "brand": False, "plain": True, "bg": bg(BRIDGE, .6), "kicker": "Asia Democracy Chronicles",
+SC["title"].update({"type": "hook", "brand": False, "plain": True, "bg": bg(BRIDGE, .42), "kicker": "Asia Democracy Chronicles",
                     "big": "Illegal by *force*, not by choice", "sub": "By Maung Yel Hkawng & Jesua Lynn", "size": 104, "size_v": 84,
                     "lines": _tl})
 story("reach", [
@@ -507,15 +507,15 @@ IDX = {n: i for i, (n, _) in enumerate(NEW)}
 
 SHORTS = [
     {"id": "short-01-still-not-free", "parts": ["nightmare", "corner", "threat"],
-     "hook": "She escaped. She is *still* not free",
+     "hook": "Escaped. *Still* not free",
      "caption": "She fled Myanmar's junta to Thailand. Now she is too scared to walk to the corner of the road.",
      "hashtags": ["#Myanmar", "#Thailand", "#HumanRights", "#CDM", "#TransnationalRepression"]},
     {"id": "short-02-papers-trap", "parts": ["passport", "ci", "ninety"],
-     "hook": "No passport. No papers. *No way out*",
+     "hook": "No papers. *No way out*",
      "caption": "Why Myanmar's political exiles in Thailand can't get legal papers: suspended passports, wanted lists and junta-run CI centres.",
      "hashtags": ["#Myanmar", "#Thailand", "#Passport", "#Refugees", "#HumanRights"]},
     {"id": "short-03-punished-by-proxy", "parts": ["threat2", "proxy"],
-     "hook": "They can't reach him. So they reach his *family*",
+     "hook": "They went after his *family*",
      "caption": "When Myanmar's junta can't catch an exile in Thailand, it goes after the family back home. This is punishment by proxy.",
      "hashtags": ["#Myanmar", "#Thailand", "#HumanRights", "#TransnationalRepression", "#Family"]},
     {"id": "short-04-sent-back", "parts": ["frontline", "deport", "returns"],

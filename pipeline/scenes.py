@@ -1041,7 +1041,7 @@ def scene_story(s, v, state):
     go = bool(CTX.get("new") or CTX.get("enter"))
     C = COLORS
     align = "center" if v else "left"
-    box = ("left:64px;right:64px;top:250px;bottom:690px;align-items:center;text-align:center" if v else
+    box = ("left:64px;right:64px;top:210px;bottom:900px;align-items:center;text-align:center" if v else
            f"left:120px;right:{s.get('right', 560)}px;top:120px;bottom:250px;align-items:flex-start;text-align:left")
     tag = f"<div class='stag'>{e(s['tag'])}</div>" if s.get("tag") else ""
     css_ = f"""<style>
