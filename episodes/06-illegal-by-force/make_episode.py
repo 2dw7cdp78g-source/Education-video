@@ -250,7 +250,7 @@ add("barriers", {"type": "points", "kicker": "More hurdles", "heading": "What ap
                        "ချင်းမိုင်ရှိ မြန်မာကောင်စစ်ဝန်ရုံးတွင် လျှောက်ထားသူများသည် ဒေသခံရဲစခန်း၊ ဒေသအုပ်ချုပ်ရေးရုံး၊ လက်ရှိအစိုးရဝန်ထမ်းတစ်ဦးနှင့် မိဘများထံမှ ထောက်ခံစာများပင် လိုအပ်နိုင်သည်။"),
                  ]})
 add("smoke", {"type": "quote", "text": "I'm not that well-known.",
-              "who": "A Myanmar student whose passport application was denied", "art": {"name": "documents"},
+              "who": "A Myanmar student whose passport application was denied", "art": {"name": "eye"},
               "lines": [
                   L("Many believe the process itself is a tool to smoke out activists and critics of the junta.",
                     "ဤလုပ်ငန်းစဉ်ကိုယ်တိုင်က လှုပ်ရှားသူများနှင့် စစ်ကောင်စီကို ဝေဖန်သူများကို ဖော်ထုတ်ရန် ကိရိယာတစ်ခု ဖြစ်သည်ဟု အများအပြားက ယုံကြည်ကြသည်။"),
@@ -265,7 +265,7 @@ add("smoke", {"type": "quote", "text": "I'm not that well-known.",
 # ------------------------------------------------------------------ 4. Elusive papers
 add("h4", chap(4, "The papers that never come", L("Part four: the papers that never come.", "အပိုင်း ၄ - ဘယ်တော့မှ ရောက်မလာသော စာရွက်စာတမ်းများ။"), MAE_SOT_BORDER))
 add("pink", {"type": "flow", "kicker": "The pink card", "heading": "A route to legal work, with traps",
-             "art": {"name": "documents"}, "reveal": True, "reveal_at": [0, 1, 2],
+             "reveal": True, "reveal_at": [0, 1, 2],
              "items": [{"title": "Pink card", "text": "Thai registration tied to a work permit"},
                        {"title": "Manual work", "text": "Meant for blue-collar, low-skilled jobs"},
                        {"title": "Often fake", "text": "Many turn out to be fraudulent (HRW, 2025)", "color": "red"}],
@@ -317,7 +317,7 @@ add("watched", cart("watched", "A Myanmar activist", "“I always feel like I'm 
       "သို့သော် အိမ်ထဲတွင် နေခြင်းက ခြိမ်းခြောက်မှုများကို မကာကွယ်နိုင်ပါ။ ၎င်းတို့သည် ဝိုးတဝါး ခြိမ်းခြောက်မှုမှသည် တိုက်ရိုက် သတ်မည်ဟူသော ခြိမ်းခြောက်မှုအထိ ဆိုရှယ်မီဒီယာမှတစ်ဆင့် ရောက်ရှိလာကြသည်။"),
 ]))
 add("threat", {"type": "phone", "kicker": "Last August", "heading": "A message to the CDM teacher",
-               "caption": "Sent from an anonymous account", "bg": bg(MAE_SOT_BORDER, .7),
+               "caption": "Sent from an anonymous account", "bg": bg(MAE_SOT_BORDER, .82),
                "reveal": True, "reveal_at": [1, 2, 3],
                "messages": [{"text": "I know you're in Thailand. Don't think your teaching job will go well for you."},
                             {"text": "A death sentence is waiting for you."},

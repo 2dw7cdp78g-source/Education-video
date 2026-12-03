@@ -743,17 +743,18 @@ def lantern():
                 f"<ellipse cx='{x}' cy='{y - 6 * s}' rx='{14 * s}' ry='{6 * s}' fill='#ffe58a'/>"
                 f"<circle cx='{x}' cy='{y - 40 * s}' r='{70 * s}' fill='#ffb85a' opacity='.12'/>")
     flying = "".join(f"<g class='l{i}'>{lamp(140 + 160 * i, 880, .8 + .1 * (i % 3))}</g>" for i in range(9))
-    wall = (f"<rect y='600' width='1600' height='300' fill='#5a3a2a' {st}/>"
-            + "".join(f"<rect x='{x}' y='570' width='60' height='40' fill='#5a3a2a' {st}/>" for x in range(20, 1600, 120))
-            + "".join(f"<path d='M0,{y} H1600' stroke='#4a2e22' stroke-width='3'/>" for y in range(640, 900, 40))
-            + f"<rect x='690' y='640' width='220' height='260' fill='#2a1a14' {st}/>")
+    wall = (f"<rect y='520' width='1600' height='380' fill='#5a3a2a' {st}/>"
+            + "".join(f"<rect x='{x}' y='490' width='60' height='40' fill='#5a3a2a' {st}/>" for x in range(20, 1600, 120))
+            + "".join(f"<path d='M0,{y} H1600' stroke='#4a2e22' stroke-width='3'/>" for y in range(560, 900, 40))
+            + f"<rect x='640' y='560' width='200' height='340' fill='#2a1a14' {st}/>"
+            + "<rect y='760' width='1600' height='140' fill='#2a201c'/>")
     p = person("#5b7fa6", "#6a4b8a", arms=["M-44,-222 Q-64,-190 -60,-150", "M44,-222 Q80,-280 70,-330"])
-    who = at(1080, 900, .6, p)
-    tied = (f"<g class='tg'>{lamp(1150, 470, 1.2)}</g>"
-            f"<path d='M1150,470 Q1130,560 1124,690' fill='none' stroke='#e8e2d6' stroke-width='3'/>"
-            f"<path d='M1124,690 Q1180,760 1230,840' fill='none' stroke='#e8e2d6' stroke-width='3'/>"
-            f"<ellipse cx='1250' cy='850' rx='70' ry='40' fill='#7a7a7a' {st}/>"
-            f"<text x='1250' y='858' font-size='20' font-weight='900' fill='#f3ede4' text-anchor='middle'>NO PAPERS</text>")
+    who = at(1060, 770, .62, p)
+    tied = (f"<g class='tg'>{lamp(1120, 300, 1.2)}</g>"
+            f"<path d='M1120,300 Q1110,400 1104,566' fill='none' stroke='#e8e2d6' stroke-width='3'/>"
+            f"<path d='M1104,566 Q1180,640 1230,700' fill='none' stroke='#e8e2d6' stroke-width='3'/>"
+            f"<ellipse cx='1250' cy='716' rx='80' ry='42' fill='#7a7a7a' {st}/>"
+            f"<text x='1250' y='724' font-size='22' font-weight='900' fill='#f3ede4' text-anchor='middle'>NO PAPERS</text>")
     return _svg(sky + flying + wall + tied + who, style, d)
 
 

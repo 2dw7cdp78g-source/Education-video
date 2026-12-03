@@ -583,7 +583,7 @@
    "text": "I'm not that well-known.",
    "who": "A Myanmar student whose passport application was denied",
    "art": {
-    "name": "documents"
+    "name": "eye"
    },
    "lines": [
     {
@@ -626,9 +626,6 @@
    "type": "flow",
    "kicker": "The pink card",
    "heading": "A route to legal work, with traps",
-   "art": {
-    "name": "documents"
-   },
    "reveal": true,
    "reveal_at": [
     0,
@@ -780,7 +777,7 @@
     "src": "images/maesot_border.jpg",
     "credit": "咽頭べさ / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Thailand, Burma Mae Sot border.jpg by 咽頭べさ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thailand,_Burma_Mae_Sot_border.jpg",
-    "dim": 0.7
+    "dim": 0.82
    },
    "reveal": true,
    "reveal_at": [
@@ -1024,7 +1021,6 @@
    "scenes": [
     16,
     21,
-    22,
     23
    ],
    "caption": "Why Myanmar's political exiles in Thailand can't get legal papers: suspended passports, wanted lists and junta-run CI centres.",
