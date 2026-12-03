@@ -4,3 +4,5 @@ __pycache__/
 episodes/*/audio/
 pipeline/models/
 manse-reels/work/
+manse-stock/*.xlsx
+manse-stock/backups/
