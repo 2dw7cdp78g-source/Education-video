@@ -214,7 +214,7 @@ add("stylus", cart("stylus", "The palm-leaf secret", "Why the letters went round
     L("From around the 1600s, as palm leaves and folded paper books called parabaik spread, the round style took over.",
       "၁၆၀၀ ပြည့်နှစ်များ ဝန်းကျင်မှစ၍ ပေရွက်များနှင့် ပုရပိုက်ဟုခေါ်သော ခေါက်စာအုပ်များ ပျံ့နှံ့လာသည်နှင့်အမျှ လုံးဝန်းသော ပုံစံက နေရာယူလာခဲ့သည်။",
       say="From around the sixteen hundreds, as palm leaves and folded paper books called parabaik spread, the round style took over."),
-], cap="tl"))
+], cap="none"))
 
 add("books", story([
     {"kick": "Palm-leaf books", "big": "Tied with string, kept for *centuries*"},
