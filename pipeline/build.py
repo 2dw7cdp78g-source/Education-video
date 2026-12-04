@@ -383,7 +383,8 @@ def write_upload(ep, segs, total, out_dir, draft):
             credits.append(p["credit_full"])
     if credits:
         lines += ["Photo credits (Wikimedia Commons)"] + [f"- {c}" for c in credits] + [""]
-    lines += ["About the author", CHANNEL["author"]["bio"], ""]
+    if ep.get("author_intro", True):
+        lines += ["About the author", CHANNEL["author"]["bio"], ""]
     lines += [up.get("footer", "")]
     lines += ["```", "", f"**Tags:** {', '.join(up.get('tags', []))}", "",
               "**Subtitles:** upload `en.srt` (English) and `my.srt` (Burmese) under Subtitles.", "",

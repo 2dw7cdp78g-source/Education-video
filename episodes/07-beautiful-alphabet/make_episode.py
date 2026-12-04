@@ -307,6 +307,7 @@ ep = {
     "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
     "short_endcard_title": "The world's most beautiful alphabet?",
     "theme": "pop",
+    "author_intro": False,  # no author photo or bio in this episode
     "music": {"style": "pulse", "level_lufs": -27},
     "subtitle_scale": 1.15,
     "subtitle_my_scale": 1.33,
@@ -346,11 +347,10 @@ ep = {
                         "YOUR TURN: search \"most beautiful alphabets in the world\" and share a screenshot of your results in the comments, "
                         "or type your top 3. Which Burmese letter is your favourite?\n\n"
                         "English narration · မြန်မာစာတန်းထိုး (Burmese subtitles)"),
-        "footer": ("Researcher: Maung Yel Hkawng, Myanmar Community Researcher.\n"
-                   "Narration: AI voice. Music: original. Visuals: openly licensed photos (Wikimedia Commons) and original animations."),
+        "footer": ("Narration: AI voice. Music: original. Visuals: openly licensed photos (Wikimedia Commons) and original animations."),
         "tags": ["Burmese alphabet", "Myanmar alphabet", "Burmese script", "most beautiful alphabet", "most beautiful alphabets in the world",
                  "Myanmar language", "Burmese language", "Brahmi script", "Myazedi inscription", "Pyu", "Mon", "Bagan", "palm leaf manuscript",
-                 "abugida", "writing systems", "history of writing", "Zawgyi", "Unicode", "Myanmar history", "Maung Yel Hkawng"],
+                 "abugida", "writing systems", "history of writing", "Zawgyi", "Unicode", "Myanmar history"],
         "hashtags": ["#Myanmar", "#Burmese", "#Alphabet", "#Languages", "#History"],
     },
 }

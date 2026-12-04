@@ -4,6 +4,7 @@
  "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
  "short_endcard_title": "The world's most beautiful alphabet?",
  "theme": "pop",
+ "author_intro": false,
  "music": {
   "style": "pulse",
   "level_lufs": -27
@@ -975,7 +976,7 @@
    "From India to Bagan: How the Burmese Alphabet Was Born"
   ],
   "description": "Some lists call Burmese the most beautiful alphabet in the world. But where did these round letters come from?\n\nFrom Emperor Ashoka's Brahmi script around 250 BC, through South India, the Pyu and the Mon, to the Myazedi inscription of Bagan (c. 1113 AD), and from square letters on stone to round letters on palm leaves. Plus: how the alphabet works, why children chant \"ka gyi, kha gwe\", and the Zawgyi vs Unicode font war.\n\nYOUR TURN: search \"most beautiful alphabets in the world\" and share a screenshot of your results in the comments, or type your top 3. Which Burmese letter is your favourite?\n\nEnglish narration · မြန်မာစာတန်းထိုး (Burmese subtitles)",
-  "footer": "Researcher: Maung Yel Hkawng, Myanmar Community Researcher.\nNarration: AI voice. Music: original. Visuals: openly licensed photos (Wikimedia Commons) and original animations.",
+  "footer": "Narration: AI voice. Music: original. Visuals: openly licensed photos (Wikimedia Commons) and original animations.",
   "tags": [
    "Burmese alphabet",
    "Myanmar alphabet",
@@ -995,8 +996,7 @@
    "history of writing",
    "Zawgyi",
    "Unicode",
-   "Myanmar history",
-   "Maung Yel Hkawng"
+   "Myanmar history"
   ],
   "hashtags": [
    "#Myanmar",
