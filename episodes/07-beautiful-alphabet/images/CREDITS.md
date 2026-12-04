@@ -13,11 +13,11 @@ All photos come from Wikimedia Commons and are used under the licences shown. Th
 | palmleaf.jpg | Opening (palm-leaf manuscript); thumbnail | Manuscript of Vinaya Pitaka.jpg by Unknown, Public domain, https://commons.wikimedia.org/wiki/File:Manuscript_of_Vinaya_Pitaka.jpg |
 | kamawasa.jpg | How it works | Kamawa-sa from Bagan Myanmar, mid-19th century, East-West Center.JPG by Hiart, CC0, https://commons.wikimedia.org/wiki/File:Kamawa-sa_from_Bagan_Myanmar,_mid-19th_century,_East-West_Center.JPG |
 | palm_bundle.jpg | Part three | Burmese-Pali Manuscript Wellcome L0067944.jpg by Unknown, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Burmese-Pali_Manuscript_Wellcome_L0067944.jpg |
-| parabaik.jpg | Not used in the final cut | Accordion fold paper manuscript (Burmese parabaik) MET DP-14374-040.jpg by Court of King Mindon or Thibaw or associated workshops, CC0, https://commons.wikimedia.org/wiki/File:Accordion_fold_paper_manuscript_(Burmese_parabaik)_MET_DP-14374-040.jpg |
+| parabaik.jpg | Palm-leaf books and parabaik | Accordion fold paper manuscript (Burmese parabaik) MET DP-14374-040.jpg by Court of King Mindon or Thibaw or associated workshops, CC0, https://commons.wikimedia.org/wiki/File:Accordion_fold_paper_manuscript_(Burmese_parabaik)_MET_DP-14374-040.jpg |
 | srikestra.jpg | Pyu cities | 20160810 - Sri Ksetra - East Zegu Temple - 9315.jpg by Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20160810_-_Sri_Ksetra_-_East_Zegu_Temple_-_9315.jpg |
 | payama.jpg | Part two | Payama Stupa, Sri Ksetra.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Payama_Stupa,_Sri_Ksetra.jpg |
 | bagan_sunrise.jpg | Title; ending | A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg |
 | bagan_dusk.jpg | Challenge; Zawgyi vs Unicode | 002 Sunrise over Pagodas, Bagan (8995446054).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:002_Sunrise_over_Pagodas,_Bagan_(8995446054).jpg |
-| gubyaukgyi.jpg | Not used in the final cut | Gubyaukgyi-Bagan-Myanmar-04-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gubyaukgyi-Bagan-Myanmar-04-gje.jpg |
+| gubyaukgyi.jpg | Script details | Gubyaukgyi-Bagan-Myanmar-04-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gubyaukgyi-Bagan-Myanmar-04-gje.jpg |
 
 Cartoons, glyph animations, map and music are original. Map data: Natural Earth (public domain). Script fonts: Noto (SIL Open Font License).

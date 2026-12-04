@@ -636,6 +636,46 @@
    "reveal": true,
    "items": [
     {
+     "kick": "Palm-leaf books",
+     "big": "Tied with string, kept for *centuries*"
+    },
+    {
+     "kick": "Parabaik",
+     "big": "Folded paper *books*",
+     "small": "Black ones were written on with a soapstone pencil"
+    },
+    {
+     "kick": "The first libraries",
+     "big": "*Monasteries* kept the books",
+     "small": "and monks taught children to read"
+    }
+   ],
+   "bg": {
+    "src": "images/parabaik.jpg",
+    "credit": "Court of King Mindon or Thibaw (MET) / CC0 (Wikimedia Commons)",
+    "credit_full": "Accordion fold paper manuscript (Burmese parabaik) MET DP-14374-040.jpg by Court of King Mindon or Thibaw or associated workshops, CC0, https://commons.wikimedia.org/wiki/File:Accordion_fold_paper_manuscript_(Burmese_parabaik)_MET_DP-14374-040.jpg",
+    "dim": 0.42
+   },
+   "lines": [
+    {
+     "en": "Palm-leaf pages were stacked, threaded on string, and kept between wooden covers. Some have survived for centuries.",
+     "my": "ပေရွက်စာမျက်နှာများကို ထပ်စီကာ ကြိုးဖြင့် သီ၍ သစ်သားအဖုံးများကြားတွင် သိမ်းဆည်းခဲ့ကြသည်။ အချို့မှာ ရာစုနှစ်ပေါင်းများစွာ ကြာအောင် ကျန်ရှိနေသည်။"
+    },
+    {
+     "en": "Parabaik, the folded paper books, came in black or white. On the black ones, people wrote with a soapstone pencil, like chalk on a blackboard.",
+     "my": "ခေါက်စာအုပ်ဖြစ်သော ပုရပိုက်များတွင် အမည်းနှင့် အဖြူ ရှိသည်။ ပုရပိုက်မည်းပေါ်တွင် ကျောက်ဖြူခဲတံဖြင့် ကျောက်သင်ပုန်းပေါ် မြေဖြူဖြင့် ရေးသကဲ့သို့ ရေးကြသည်။"
+    },
+    {
+     "en": "Monasteries kept the books, and monks were the teachers. For centuries, the monastery school is where children in Myanmar learned to read and write.",
+     "my": "ဘုန်းကြီးကျောင်းများက စာအုပ်များကို ထိန်းသိမ်းခဲ့ပြီး ဘုန်းတော်ကြီးများက ဆရာ ဖြစ်ခဲ့ကြသည်။ ရာစုနှစ်ပေါင်းများစွာ မြန်မာကလေးများ စာဖတ်၊ စာရေး သင်ယူခဲ့ရာ နေရာမှာ ဘုန်းကြီးကျောင်း ဖြစ်သည်။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
      "kick": "Part four",
      "big": "How it *works*"
     }
@@ -789,6 +829,125 @@
    "reveal": true,
    "items": [
     {
+     "glyphs": [
+      [
+       "၁",
+       "MM",
+       "1",
+       ""
+      ],
+      [
+       "၂",
+       "MM",
+       "2",
+       ""
+      ],
+      [
+       "၃",
+       "MM",
+       "3",
+       ""
+      ],
+      [
+       "၉",
+       "MM",
+       "9",
+       ""
+      ]
+     ],
+     "lit": 4,
+     "title": "Its own *numbers*"
+    },
+    {
+     "glyphs": [
+      [
+       "။",
+       "MM",
+       "full stop",
+       ""
+      ],
+      [
+       "၊",
+       "MM",
+       "comma",
+       ""
+      ]
+     ],
+     "lit": 2,
+     "title": "Lines, not *dots*"
+    },
+    {
+     "big": "No spaces between *words*",
+     "small": "Spaces separate phrases instead"
+    },
+    {
+     "glyph": "ဗုဒ္ဓ",
+     "wmul": 1.8,
+     "gsize": 250,
+     "base": 0.5,
+     "title": "Letters that *stack*",
+     "label": "“Buddha”, a word from Pali"
+    },
+    {
+     "glyphs": [
+      [
+       "မာ",
+       "MM",
+       "ma",
+       "low"
+      ],
+      [
+       "မ",
+       "MM",
+       "ma",
+       "creaky"
+      ],
+      [
+       "မား",
+       "MM",
+       "ma",
+       "high"
+      ]
+     ],
+     "lit": 3,
+     "title": "Same sound, different *tone*"
+    }
+   ],
+   "bg": {
+    "src": "images/gubyaukgyi.jpg",
+    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Gubyaukgyi-Bagan-Myanmar-04-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Gubyaukgyi-Bagan-Myanmar-04-gje.jpg",
+    "dim": 0.42
+   },
+   "lines": [
+    {
+     "en": "A few more surprises. Burmese has its own digits, from zero to nine.",
+     "my": "အံ့ဩစရာ နောက်ထပ် အနည်းငယ် ရှိသေးသည်။ မြန်မာစာတွင် သုညမှ ကိုးအထိ ကိုယ်ပိုင် ဂဏန်းများ ရှိသည်။"
+    },
+    {
+     "en": "A sentence ends with two short vertical lines instead of a dot. One line works like a comma.",
+     "my": "ဝါကျတစ်ကြောင်းကို အစက်အစား မျဉ်းဒေါင်းတို နှစ်ချောင်းဖြင့် အဆုံးသတ်သည်။ မျဉ်းတစ်ချောင်းက ကော်မာကဲ့သို့ အလုပ်လုပ်သည်။"
+    },
+    {
+     "en": "There are usually no spaces between words. Spaces separate phrases instead.",
+     "my": "စကားလုံးများကြားတွင် ပုံမှန်အားဖြင့် ကွက်လပ် မထားပါ။ ယင်းအစား စကားစုများကြားတွင် ကွက်လပ် ခြားသည်။"
+    },
+    {
+     "en": "Some words from Pali stack one letter on top of another, like in the word Buddha.",
+     "my": "ပါဠိမှ လာသော စကားလုံးအချို့တွင် ဗုဒ္ဓ ဟူသော စကားလုံးကဲ့သို့ စာလုံးတစ်လုံးပေါ်တွင် တစ်လုံး ဆင့်ရေးသည်။"
+    },
+    {
+     "en": "And Burmese is a tonal language. The same syllable, ma, can be said in different tones, and the spelling shows you which one.",
+     "my": "ထို့ပြင် မြန်မာဘာသာသည် အသံအနိမ့်အမြင့်ရှိသော ဘာသာစကား ဖြစ်သည်။ \"မ\" ဟူသော အသံတစ်ခုတည်းကို အသံအမျိုးမျိုးဖြင့် ထွက်နိုင်ပြီး စာလုံးပေါင်းက မည်သည့်အသံကို ထွက်ရမည်ကို ပြသည်။",
+     "say": "And Burmese is a tonal language. The same syllable, mah, can be said in different tones, and the spelling shows you which one."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
      "kick": "One script, many languages",
      "big": "Mon, Shan, Karen and *Pali*"
     },
@@ -914,7 +1073,7 @@
    "scenes": [
     10,
     11,
-    17
+    19
    ],
    "caption": "Burmese letters used to be square. Then palm leaves changed everything. Search 'most beautiful alphabets in the world' and share your top 3!",
    "hashtags": [
@@ -931,7 +1090,7 @@
    "scenes": [
     4,
     5,
-    17
+    19
    ],
    "caption": "The Burmese alphabet has a 2,000-year-old ancestor: Brahmi, carved in stone by Emperor Ashoka. Search 'most beautiful alphabets in the world' and share your top 3!",
    "hashtags": [

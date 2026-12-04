@@ -216,6 +216,19 @@ add("stylus", cart("stylus", "The palm-leaf secret", "Why the letters went round
       say="From around the sixteen hundreds, as palm leaves and folded paper books called parabaik spread, the round style took over."),
 ], cap="tl"))
 
+add("books", story([
+    {"kick": "Palm-leaf books", "big": "Tied with string, kept for *centuries*"},
+    {"kick": "Parabaik", "big": "Folded paper *books*", "small": "Black ones were written on with a soapstone pencil"},
+    {"kick": "The first libraries", "big": "*Monasteries* kept the books", "small": "and monks taught children to read"},
+], "parabaik", [
+    L("Palm-leaf pages were stacked, threaded on string, and kept between wooden covers. Some have survived for centuries.",
+      "ပေရွက်စာမျက်နှာများကို ထပ်စီကာ ကြိုးဖြင့် သီ၍ သစ်သားအဖုံးများကြားတွင် သိမ်းဆည်းခဲ့ကြသည်။ အချို့မှာ ရာစုနှစ်ပေါင်းများစွာ ကြာအောင် ကျန်ရှိနေသည်။"),
+    L("Parabaik, the folded paper books, came in black or white. On the black ones, people wrote with a soapstone pencil, like chalk on a blackboard.",
+      "ခေါက်စာအုပ်ဖြစ်သော ပုရပိုက်များတွင် အမည်းနှင့် အဖြူ ရှိသည်။ ပုရပိုက်မည်းပေါ်တွင် ကျောက်ဖြူခဲတံဖြင့် ကျောက်သင်ပုန်းပေါ် မြေဖြူဖြင့် ရေးသကဲ့သို့ ရေးကြသည်။"),
+    L("Monasteries kept the books, and monks were the teachers. For centuries, the monastery school is where children in Myanmar learned to read and write.",
+      "ဘုန်းကြီးကျောင်းများက စာအုပ်များကို ထိန်းသိမ်းခဲ့ပြီး ဘုန်းတော်ကြီးများက ဆရာ ဖြစ်ခဲ့ကြသည်။ ရာစုနှစ်ပေါင်းများစွာ မြန်မာကလေးများ စာဖတ်၊ စာရေး သင်ယူခဲ့ရာ နေရာမှာ ဘုန်းကြီးကျောင်း ဖြစ်သည်။"),
+], .6))
+
 # ------------------------------------------------------------------ 4. How it works
 add("h4", chap(4, "How it *works*", L("Part four: how the alphabet works.", "အပိုင်း ၄ - အက္ခရာ ဘယ်လို အလုပ်လုပ်သလဲ။"), "novices"))
 add("works", story([
@@ -246,6 +259,26 @@ add("chant", cart("chant", "Every classroom in Myanmar", "Ka gyi, kha gwe…", [
     L("Many names describe the letter itself. Ka gyi means big ka, and ga nge means small ga.",
       "အမည်အများစုသည် စာလုံးကိုယ်တိုင်ကို ဖော်ပြသည်။ ကကြီး ဆိုသည်မှာ ကအကြီး၊ ဂငယ် ဆိုသည်မှာ ဂအငယ် ဟု အဓိပ္ပာယ်ရသည်။"),
 ], cap="tl"))
+
+add("details", story([
+    {"glyphs": [["၁", "MM", "1", ""], ["၂", "MM", "2", ""], ["၃", "MM", "3", ""], ["၉", "MM", "9", ""]], "lit": 4, "title": "Its own *numbers*"},
+    {"glyphs": [["။", "MM", "full stop", ""], ["၊", "MM", "comma", ""]], "lit": 2, "title": "Lines, not *dots*"},
+    {"big": "No spaces between *words*", "small": "Spaces separate phrases instead"},
+    {"glyph": "ဗုဒ္ဓ", "wmul": 1.8, "gsize": 250, "base": .5, "title": "Letters that *stack*", "label": "“Buddha”, a word from Pali"},
+    {"glyphs": [["မာ", "MM", "ma", "low"], ["မ", "MM", "ma", "creaky"], ["မား", "MM", "ma", "high"]], "lit": 3, "title": "Same sound, different *tone*"},
+], "gubyaukgyi", [
+    L("A few more surprises. Burmese has its own digits, from zero to nine.",
+      "အံ့ဩစရာ နောက်ထပ် အနည်းငယ် ရှိသေးသည်။ မြန်မာစာတွင် သုညမှ ကိုးအထိ ကိုယ်ပိုင် ဂဏန်းများ ရှိသည်။"),
+    L("A sentence ends with two short vertical lines instead of a dot. One line works like a comma.",
+      "ဝါကျတစ်ကြောင်းကို အစက်အစား မျဉ်းဒေါင်းတို နှစ်ချောင်းဖြင့် အဆုံးသတ်သည်။ မျဉ်းတစ်ချောင်းက ကော်မာကဲ့သို့ အလုပ်လုပ်သည်။"),
+    L("There are usually no spaces between words. Spaces separate phrases instead.",
+      "စကားလုံးများကြားတွင် ပုံမှန်အားဖြင့် ကွက်လပ် မထားပါ။ ယင်းအစား စကားစုများကြားတွင် ကွက်လပ် ခြားသည်။"),
+    L("Some words from Pali stack one letter on top of another, like in the word Buddha.",
+      "ပါဠိမှ လာသော စကားလုံးအချို့တွင် ဗုဒ္ဓ ဟူသော စကားလုံးကဲ့သို့ စာလုံးတစ်လုံးပေါ်တွင် တစ်လုံး ဆင့်ရေးသည်။"),
+    L("And Burmese is a tonal language. The same syllable, ma, can be said in different tones, and the spelling shows you which one.",
+      "ထို့ပြင် မြန်မာဘာသာသည် အသံအနိမ့်အမြင့်ရှိသော ဘာသာစကား ဖြစ်သည်။ \"မ\" ဟူသော အသံတစ်ခုတည်းကို အသံအမျိုးမျိုးဖြင့် ထွက်နိုင်ပြီး စာလုံးပေါင်းက မည်သည့်အသံကို ထွက်ရမည်ကို ပြသည်။",
+      say="And Burmese is a tonal language. The same syllable, mah, can be said in different tones, and the spelling shows you which one."),
+], .6))
 
 add("modern", story([
     {"kick": "One script, many languages", "big": "Mon, Shan, Karen and *Pali*"},
