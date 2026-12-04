@@ -760,3 +760,107 @@ def lantern():
 
 CARTOONS.update({"nightmare": nightmare, "corner": corner, "passport": passport, "cicentre": cicentre,
                  "watched": watched, "proxy": proxy, "deport": deport, "lantern": lantern})
+
+
+# ---------------------------------------------------------------- Episode 07: the Myanmar alphabet
+def stylus():
+    """Why the letters are round: a straight stroke tears the palm leaf; round letters don't; soot makes them visible."""
+    style = """
+    @keyframes fin { from { opacity: 0; } to { opacity: 1; } }
+    @keyframes fout { from { opacity: 1; } to { opacity: 0; } }
+    @keyframes drawl { from { stroke-dashoffset: 470; } to { stroke-dashoffset: 0; } }
+    @keyframes gdr { from { stroke-dashoffset: 1400; } to { stroke-dashoffset: 0; } }
+    @keyframes ink { from { fill-opacity: 0; } to { fill-opacity: 1; } }
+    @keyframes split { from { transform: translateY(0); } to { transform: translateY(-10px) rotate(-1deg); } }
+    @keyframes stamp { 0% { opacity: 0; transform: scale(2); } 60% { opacity: 1; transform: scale(.92); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes sty { 0%,10% { transform: translate(300px,402px); opacity: 0; } 12.5% { transform: translate(300px,402px); opacity: 1; }
+      22.5% { transform: translate(770px,402px); } 30% { transform: translate(840px,250px); } 43% { transform: translate(330px,240px); }
+      45% { transform: translate(350px,420px); } 50.5% { transform: translate(560px,420px); } 56% { transform: translate(790px,420px); }
+      61.5% { transform: translate(1020px,420px); } 67% { transform: translate(1250px,420px); } 70%,100% { transform: translate(1380px,250px); opacity: 1; } }
+    @keyframes wipe { 0% { transform: translateX(0); opacity: 0; } 8% { opacity: 1; } 92% { opacity: 1; } 100% { transform: translateX(1280px); opacity: 0; } }
+    @keyframes cap { 0% { opacity: 0; transform: translateY(14px); } 12%, 88% { opacity: 1; transform: none; } 100% { opacity: 0; } }
+    .sty { """ + A('sty', 20, 0, 'ease-in-out', '1') + """ }
+    .ln { stroke-dasharray: 470; """ + A('drawl', 2, 2.5, 'linear', '1') + """ }
+    .tear { """ + A('fin', .35, 5.6, 'ease-out', '1') + """ }
+    .top { """ + A('split', .4, 5.7, 'ease-out', '1') + """ }
+    .xx { """ + A('stamp', .5, 6.1, 'ease-out', '1', 'transform-box:fill-box;transform-origin:center;') + """ }
+    .l1 { """ + A('fout', .6, 8.2, 'ease-in', '1') + """ }
+    .l2 { """ + A('fin', .6, 8.6, 'ease-out', '1') + """ }
+    .g0 { stroke-dasharray: 1400; """ + A('gdr', 1.1, 9.0, 'ease-in-out', '1') + """ }
+    .g1 { stroke-dasharray: 1400; """ + A('gdr', 1.1, 10.1, 'ease-in-out', '1') + """ }
+    .g2 { stroke-dasharray: 1400; """ + A('gdr', 1.1, 11.2, 'ease-in-out', '1') + """ }
+    .g3 { stroke-dasharray: 1400; """ + A('gdr', 1.1, 12.3, 'ease-in-out', '1') + """ }
+    .ok { """ + A('stamp', .5, 14.2, 'ease-out', '1', 'transform-box:fill-box;transform-origin:center;') + """ }
+    .inked { """ + A('ink', 1.6, 15.8, 'ease-in', '1') + """ }
+    .cloth { """ + A('wipe', 2.2, 15.5, 'ease-in-out', '1') + """ }
+    .c1 { """ + A('cap', 7.9, .3, 'ease-out', '1') + """ }
+    .c2 { """ + A('cap', 6.6, 8.6, 'ease-out', '1') + """ }
+    .c3 { opacity: 0; """ + A('fin', .6, 15.5, 'ease-out', '1') + """ }
+    """
+    st = f"stroke='{INK}' stroke-width='5' stroke-linejoin='round'"
+    bg = ("<rect width='1600' height='900' fill='#3a2a1f'/>"
+          + "".join(f"<rect x='{x}' y='0' width='6' height='560' fill='#33251b'/>" for x in range(40, 1600, 160))
+          + "<rect y='560' width='1600' height='340' fill='#6b4a2e'/><rect y='560' width='1600' height='14' fill='#7e5a38'/>")
+
+    def leaf(extra=""):
+        ribs = "".join(f"<path d='M230,{y} H1370' stroke='#d2b574' stroke-width='2' opacity='.7'/>" for y in (352, 380, 420, 448))
+        return (f"<rect x='180' y='325' width='1240' height='150' rx='70' fill='#ecd394' {st}/>{ribs}"
+                f"<circle cx='430' cy='400' r='9' fill='#3a2a1f'/><circle cx='1170' cy='400' r='9' fill='#3a2a1f'/>{extra}")
+
+    tear = (f"<g class='tear'><path d='M300,402 L340,394 L380,408 L420,392 L460,410 L500,394 L540,408 L580,393 L620,409 L660,395 L700,407 L770,401' "
+            f"fill='none' stroke='#3a2a1f' stroke-width='12' stroke-linejoin='round'/></g>")
+    leaf1 = (f"<g class='l1'><g class='top'><rect x='180' y='325' width='1240' height='78' rx='0' fill='none'/></g>{leaf()}"
+             f"<path class='ln' d='M300,402 H770' stroke='#7a5a2a' stroke-width='7' fill='none' stroke-linecap='round'/>{tear}"
+             f"<g class='xx'><circle cx='900' cy='400' r='56' fill='#c0392b' {st}/><path d='M876,376 L924,424 M924,376 L876,424' stroke='#fff' stroke-width='12' stroke-linecap='round'/></g></g>")
+    letters = "".join(f"<text class='g{i}' x='{430 + i * 230}' y='452' font-size='150' text-anchor='middle' fill='none' stroke='#8a6a3a' stroke-width='5' "
+                      f"font-family='MM, sans-serif'>{ch}</text>" for i, ch in enumerate("ဝဂကဓ"))
+    inked = "".join(f"<text x='{430 + i * 230}' y='452' font-size='150' text-anchor='middle' fill='#2b2420' font-family='MM, sans-serif'>{ch}</text>"
+                    for i, ch in enumerate("ဝဂကဓ"))
+    leaf2 = (f"<g class='l2'>{leaf()}{letters}<g class='inked'>{inked}</g>"
+             f"<g class='ok'><circle cx='1500' cy='400' r='56' fill='#3fa87a' {st}/><path d='M1472,400 L1494,424 L1532,378' stroke='#fff' stroke-width='12' fill='none' stroke-linecap='round' stroke-linejoin='round'/></g>"
+             f"<g class='cloth'><rect x='70' y='330' width='150' height='140' rx='40' fill='#3b3530' {st}/><path d='M100,350 q30,20 0,40 q30,20 0,40' stroke='#55504a' stroke-width='6' fill='none'/></g></g>")
+    pen = (f"<g class='sty'><g transform='rotate(-35)'><path d='M0,0 L14,-36 L14,-300 L-14,-300 L-14,-36 Z' fill='#c9a56a' {st}/>"
+           f"<rect x='-14' y='-300' width='28' height='60' fill='#8a5a2a' {st}/><path d='M0,0 L6,-16 L-6,-16 Z' fill='#5a5a5a'/></g></g>")
+    capf = "font-family='Caveat, MM, cursive' font-size='64' font-weight='700' text-anchor='middle'"
+    caps = (f"<text class='c1' x='800' y='190' {capf} fill='#ffc93c'>A straight line… tears the leaf</text>"
+            f"<text class='c2' x='800' y='190' {capf} fill='#ffc93c'>Curves glide along it</text>"
+            f"<text class='c3' x='800' y='190' {capf} fill='#ffc93c'>Rub in soot, and the letters appear</text>")
+    return _svg(bg + leaf1 + leaf2 + pen + caps, style)
+
+
+def chant():
+    """A classroom: letters appear on the board while children chant their names."""
+    names = [("က", "ka gyi"), ("ခ", "kha gwe"), ("ဂ", "ga nge"), ("ဃ", "ga gyi"), ("င", "nga")]
+    style = """
+    @keyframes pop { 0% { opacity: 0; transform: scale(.3); } 60% { opacity: 1; transform: scale(1.15); } 100% { opacity: 1; transform: scale(1); } }
+    @keyframes bub { 0% { opacity: 0; transform: scale(.4) translateY(30px); } 12% { opacity: 1; transform: scale(1); } 80% { opacity: 1; } 100% { opacity: 0; transform: translateY(-30px); } }
+    @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+    @keyframes point { 0%,100% { transform: rotate(0); } 50% { transform: rotate(-6deg); } }
+    """
+    for i in range(5):
+        style += f".b{i} {{ {A('pop', .6, .6 + i * 1.4, 'ease-out', '1', 'transform-box:fill-box;transform-origin:center;')} }}\n"
+        style += f".s{i} {{ opacity:0; {A('bub', 1.8, .7 + i * 1.4, 'ease-out', '1', 'transform-box:fill-box;transform-origin:50% 100%;')} }}\n"
+    style += ".kid0 { " + A('bob', 1.4, 0) + " } .kid1 { " + A('bob', 1.4, .35) + " } .kid2 { " + A('bob', 1.4, .7) + " } .kid3 { " + A('bob', 1.4, 1.05) + " }"
+    style += ".tch { " + A('point', 1.4, 0, extra='transform-box:fill-box;transform-origin:0% 100%;') + " }"
+    st = f"stroke='{INK}' stroke-width='5' stroke-linejoin='round'"
+    room = ("<rect width='1600' height='900' fill='#e7d3a8'/><rect y='0' width='1600' height='60' fill='#d9c08e'/>"
+            "<rect y='690' width='1600' height='210' fill='#9a6b43'/><rect y='690' width='1600' height='12' fill='#b07c4e'/>")
+    board = (f"<rect x='430' y='110' width='740' height='330' rx='14' fill='#2f4a3c' stroke='#6b4a2e' stroke-width='16'/>"
+             + "".join(f"<text class='b{i}' x='{530 + i * 135}' y='330' font-size='130' fill='#f3ede4' text-anchor='middle' font-family='MM, sans-serif'>{ch}</text>"
+                       for i, (ch, _) in enumerate(names)))
+    teacher = at(1330, 760, .95, person("#f3ede4", "#7a3b2e", female=True, mood="hope",
+                                       arms=["M-44,-222 Q-80,-250 -110,-300", "M44,-222 Q64,-190 60,-150"]), "tch")
+    stick = "<path d='M1225,470 L1060,330' stroke='#6b4a2e' stroke-width='10' stroke-linecap='round'/>"
+    kids = "".join(at(330 + k * 230, 860, .78, person("#f6f2ea", "#2f6b4a", female=k % 2 == 1, mood="hope",
+                                                      arms=["M-44,-222 Q-70,-250 -60,-300" if k == 1 else "M-44,-222 Q-64,-190 -60,-150",
+                                                            "M44,-222 Q64,-190 60,-150"]), f"kid{k}") for k in range(4))
+    bubbles = ""
+    for i, (ch, nm) in enumerate(names):
+        x = 330 + (i % 4) * 230
+        bubbles += (f"<g class='s{i}'><rect x='{x - 105}' y='470' width='210' height='86' rx='40' fill='#fff' {st}/>"
+                    f"<path d='M{x - 10},554 L{x},590 L{x + 14},554' fill='#fff' {st}/>"
+                    f"<text x='{x}' y='528' font-size='40' font-weight='800' text-anchor='middle' fill='{INK}'>{nm}!</text></g>")
+    return _svg(room + board + stick + teacher + kids + bubbles, style)
+
+
+CARTOONS.update({"stylus": stylus, "chant": chant})

@@ -405,12 +405,12 @@ def map_svg(scene, w, h, focus=None):
             x, y = P(lo, la)
             on = name in hl
             out.append(f"<text x='{x:.0f}' y='{y:.0f}' fill='{'#fff' if on else '#b7c2cc'}' font-size='{fs*(1.12 if on else 1):.0f}' font-weight='{700 if on else 600}' text-anchor='middle' paint-order='stroke' stroke='rgba(14,20,27,.7)' stroke-width='4'>{e(name)}</text>")
-    for k, r in enumerate(scene.get("routes", [])):
+    for ri, r in enumerate(scene.get("routes", [])):
         (x1, y1), (x2, y2) = P(*r["from"]), P(*r["to"])
         mx, my = (x1 + x2) / 2, (y1 + y2) / 2 - abs(x2 - x1) * r.get("bend", .35)
         L = sum(math.dist(_q(x1, y1, mx, my, x2, y2, i / 40), _q(x1, y1, mx, my, x2, y2, (i + 1) / 40)) for i in range(40))
         d = f"M{x1:.0f},{y1:.0f} Q{mx:.0f},{my:.0f} {x2:.0f},{y2:.0f}"
-        dl = r.get("delay", k * .6)
+        dl = r.get("delay", ri * .6)
         out.append(f"<path d='{d}' fill='none' stroke='{COLORS["gold"]}' stroke-width='5' stroke-dasharray='14 12' stroke-linecap='round' opacity='.85' "
                    f"style='animation:dash 1s linear infinite;animation-delay:calc(var(--t0)*-1s)'/>")
         out.append(f"<path d='{d}' fill='none' stroke='#fff' stroke-width='16' stroke-linecap='round' stroke-dasharray='1 {L + 40:.0f}' "
@@ -683,6 +683,10 @@ def thumbnail(t):
             f"<div style='flex:1;background:url(\"file://{f['photo']}\") {f.get('pos', 'center 15%')}/cover;{gray}"
             f"{'border-left:10px solid ' + COLORS['gold'] + ';' if i else ''}'></div>" for i, f in enumerate(t["faces"]))
         art = f"<div style='position:absolute;right:0;top:0;bottom:0;width:{560 * n}px;display:flex'>{panels}</div>"
+    elif t.get("letters"):
+        art = (f"<div style='position:absolute;right:40px;top:0;bottom:0;width:900px;display:flex;align-items:center;justify-content:center;"
+               f"font-family:MM,sans-serif;font-size:{t.get('letter_size', 330)}px;line-height:1.1;color:{COLORS['gold']};text-align:center;"
+               f"text-shadow:0 10px 60px rgba(0,0,0,.8)'>{e(t['letters'])}</div>")
     elif t.get("bg"):
         art = ""
     else:
@@ -1027,12 +1031,63 @@ def _beat(b, v, go):
             for i, (lab, txt, val, col) in enumerate(b["bars"]))
         body = f"<div class='sbars'>{rows}</div>"
         t_end = 1.2
+    elif "search" in b:
+        q = b["search"]
+        body = (f"<div class='ssearch pp'><svg width='46' height='46' viewBox='0 0 46 46'><circle cx='19' cy='19' r='13' fill='none' stroke='#5f6368' stroke-width='5'/>"
+                f"<path d='M29,29 L41,41' stroke='#5f6368' stroke-width='5' stroke-linecap='round'/></svg>"
+                f"<span class='styped' style='--n:{len(q)}'>{e(q)}</span><i class='scaret'></i></div>")
+        t_end = .4 + len(q) * .045
+    elif "glyph" in b:
+        size = b.get("gsize", 400 if v else 440)
+        fam = b.get("font", "MM")
+        gw, gh = size * b.get("wmul", 1.25), size * 1.05
+        title = f"<div class='sbig' style='font-size:{b.get('size', 84 if v else 96)}px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        body = (f"{title}<svg class='sglyph' width='{gw:.0f}' height='{gh:.0f}' viewBox='0 0 {gw:.0f} {gh:.0f}'>"
+                f"<text x='50%' y='{size * b.get('base', .78):.0f}' text-anchor='middle' font-family='{fam},MM,sans-serif' font-size='{size}' "
+                f"class='gtxt'>{e(b['glyph'])}</text></svg>"
+                f"<div class='slabel fu' style='--d:1.4s'>{e(b.get('label', ''))}</div>")
+        t_end = 1.6
+    elif "glyphs" in b:
+        gl, lit = b["glyphs"], b.get("lit", len(b["glyphs"]))
+        cards = []
+        for i, (ch, fam, lab, sub) in enumerate(gl):
+            cls = ("gcur pp" if i == lit - 1 else "") + (" goff" if i >= lit else "")
+            cards.append(_gcard(ch, fam, lab, sub, cls))
+        sep = "<div class='garrow'>→</div>" if b.get("arrows") else ""
+        title = f"<div class='sbig' style='font-size:{b.get('size', 72 if v else 84)}px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        body = f"{title}<div class='grow{' many' if len(gl) > 4 else ''}'>{sep.join(cards)}</div>"
+        t_end = .7
+    elif "compose" in b:
+        parts = b["compose"]
+        cards = []
+        for i, (ch, lab) in enumerate(parts):
+            if i:
+                cards.append(f"<div class='garrow fu' style='--d:{i * .45 - .2:.2f}s'>{'+' if i < len(parts) - 1 else '='}</div>")
+            cards.append(f"<div class='fu' style='--d:{i * .45:.2f}s'>{_gcard(ch, 'MM', lab, '', 'gcur' if i == len(parts) - 1 else '')}</div>")
+        title = f"<div class='sbig' style='font-size:{b.get('size', 72 if v else 84)}px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        body = f"{title}<div class='grow'>{''.join(cards)}</div>"
+        t_end = len(parts) * .45
     elif "quote" in b:
         words, t_end = _swords(b["quote"], .15, .05)
         body = (f"<div class='squote'><span class='qm'>“</span>{words}</div>"
                 f"<div class='swho fu' style='--d:{t_end + .1:.2f}s'>— {e(b.get('who', ''))}</div>")
     small = f"<div class='ssmall fu' style='--d:{t_end + .15:.2f}s'>{e(b['small'])}</div>" if b.get("small") else ""
     return f"<div class='beat{' go' if go else ''}'>{kick}{body}{small}</div>"
+
+
+SCRIPT_FONTS = {"NBrahmi": "noto-sans-brahmi-brahmi-400-normal.woff2", "NGrantha": "noto-sans-grantha-grantha-400-normal.woff2",
+                "NThai": "noto-sans-thai-thai-700-normal.woff2", "NKhmer": "noto-sans-khmer-khmer-700-normal.woff2",
+                "NTamil": "noto-sans-tamil-tamil-700-normal.woff2", "NTibetan": "noto-serif-tibetan-tibetan-700-normal.woff2"}
+
+
+def _script_fonts():
+    return "".join(f"@font-face {{ font-family: {k}; src: url('file://{FONTS}/{f}'); }}" for k, f in SCRIPT_FONTS.items()
+                   if (FONTS / f).exists())
+
+
+def _gcard(ch, fam, lab, sub, cls=""):
+    return (f"<div class='gcard {cls}'><div class='gch' style=\"font-family:{fam},MM,sans-serif\">{e(ch)}</div>"
+            f"<div class='glab'>{e(lab)}</div>{f'<div class=gsub>{e(sub)}</div>' if sub else ''}</div>")
 
 
 def scene_story(s, v, state):
@@ -1092,6 +1147,31 @@ def scene_story(s, v, state):
 .go .dp {{ animation:dpop .45s cubic-bezier(.2,.9,.3,1.5) both; animation-delay:var(--d); }}
 .go .sbf {{ animation:grow .9s cubic-bezier(.2,.8,.2,1) both; animation-delay:var(--d); }}
 .go .skick {{ animation:sfu .5s both; }}
+{_script_fonts()}
+.ssearch {{ display:flex; align-items:center; gap:22px; background:#fff; color:#202124; border-radius:60px; padding:{'22px 30px' if v else '26px 40px'};
+  width:{900 if v else 1120}px; max-width:100%; margin-top:26px; box-shadow:0 18px 60px rgba(0,0,0,.5); font-family:Inter,sans-serif; font-size:{40 if v else 46}px; font-weight:500; }}
+.styped {{ white-space:nowrap; overflow:hidden; display:inline-block; }}
+.go .styped {{ animation:typing calc(var(--n) * .045s) .4s steps(30) both; }}
+@keyframes typing {{ from {{ max-width:0; }} to {{ max-width:100%; }} }}
+.scaret {{ display:inline-block; width:4px; height:1.1em; background:#1a73e8; margin-left:-14px; animation:blink 1s steps(1) infinite; }}
+@keyframes blink {{ 50% {{ opacity:0; }} }}
+.sglyph {{ display:block; margin:6px 0 -10px; overflow:visible; {'margin-left:auto;margin-right:auto;' if v else 'margin-left:-30px;'} }}
+.gtxt {{ fill:{C['text']}; stroke:{C['gold']}; stroke-width:4; stroke-dasharray:5200; stroke-dashoffset:0; paint-order:stroke;
+  filter:drop-shadow(0 10px 40px rgba(0,0,0,.55)); }}
+.go .gtxt {{ animation:gdraw 2.4s .1s cubic-bezier(.4,0,.2,1) both, gfill .9s 1.1s ease-out both; }}
+@keyframes gdraw {{ from {{ stroke-dashoffset:5200; }} }}
+@keyframes gfill {{ from {{ fill-opacity:0; stroke-width:7; }} }}
+.grow {{ display:flex; flex-wrap:wrap; gap:{16 if v else 18}px; align-items:center; margin-top:30px; {'justify-content:center;' if v else ''} }}
+.gcard {{ width:{200 if v else 196}px; padding:16px 10px 16px; border-radius:18px; background:rgba({SHADE},.72); border:2px solid rgba(255,255,255,.14);
+  text-align:center; box-shadow:0 14px 40px rgba(0,0,0,.4); }}
+.gcard.gcur {{ border-color:{C['gold']}; background:rgba({SHADE},.86); }}
+.gcard.goff {{ opacity:.16; }}
+{'.grow.many { gap:12px; } .grow.many .gcard { width:142px; padding:12px 4px; } .grow.many .gch { font-size:86px; height:112px; }' if v else ''}
+.gch {{ font-size:{116 if v else 112}px; line-height:1.25; height:{150 if v else 144}px; display:flex; align-items:center; justify-content:center; color:{C['text']}; }}
+.gcur .gch {{ color:{C['gold']}; }}
+.glab {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:800; font-size:{28 if v else 28}px; margin-top:6px; }}
+.gsub {{ font-size:{22 if v else 22}px; color:{C['muted']}; margin-top:2px; }}
+.garrow {{ font-family:InterDisplay,Inter,sans-serif; font-weight:900; font-size:{54 if v else 60}px; color:{C['gold']}; }}
 @keyframes swp {{ from {{ opacity:0; transform:translateY(.45em) scale(.8); }} }}
 @keyframes mkin {{ from {{ transform:skewX(-6deg) rotate(-1deg) scaleX(0); }} }}
 @keyframes sfu {{ from {{ opacity:0; transform:translateY(26px); }} }}
