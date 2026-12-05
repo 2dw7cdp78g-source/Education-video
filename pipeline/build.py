@@ -547,6 +547,8 @@ def main():
             end_len = 3.0
             endcard = {"type": "endcard", "title": sh.get("endcard_title") or ep.get("short_endcard_title", ep["title"]),
                        "cta": ep.get("short_cta", "Full video on YouTube")}
+            if ep.get("short_endcard_kicker"):
+                endcard["kicker"] = ep["short_endcard_kicker"]
             sh_segs.append([-1, None, off, off + end_len, None])
             n = len(parts)
             af = ";".join(f"[0:a]{p}[a{i}]" for i, p in enumerate(parts))

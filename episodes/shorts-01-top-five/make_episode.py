@@ -83,7 +83,7 @@ add("pp2", story([
       "စည်းမျဉ်းတွေက တစ်ညတည်းနဲ့ ပြောင်းသွားနိုင်ပါတယ်။ မလျှောက်ခင် သံရုံးရဲ့ နောက်ဆုံးထုတ်ပြန်ချက်ကို စစ်ဆေးပါ။ အမြန်လမ်း ကတိပေးတဲ့ ပွဲစားကို ဘယ်တော့မှ ငွေမပေးပါနဲ့။"),
     L("Send this to someone abroad who needs to know.",
       "သိဖို့လိုတဲ့ ပြည်ပရောက် တစ်ယောက်ယောက်ဆီ ဒါကို ပို့ပေးပါ။"),
-], .6))
+], .8))
 
 # ------------------------------------------------------------------ 2. This job ad is a trap
 add("ad", {"type": "phone", "kicker": "Too good to be true", "heading": "A job ad like this one",
@@ -243,6 +243,7 @@ ep = {
     "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
     "theme": "pop",
     "author_intro": False,
+    "short_endcard_kicker": "Follow for more",
     "standard_outro": False,
     "music": {"style": "pulse", "level_lufs": -27},
     "subtitle_scale": 1.15,

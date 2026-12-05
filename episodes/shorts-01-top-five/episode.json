@@ -4,6 +4,7 @@
  "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
  "theme": "pop",
  "author_intro": false,
+ "short_endcard_kicker": "Follow for more",
  "standard_outro": false,
  "music": {
   "style": "pulse",
@@ -103,7 +104,7 @@
     "src": "images/border_post.jpg",
     "credit": "Slleong / CC0 (Wikimedia Commons)",
     "credit_full": "Chiang Saen Immigration Myanmar Crossing 3.jpg by Slleong, CC0, https://commons.wikimedia.org/wiki/File:Chiang_Saen_Immigration_Myanmar_Crossing_3.jpg",
-    "dim": 0.42
+    "dim": 0.56
    },
    "lines": [
     {
