@@ -4,7 +4,7 @@
  "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
  "theme": "punch",
  "burn_english_vertical": false,
- "subtitle_chunk": 30,
+ "subtitle_chunk": 22,
  "subtitle_my_bold": true,
  "author_intro": false,
  "short_endcard_kicker": "Follow for more",
@@ -14,10 +14,10 @@
   "level_lufs": -27
  },
  "subtitle_scale": 1.15,
- "subtitle_my_scale": 1.75,
+ "subtitle_my_scale": 3.0,
  "subtitle_v_margins": [
   560,
-  380
+  400
  ],
  "ai_voice": {
   "voice": "soft",
