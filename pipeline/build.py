@@ -162,7 +162,43 @@ def write_srt(path, items, key):
             f.write(f"{n}\n{ts_srt(a)} --> {ts_srt(b - 0.04)}\n{l[key]}\n\n")
 
 
-def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None):
+def _my_chunks(text, limit):
+    """Split a Burmese subtitle into short phrases: at ။ and ၊ first, then at the space nearest the middle."""
+    parts, cur = [], ""
+    for ch in text:
+        cur += ch
+        if ch in "။၊":
+            parts.append(cur.strip()); cur = ""
+    if cur.strip():
+        parts.append(cur.strip())
+    out = []
+
+    def cut(t):
+        if len(t) <= limit or " " not in t:
+            out.append(t); return
+        mid = len(t) / 2
+        sp = min((i for i, c in enumerate(t) if c == " "), key=lambda i: abs(i - mid))
+        cut(t[:sp].strip()); cut(t[sp + 1:].strip())
+    for pt in parts:
+        cut(pt)
+    return [o for o in out if o]
+
+
+def chunk_items(items, limit):
+    """One short phrase at a time: split each line's Burmese text, timed by length."""
+    res = []
+    for a, b, l in items:
+        ch = _my_chunks(l.get("my", ""), limit) if l.get("my") else []
+        if len(ch) <= 1:
+            res.append((a, b, l)); continue
+        tot = sum(len(c) for c in ch); t = a
+        for c in ch:
+            d = (b - a) * len(c) / tot
+            res.append((t, t + d, dict(l, my=c))); t += d
+    return res
+
+
+def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None, my_bold=False):
     my_scale = my_scale or scale
     if vertical:
         W, H = 1080, 1920
@@ -183,7 +219,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: EN,{st[0][1]},{st[0][2]},&H00FFFFFF,&H00FFFFFF,&H00141B0E,&H96141B0E,{-1 if vertical else 0},0,0,0,100,100,0,0,{3 if not vertical else 1},{10 if not vertical else 5},0,2,{90 if vertical else 200},{90 if vertical else 200},{en_margin},1
-Style: MY,{st[1][1]},{st[1][2]},&H0066E0FF,&H0066E0FF,&H00141B0E,&H50141B0E,0,0,0,0,100,100,0,0,3,12,0,2,{50 if vertical else 120},{50 if vertical else 120},{my_margin},1
+Style: MY,{st[1][1]},{st[1][2]},&H0066E0FF,&H0066E0FF,&H00141B0E,&H50141B0E,{-1 if my_bold else 0},0,0,0,100,100,0,0,3,12,0,2,{50 if vertical else 120},{50 if vertical else 120},{my_margin},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -339,9 +375,10 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
             Path(j["sig"]).write_text(j["sigval"])
     ass = work / f"{name}.ass"
     if english is None:
-        english = vertical or ep.get("burn_english_long", False)
-    write_ass(ass, items, vertical, english=english, scale=ep.get("subtitle_scale", 1.0),
-              my_scale=ep.get("subtitle_my_scale"), v_margins=ep.get("subtitle_v_margins"))
+        english = (vertical and ep.get("burn_english_vertical", True)) or (not vertical and ep.get("burn_english_long", False))
+    sub_items = chunk_items(items, ep["subtitle_chunk"]) if ep.get("subtitle_chunk") else items
+    write_ass(ass, sub_items, vertical, english=english, scale=ep.get("subtitle_scale", 1.0),
+              my_scale=ep.get("subtitle_my_scale"), v_margins=ep.get("subtitle_v_margins"), my_bold=ep.get("subtitle_my_bold", False))
     out = out_dir / f"{name}.mp4"
     assemble(files, audio, ass, out, fast, audio_filter)
     return out

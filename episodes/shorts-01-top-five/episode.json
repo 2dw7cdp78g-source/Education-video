@@ -2,7 +2,10 @@
  "id": "shorts-01-top-five",
  "title": "Shorts pack 01: top five ideas",
  "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
- "theme": "pop",
+ "theme": "punch",
+ "burn_english_vertical": false,
+ "subtitle_chunk": 30,
+ "subtitle_my_bold": true,
  "author_intro": false,
  "short_endcard_kicker": "Follow for more",
  "standard_outro": false,
@@ -11,10 +14,10 @@
   "level_lufs": -27
  },
  "subtitle_scale": 1.15,
- "subtitle_my_scale": 1.33,
+ "subtitle_my_scale": 1.75,
  "subtitle_v_margins": [
   560,
-  330
+  380
  ],
  "ai_voice": {
   "voice": "soft",
@@ -48,8 +51,7 @@
      "small": "A central board now decides"
     },
     {
-     "big": "You need a *digital ID* number",
-     "small": "From the new national ID system"
+     "big": "*Digital ID* required"
     }
    ],
    "bg": {
@@ -83,18 +85,16 @@
    "reveal": true,
    "items": [
     {
-     "kick": "Since late August",
-     "big": "Some cases need *Nay Pyi Taw* approval"
+     "big": "*Nay Pyi Taw* must approve"
     },
     {
      "kick": "Job passports, some embassies",
      "count": 25,
      "suf": "%",
-     "label": "of your salary sent home, with receipts"
+     "label": "of your salary, sent home"
     },
     {
-     "big": "Check the *official* notice first",
-     "small": "Never pay a broker for a shortcut"
+     "big": "Check the *official* notice"
     },
     {
      "big": "Send this to someone *abroad*"
@@ -145,13 +145,13 @@
    ],
    "messages": [
     {
-     "text": "HIRING NOW: customer service job in Thailand. $1,500 a month. No experience needed!"
+     "text": "$1,500 a month. No experience!"
     },
     {
-     "text": "Free flight and visa. Start next week."
+     "text": "Free flight. Start next week."
     },
     {
-     "text": "Message us on Telegram only."
+     "text": "Telegram only."
     }
    ],
    "lines": [
@@ -196,7 +196,7 @@
      "big": "They keep your *passport*"
     },
     {
-     "big": "Send this to someone *job hunting*"
+     "big": "Share it. *Save* someone."
     }
    ],
    "bg": {
@@ -241,9 +241,7 @@
      "small": "Passport · CI · Pink card"
     },
     {
-     "kick": "1 · Passport",
-     "big": "Issued by *Myanmar*",
-     "small": "Needed for a visa, and to travel"
+     "big": "*Passport*: from Myanmar"
     }
    ],
    "bg": {
@@ -286,9 +284,7 @@
    "reveal": true,
    "items": [
     {
-     "kick": "3 · Pink card",
-     "big": "A *Thai* registration card",
-     "small": "Tied to a work permit, mainly for manual jobs"
+     "big": "*Pink card*: a Thai card"
     },
     {
      "kick": "Human Rights Watch, 2025",
@@ -296,7 +292,7 @@
      "small": "Ask a trusted legal aid group, not a broker"
     },
     {
-     "big": "Share with someone *new* in Thailand"
+     "big": "Share with someone *new*"
     }
    ],
    "bg": {
@@ -333,9 +329,7 @@
      "small": "Myanma: formal and written · Bama: everyday speech"
     },
     {
-     "kick": "June 1989",
-     "big": "Burma becomes *Myanmar*",
-     "small": "The English name only"
+     "big": "1989: Burma → *Myanmar*"
     },
     {
      "big": "Rangoon → *Yangon*",
@@ -374,16 +368,14 @@
    "reveal": true,
    "items": [
     {
-     "kick": "The argument",
-     "big": "More *inclusive*? Or no right to rename?"
+     "big": "A *political* name"
     },
     {
      "big": "The UN says *Myanmar*",
      "small": "Some opposition groups and governments kept “Burma”"
     },
     {
-     "big": "Which one do *you* say?",
-     "small": "Comment: Burma or Myanmar"
+     "big": "Which do *you* say?"
     }
    ],
    "bg": {
@@ -420,8 +412,7 @@
      "small": "And a woman keeps her own name when she marries"
     },
     {
-     "big": "Your *birthday* picks the letter",
-     "small": "The day of the week you were born"
+     "big": "Your *birthday* picks it"
     },
     {
      "glyphs": [

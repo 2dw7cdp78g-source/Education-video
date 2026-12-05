@@ -967,6 +967,20 @@ h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif !important; font-weig
 }
 
 
+THEMES["punch"] = dict(THEMES["pop"])
+THEMES["punch"]["css"] = THEMES["pop"]["css"] + """
+@font-face {{ font-family: Lilita; src: url('file://{fonts}/lilita-one-latin-400-normal.woff2'); }}
+@font-face {{ font-family: Fredoka; src: url('file://{fonts}/fredoka-latin-700-normal.woff2'); font-weight: 700; }}
+/* Shorts style: one short phrase on screen at a time, playful type */
+h1, h2, .hook, .sbig, .cnt, .sval {{ font-family: Lilita, Fredoka, MM, sans-serif !important; font-weight: 400 !important; letter-spacing: .005em !important; }}
+.sbig {{ line-height: 1.08 !important; }}
+.slabel, .glab, .gsub, .ssearch, .cta, .btn {{ font-family: Fredoka, Inter, MM, sans-serif !important; }}
+.skick, .ssmall, .ckick, .kicker {{ display: none !important; }}
+.sbig {{ zoom: 1.15; }}
+.phonewrap div[style*='border-radius:26px'] {{ font-family: Fredoka, Inter, MM, sans-serif !important; font-size: 44px !important; line-height: 1.2 !important; }}
+"""
+
+
 # ---------------------------------------------------------------- story: full-bleed photo, one beat per narration line
 def _swords(text, d0=0.0, step=0.07):
     """Kinetic words for story beats; *word* gets a yellow marker stroke that draws in."""

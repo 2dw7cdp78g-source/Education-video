@@ -57,7 +57,7 @@ add("pp1", story([
     {"kick": "2026 update", "big": "Myanmar passport rules *changed*"},
     {"kick": "March 2026", "big": "A new *Passport Law*", "small": "It replaces the old law from 1920"},
     {"big": "Approve, refuse, *cancel*", "small": "A central board now decides"},
-    {"big": "You need a *digital ID* number", "small": "From the new national ID system"},
+    {"big": "*Digital ID* required"},
 ], "chiangmai_gate", [
     L("If you hold a Myanmar passport, the rules changed again this year. Here's what to know.",
       "မြန်မာနိုင်ငံကူးလက်မှတ် ကိုင်ဆောင်ထားသူဆိုရင် ဒီနှစ်မှာ စည်းမျဉ်းတွေ ထပ်ပြောင်းသွားပြန်ပါပြီ။ သိထားသင့်တာတွေကို ပြောပြပါမယ်။"),
@@ -70,9 +70,9 @@ add("pp1", story([
       "လျှောက်ထားသူတွေဟာ ဒစ်ဂျစ်တယ် မှတ်ပုံတင်စနစ်သစ်က နံပါတ်တစ်ခုလည်း လိုအပ်ပါတယ်။"),
 ], .6))
 add("pp2", story([
-    {"kick": "Since late August", "big": "Some cases need *Nay Pyi Taw* approval"},
-    {"kick": "Job passports, some embassies", "count": 25, "suf": "%", "label": "of your salary sent home, with receipts"},
-    {"big": "Check the *official* notice first", "small": "Never pay a broker for a shortcut"},
+    {"big": "*Nay Pyi Taw* must approve"},
+    {"kick": "Job passports, some embassies", "count": 25, "suf": "%", "label": "of your salary, sent home"},
+    {"big": "Check the *official* notice"},
     {"big": "Send this to someone *abroad*"},
 ], "border_post", [
     L("Since late August, some applications at embassies, including in Thailand, need clearance from Nay Pyi Taw first. Some types were paused.",
@@ -89,9 +89,9 @@ add("pp2", story([
 add("ad", {"type": "phone", "kicker": "Too good to be true", "heading": "A job ad like this one",
            "caption": "Scam gangs use ads like this to recruit", "bg": bg("scam_13", .5),
            "reveal": True, "reveal_at": [1, 2, 3],
-           "messages": [{"text": "HIRING NOW: customer service job in Thailand. $1,500 a month. No experience needed!"},
-                        {"text": "Free flight and visa. Start next week."},
-                        {"text": "Message us on Telegram only."}],
+           "messages": [{"text": "$1,500 a month. No experience!"},
+                        {"text": "Free flight. Start next week."},
+                        {"text": "Telegram only."}],
            "lines": [
                L("This job ad looks perfect. That's the problem.",
                  "ဒီအလုပ်ကြော်ငြာက ပြီးပြည့်စုံနေသလိုပဲ။ ပြဿနာက အဲဒါပါပဲ။"),
@@ -105,7 +105,7 @@ add("flags", story([
     {"kick": "Red flag 3", "big": "Free flight. Leave *now*."},
     {"kick": "Red flag 4", "big": "The location *changes*", "small": "Thailand… then a border crossing"},
     {"kick": "Red flag 5", "big": "They keep your *passport*"},
-    {"big": "Send this to someone *job hunting*"},
+    {"big": "Share it. *Save* someone."},
 ], "scam_16", [
     L("One: big pay, and no experience needed. If it sounds too good to be true, it probably is.",
       "တစ်: လစာများပြီး အတွေ့အကြုံ မလိုဘူး။ ယုံရခက်လောက်အောင် ကောင်းနေရင် အများအားဖြင့် လိမ်တာပါ။"),
@@ -124,7 +124,7 @@ add("flags", story([
 # ------------------------------------------------------------------ 3. Passport, CI or pink card
 add("docs1", story([
     {"big": "Three *documents*", "small": "Passport · CI · Pink card"},
-    {"kick": "1 · Passport", "big": "Issued by *Myanmar*", "small": "Needed for a visa, and to travel"},
+    {"big": "*Passport*: from Myanmar"},
 ], "maesot_town", [
     L("Passport, CI, or pink card? Here's the difference, in under a minute.",
       "နိုင်ငံကူးလက်မှတ်၊ CI ဒါမှမဟုတ် ပန်းရောင်ကတ်။ ကွာခြားချက်ကို တစ်မိနစ်အတွင်း ပြောပြပါမယ်။"),
@@ -138,9 +138,9 @@ add("docs2", {"type": "cartoon", "cartoon": "cicentre", "kicker": "2 · CI", "he
       "ဒါပေမဲ့ လျှောက်ထားသူတွေကို စစ်ကောင်စီရဲ့ ဒေတာဘေ့စ်တွေနဲ့ စစ်ဆေးတဲ့အတွက် လှုပ်ရှားသူ အများအပြား မရနိုင်ကြပါဘူး။"),
 ]})
 add("docs3", story([
-    {"kick": "3 · Pink card", "big": "A *Thai* registration card", "small": "Tied to a work permit, mainly for manual jobs"},
+    {"big": "*Pink card*: a Thai card"},
     {"kick": "Human Rights Watch, 2025", "big": "Watch out for *fakes*", "small": "Ask a trusted legal aid group, not a broker"},
-    {"big": "Share with someone *new* in Thailand"},
+    {"big": "Share with someone *new*"},
 ], "maesot_border", [
     L("A pink card is a Thai registration card, tied to a work permit. It's mainly for manual jobs.",
       "ပန်းရောင်ကတ်ဆိုတာ အလုပ်လုပ်ခွင့်နဲ့ ချိတ်ဆက်ထားတဲ့ ထိုင်းမှတ်ပုံတင်ကတ် ဖြစ်ပါတယ်။ အဓိကအားဖြင့် ကာယလုပ်ငန်းတွေအတွက် ဖြစ်ပါတယ်။"),
@@ -154,7 +154,7 @@ add("docs3", story([
 add("name1", story([
     {"big": "Burma or *Myanmar*?"},
     {"kick": "In Burmese", "big": "*Both* names are old", "small": "Myanma: formal and written · Bama: everyday speech"},
-    {"kick": "June 1989", "big": "Burma becomes *Myanmar*", "small": "The English name only"},
+    {"big": "1989: Burma → *Myanmar*"},
     {"big": "Rangoon → *Yangon*", "small": "The same law renamed cities too"},
 ], "bagan_sunrise", [
     L("Burma or Myanmar? Which name is right?", "ဗမာလား၊ မြန်မာလား။ ဘယ်နာမည်က မှန်တာလဲ။"),
@@ -167,9 +167,9 @@ add("name1", story([
       "အဲဒီဥပဒေကပဲ မြို့တွေကိုလည်း နာမည်ပြောင်းခဲ့ပါတယ်။ Rangoon က Yangon ဖြစ်သွားပါတယ်။"),
 ], .55))
 add("name2", story([
-    {"kick": "The argument", "big": "More *inclusive*? Or no right to rename?"},
+    {"big": "A *political* name"},
     {"big": "The UN says *Myanmar*", "small": "Some opposition groups and governments kept “Burma”"},
-    {"big": "Which one do *you* say?", "small": "Comment: Burma or Myanmar"},
+    {"big": "Which do *you* say?"},
 ], "p02", [
     L("The government said Myanmar was more inclusive of ethnic minorities. Critics said the military had no right to rename the country without asking the people.",
       "မြန်မာ ဆိုတဲ့နာမည်က တိုင်းရင်းသားလူနည်းစုတွေကို ပိုပြီး အကျုံးဝင်တယ်လို့ အစိုးရက ပြောပါတယ်။ ပြည်သူတွေကို မမေးဘဲ နိုင်ငံနာမည်ပြောင်းပိုင်ခွင့် စစ်တပ်မှာ မရှိဘူးလို့ ဝေဖန်သူတွေက ပြောပါတယ်။"),
@@ -184,7 +184,7 @@ MON = [["က", "MM", "ka", ""], ["ခ", "MM", "kha", ""], ["ဂ", "MM", "ga", ""
 add("sur1", story([
     {"big": "No *surnames*. None.", "small": "Most people in Myanmar don't have one"},
     {"big": "No *family* name", "small": "And a woman keeps her own name when she marries"},
-    {"big": "Your *birthday* picks the letter", "small": "The day of the week you were born"},
+    {"big": "Your *birthday* picks it"},
     {"glyphs": MON, "lit": 5, "title": "Born on a *Monday*?"},
 ], "p11", [
     L("In Myanmar, most people have no surname. None at all.",
@@ -241,14 +241,17 @@ ep = {
     "id": "shorts-01-top-five",
     "title": "Shorts pack 01: top five ideas",
     "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
-    "theme": "pop",
+    "theme": "punch",
+    "burn_english_vertical": False,  # Burmese subtitles only on screen; English goes in as an optional caption track
+    "subtitle_chunk": 30,            # one short phrase at a time
+    "subtitle_my_bold": True,
     "author_intro": False,
     "short_endcard_kicker": "Follow for more",
     "standard_outro": False,
     "music": {"style": "pulse", "level_lufs": -27},
     "subtitle_scale": 1.15,
-    "subtitle_my_scale": 1.33,
-    "subtitle_v_margins": [560, 330],
+    "subtitle_my_scale": 1.75,
+    "subtitle_v_margins": [560, 380],
     "ai_voice": {"voice": "soft", "blend": {"am_michael": 0.6, "am_onyx": 0.4}, "lang": "en-us", "speed": 1.06,
                  "gap_scale": 0.8, "lead": 0.15,
                  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"},
