@@ -545,7 +545,7 @@ def main():
                 parts.append(f"atrim={a0:.3f}:{b0:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st={max(0, b0 - a0 - 0.12):.3f}:d=0.12")
                 off += b0 - a0
             end_len = 3.0
-            endcard = {"type": "endcard", "title": ep.get("short_endcard_title", ep["title"]),
+            endcard = {"type": "endcard", "title": sh.get("endcard_title") or ep.get("short_endcard_title", ep["title"]),
                        "cta": ep.get("short_cta", "Full video on YouTube")}
             sh_segs.append([-1, None, off, off + end_len, None])
             n = len(parts)
