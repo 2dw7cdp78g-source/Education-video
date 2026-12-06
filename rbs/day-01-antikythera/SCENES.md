@@ -8,7 +8,7 @@
 
 | # | Time | Narration | Type | Source | Prompt / asset |
 |---|---|---|---|---|---|
-| 1 | 0:00–0:03 | "A computer was pulled from a shipwreck." | Hook close-up | **REAL** | Photo of Fragment A (the largest fragment, with its gear visible). Wikimedia Commons, search "Antikythera mechanism fragment A" or "NAMA Machine d'Anticythère". Check the licence (many are CC BY). Slow push-in at 110% scale. |
+| 1 | 0:00–0:03 | "A computer was pulled from a shipwreck." | Hook close-up | **REAL** | `images/fragment_a.jpg` (Fragment A; Marsyas, CC BY 2.5, see images/CREDITS.md). Slow push-in at 110% scale. |
 | 2 | 0:03–0:05 | "…built more than two thousand years ago." | Reconstruction | AI | *Extreme macro of interlocking hand-cut bronze gear teeth turning slowly, warm lamplight glinting on bronze, dust particles in the air, dark background* |
 | 3 | 0:05–0:09 | "In 1900, Greek sponge divers sheltering from a storm…" | Establishing | AI | *Two wooden Greek sponge-diving boats circa 1900 anchored in a rocky cove of a small rugged Aegean island, storm clouds gathering, choppy sea, men in period clothing pulling ropes, wide shot* |
 | 4 | 0:09–0:12 | "…found an ancient wreck off the island of Antikythera." | Map | Motion graphic | Map of Greece on navy, with a beige dot and label marking Antikythera between Crete and the Peloponnese. Zoom from the Aegean to the island. Build in CapCut or Canva. No AI. |
@@ -21,6 +21,6 @@
 | 11 | 0:40–0:44 | "…four-year cycle of the Olympic Games" | Graphic | Motion graphic | A four-segment ring dial on a beige background, with a highlight moving round the segments. The label reads "Olympiad dial". |
 | 12 | 0:44–0:50 | "…often called the world's first analog computer." | Contrast | AI | *Split composition: left half an ancient bronze gear train, right half a modern circuit board, both in the same muted navy light, symmetrical* |
 | 13 | 0:50–0:55 | "Nothing with gearing this complex survives for more than a thousand years" | Timeline | Motion graphic | A horizontal line from "c. 100 BC" to "1300s AD", with the gap shaded in muted red and the label "1,000+ years". |
-| 14 | 0:55–1:05 | "So who built it?…" | Closer | **REAL** | Return to the Fragment A photo with a slow pull-out. Title card: "WHO BUILT IT?" Then the end card (see PRODUCTION.md). |
+| 14 | 0:55–1:05 | "So who built it?…" | Closer | **REAL** | Return to `images/fragment_a.jpg` with a slow pull-out. Title card: "WHO BUILT IT?" Then the end card (see PRODUCTION.md). |
 
 Eight AI shots, three real-photo shots and three graphics. The real object always appears as a real photo, so the AI shots never stand in for evidence.

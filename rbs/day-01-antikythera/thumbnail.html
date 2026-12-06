@@ -13,22 +13,17 @@ svg{position:absolute}
 h1{font-size:calc(var(--u)*11);line-height:.92;letter-spacing:-.01em;text-transform:uppercase;color:#efe6d4;text-shadow:0 .04em .2em rgba(0,0,0,.5)}
 h1 em{font-style:normal;color:var(--red)}
 .tag{font-family:IS;font-size:calc(var(--u)*2);opacity:.6;letter-spacing:.08em}
+.credit{position:absolute;right:18px;bottom:12px;font-family:IS;font-size:calc(var(--u)*1.4);opacity:.5}
 </style></head><body>
-<svg id="g"></svg>
-<div id="txt"></div>
+<div id="txt"></div><div class="credit">Photo: Marsyas, CC BY 2.5, Wikimedia Commons</div>
 <script>
 const p=new URLSearchParams(location.search), tall=p.get('fmt')==='9x16';
 const W=tall?1080:1280,H=tall?1920:720,U=tall?10.8:7.2;
 document.body.style.setProperty('--w',W+'px');document.body.style.setProperty('--h',H+'px');document.body.style.setProperty('--u',U+'px');
-function gear(cx,cy,r,teeth,depth,hub){let d='';const n=teeth*4;for(let i=0;i<=n;i++){const a=i/n*2*Math.PI,k=i%4,rr=(k==1||k==2)?r:r-depth;d+=(i?'L':'M')+(cx+rr*Math.cos(a)).toFixed(1)+' '+(cy+rr*Math.sin(a)).toFixed(1)}
- let spokes='';for(let s=0;s<4;s++){const a=s*Math.PI/2+.3;spokes+=`<line x1="${cx}" y1="${cy}" x2="${cx+(r-depth*2)*Math.cos(a)}" y2="${cy+(r-depth*2)*Math.sin(a)}" stroke="url(#br)" stroke-width="${r*.12}"/>`}
- return `<path d="${d}Z" fill="url(#br)" stroke="#3a2a14" stroke-width="2"/><circle cx="${cx}" cy="${cy}" r="${r-depth*2}" fill="#101a26"/>${spokes}<circle cx="${cx}" cy="${cy}" r="${r*hub}" fill="url(#br)" stroke="#3a2a14" stroke-width="2"/><circle cx="${cx}" cy="${cy}" r="${r*hub*.35}" fill="#0c141e"/>`}
-const g=document.getElementById('g');g.setAttribute('width',W);g.setAttribute('height',H);
-const R=tall?360:300, cx=tall?W*.55:W*.76, cy=tall?H*.66:H*.5;
-g.innerHTML=`<defs><radialGradient id="br" cx="35%" cy="30%"><stop offset="0" stop-color="#d9b77a"/><stop offset=".45" stop-color="#9a7038"/><stop offset="1" stop-color="#4b3a22"/></radialGradient>
-<radialGradient id="pat" cx="50%" cy="50%"><stop offset=".55" stop-color="#2f6b5a" stop-opacity="0"/><stop offset="1" stop-color="#2f6b5a" stop-opacity=".55"/></radialGradient></defs>
-<g filter="drop-shadow(0 20px 40px rgba(0,0,0,.6))">${gear(cx,cy,R,56,R*.06,.18)}${gear(cx-R*1.05,cy+R*.78,R*.48,26,R*.05,.22)}</g>
-<circle cx="${cx}" cy="${cy}" r="${R}" fill="url(#pat)" style="mix-blend-mode:multiply"/>`;
+const im=document.createElement('img');im.src='images/fragment_a.jpg';
+const S=tall?1150:820;
+im.style.cssText=`position:absolute;width:${S}px;height:${S}px;object-fit:cover;left:${tall?(W-S)/2+60:W-S+120}px;top:${tall?H-S-60:(H-S)/2}px;-webkit-mask-image:radial-gradient(circle at 50% 50%,#000 42%,transparent 62%);mask-image:radial-gradient(circle at 50% 50%,#000 42%,transparent 62%);filter:contrast(1.12) saturate(1.1) brightness(1.05)`;
+document.body.prepend(im);
 const t=document.getElementById('txt');t.style.cssText=tall?`position:absolute;left:80px;right:80px;top:180px`:`position:absolute;left:70px;top:0;bottom:0;width:640px;display:flex;flex-direction:column;justify-content:center`;
-t.innerHTML=`<div class="kick"><b>RBS</b>THE UNTOLD FILES · 01</div><h1 style="margin:.25em 0 .3em">Built <em>2,000</em><br>years ago</h1><div class="tag">Illustration · Antikythera Mechanism</div>`;
+t.innerHTML=`<div class="kick"><b>RBS</b>THE UNTOLD FILES · 01</div><h1 style="margin:.25em 0 .3em">Built <em>2,000</em><br>years ago</h1><div class="tag">Real fragment · National Archaeological Museum, Athens</div>`;
 </script></body></html>

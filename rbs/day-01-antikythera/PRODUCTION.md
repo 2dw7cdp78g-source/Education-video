@@ -31,7 +31,7 @@
 ## 3. Thumbnail and cover
 `thumbnail.html` holds the design. Render it with `node rbs/render_thumb.js rbs/day-01-antikythera`.
 - **Headline:** "BUILT 2,000 YEARS AGO" (4 words), with "2,000" in muted red.
-- **One subject:** a bronze gear wheel. For the final version, swap the drawn gear for the real Fragment A photo, which is stronger and more credible.
+- **One subject:** the real Fragment A photo (`images/fragment_a.jpg`), with the credit in the corner.
 - **Kicker:** "THE UNTOLD FILES · 01".
 
 ## 4. Upload copy
@@ -50,7 +50,7 @@
 > • Freeth et al., Scientific Reports (2021): https://doi.org/10.1038/s41598-021-84310-w
 > • Computer History Museum: https://www.computerhistory.org/revolution/calculators/1/42
 >
-> Some scenes are AI reconstructions and are labelled on screen. The photos of the real fragments are credited.
+> Some scenes are AI reconstructions and are labelled on screen. Photo of Fragment A: Marsyas, CC BY 2.5, via Wikimedia Commons.
 > Spotted an error? Comment and we'll pin a correction.
 > Research Based Story: curiosity meets evidence.
 
