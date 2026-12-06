@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:IDB;src:url(../../pipeline/fonts/InterDisplay-Black.otf)}
+@font-face{font-family:IS;src:url(../../pipeline/fonts/Inter-SemiBold.otf)}
+*{margin:0;box-sizing:border-box}
+body{width:var(--w);height:var(--h);overflow:hidden;background:radial-gradient(ellipse at 70% 40%,#22344a 0%,#172536 55%,#0b121b 100%);color:#D2C4AA;position:relative}
+svg{position:absolute;left:0;top:0}
+#txt{position:absolute}
+.kick{font-family:IS;letter-spacing:.18em;font-size:calc(var(--u)*2.4);opacity:.85;display:flex;align-items:center;gap:.6em}
+.kick b{background:#A9473E;color:#fff;padding:.15em .5em;letter-spacing:.1em}
+h1{font-family:IDB;font-size:calc(var(--u)*11);line-height:.92;text-transform:uppercase;color:#efe6d4;text-shadow:0 .04em .2em rgba(0,0,0,.5);margin:.25em 0 .3em}
+h1 em{font-style:normal;color:#b5793a}
+.tag{font-family:IS;font-size:calc(var(--u)*2);opacity:.6;letter-spacing:.08em}
+</style></head><body>
+<svg id="g"></svg><div id="txt"></div>
+<script>
+const tall=new URLSearchParams(location.search).get('fmt')==='9x16';
+const W=tall?1080:1280,H=tall?1920:720,U=tall?10.8:7.2;
+for(const [k,v] of [['--w',W+'px'],['--h',H+'px'],['--u',U+'px']])document.body.style.setProperty(k,v);
+// tank: a cylinder seen from slightly below
+const tw=tall?620:470, th=tall?980:640, x=tall?(W-tw)/2+40:W-tw-90, tY=tall?H-th-120:H-th+40, ry=tw*.09;
+let s=`<defs>
+<linearGradient id="steel" x1="0" x2="1"><stop offset="0" stop-color="#1c232b"/><stop offset=".25" stop-color="#5b5f60"/><stop offset=".45" stop-color="#7a7466"/><stop offset=".75" stop-color="#3b3d3e"/><stop offset="1" stop-color="#15191e"/></linearGradient>
+<linearGradient id="paint" x1="0" x2="1"><stop offset="0" stop-color="#2a1a0e"/><stop offset=".35" stop-color="#6b4424"/><stop offset=".5" stop-color="#7a5230"/><stop offset="1" stop-color="#20140b"/></linearGradient>
+<linearGradient id="mol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a1d08"/><stop offset="1" stop-color="#120802"/></linearGradient>
+<filter id="sh"><feDropShadow dx="0" dy="20" stdDeviation="30" flood-opacity=".6"/></filter></defs>`;
+s+=`<g filter="url(#sh)"><rect x="${x}" y="${tY}" width="${tw}" height="${th}" fill="url(#paint)"/>
+<ellipse cx="${x+tw/2}" cy="${tY}" rx="${tw/2}" ry="${ry}" fill="#4a3018" stroke="#1a0f06" stroke-width="3"/></g>`;
+// unpainted steel patches showing through
+// rivet rows (horizontal seams) and vertical seams
+const rows=7;for(let r=1;r<rows;r++){const y=tY+th*r/rows;s+=`<line x1="${x}" y1="${y}" x2="${x+tw}" y2="${y}" stroke="#1a0f06" stroke-width="3" opacity=".7"/>`;
+ for(let i=0;i<26;i++){const fx=i/25,px=x+tw*fx,sh=.35+.65*Math.sin(Math.PI*fx);s+=`<circle cx="${px}" cy="${y-7}" r="${tall?4:3.2}" fill="rgba(210,180,140,${.35*sh})"/>`}}
+for(const fx of [.3,.68]){s+=`<line x1="${x+tw*fx}" y1="${tY}" x2="${x+tw*fx}" y2="${tY+th}" stroke="#1a0f06" stroke-width="3" opacity=".6"/>`}
+// leak: a dark glossy drip from a seam
+const lx=x+tw*.3, ly=tY+th*3/7, len=th*.38, dw=tall?44:32;
+s+=`<path d="M${lx-dw/2} ${ly} C ${lx-dw/2} ${ly+len*.4}, ${lx-dw*.3} ${ly+len*.7}, ${lx-dw*.55} ${ly+len} a ${dw*.6} ${dw*.6} 0 1 0 ${dw*1.1} 0 C ${lx+dw*.3} ${ly+len*.7}, ${lx+dw/2} ${ly+len*.4}, ${lx+dw/2} ${ly} Z" fill="url(#mol)"/>
+<path d="M${lx-dw*.15} ${ly+6} L ${lx-dw*.12} ${ly+len*.8}" stroke="rgba(255,200,140,.45)" stroke-width="${tall?4:3}" stroke-linecap="round"/>
+<ellipse cx="${lx}" cy="${ly}" rx="${dw*1.2}" ry="${dw*.45}" fill="#A9473E" opacity=".55"/>`;
+document.getElementById('g').setAttribute('width',W);document.getElementById('g').setAttribute('height',H);document.getElementById('g').innerHTML=s;
+const t=document.getElementById('txt');t.style.cssText=tall?'left:80px;right:80px;top:170px':'left:70px;top:0;bottom:0;width:640px;display:flex;flex-direction:column;justify-content:center';
+t.innerHTML=`<div class="kick"><b>RBS</b>THE UNTOLD FILES · 02</div><h1>They painted it <em>brown</em>?</h1><div class="tag">Boston · January 1919 · Illustration</div>`;
+</script></body></html>
