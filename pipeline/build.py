@@ -184,21 +184,34 @@ def _my_chunks(text, limit):
     return [o for o in out if o]
 
 
-def chunk_items(items, limit):
-    """One short phrase at a time: split each line's Burmese text, timed by length."""
-    res = []
-    for a, b, l in items:
-        ch = _my_chunks(l.get("my", ""), limit) if l.get("my") else []
-        if len(ch) <= 1:
-            res.append((a, b, l)); continue
-        tot = sum(len(c) for c in ch); t = a
-        for c in ch:
-            d = (b - a) * len(c) / tot
-            res.append((t, t + d, dict(l, my=c))); t += d
+def _en_chunks(text, limit):
+    """Split an English subtitle into short phrases: at sentence ends first, then at the word nearest the middle."""
+    import re
+    out = []
+
+    def cut(t):
+        ws = t.split()
+        if len(t) <= limit or len(ws) < 2:
+            out.append(t); return
+        best = min(range(1, len(ws)), key=lambda k: abs(len(" ".join(ws[:k])) - len(t) / 2))
+        cut(" ".join(ws[:best])); cut(" ".join(ws[best:]))
+    for pt in re.split(r"(?<=[.?!])\s+", text.strip()):
+        if pt:
+            cut(pt)
+    return out
+
+
+def _timed(a, b, chunks):
+    tot = sum(len(c) for c in chunks) or 1
+    t, res = a, []
+    for c in chunks:
+        d = (b - a) * len(c) / tot
+        res.append((t, t + d, c)); t += d
     return res
 
 
-def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None, my_bold=False):
+def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None, my_bold=False,
+              chunk=None, en_chunk=None):
     my_scale = my_scale or scale
     if vertical:
         W, H = 1080, 1920
@@ -227,6 +240,15 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     esc = lambda s: s.replace("{", "(").replace("}", ")").replace("\n", "\\N")
     with open(path, "w", encoding="utf-8") as f:
         f.write(hdr)
+        if chunk:  # one short phrase at a time; English and Burmese each follow their own rhythm
+            for a, b, l in items:
+                if english:
+                    for x, y, c in _timed(a, b, _en_chunks(l["en"], en_chunk or 34)):
+                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},EN,,0,0,0,,{esc(c)}\n")
+                if burmese and l.get("my"):
+                    for x, y, c in _timed(a, b, _my_chunks(l["my"], chunk)):
+                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},MY,,0,0,0,,{esc(c)}\n")
+            return
         for a, b, l in items:
             if vertical and english and burmese and l.get("my"):
                 # one event, English stacked directly on the Burmese: libass can never shove them apart
@@ -376,9 +398,9 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
     ass = work / f"{name}.ass"
     if english is None:
         english = (vertical and ep.get("burn_english_vertical", True)) or (not vertical and ep.get("burn_english_long", False))
-    sub_items = chunk_items(items, ep["subtitle_chunk"]) if ep.get("subtitle_chunk") else items
-    write_ass(ass, sub_items, vertical, english=english, scale=ep.get("subtitle_scale", 1.0),
-              my_scale=ep.get("subtitle_my_scale"), v_margins=ep.get("subtitle_v_margins"), my_bold=ep.get("subtitle_my_bold", False))
+    write_ass(ass, items, vertical, english=english, scale=ep.get("subtitle_scale", 1.0),
+              my_scale=ep.get("subtitle_my_scale"), v_margins=ep.get("subtitle_v_margins"), my_bold=ep.get("subtitle_my_bold", False),
+              chunk=ep.get("subtitle_chunk"), en_chunk=ep.get("subtitle_en_chunk"))
     out = out_dir / f"{name}.mp4"
     assemble(files, audio, ass, out, fast, audio_filter)
     return out

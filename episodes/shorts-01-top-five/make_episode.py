@@ -242,16 +242,16 @@ ep = {
     "title": "Shorts pack 01: top five ideas",
     "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
     "theme": "punch",
-    "burn_english_vertical": False,  # Burmese subtitles only on screen; English goes in as an optional caption track
+    "subtitle_en_chunk": 30,         # short English phrase above the Burmese one
     "subtitle_chunk": 22,            # one short phrase at a time
     "subtitle_my_bold": True,
     "author_intro": False,
     "short_endcard_kicker": "Follow for more",
     "standard_outro": False,
     "music": {"style": "pulse", "level_lufs": -27},
-    "subtitle_scale": 1.15,
+    "subtitle_scale": 1.3,
     "subtitle_my_scale": 3.0,
-    "subtitle_v_margins": [560, 400],
+    "subtitle_v_margins": [670, 400],
     "ai_voice": {"voice": "soft", "blend": {"am_michael": 0.6, "am_onyx": 0.4}, "lang": "en-us", "speed": 1.06,
                  "gap_scale": 0.8, "lead": 0.15,
                  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"},

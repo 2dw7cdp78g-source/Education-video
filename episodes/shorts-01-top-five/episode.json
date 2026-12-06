@@ -3,7 +3,7 @@
  "title": "Shorts pack 01: top five ideas",
  "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
  "theme": "punch",
- "burn_english_vertical": false,
+ "subtitle_en_chunk": 30,
  "subtitle_chunk": 22,
  "subtitle_my_bold": true,
  "author_intro": false,
@@ -13,10 +13,10 @@
   "style": "pulse",
   "level_lufs": -27
  },
- "subtitle_scale": 1.15,
+ "subtitle_scale": 1.3,
  "subtitle_my_scale": 3.0,
  "subtitle_v_margins": [
-  560,
+  670,
   400
  ],
  "ai_voice": {
