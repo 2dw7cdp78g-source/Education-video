@@ -1,14 +1,23 @@
 # Shorts pack 01: upload notes
 
-The five top-ranked ideas from `research/shorts-ideas` (ranks 1–5). Each Short is vertical, about 50–60 seconds long, with English narration and burned-in Burmese subtitles.
+The five top-ranked ideas from `research/shorts-ideas` (ranks 1–5). Each Short is vertical and about 60 seconds long, with English narration and burned-in Burmese and English subtitles.
+
+## The Shorts formula (used for every Short)
+| Time | Section | What happens |
+|---|---|---|
+| 0–3 s | An unexpected question | One short question, big on screen (for example "Can a passport become useless overnight?") |
+| 3–15 s | Introduce the mystery | Two or three short lines that set up the puzzle and end on "So what changed?" or "How?" |
+| 15–40 s | Reveal the evidence | Facts, numbers and documents, one phrase on screen at a time |
+| 40–60 s | Explain what researchers know | What rights groups, the UN or scholars conclude, plus practical advice |
+| Ending | An interesting question | An open question that invites comments (for example "A right, or a privilege?") |
 
 | # | File | Title | Pinned comment |
 |---|------|-------|----------------|
-| 1 | short-01-passport-rules.mp4 | Myanmar passport rules changed AGAIN (2026): what to know #Myanmar | Which embassy are you dealing with? Share what they asked you for (no personal details). |
-| 2 | short-02-job-ad-trap.mp4 | This job ad is a TRAP: 5 red flags #ScamAlert | Have you seen an ad like this? Warn others below. |
-| 3 | short-03-passport-ci-pink-card.mp4 | Passport, CI or pink card? The difference in 1 minute #Thailand | Which document was hardest for you to get? |
+| 1 | short-01-passport-rules.mp4 | Can a passport become useless overnight? Myanmar's 2026 rules #Myanmar | Should a passport be a right or a privilege? |
+| 2 | short-02-job-ad-trap.mp4 | Would you take this job? It's a TRAP #ScamAlert | Would you have spotted the trap? Warn others below. |
+| 3 | short-03-passport-ci-pink-card.mp4 | Legal and illegal at the same time? Passport, CI, pink card #Thailand | Which document was hardest for you to get? |
 | 4 | short-04-burma-or-myanmar.mp4 | Burma or Myanmar? Which name is right? #Burma | Burma or Myanmar: which do you say, and why? |
-| 5 | short-05-no-surnames.mp4 | Why Myanmar people have NO surnames #Myanmar | What does your name mean? Which day were you born? |
+| 5 | short-05-no-surnames.mp4 | What if you had no family name? How Myanmar names work #Myanmar | Which day were you born, and does your name match? |
 
 ## Posting order
 Post 4, then 5, then 2, then 1, then 3, one a day.
