@@ -476,6 +476,9 @@
    "items": [
     {
      "big": "*Pink card*: a Thai card"
+    },
+    {
+     "big": "*Two* governments. Three papers."
     }
    ],
    "bg": {
@@ -488,6 +491,10 @@
     {
      "en": "And a pink card is a Thai registration card, tied to a work permit, mainly for manual jobs.",
      "my": "ပန်းရောင်ကတ်ကတော့ အလုပ်လုပ်ခွင့်နဲ့ ချိတ်ဆက်ထားတဲ့ ထိုင်းမှတ်ပုံတင်ကတ် ဖြစ်ပြီး အဓိကအားဖြင့် ကာယလုပ်ငန်းတွေအတွက် ဖြစ်ပါတယ်။"
+    },
+    {
+     "en": "That's three papers, from two different governments, each with its own rules.",
+     "my": "ဒါဟာ မတူညီတဲ့ အစိုးရနှစ်ခုက ထုတ်ပေးတဲ့ စာရွက်စာတမ်း သုံးမျိုးဖြစ်ပြီး တစ်ခုချင်းစီမှာ ကိုယ်ပိုင်စည်းမျဉ်းတွေ ရှိပါတယ်။"
     }
    ],
    "part": "evidence"
@@ -620,6 +627,9 @@
      "big": "*Both* names are old"
     },
     {
+     "big": "Both mean the *Bamar*"
+    },
+    {
      "big": "Only the *English* name changed"
     },
     {
@@ -641,6 +651,11 @@
      "en": "In Burmese, both names are old. Myanma is the formal, written name. Bama is how people say it in everyday speech.",
      "my": "မြန်မာဘာသာမှာ နာမည်နှစ်ခုလုံး ရှေးကတည်းက ရှိပါတယ်။ မြန်မာ က စာပေသုံး တရားဝင်နာမည်ဖြစ်ပြီး ဗမာ က နေ့စဉ်ပြောဆိုရာမှာ သုံးတဲ့နာမည် ဖြစ်ပါတယ်။",
      "say": "In Burmese, both names are old. Myan-mah is the formal, written name. Bah-mah is how people say it in everyday speech."
+    },
+    {
+     "en": "And both words originally referred to the Bamar, the country's largest ethnic group.",
+     "my": "နာမည်နှစ်ခုလုံးဟာ မူလက နိုင်ငံရဲ့ အကြီးဆုံး လူမျိုးစုဖြစ်တဲ့ ဗမာလူမျိုးကို ရည်ညွှန်းခဲ့ပါတယ်။",
+     "say": "And both words originally referred to the Bah-mahr, the country's largest ethnic group."
     },
     {
      "en": "In 1989, the military government only changed the English name, from the Union of Burma to the Union of Myanmar.",
@@ -818,6 +833,45 @@
      ],
      "lit": 5,
      "title": "Born on a *Monday*?"
+    },
+    {
+     "glyphs": [
+      [
+       "တ",
+       "MM",
+       "ta",
+       ""
+      ],
+      [
+       "ထ",
+       "MM",
+       "hta",
+       ""
+      ],
+      [
+       "ဒ",
+       "MM",
+       "da",
+       ""
+      ],
+      [
+       "ဓ",
+       "MM",
+       "da",
+       ""
+      ],
+      [
+       "န",
+       "MM",
+       "na",
+       ""
+      ]
+     ],
+     "lit": 5,
+     "title": "Born on a *Saturday*?"
+    },
+    {
+     "big": "Brothers, *different* letters"
     }
    ],
    "bg": {
@@ -843,6 +897,15 @@
      "en": "Born on a Monday? Your name might start with ka, kha, ga, or nga.",
      "my": "တနင်္လာနေ့ မွေးသလား။ သင့်နာမည်က က၊ ခ၊ ဂ၊ ဃ ဒါမှမဟုတ် င နဲ့ စနိုင်ပါတယ်။",
      "say": "Born on a Monday? Your name might start with kah, khah, gah, or ngah."
+    },
+    {
+     "en": "Each weekday has its own letters. Born on a Saturday? Your name might start with ta, hta, da, or na.",
+     "my": "နေ့တိုင်းမှာ ကိုယ်ပိုင်စာလုံးတွေ ရှိပါတယ်။ စနေနေ့ မွေးသလား။ သင့်နာမည်က တ၊ ထ၊ ဒ၊ ဓ ဒါမှမဟုတ် န နဲ့ စနိုင်ပါတယ်။",
+     "say": "Each weekday has its own letters. Born on a Saturday? Your name might start with tah, htah, dah, or nah."
+    },
+    {
+     "en": "So two brothers born on different days can have names that look nothing alike.",
+     "my": "ဒါကြောင့် မတူညီတဲ့နေ့တွေမှာ မွေးတဲ့ ညီအစ်ကိုနှစ်ယောက်ဟာ လုံးဝမတူတဲ့ နာမည်တွေ ရှိနိုင်ပါတယ်။"
     }
    ],
    "part": "evidence"

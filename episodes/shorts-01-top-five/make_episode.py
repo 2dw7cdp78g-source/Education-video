@@ -199,9 +199,11 @@ P3 = short("doc",
         {"type": "cartoon", "cartoon": "cicentre", "kicker": "CI", "heading": "Certificate of Identity", "lines": [
             L("A CI, or Certificate of Identity, is issued by the Myanmar embassy, at CI centres in Thailand.",
               "CI ခေါ် Certificate of Identity ကို ထိုင်းနိုင်ငံရှိ CI စင်တာတွေမှာ မြန်မာသံရုံးက ထုတ်ပေးပါတယ်။")]},
-        story([{"big": "*Pink card*: a Thai card"}], "maesot_border", [
+        story([{"big": "*Pink card*: a Thai card"}, {"big": "*Two* governments. Three papers."}], "maesot_border", [
             L("And a pink card is a Thai registration card, tied to a work permit, mainly for manual jobs.",
-              "ပန်းရောင်ကတ်ကတော့ အလုပ်လုပ်ခွင့်နဲ့ ချိတ်ဆက်ထားတဲ့ ထိုင်းမှတ်ပုံတင်ကတ် ဖြစ်ပြီး အဓိကအားဖြင့် ကာယလုပ်ငန်းတွေအတွက် ဖြစ်ပါတယ်။")], .6),
+              "ပန်းရောင်ကတ်ကတော့ အလုပ်လုပ်ခွင့်နဲ့ ချိတ်ဆက်ထားတဲ့ ထိုင်းမှတ်ပုံတင်ကတ် ဖြစ်ပြီး အဓိကအားဖြင့် ကာယလုပ်ငန်းတွေအတွက် ဖြစ်ပါတယ်။"),
+            L("That's three papers, from two different governments, each with its own rules.",
+              "ဒါဟာ မတူညီတဲ့ အစိုးရနှစ်ခုက ထုတ်ပေးတဲ့ စာရွက်စာတမ်း သုံးမျိုးဖြစ်ပြီး တစ်ခုချင်းစီမှာ ကိုယ်ပိုင်စည်းမျဉ်းတွေ ရှိပါတယ်။")], .6),
     ],
     known=story([
         {"big": "Many cards were *fake*"},
@@ -239,12 +241,15 @@ P4 = short("name",
     evidence=story([
         {"big": "Here's the *twist*"},
         {"big": "*Both* names are old"},
+        {"big": "Both mean the *Bamar*"},
         {"big": "Only the *English* name changed"},
         {"big": "Rangoon → *Yangon*"},
     ], "p02", [
         L("Here's the twist.", "ဒီမှာ ထူးခြားချက် ရှိပါတယ်။"),
         L("In Burmese, both names are old. Myanma is the formal, written name. Bama is how people say it in everyday speech.",
           "မြန်မာဘာသာမှာ နာမည်နှစ်ခုလုံး ရှေးကတည်းက ရှိပါတယ်။ မြန်မာ က စာပေသုံး တရားဝင်နာမည်ဖြစ်ပြီး ဗမာ က နေ့စဉ်ပြောဆိုရာမှာ သုံးတဲ့နာမည် ဖြစ်ပါတယ်။"),
+        L("And both words originally referred to the Bamar, the country's largest ethnic group.",
+          "နာမည်နှစ်ခုလုံးဟာ မူလက နိုင်ငံရဲ့ အကြီးဆုံး လူမျိုးစုဖြစ်တဲ့ ဗမာလူမျိုးကို ရည်ညွှန်းခဲ့ပါတယ်။"),
         L("In 1989, the military government only changed the English name, from the Union of Burma to the Union of Myanmar.",
           "၁၉၈၉ မှာ စစ်အစိုးရက အင်္ဂလိပ်အမည်ကိုသာ Union of Burma ကနေ Union of Myanmar သို့ ပြောင်းခဲ့တာပါ။",
           say="In nineteen eighty-nine, the military government only changed the English name, from the Union of Burma to the Union of Myanmar."),
@@ -269,6 +274,7 @@ P4 = short("name",
 
 # ------------------------------------------------------------------ 5. No surnames
 MON = [["က", "MM", "ka", ""], ["ခ", "MM", "kha", ""], ["ဂ", "MM", "ga", ""], ["ဃ", "MM", "ga", ""], ["င", "MM", "nga", ""]]
+SAT = [["တ", "MM", "ta", ""], ["ထ", "MM", "hta", ""], ["ဒ", "MM", "da", ""], ["ဓ", "MM", "da", ""], ["န", "MM", "na", ""]]
 P5 = short("sur",
     q=story([{"big": "What if you had no *family name*?"}], "p11", [
         L("What if you had no family name?", "သင့်မှာ မိသားစုအမည် မရှိဘူးဆိုရင် ဘယ်လိုလဲ။")], .55),
@@ -287,6 +293,8 @@ P5 = short("sur",
         {"big": "Women *keep* their name"},
         {"big": "Your *birthday* picks the letter"},
         {"glyphs": MON, "lit": 5, "title": "Born on a *Monday*?"},
+        {"glyphs": SAT, "lit": 5, "title": "Born on a *Saturday*?"},
+        {"big": "Brothers, *different* letters"},
     ], "novices", [
         L("A child's name is chosen on its own.", "ကလေးရဲ့ နာမည်ကို သီးခြား ရွေးချယ်ပါတယ်။"),
         L("A woman keeps her own name when she marries.", "အမျိုးသမီးတွေ လက်ထပ်တဲ့အခါ ကိုယ့်နာမည်ကိုယ် ဆက်သုံးပါတယ်။"),
@@ -295,6 +303,11 @@ P5 = short("sur",
         L("Born on a Monday? Your name might start with ka, kha, ga, or nga.",
           "တနင်္လာနေ့ မွေးသလား။ သင့်နာမည်က က၊ ခ၊ ဂ၊ ဃ ဒါမှမဟုတ် င နဲ့ စနိုင်ပါတယ်။",
           say="Born on a Monday? Your name might start with kah, khah, gah, or ngah."),
+        L("Each weekday has its own letters. Born on a Saturday? Your name might start with ta, hta, da, or na.",
+          "နေ့တိုင်းမှာ ကိုယ်ပိုင်စာလုံးတွေ ရှိပါတယ်။ စနေနေ့ မွေးသလား။ သင့်နာမည်က တ၊ ထ၊ ဒ၊ ဓ ဒါမှမဟုတ် န နဲ့ စနိုင်ပါတယ်။",
+          say="Each weekday has its own letters. Born on a Saturday? Your name might start with tah, htah, dah, or nah."),
+        L("So two brothers born on different days can have names that look nothing alike.",
+          "ဒါကြောင့် မတူညီတဲ့နေ့တွေမှာ မွေးတဲ့ ညီအစ်ကိုနှစ်ယောက်ဟာ လုံးဝမတူတဲ့ နာမည်တွေ ရှိနိုင်ပါတယ်။"),
     ], .6),
     known=story([
         {"big": "U · Daw · Ko · Ma · *Maung*"},
