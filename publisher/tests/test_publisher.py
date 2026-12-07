@@ -324,3 +324,12 @@ def test_sign_in_round_trip_works_across_hosts(monkeypatch):
     assert store.get_account("tiktok")["name"] == "Me"
     r = b.get("/auth/tiktok/callback", params={"code": "C", "state": q["state"][0]}, follow_redirects=False)
     assert "expired" in r.headers["location"]                         # single use
+
+
+def test_tiktok_403_guidelines_is_explained(monkeypatch):
+    def handler(req):
+        return httpx.Response(403, json={"error": {"code": "access_denied",
+                                                   "message": "Please review our integration guidelines at x"}})
+    fake_client(monkeypatch, tiktok, handler)
+    with pytest.raises(PublishError, match="Only me"):
+        tiktok.TikTok().creator_info({"access_token": "t", "expires_at": time.time() + 99})

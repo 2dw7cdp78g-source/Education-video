@@ -12,18 +12,40 @@ MIN_CHUNK = 5 * 1024 * 1024
 CHUNK = 10 * 1024 * 1024
 
 
+UNREVIEWED = ("TikTok hasn't reviewed this app yet, so it only allows posts from a Private TikTok "
+              "account with 'Who can see it' set to 'Only me'. Either switch your TikTok account to "
+              "Private (Settings and privacy > Privacy) and choose 'Only me', or set Mode to "
+              "'Send to my TikTok inbox' and finish the post in the TikTok app")
+EXPLAIN = {
+    "unaudited_client_can_only_post_to_private_accounts": UNREVIEWED,
+    "privacy_level_option_mismatch": "That 'Who can see it' choice isn't allowed for your account. Pick another one",
+    "spam_risk_too_many_posts": "TikTok's daily posting limit for this app was reached. Try again tomorrow",
+    "spam_risk_user_banned_from_posting": "TikTok has blocked posting from this account for now",
+    "url_ownership_unverified": "TikTok wants the video's web address verified (not used by this app)",
+}
+
+
 def tt_check(resp, what):
-    """TikTok answers HTTP 200 with error.code != 'ok' for some failures."""
-    data = check(resp, what)
-    err = data.get("error") or {}
-    if err.get("code") not in (None, "ok"):
-        msg = err.get("message") or err["code"]
-        if err["code"] == "unaudited_client_can_only_post_to_private_accounts":
-            msg = ("until TikTok approves your app's audit, Direct Post only works when your TikTok "
-                   "account is set to Private. Switch the account to Private, or use 'Send to TikTok "
-                   "inbox' mode")
+    """TikTok reports problems in error.code, both with HTTP errors and with HTTP 200."""
+    try:
+        body = resp.json()
+    except ValueError:
+        body = {}
+    err = body.get("error") if isinstance(body, dict) else None
+    err = err if isinstance(err, dict) else {}
+    code = err.get("code")
+    if code not in (None, "ok") or resp.status_code >= 400:
+        if code in EXPLAIN:
+            msg = EXPLAIN[code]
+        elif resp.status_code == 403 and "guideline" in (err.get("message") or ""):
+            msg = UNREVIEWED + f" (TikTok said: {err.get('message')}; code {code})"
+        elif code:
+            msg = f"{err.get('message') or code} (code {code})"
+        else:
+            check(resp, what)   # raises with the HTTP details
+            msg = "unknown error"
         raise PublishError(f"{what} failed: {msg}")
-    return data.get("data", data)
+    return body.get("data", body)
 
 
 def chunk_plan(size):
