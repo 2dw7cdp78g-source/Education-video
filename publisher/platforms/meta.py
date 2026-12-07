@@ -44,14 +44,15 @@ class _Meta(Platform):
     def setup_hint(self):
         return "Set META_APP_ID and META_APP_SECRET in publisher/.env"
 
-    def auth_url(self, state):
-        return f"https://www.facebook.com/{config.GRAPH_VERSION}/dialog/oauth?" + urlencode({
-            "client_id": config.META_APP_ID,
-            "redirect_uri": config.redirect_uri("meta"),
-            "state": state,
-            "scope": ",".join(SCOPES),
-            "response_type": "code",
-        })
+    def auth_url(self, state, verifier=None):
+        params = {"client_id": config.META_APP_ID, "redirect_uri": config.redirect_uri("meta"),
+                  "state": state, "response_type": "code"}
+        if config.META_CONFIG_ID:
+            # Facebook Login for Business: the permissions live in the configuration.
+            params["config_id"] = config.META_CONFIG_ID
+        else:
+            params["scope"] = ",".join(SCOPES)
+        return f"https://www.facebook.com/{config.GRAPH_VERSION}/dialog/oauth?" + urlencode(params)
 
     def handle_callback(self, code, state_data):
         with client() as c:

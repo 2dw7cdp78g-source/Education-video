@@ -76,7 +76,7 @@ class Platform:
     def setup_hint(self):
         return "Add this platform's app credentials to publisher/.env"
 
-    def auth_url(self, state):
+    def auth_url(self, state, verifier=None):
         raise NotImplementedError
 
     def handle_callback(self, code, state_data):

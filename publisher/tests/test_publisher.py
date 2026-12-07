@@ -276,3 +276,30 @@ def test_facebook_video_sends_thumbnail(monkeypatch, tmp_path):
     account = {"pages": [{"id": "P", "name": "Page", "token": "PT", "ig": None}], "page_id": "P"}
     res = meta.Facebook().publish(account, video, {"title": "t", "thumbnail": str(thumb)}, lambda p, m: None)
     assert res["url"].endswith("v=V9")
+
+
+def test_tiktok_desktop_pkce(monkeypatch):
+    import hashlib
+    from urllib.parse import parse_qs, urlparse
+    monkeypatch.setattr(config, "TIKTOK_DESKTOP", True)
+    q = parse_qs(urlparse(tiktok.TikTok().auth_url("st", "v" * 64)).query)
+    assert q["code_challenge"] == [hashlib.sha256(b"v" * 64).hexdigest()]
+    assert q["redirect_uri"] == ["http://localhost:8000/auth/tiktok/callback"]
+    sent = {}
+
+    def handler(req):
+        if req.url.path.endswith("/oauth/token/"):
+            sent.update(parse_qs(req.content.decode()))
+            return httpx.Response(200, json={"access_token": "a", "refresh_token": "r", "expires_in": 86400,
+                                             "open_id": "o"})
+        return httpx.Response(200, json={"error": {"code": "ok"}, "data": {"user": {"display_name": "Me"}}})
+    fake_client(monkeypatch, tiktok, handler)
+    acct = tiktok.TikTok().handle_callback("CODE", {"verifier": "v" * 64})
+    assert sent["code_verifier"] == ["v" * 64] and acct["name"] == "Me"
+
+
+def test_meta_config_id(monkeypatch):
+    from urllib.parse import parse_qs, urlparse
+    monkeypatch.setattr(config, "META_CONFIG_ID", "123")
+    q = parse_qs(urlparse(meta.Facebook().auth_url("st")).query)
+    assert q["config_id"] == ["123"] and "scope" not in q

@@ -46,6 +46,7 @@ GRAPH_VERSION = env("META_GRAPH_VERSION", "v24.0")
 
 TIKTOK_CLIENT_KEY = env("TIKTOK_CLIENT_KEY")
 TIKTOK_CLIENT_SECRET = env("TIKTOK_CLIENT_SECRET")
+META_CONFIG_ID = env("META_CONFIG_ID")  # only for "Facebook Login for Business" configurations
 
 
 def redirect_uri(platform):
@@ -54,3 +55,8 @@ def redirect_uri(platform):
 
 def is_local_url(url):
     return any(h in url for h in ("://localhost", "://127.0.0.1", "://[::1]"))
+
+
+# TikTok only allows http://localhost redirects for apps registered as "Desktop", which must use PKCE.
+_tt = env("TIKTOK_DESKTOP", "auto").lower()
+TIKTOK_DESKTOP = is_local_url(BASE_URL) if _tt == "auto" else _tt in ("1", "true", "yes")

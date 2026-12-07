@@ -43,7 +43,7 @@ class YouTube(Platform):
     def setup_hint(self):
         return "Set GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET in publisher/.env"
 
-    def auth_url(self, state):
+    def auth_url(self, state, verifier=None):
         return AUTH_URL + "?" + urlencode({
             "client_id": config.GOOGLE_CLIENT_ID,
             "redirect_uri": config.redirect_uri(self.name),

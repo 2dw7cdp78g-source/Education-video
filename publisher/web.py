@@ -120,8 +120,10 @@ def auth_start(flow: str, request: Request):
     if not p.configured():
         raise HTTPException(400, p.setup_hint())
     state = secrets.token_urlsafe(24)
+    verifier = secrets.token_urlsafe(64)[:64]   # PKCE, used by TikTok desktop sign-in
     request.session[f"oauth_{flow}"] = state
-    return RedirectResponse(p.auth_url(state))
+    request.session[f"pkce_{flow}"] = verifier
+    return RedirectResponse(p.auth_url(state, verifier))
 
 
 @app.get("/auth/{flow}/callback", response_class=HTMLResponse)
@@ -131,12 +133,13 @@ def auth_callback(flow: str, request: Request, code: str = "", state: str = "", 
     if not p:
         raise HTTPException(404)
     expected = request.session.pop(f"oauth_{flow}", None)
+    verifier = request.session.pop(f"pkce_{flow}", None)
     if error:
         return _back(f"Sign-in was cancelled or refused: {error_description or error}")
     if not expected or not hmac.compare_digest(expected, state) or not code:
         return _back("The sign-in link expired. Try connecting again.")
     try:
-        account = p.handle_callback(code, {})
+        account = p.handle_callback(code, {"verifier": verifier})
     except PublishError as e:
         return _back(str(e))
     store.save_account(getattr(p, "account_key", p.name), account)

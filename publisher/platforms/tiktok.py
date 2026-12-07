@@ -1,4 +1,5 @@
 """TikTok Content Posting API: Direct Post, or Upload (sends a draft to your TikTok inbox)."""
+import hashlib
 import time
 from urllib.parse import urlencode
 
@@ -55,14 +56,19 @@ class TikTok(Platform):
     def setup_hint(self):
         return "Set TIKTOK_CLIENT_KEY and TIKTOK_CLIENT_SECRET in publisher/.env"
 
-    def auth_url(self, state):
-        return "https://www.tiktok.com/v2/auth/authorize/?" + urlencode({
+    def auth_url(self, state, verifier=None):
+        params = {
             "client_key": config.TIKTOK_CLIENT_KEY,
             "scope": ",".join(SCOPES),
             "response_type": "code",
             "redirect_uri": config.redirect_uri(self.name),
             "state": state,
-        })
+        }
+        if config.TIKTOK_DESKTOP and verifier:
+            # TikTok's desktop flow expects the SHA-256 of the verifier as hex (not base64url).
+            params["code_challenge"] = hashlib.sha256(verifier.encode()).hexdigest()
+            params["code_challenge_method"] = "S256"
+        return "https://www.tiktok.com/v2/auth/authorize/?" + urlencode(params)
 
     def _token_request(self, **form):
         with client() as c:
@@ -79,8 +85,10 @@ class TikTok(Platform):
                 "open_id": tok.get("open_id", "")}
 
     def handle_callback(self, code, state_data):
+        extra = {"code_verifier": state_data["verifier"]} \
+            if config.TIKTOK_DESKTOP and state_data.get("verifier") else {}
         account = self._token_request(code=code, grant_type="authorization_code",
-                                      redirect_uri=config.redirect_uri(self.name))
+                                      redirect_uri=config.redirect_uri(self.name), **extra)
         with client() as c:
             info = tt_check(c.get(f"{API}/user/info/", params={"fields": "open_id,display_name"},
                                   headers={"Authorization": f"Bearer {account['access_token']}"}),
