@@ -157,17 +157,30 @@ class Instagram(_Meta):
         if not page["ig"]:
             raise PublishError(f"The Page '{page['name']}' has no Instagram professional account linked. "
                                "Link one in Instagram settings (Account type: Business or Creator).")
-        ig, token = page["ig"]["id"], page["token"]
+        ig = page["ig"]["id"]
+        # Try the Page token first; some accounts only accept the upload with the user token.
+        tokens = [page["token"]] + ([account["user_token"]] if account.get("user_token") else [])
         with client() as c:
-            container = check(c.post(graph(f"{ig}/media"), data={
-                "media_type": "REELS", "upload_type": "resumable",
-                "caption": (opts.get("caption") or "")[:2200],
-                "share_to_feed": "true" if opts.get("share_to_feed", True) else "false",
-                **({"thumb_offset": str(opts["cover_ms"])} if opts.get("cover_ms") is not None else {}),
-                "access_token": token}), "Creating the Instagram post")
-            cid = container["id"]
-            report(0.1, "Uploading to Instagram")
-            rupload(c, container["uri"], token, video, "Instagram upload")
+            errors = []
+            for attempt, token in enumerate(tokens):
+                container = check(c.post(graph(f"{ig}/media"), data={
+                    "media_type": "REELS", "upload_type": "resumable",
+                    "caption": (opts.get("caption") or "")[:2200],
+                    "share_to_feed": "true" if opts.get("share_to_feed", True) else "false",
+                    **({"thumb_offset": str(opts["cover_ms"])} if opts.get("cover_ms") is not None else {}),
+                    "access_token": token}), "Creating the Instagram post")
+                cid = container["id"]
+                report(0.1, "Uploading to Instagram" + (" (second try)" if attempt else ""))
+                try:
+                    rupload(c, container["uri"], token, video, "Instagram upload")
+                    break
+                except PublishError as e:
+                    errors.append(str(e))
+            else:
+                raise PublishError(
+                    f"{errors[-1]}. Instagram refused the video file. Check that it is an MP4 with H.264 "
+                    "video and AAC audio, 3 s to 15 min, at most 60 fps and under 300 MB. If it is, "
+                    "disconnect and reconnect Facebook, making sure to tick your Instagram account.")
 
             def finished():
                 st = check(c.get(graph(cid), params={"fields": "status_code,status", "access_token": token}),

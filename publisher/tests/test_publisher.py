@@ -333,3 +333,30 @@ def test_tiktok_403_guidelines_is_explained(monkeypatch):
     fake_client(monkeypatch, tiktok, handler)
     with pytest.raises(PublishError, match="Only me"):
         tiktok.TikTok().creator_info({"access_token": "t", "expires_at": time.time() + 99})
+
+
+def test_instagram_retries_upload_with_user_token(monkeypatch, tmp_path):
+    video = tmp_path / "v.mp4"
+    video.write_bytes(b"a" * 100)
+    seen = []
+
+    def handler(req):
+        p = req.url.path
+        if p.endswith("/IG/media"):
+            return httpx.Response(200, json={"id": "C1", "uri": "https://rupload.facebook.com/ig-api-upload/v24.0/C1"})
+        if "rupload" in str(req.url):
+            seen.append(req.headers["Authorization"])
+            if req.headers["Authorization"] == "OAuth PT":
+                return httpx.Response(400, json={"debug_info": {"type": "ProcessingFailedError"}})
+            return httpx.Response(200, json={"success": True})
+        if p.endswith("/C1"):
+            return httpx.Response(200, json={"status_code": "FINISHED"})
+        if p.endswith("/media_publish"):
+            return httpx.Response(200, json={"id": "M1"})
+        return httpx.Response(200, json={"permalink": "https://instagram.com/reel/y"})
+
+    fake_client(monkeypatch, meta, handler)
+    account = {"user_token": "UT", "pages": [{"id": "P", "name": "Page", "token": "PT",
+                                              "ig": {"id": "IG", "username": "me"}}], "page_id": "P"}
+    res = meta.Instagram().publish(account, video, {"caption": "hi"}, lambda p, m: None)
+    assert seen == ["OAuth PT", "OAuth UT"] and res["url"].endswith("/y")
