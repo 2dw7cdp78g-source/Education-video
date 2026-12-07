@@ -49,7 +49,10 @@ def logged_in(request):
 @app.middleware("http")
 async def require_login(request: Request, call_next):
     path = request.url.path
-    if path.startswith(("/static/", "/login")) or logged_in(request):
+    # Sign-in callbacks are protected by their single-use state instead, because a platform may
+    # send the browser back to 127.0.0.1 while the app's cookie belongs to localhost.
+    if path.startswith(("/static/", "/login")) or (path.startswith("/auth/") and path.endswith("/callback")) \
+            or logged_in(request):
         return await call_next(request)
     if path.startswith("/api/"):
         return JSONResponse({"detail": "Sign in first"}, status_code=401)
@@ -121,9 +124,16 @@ def auth_start(flow: str, request: Request):
         raise HTTPException(400, p.setup_hint())
     state = secrets.token_urlsafe(24)
     verifier = secrets.token_urlsafe(64)[:64]   # PKCE, used by TikTok desktop sign-in
-    request.session[f"oauth_{flow}"] = state
-    request.session[f"pkce_{flow}"] = verifier
+    now = time.time()
+    for old in [k for k, v in _pending.items() if now - v["at"] > 900]:
+        _pending.pop(old, None)
+    _pending[state] = {"flow": flow, "verifier": verifier, "at": now}
     return RedirectResponse(p.auth_url(state, verifier))
+
+
+# Sign-ins in progress, keyed by their random state (kept here rather than in the cookie,
+# so the return trip works even if it lands on 127.0.0.1 instead of localhost).
+_pending = {}
 
 
 @app.get("/auth/{flow}/callback", response_class=HTMLResponse)
@@ -132,23 +142,23 @@ def auth_callback(flow: str, request: Request, code: str = "", state: str = "", 
     p = AUTH.get(flow)
     if not p:
         raise HTTPException(404)
-    expected = request.session.pop(f"oauth_{flow}", None)
-    verifier = request.session.pop(f"pkce_{flow}", None)
+    pending = _pending.pop(state, None) if state else None
     if error:
         return _back(f"Sign-in was cancelled or refused: {error_description or error}")
-    if not expected or not hmac.compare_digest(expected, state) or not code:
+    if not pending or pending["flow"] != flow or time.time() - pending["at"] > 900 or not code:
         return _back("The sign-in link expired. Try connecting again.")
+    verifier = pending["verifier"]
     try:
         account = p.handle_callback(code, {"verifier": verifier})
     except PublishError as e:
         return _back(str(e))
     store.save_account(getattr(p, "account_key", p.name), account)
-    return RedirectResponse("/?connected=" + flow)
+    return RedirectResponse(f"{config.BASE_URL}/?connected={flow}")
 
 
 def _back(message):
     from urllib.parse import quote
-    return RedirectResponse("/?error=" + quote(message[:500]))
+    return RedirectResponse(f"{config.BASE_URL}/?error=" + quote(message[:500]))
 
 
 @app.post("/api/disconnect/{flow}")

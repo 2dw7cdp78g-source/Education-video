@@ -50,7 +50,8 @@ META_CONFIG_ID = env("META_CONFIG_ID")  # only for "Facebook Login for Business"
 
 
 def redirect_uri(platform):
-    return f"{BASE_URL}/auth/{platform}/callback"
+    # A platform can be given its own return address, e.g. TIKTOK_REDIRECT_URI=http://127.0.0.1:8000/...
+    return env(f"{platform.upper()}_REDIRECT_URI") or f"{BASE_URL}/auth/{platform}/callback"
 
 
 def is_local_url(url):

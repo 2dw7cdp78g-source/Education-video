@@ -303,3 +303,24 @@ def test_meta_config_id(monkeypatch):
     monkeypatch.setattr(config, "META_CONFIG_ID", "123")
     q = parse_qs(urlparse(meta.Facebook().auth_url("st")).query)
     assert q["config_id"] == ["123"] and "scope" not in q
+
+
+def test_sign_in_round_trip_works_across_hosts(monkeypatch):
+    from urllib.parse import parse_qs, urlparse
+    from publisher import web
+    monkeypatch.setattr(config, "APP_PASSWORD", "pw")   # callback must still work without the cookie
+    monkeypatch.setenv("TIKTOK_REDIRECT_URI", "http://127.0.0.1:8000/auth/tiktok/callback")
+    got = {}
+    monkeypatch.setattr(tiktok.TikTok, "handle_callback", lambda self, code, data: got.update(code=code, **data) or {"name": "Me"})
+    a = TestClient(web.app, base_url="http://localhost:8000")
+    a.post("/login", data={"password": "pw"})
+    loc = a.get("/auth/tiktok/start", follow_redirects=False).headers["location"]
+    q = parse_qs(urlparse(loc).query)
+    assert q["redirect_uri"] == ["http://127.0.0.1:8000/auth/tiktok/callback"]
+    b = TestClient(web.app, base_url="http://127.0.0.1:8000")       # no cookie on this host
+    r = b.get("/auth/tiktok/callback", params={"code": "C", "state": q["state"][0]}, follow_redirects=False)
+    assert r.headers["location"] == "http://localhost:8000/?connected=tiktok"
+    assert got["code"] == "C" and len(got["verifier"]) == 64
+    assert store.get_account("tiktok")["name"] == "Me"
+    r = b.get("/auth/tiktok/callback", params={"code": "C", "state": q["state"][0]}, follow_redirects=False)
+    assert "expired" in r.headers["location"]                         # single use
