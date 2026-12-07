@@ -360,3 +360,43 @@ def test_instagram_retries_upload_with_user_token(monkeypatch, tmp_path):
                                               "ig": {"id": "IG", "username": "me"}}], "page_id": "P"}
     res = meta.Instagram().publish(account, video, {"caption": "hi"}, lambda p, m: None)
     assert seen == ["OAuth PT", "OAuth UT"] and res["url"].endswith("/y")
+
+
+def test_instagram_falls_back_to_hidden_facebook_copy(monkeypatch, tmp_path):
+    video = tmp_path / "v.mp4"
+    video.write_bytes(b"a" * 100)
+    calls = []
+
+    def handler(req):
+        p, q = req.url.path, req.url.params
+        calls.append((req.method, p))
+        if p.endswith("/IG/media"):
+            body = req.content.decode()
+            if "video_url=" in body:
+                assert "cdn.example%2Fv.mp4" in body
+                return httpx.Response(200, json={"id": "C2"})
+            return httpx.Response(200, json={"id": "C1", "uri": "https://rupload.facebook.com/ig-api-upload/v24.0/C1"})
+        if "rupload" in str(req.url):
+            return httpx.Response(400, json={"debug_info": {"type": "ProcessingFailedError"}})
+        if p.endswith("/P/videos"):
+            assert b'name="published"' in req.content and b"false" in req.content
+            return httpx.Response(200, json={"id": "HV"})
+        if p.endswith("/HV") and req.method == "GET":
+            return httpx.Response(200, json={"source": "https://cdn.example/v.mp4", "status": {"video_status": "ready"}})
+        if p.endswith("/HV") and req.method == "DELETE":
+            return httpx.Response(200, json={"success": True})
+        if p.endswith("/C2"):
+            return httpx.Response(200, json={"status_code": "FINISHED"})
+        if p.endswith("/media_publish"):
+            assert "creation_id=C2" in req.content.decode()
+            return httpx.Response(200, json={"id": "M1"})
+        if p.endswith("/M1"):
+            return httpx.Response(200, json={"permalink": "https://instagram.com/reel/z"})
+        raise AssertionError(req.url)
+
+    fake_client(monkeypatch, meta, handler)
+    account = {"user_token": "UT", "pages": [{"id": "P", "name": "Page", "token": "PT",
+                                              "ig": {"id": "IG", "username": "me"}}], "page_id": "P"}
+    res = meta.Instagram().publish(account, video, {"caption": "hi"}, lambda p, m: None)
+    assert res["url"].endswith("/z")
+    assert ("DELETE", "/v24.0/HV") in calls          # hidden copy cleaned up

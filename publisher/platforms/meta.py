@@ -158,47 +158,85 @@ class Instagram(_Meta):
             raise PublishError(f"The Page '{page['name']}' has no Instagram professional account linked. "
                                "Link one in Instagram settings (Account type: Business or Creator).")
         ig = page["ig"]["id"]
-        # Try the Page token first; some accounts only accept the upload with the user token.
         tokens = [page["token"]] + ([account["user_token"]] if account.get("user_token") else [])
         with client() as c:
-            errors = []
-            for attempt, token in enumerate(tokens):
+            cid, token, hidden = None, page["token"], None
+            # 1) Direct (resumable) upload. Some accounts only accept it with the user token.
+            for attempt, tok in enumerate(tokens):
                 container = check(c.post(graph(f"{ig}/media"), data={
-                    "media_type": "REELS", "upload_type": "resumable",
-                    "caption": (opts.get("caption") or "")[:2200],
-                    "share_to_feed": "true" if opts.get("share_to_feed", True) else "false",
-                    **({"thumb_offset": str(opts["cover_ms"])} if opts.get("cover_ms") is not None else {}),
-                    "access_token": token}), "Creating the Instagram post")
-                cid = container["id"]
+                    **self._fields(opts), "upload_type": "resumable", "access_token": tok}),
+                    "Creating the Instagram post")
                 report(0.1, "Uploading to Instagram" + (" (second try)" if attempt else ""))
                 try:
-                    rupload(c, container["uri"], token, video, "Instagram upload")
+                    rupload(c, container["uri"], tok, video, "Instagram upload")
+                    cid, token = container["id"], tok
                     break
-                except PublishError as e:
-                    errors.append(str(e))
-            else:
-                raise PublishError(
-                    f"{errors[-1]}. Instagram refused the video file. Check that it is an MP4 with H.264 "
-                    "video and AAC audio, 3 s to 15 min, at most 60 fps and under 300 MB. If it is, "
-                    "disconnect and reconnect Facebook, making sure to tick your Instagram account.")
+                except PublishError:
+                    pass
+            try:
+                # 2) Fallback: give Instagram a link to a hidden copy on the Facebook Page.
+                if not cid:
+                    report(0.15, "Instagram refused the direct upload; trying another way")
+                    hidden, url = self._hidden_copy(c, page, video, report)
+                    container = check(c.post(graph(f"{ig}/media"), data={
+                        **self._fields(opts), "video_url": url, "access_token": token}),
+                        "Creating the Instagram post from the link")
+                    cid = container["id"]
 
-            def finished():
-                st = check(c.get(graph(cid), params={"fields": "status_code,status", "access_token": token}),
-                           "Checking the Instagram upload")
-                code = st.get("status_code")
-                if code in ("ERROR", "EXPIRED"):
-                    raise PublishError(f"Instagram couldn't process the video: {st.get('status', code)}. "
-                                       "Reels must be MP4/MOV, H.264, 3 s to 15 min.")
-                return code in ("FINISHED", "PUBLISHED")
-            report(0.6, "Instagram is processing the video")
-            wait_until(finished, "Instagram to process the video", every=8)
+                def finished():
+                    st = check(c.get(graph(cid), params={"fields": "status_code,status", "access_token": token}),
+                               "Checking the Instagram upload")
+                    code = st.get("status_code")
+                    if code in ("ERROR", "EXPIRED"):
+                        raise PublishError(f"Instagram couldn't process the video: {st.get('status', code)}. "
+                                           "Reels must be MP4 (H.264 video, AAC audio), 3 s to 15 min, "
+                                           "at most 60 fps.")
+                    return code in ("FINISHED", "PUBLISHED")
+                report(0.6, "Instagram is processing the video")
+                wait_until(finished, "Instagram to process the video", every=8)
 
-            report(0.9, "Publishing")
-            media = check(c.post(graph(f"{ig}/media_publish"),
-                                 data={"creation_id": cid, "access_token": token}), "Publishing on Instagram")
-            link = check(c.get(graph(media["id"]), params={"fields": "permalink", "access_token": token}),
-                         "Reading the post link")
+                report(0.9, "Publishing")
+                media = check(c.post(graph(f"{ig}/media_publish"),
+                                     data={"creation_id": cid, "access_token": token}), "Publishing on Instagram")
+                link = check(c.get(graph(media["id"]), params={"fields": "permalink", "access_token": token}),
+                             "Reading the post link")
+            finally:
+                if hidden:
+                    try:  # remove the hidden Facebook copy; it was only a stepping stone
+                        c.delete(graph(hidden), params={"access_token": page["token"]})
+                    except Exception:
+                        pass
         return {"url": link.get("permalink", "")}
+
+    @staticmethod
+    def _fields(opts):
+        return {"media_type": "REELS",
+                "caption": (opts.get("caption") or "")[:2200],
+                "share_to_feed": "true" if opts.get("share_to_feed", True) else "false",
+                **({"thumb_offset": str(opts["cover_ms"])} if opts.get("cover_ms") is not None else {})}
+
+    def _hidden_copy(self, c, page, video, report):
+        """Upload an unpublished video to the Page and return (video_id, its download link)."""
+        with open(video, "rb") as f:
+            vid = check(c.post(
+                f"https://graph-video.facebook.com/{config.GRAPH_VERSION}/{page['id']}/videos",
+                data={"published": "false", "access_token": page["token"]},
+                files={"source": (video.name, f, "video/mp4")}),
+                "Uploading a hidden copy to your Facebook Page")["id"]
+        report(0.3, "Waiting for Facebook to prepare the link")
+        found = {}
+
+        def ready():
+            info = check(c.get(graph(vid), params={"fields": "source,status", "access_token": page["token"]}),
+                         "Reading the hidden copy")
+            if (info.get("status") or {}).get("video_status") == "error":
+                raise PublishError("Facebook couldn't process the video, so Instagram can't use it either")
+            if info.get("source") and (info.get("status") or {}).get("video_status") in (None, "ready"):
+                found["url"] = info["source"]
+                return True
+            return False
+        wait_until(ready, "Facebook to prepare the video link", every=6)
+        return vid, found["url"]
 
 
 def set_page(page_id):
