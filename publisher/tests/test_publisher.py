@@ -127,6 +127,7 @@ def test_password_required(monkeypatch):
 # ---------------------------------------------------------------- uploaders against fake APIs
 def fake_client(monkeypatch, module, handler):
     monkeypatch.setattr(module, "client", lambda: httpx.Client(transport=httpx.MockTransport(handler)))
+    monkeypatch.setattr(meta, "instagram_safe", lambda video, report=None: video)  # fake bytes aren't video
     monkeypatch.setattr("publisher.platforms.base.time.sleep", lambda s: None)
 
 
@@ -400,3 +401,19 @@ def test_instagram_falls_back_to_hidden_facebook_copy(monkeypatch, tmp_path):
     res = meta.Instagram().publish(account, video, {"caption": "hi"}, lambda p, m: None)
     assert res["url"].endswith("/z")
     assert ("DELETE", "/v24.0/HV") in calls          # hidden copy cleaned up
+
+
+def test_instagram_conversion(tmp_path):
+    import subprocess
+    from publisher.convert import ffmpeg_exe, instagram_safe
+    exe = ffmpeg_exe()
+    if not exe:
+        pytest.skip("no ffmpeg")
+    src = tmp_path / "in.mov"
+    subprocess.run([exe, "-loglevel", "error", "-f", "lavfi", "-i", "testsrc2=s=1440x2560:r=50", "-t", "1",
+                    "-pix_fmt", "yuv444p", str(src)], check=True)
+    out = instagram_safe(src)
+    assert out != src and out.suffix == ".mp4" and out.stat().st_size > 0
+    info = subprocess.run([exe, "-hide_banner", "-i", str(out)], capture_output=True, text=True).stderr
+    assert "h264" in info and "yuv420p" in info and "1080x1920" in info and "aac" in info and "30 fps" in info
+    assert instagram_safe(src) == out          # cached

@@ -78,3 +78,4 @@ Each platform needs a free developer app. You put its keys in `publisher/.env`, 
 - `web.py`: the page, sign-ins, posting API. `jobs.py`: runs uploads in parallel.
 - `episodes.py`: turns `output/<id>/` into ready-made text for each platform.
 - Tests: `python3 -m pytest publisher/tests` (uses fake platform APIs, uploads nothing).
+- `convert.py`: before Instagram uploads, videos are converted to H.264 + AAC, 30 fps, max 1080 px wide (uses ffmpeg, installed with the app via imageio-ffmpeg).

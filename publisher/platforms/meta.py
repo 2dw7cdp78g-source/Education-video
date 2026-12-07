@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 
 from .. import config, store
+from ..convert import instagram_safe
 from .base import Platform, PublishError, NotConnected, check, client, read_chunks, wait_until
 
 SCOPES = ["pages_show_list", "pages_read_engagement", "pages_manage_posts",
@@ -158,6 +159,7 @@ class Instagram(_Meta):
             raise PublishError(f"The Page '{page['name']}' has no Instagram professional account linked. "
                                "Link one in Instagram settings (Account type: Business or Creator).")
         ig = page["ig"]["id"]
+        video = instagram_safe(video, report)
         tokens = [page["token"]] + ([account["user_token"]] if account.get("user_token") else [])
         with client() as c:
             cid, token, hidden = None, page["token"], None
