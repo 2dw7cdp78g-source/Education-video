@@ -417,3 +417,33 @@ def test_instagram_conversion(tmp_path):
     info = subprocess.run([exe, "-hide_banner", "-i", str(out)], capture_output=True, text=True).stderr
     assert "h264" in info and "yuv420p" in info and "1080x1920" in info and "aac" in info and "30 fps" in info
     assert instagram_safe(src) == out          # cached
+
+
+def test_instagram_reports_every_attempt(monkeypatch, tmp_path):
+    video = tmp_path / "v.mp4"
+    video.write_bytes(b"a" * 100)
+
+    def handler(req):
+        p = req.url.path
+        if p.endswith("/IG/media"):
+            if "video_url=" in req.content.decode():
+                return httpx.Response(200, json={"id": "C2"})
+            return httpx.Response(200, json={"id": "C1", "uri": "https://rupload.facebook.com/ig-api-upload/v24.0/C1"})
+        if "rupload" in str(req.url):
+            return httpx.Response(200, json={"success": True})
+        if p.endswith("/C1") or p.endswith("/C2"):
+            return httpx.Response(200, json={"status_code": "ERROR", "status": "Error: code 2207076"})
+        if p.endswith("/P/videos"):
+            return httpx.Response(200, json={"id": "HV"})
+        if p.endswith("/HV"):
+            return httpx.Response(200, json={"source": "https://cdn.example/v.mp4", "status": {"video_status": "ready"}})
+        raise AssertionError(req.url)
+
+    fake_client(monkeypatch, meta, handler)
+    account = {"user_token": "UT", "pages": [{"id": "P", "name": "Page", "token": "PT",
+                                              "ig": {"id": "IG", "username": "me"}}], "page_id": "P"}
+    with pytest.raises(PublishError) as e:
+        meta.Instagram().publish(account, video, {"caption": "hi", "cover_ms": 1000}, lambda p, m: None)
+    msg = str(e.value)
+    assert "direct upload (Page token): uploaded, then processing failed" in msg
+    assert "link via Facebook: processing failed" in msg and "App version" in msg

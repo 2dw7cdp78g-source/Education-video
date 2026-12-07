@@ -95,7 +95,7 @@ def logout(request: Request):
 # ---------------------------------------------------------------- accounts
 @app.get("/api/status")
 def status():
-    out = {"dry_run": config.DRY_RUN, "base_url": config.BASE_URL, "password": bool(config.APP_PASSWORD),
+    out = {"version": config.VERSION, "dry_run": config.DRY_RUN, "base_url": config.BASE_URL, "password": bool(config.APP_PASSWORD),
            "platforms": []}
     for name, p in PLATFORMS.items():
         account = store.get_account(account_key(name))

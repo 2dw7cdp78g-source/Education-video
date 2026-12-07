@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlencode
 
 from .. import config, store
-from ..convert import instagram_safe
+from ..convert import describe_video, instagram_safe
 from .base import Platform, PublishError, NotConnected, check, client, read_chunks, wait_until
 
 SCOPES = ["pages_show_list", "pages_read_engagement", "pages_manage_posts",
@@ -159,56 +159,78 @@ class Instagram(_Meta):
             raise PublishError(f"The Page '{page['name']}' has no Instagram professional account linked. "
                                "Link one in Instagram settings (Account type: Business or Creator).")
         ig = page["ig"]["id"]
+        original = video
         video = instagram_safe(video, report)
-        tokens = [page["token"]] + ([account["user_token"]] if account.get("user_token") else [])
+        tried = []          # what happened at each attempt, for the error message
+        hidden = None
+        fields = self._fields(opts)
+        tokens = [("Page", page["token"])] + ([("user", account["user_token"])] if account.get("user_token") else [])
+
         with client() as c:
-            cid, token, hidden = None, page["token"], None
-            # 1) Direct (resumable) upload. Some accounts only accept it with the user token.
-            for attempt, tok in enumerate(tokens):
-                container = check(c.post(graph(f"{ig}/media"), data={
-                    **self._fields(opts), "upload_type": "resumable", "access_token": tok}),
-                    "Creating the Instagram post")
-                report(0.1, "Uploading to Instagram" + (" (second try)" if attempt else ""))
-                try:
-                    rupload(c, container["uri"], tok, video, "Instagram upload")
-                    cid, token = container["id"], tok
-                    break
-                except PublishError:
-                    pass
-            try:
-                # 2) Fallback: give Instagram a link to a hidden copy on the Facebook Page.
-                if not cid:
-                    report(0.15, "Instagram refused the direct upload; trying another way")
-                    hidden, url = self._hidden_copy(c, page, video, report)
-                    container = check(c.post(graph(f"{ig}/media"), data={
-                        **self._fields(opts), "video_url": url, "access_token": token}),
-                        "Creating the Instagram post from the link")
-                    cid = container["id"]
+            def process_and_publish(cid, token):
+                """Wait for Instagram to process the container. Returns the permalink, or None on ERROR."""
+                state = {}
 
                 def finished():
                     st = check(c.get(graph(cid), params={"fields": "status_code,status", "access_token": token}),
                                "Checking the Instagram upload")
-                    code = st.get("status_code")
-                    if code in ("ERROR", "EXPIRED"):
-                        raise PublishError(f"Instagram couldn't process the video: {st.get('status', code)}. "
-                                           "Reels must be MP4 (H.264 video, AAC audio), 3 s to 15 min, "
-                                           "at most 60 fps.")
-                    return code in ("FINISHED", "PUBLISHED")
+                    state.update(st)
+                    return st.get("status_code") in ("FINISHED", "PUBLISHED", "ERROR", "EXPIRED")
                 report(0.6, "Instagram is processing the video")
                 wait_until(finished, "Instagram to process the video", every=8)
-
+                if state.get("status_code") != "FINISHED" and state.get("status_code") != "PUBLISHED":
+                    return None, state.get("status") or state.get("status_code")
                 report(0.9, "Publishing")
                 media = check(c.post(graph(f"{ig}/media_publish"),
                                      data={"creation_id": cid, "access_token": token}), "Publishing on Instagram")
                 link = check(c.get(graph(media["id"]), params={"fields": "permalink", "access_token": token}),
                              "Reading the post link")
+                return link.get("permalink", "") or "https://www.instagram.com/", None
+
+            try:
+                # 1) Direct upload, first with the Page token, then with the user token.
+                for who, tok in tokens:
+                    report(0.1, f"Uploading to Instagram (direct, {who} token)")
+                    container = check(c.post(graph(f"{ig}/media"), data={
+                        **fields, "upload_type": "resumable", "access_token": tok}), "Creating the Instagram post")
+                    try:
+                        rupload(c, container["uri"], tok, video, "upload")
+                    except PublishError as e:
+                        tried.append(f"direct upload ({who} token): refused: {e}")
+                        continue
+                    url, err = process_and_publish(container["id"], tok)
+                    if url:
+                        return {"url": url}
+                    tried.append(f"direct upload ({who} token): uploaded, then processing failed: {err}")
+                    break   # the upload itself works; a second token won't change processing
+
+                # 2) A link to a hidden copy on the Facebook Page, without the cover offset this time.
+                report(0.15, "Trying another way: via a hidden copy on your Facebook Page")
+                try:
+                    hidden, link = self._hidden_copy(c, page, video, report)
+                except PublishError as e:
+                    tried.append(f"link via Facebook: {e}")
+                else:
+                    plain = {k: v for k, v in fields.items() if k != "thumb_offset"}
+                    container = check(c.post(graph(f"{ig}/media"), data={
+                        **plain, "video_url": link, "access_token": page["token"]}),
+                        "Creating the Instagram post from the link")
+                    url, err = process_and_publish(container["id"], page["token"])
+                    if url:
+                        return {"url": url, "note": "posted without the chosen cover frame"}
+                    tried.append(f"link via Facebook: processing failed: {err}")
             finally:
                 if hidden:
-                    try:  # remove the hidden Facebook copy; it was only a stepping stone
+                    try:  # the hidden Facebook copy was only a stepping stone
                         c.delete(graph(hidden), params={"access_token": page["token"]})
                     except Exception:
                         pass
-        return {"url": link.get("permalink", "")}
+
+        info = describe_video(video)
+        raise PublishError(
+            "Instagram didn't accept the video. What was tried: " + " | ".join(tried)
+            + f" | Video sent: {info}" + (" (converted copy)" if video != original else " (original file)")
+            + f" | App version {config.VERSION}")
 
     @staticmethod
     def _fields(opts):

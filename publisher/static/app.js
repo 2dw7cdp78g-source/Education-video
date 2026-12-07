@@ -42,6 +42,7 @@ const forms = {};             // platform -> {root, get(), set(values)}
 async function loadStatus() {
   status = await api("/api/status");
   $("#dryrun").hidden = !status.dry_run;
+  $("#version").textContent = status.version ? `v${status.version}` : "";
   $("#logout").hidden = !status.password;
   const box = $("#accounts"); box.replaceChildren();
   for (const p of status.platforms) {

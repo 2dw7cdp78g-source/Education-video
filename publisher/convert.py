@@ -29,6 +29,29 @@ def has_audio(exe, video):
     return re.search(r"Stream #\d+:\d+.*: Audio:", probe.stderr) is not None
 
 
+def describe_video(video):
+    """Short summary like 'h264 1080x1920 30 fps, aac, 0:12.3, 4.2 MB' (best effort)."""
+    size = f"{video.stat().st_size / 1e6:.1f} MB" if video.exists() else "missing"
+    exe = ffmpeg_exe()
+    if not exe:
+        return size
+    err = subprocess.run([exe, "-hide_banner", "-i", str(video)], capture_output=True, text=True,
+                         encoding="utf-8", errors="replace").stderr
+    dur = re.search(r"Duration: (\d+):(\d+):([\d.]+)", err)
+    v = re.search(r"Video: (\w+).*?, (\d{2,5}x\d{2,5}).*?(?:, ([\d.]+) fps)?", err)
+    fps = re.search(r"([\d.]+) fps", err)
+    a = re.search(r"Audio: (\w+)", err)
+    parts = []
+    if v:
+        parts.append(f"{v.group(1)} {v.group(2)}" + (f" {fps.group(1)} fps" if fps else ""))
+    parts.append(a.group(1) if a else "no audio")
+    if dur:
+        h, m, sec = dur.groups()
+        parts.append(f"{int(h) * 60 + int(m)}:{float(sec):04.1f}")
+    parts.append(size)
+    return ", ".join(parts)
+
+
 def instagram_safe(video, report=lambda p, m: None):
     """Return a converted copy (cached), or the original if ffmpeg isn't available."""
     exe = ffmpeg_exe()

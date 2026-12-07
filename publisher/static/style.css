@@ -82,3 +82,4 @@ label.filebtn { display: inline-block; margin: 0; font-weight: 400; cursor: poin
 .thumbnow { display: flex; gap: 12px; align-items: center; margin-top: 10px; }
 .thumbnow img { width: 160px; max-height: 160px; object-fit: contain; background: #000; border-radius: 6px; flex: none; }
 .thumbnow p { margin: 0; font-size: 14px; }
+header h1 small { font-size: 12px; font-weight: 400; }
