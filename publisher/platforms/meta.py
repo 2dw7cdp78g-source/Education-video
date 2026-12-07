@@ -27,11 +27,16 @@ def selected_page(account):
     return account["pages"][0]
 
 
-def rupload(c, url, token, video, what):
-    """Send the whole file to a rupload.facebook.com URL (used by Reels and Instagram)."""
+def rupload(c, url, token, video, what, plain=False):
+    """Send the whole file to a rupload.facebook.com URL (used by Reels and Instagram).
+
+    plain=True mirrors Meta's Instagram example exactly: the file in one piece, and only
+    the Authorization, offset and file_size headers."""
     size = video.stat().st_size
-    return check(c.post(url, headers={"Authorization": f"OAuth {token}", "offset": "0",
-                                      "file_size": str(size), "Content-Length": str(size),
+    headers = {"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)}
+    if plain and size <= 1024 ** 3:
+        return check(c.post(url, headers=headers, content=video.read_bytes()), what)
+    return check(c.post(url, headers={**headers, "Content-Length": str(size),
                                       "Content-Type": "application/octet-stream"},
                         content=read_chunks(video, 4 * 1024 * 1024)), what)
 
@@ -194,7 +199,7 @@ class Instagram(_Meta):
                     container = check(c.post(graph(f"{ig}/media"), data={
                         **fields, "upload_type": "resumable", "access_token": tok}), "Creating the Instagram post")
                     try:
-                        rupload(c, container["uri"], tok, video, "upload")
+                        rupload(c, container["uri"], tok, video, "upload", plain=True)
                     except PublishError as e:
                         tried.append(f"direct upload ({who} token): refused: {e}")
                         continue
