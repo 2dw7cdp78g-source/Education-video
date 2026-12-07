@@ -2,6 +2,7 @@
 
 One Facebook Login connects both: the Page you pick, and the Instagram account linked to it.
 """
+from pathlib import Path
 from urllib.parse import urlencode
 
 from .. import config, store
@@ -99,13 +100,18 @@ class Facebook(_Meta):
         if opts.get("as_reel"):
             return self._reel(page, video, opts, report)
         report(0.05, "Uploading to your Page")
+        thumb = Path(opts["thumbnail"]) if opts.get("thumbnail") else None
         with client() as c, open(video, "rb") as f:
+            files = {"source": (video.name, f, "video/mp4")}
+            if thumb and thumb.exists():
+                files["thumb"] = (thumb.name, thumb.read_bytes(),
+                                  "image/png" if thumb.suffix.lower() == ".png" else "image/jpeg")
             data = check(c.post(
                 f"https://graph-video.facebook.com/{config.GRAPH_VERSION}/{page['id']}/videos",
                 data={"title": (opts.get("title") or "")[:255],
                       "description": opts.get("description") or "",
                       "access_token": page["token"]},
-                files={"source": (video.name, f, "video/mp4")}), "Facebook video upload")
+                files=files), "Facebook video upload")
         return {"url": f"https://www.facebook.com/watch/?v={data['id']}"}
 
     def _reel(self, page, video, opts, report):
@@ -156,6 +162,7 @@ class Instagram(_Meta):
                 "media_type": "REELS", "upload_type": "resumable",
                 "caption": (opts.get("caption") or "")[:2200],
                 "share_to_feed": "true" if opts.get("share_to_feed", True) else "false",
+                **({"thumb_offset": str(opts["cover_ms"])} if opts.get("cover_ms") is not None else {}),
                 "access_token": token}), "Creating the Instagram post")
             cid = container["id"]
             report(0.1, "Uploading to Instagram")

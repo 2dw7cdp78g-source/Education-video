@@ -137,7 +137,7 @@ class TikTok(Platform):
                         "disable_comment": bool(opts.get("disable_comment")),
                         "disable_duet": bool(opts.get("disable_duet")),
                         "disable_stitch": bool(opts.get("disable_stitch")),
-                        "video_cover_timestamp_ms": 1000,
+                        "video_cover_timestamp_ms": int(opts.get("cover_ms", 1000)),
                     },
                     "source_info": source}), "Starting the TikTok post")
             publish_id, upload_url = init["publish_id"], init["upload_url"]

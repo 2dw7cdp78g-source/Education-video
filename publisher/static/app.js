@@ -97,7 +97,7 @@ function buildForms() {
   {
     const title = text(100), desc = area(), tags = text(), privacy = select([["private", "Private"], ["unlisted", "Unlisted"], ["public", "Public"]]);
     const when = h("input", { type: "datetime-local" });
-    const [extras, extrasL] = box("");
+    const [extras, extrasL] = box(""); // subtitles from the episode build
     let preset = {};
     const f = makePlatform("youtube", [field("Title", title, 100), field("Description", desc, 5000),
       field("Tags (comma separated)", tags), h("div", { class: "row" }, field("Visibility", privacy),
@@ -105,17 +105,17 @@ function buildForms() {
     f.set = (v) => {
       preset = v; setVal(title, v.title); setVal(desc, v.description); setVal(tags, (v.tags || []).join(", "));
       setVal(privacy, v.privacy || "private"); setVal(when, "");
-      const n = (v.captions || []).length, t = !!v.thumbnail;
-      extrasL.hidden = !n && !t; setVal(extras, true);
-      extrasL.lastChild.textContent = ` Also add ${[n ? `${n} subtitle file${n > 1 ? "s" : ""} (${v.captions.map(c => c.name).join(", ")})` : "", t ? "the thumbnail" : ""].filter(Boolean).join(" and ")}`;
+      const n = (v.captions || []).length;
+      extrasL.hidden = !n; setVal(extras, true);
+      extrasL.lastChild.textContent = n ? ` Also add ${n} subtitle file${n > 1 ? "s" : ""} (${v.captions.map(c => c.name).join(", ")})` : "";
     };
     f.get = () => ({
       title: title.value, description: desc.value, privacy: privacy.value, short: !!preset.short,
       tags: tags.value.split(",").map(s => s.trim()).filter(Boolean),
       publish_at: when.value ? new Date(when.value).toISOString() : "",
-      captions: extras.checked ? preset.captions || [] : [], thumbnail: extras.checked ? preset.thumbnail || "" : "",
+      captions: extras.checked ? preset.captions || [] : [], thumbnail: thumb ? thumb.path : "",
     });
-    f.summary = (s) => [`${s.title}`, `Visibility: ${s.publish_at ? `scheduled ${new Date(s.publish_at).toLocaleString()}` : s.privacy}${s.short ? " · Short" : ""}`, s.description];
+    f.summary = (s) => [`${s.title}`, `Visibility: ${s.publish_at ? `scheduled ${new Date(s.publish_at).toLocaleString()}` : s.privacy}${s.short ? " · Short" : ""} · Thumbnail: ${thumb ? thumb.label : "automatic"}`, s.description];
   }
   // Facebook
   {
@@ -124,8 +124,9 @@ function buildForms() {
     const f = makePlatform("facebook", [reelL, titleL, field("Description", desc)]);
     reel.addEventListener("change", () => { titleL.hidden = reel.checked; });
     f.set = (v) => { setVal(title, v.title); setVal(desc, v.description); setVal(reel, v.as_reel); titleL.hidden = !!v.as_reel; };
-    f.get = () => ({ title: title.value, description: desc.value, as_reel: reel.checked });
-    f.summary = (s) => [s.as_reel ? "Reel" : `Video: ${s.title}`, s.description];
+    f.get = () => ({ title: title.value, description: desc.value, as_reel: reel.checked,
+      thumbnail: !reel.checked && thumb ? thumb.path : "" });
+    f.summary = (s) => [s.as_reel ? `Reel` : `Video: ${s.title}`, s.as_reel ? "" : `Thumbnail: ${thumb ? thumb.label : "automatic"}`, s.description];
   }
   // Instagram
   {
@@ -133,8 +134,8 @@ function buildForms() {
     const f = makePlatform("instagram", [h("p", { class: "muted" }, "Posts as a Reel. Instagram needs MP4/MOV, 3 seconds to 15 minutes."),
       field("Caption", cap, 2200), feedL]);
     f.set = (v) => { setVal(cap, v.caption); setVal(feed, v.share_to_feed ?? true); };
-    f.get = () => ({ caption: cap.value, share_to_feed: feed.checked });
-    f.summary = (s) => ["Reel" + (s.share_to_feed ? " + feed" : ""), s.caption];
+    f.get = () => ({ caption: cap.value, share_to_feed: feed.checked, cover_ms: coverMs });
+    f.summary = (s) => ["Reel" + (s.share_to_feed ? " + feed" : ""), `Cover: frame at ${coverMs / 1000} s`, s.caption];
   }
   // TikTok
   {
@@ -157,9 +158,9 @@ function buildForms() {
     };
     f.set = (v) => { setVal(cap, v.caption); [c1, c2, c3].forEach(c => setVal(c, !c.disabled)); };
     f.get = () => ({ caption: cap.value, mode: mode.value, privacy: privacy.value,
-      disable_comment: !c1.checked, disable_duet: !c2.checked, disable_stitch: !c3.checked });
+      disable_comment: !c1.checked, disable_duet: !c2.checked, disable_stitch: !c3.checked, cover_ms: coverMs });
     f.valid = () => mode.value === "inbox" || !!privacy.value;
-    f.summary = (s) => [s.mode === "inbox" ? "Draft to TikTok inbox" : `Visible to: ${TT_PRIVACY[s.privacy] || s.privacy}`, s.caption];
+    f.summary = (s) => [s.mode === "inbox" ? "Draft to TikTok inbox" : `Visible to: ${TT_PRIVACY[s.privacy] || s.privacy}`, `Cover: frame at ${coverMs / 1000} s`, s.caption];
   }
 }
 
@@ -210,6 +211,9 @@ $("#episode").addEventListener("change", renderVideos);
 
 function pickVideo(ep, v) {
   source = { episode: ep.id, file: v.file, label: `${ep.title}: ${v.label}`, draft: ep.draft };
+  const t = v.presets.youtube?.thumbnail;
+  resetThumb(`/api/video?episode=${encodeURIComponent(ep.id)}&file=${encodeURIComponent(v.file)}`,
+    t ? { path: t, src: `/api/image?path=${encodeURIComponent(t)}`, label: "thumbnail.jpg from your episode build" } : null);
   for (const name of Object.keys(forms)) { forms[name].set(v.presets[name] || {}); enable(name, v.platforms.includes(name)); }
   updateReview();
 }
@@ -219,6 +223,7 @@ document.querySelectorAll(".tab").forEach(t => t.addEventListener("click", () =>
   $("#tab-episodes").hidden = t.dataset.tab !== "episodes";
   $("#tab-file").hidden = t.dataset.tab !== "file";
   source = null;
+  $("#thumbbox").hidden = true;
   if (t.dataset.tab === "episodes") renderVideos(); else if (uploaded) pickUpload();
   updateReview();
 }));
@@ -245,6 +250,7 @@ $("#filevertical").addEventListener("change", () => uploaded && pickUpload());
 function pickUpload() {
   const vertical = $("#filevertical").checked;
   const title = uploaded.name.replace(/\.[^.]+$/, "").replace(/[-_]+/g, " ");
+  if (!source || source.upload !== uploaded.upload) resetThumb(`/api/video?upload=${encodeURIComponent(uploaded.upload)}`, null);
   source = { upload: uploaded.upload, name: uploaded.name, label: uploaded.name };
   const presets = {
     youtube: { title: vertical ? `${title} #Shorts` : title, description: "", tags: [], privacy: "private", short: vertical },
@@ -254,6 +260,64 @@ function pickUpload() {
   for (const name of Object.keys(forms)) { forms[name].set(presets[name]); enable(name, vertical || ["youtube", "facebook"].includes(name)); }
   updateReview();
 }
+
+// ---------------------------------------------------------------- thumbnail and cover
+let thumb = null;      // {path (on the server), src (preview), label}
+let coverMs = 1000;    // cover frame for Instagram and TikTok
+
+function resetThumb(videoUrl, preset) {
+  const v = $("#preview");
+  if (v.getAttribute("src") !== videoUrl) v.src = videoUrl;
+  thumb = preset; coverMs = 1000;
+  $("#thumbbox").hidden = false;
+  renderThumb();
+}
+
+function renderThumb() {
+  const img = $("#thumbimg");
+  img.hidden = !thumb; if (thumb) img.src = thumb.src;
+  $("#thumbclear").hidden = !thumb;
+  $("#thumbmsg").textContent = (thumb ? `Thumbnail for YouTube and Facebook: ${thumb.label}.`
+    : "No thumbnail chosen: YouTube and Facebook pick one themselves (it can be a black frame).")
+    + ` Cover on Instagram and TikTok: the frame at ${coverMs / 1000} s.`;
+}
+
+async function uploadImage(blob, name) {
+  const fd = new FormData(); fd.append("file", blob, name);
+  return api("/api/upload-image", { method: "POST", body: fd });
+}
+
+$("#useframe").addEventListener("click", async () => {
+  const v = $("#preview");
+  if (!v.videoWidth) return flash("The video preview hasn't loaded yet. Wait a moment and try again.");
+  const c = document.createElement("canvas");
+  c.width = v.videoWidth; c.height = v.videoHeight;
+  c.getContext("2d").drawImage(v, 0, 0);
+  let blob;
+  for (const q of [0.92, 0.8, 0.6]) {
+    blob = await new Promise(r => c.toBlob(r, "image/jpeg", q));
+    if (blob.size < 2 * 1024 * 1024) break;
+  }
+  const sec = Math.round(v.currentTime * 10) / 10;
+  try {
+    const r = await uploadImage(blob, "frame.jpg");
+    thumb = { path: r.path, src: URL.createObjectURL(blob), label: `the frame at ${sec} s` };
+    coverMs = Math.round(sec * 1000);
+    flash(""); renderThumb();
+  } catch (e) { flash(e.message); }
+});
+
+$("#thumbfile").addEventListener("change", async e => {
+  const file = e.target.files[0]; e.target.value = "";
+  if (!file) return;
+  try {
+    const r = await uploadImage(file, file.name);
+    thumb = { path: r.path, src: URL.createObjectURL(file), label: file.name };
+    flash(""); renderThumb();
+  } catch (err) { flash(err.message); }
+});
+
+$("#thumbclear").addEventListener("click", () => { thumb = null; renderThumb(); });
 
 // ---------------------------------------------------------------- review and post
 function chosen() { return Object.keys(forms).filter(n => forms[n].on.checked); }
@@ -270,7 +334,7 @@ $("#review").addEventListener("click", () => {
   for (const n of chosen()) {
     const lines = forms[n].summary(forms[n].get());
     sum.append(h("div", { class: "sum" }, h("b", {}, LABELS[n]), " · ", lines[0],
-      lines.length > 2 ? h("div", {}, lines[1]) : null, h("pre", {}, lines[lines.length - 1] || "(no text)")));
+      lines.slice(1, -1).filter(Boolean).map(l => h("div", {}, l)), h("pre", {}, lines[lines.length - 1] || "(no text)")));
   }
   $("#confirm").showModal();
 });

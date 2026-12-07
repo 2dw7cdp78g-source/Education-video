@@ -162,7 +162,7 @@ def test_youtube_upload(monkeypatch, tmp_path):
         "captions": [{"path": str(srt), "language": "en", "name": "English"}],
         "thumbnail": str(srt)}, lambda p, m: None)
     assert res["url"] == "https://youtu.be/VID"
-    assert "thumbnail skipped" in res["note"]
+    assert "thumbnail not set" in res["note"] and "youtube.com/verify" in res["note"]
     assert [c for c in calls if c[1] == "/session/1"].__len__() == 2
 
 
@@ -239,3 +239,40 @@ def test_tiktok_unaudited_message(monkeypatch, tmp_path):
     fake_client(monkeypatch, tiktok, handler)
     with pytest.raises(PublishError, match="Private"):
         tiktok.TikTok().creator_info({"access_token": "t", "expires_at": time.time() + 99})
+
+
+def test_thumbnail_image_upload_and_settings(tmp_root):
+    make_episode(tmp_root)
+    from publisher.web import app
+    c = TestClient(app)
+    assert c.post("/api/upload-image", files={"file": ("a.gif", b"GIF", "image/gif")}).status_code == 400
+    big = c.post("/api/upload-image", files={"file": ("a.jpg", b"\0" * (2 * 1024 * 1024 + 5), "image/jpeg")})
+    assert big.status_code == 400 and "2 MB" in big.json()["detail"]
+    r = c.post("/api/upload-image", files={"file": ("cover.jpeg", b"\xff\xd8\xff", "image/jpeg")})
+    path = r.json()["path"]
+    assert path.endswith(".jpg") and c.get("/api/image", params={"path": path}).status_code == 200
+    assert c.get("/api/image", params={"path": "/etc/passwd"}).status_code == 404
+    assert c.get("/api/video", params={"episode": "99-test", "file": "long.mp4"}).status_code == 200
+    r = c.post("/api/posts", json={"source": {"episode": "99-test", "file": "long.mp4"},
+                                   "platforms": ["youtube", "facebook", "instagram"],
+                                   "settings": {"youtube": {"thumbnail": path}, "facebook": {"thumbnail": "/etc/hosts"},
+                                                "instagram": {"cover_ms": "2500"}}})
+    s = store.get_post(r.json()["id"])["settings"]
+    assert s["youtube"]["thumbnail"] == path
+    assert s["facebook"]["thumbnail"] == ""          # outside the allowed folders
+    assert s["instagram"]["cover_ms"] == 2500
+
+
+def test_facebook_video_sends_thumbnail(monkeypatch, tmp_path):
+    video = tmp_path / "v.mp4"
+    video.write_bytes(b"a" * 50)
+    thumb = tmp_path / "t.jpg"
+    thumb.write_bytes(b"\xff\xd8\xffTHUMB")
+
+    def handler(req):
+        assert b'name="thumb"' in req.content and b"THUMB" in req.content
+        return httpx.Response(200, json={"id": "V9"})
+    fake_client(monkeypatch, meta, handler)
+    account = {"pages": [{"id": "P", "name": "Page", "token": "PT", "ig": None}], "page_id": "P"}
+    res = meta.Facebook().publish(account, video, {"title": "t", "thumbnail": str(thumb)}, lambda p, m: None)
+    assert res["url"].endswith("v=V9")

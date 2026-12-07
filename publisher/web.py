@@ -21,9 +21,9 @@ AUTH = {"youtube": PLATFORMS["youtube"], "meta": PLATFORMS["facebook"], "tiktok"
 ALLOWED = {
     "youtube": {"title", "description", "tags", "privacy", "made_for_kids", "publish_at",
                 "category_id", "language", "captions", "thumbnail", "short"},
-    "facebook": {"title", "description", "as_reel"},
-    "instagram": {"caption", "share_to_feed"},
-    "tiktok": {"caption", "mode", "privacy", "disable_comment", "disable_duet", "disable_stitch"},
+    "facebook": {"title", "description", "as_reel", "thumbnail"},
+    "instagram": {"caption", "share_to_feed", "cover_ms"},
+    "tiktok": {"caption", "mode", "privacy", "disable_comment", "disable_duet", "disable_stitch", "cover_ms"},
 }
 
 
@@ -200,6 +200,46 @@ def upload(file: UploadFile = File(...)):
     return {"upload": name, "name": file.filename}
 
 
+@app.post("/api/upload-image")
+def upload_image(file: UploadFile = File(...)):
+    """A custom thumbnail. YouTube accepts JPG or PNG up to 2 MB (1280x720 looks best)."""
+    suffix = Path(file.filename or "").suffix.lower()
+    if suffix == ".jpeg":
+        suffix = ".jpg"
+    if suffix not in (".jpg", ".png"):
+        raise HTTPException(400, "Choose a JPG or PNG image for the thumbnail")
+    data = file.file.read(2 * 1024 * 1024 + 1)
+    if len(data) > 2 * 1024 * 1024:
+        raise HTTPException(400, "The thumbnail must be smaller than 2 MB (YouTube's limit). "
+                                 "Save it as JPG, or make it 1280x720.")
+    config.UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
+    name = f"thumb-{time.strftime('%Y%m%d-%H%M%S')}-{secrets.token_hex(3)}{suffix}"
+    (config.UPLOAD_DIR / name).write_bytes(data)
+    return {"path": str((config.UPLOAD_DIR / name).resolve()), "name": file.filename}
+
+
+@app.get("/api/video")
+def video_file(episode: str = "", file: str = "", upload: str = ""):
+    """Lets the page preview the chosen video (to pick a thumbnail frame)."""
+    try:
+        path = ((config.UPLOAD_DIR / Path(upload).name) if upload
+                else episodes.resolve_video(episode, file))
+    except (ValueError, FileNotFoundError):
+        raise HTTPException(404)
+    if not path.exists():
+        raise HTTPException(404)
+    return FileResponse(path, media_type="video/mp4")
+
+
+@app.get("/api/image")
+def image_file(path: str):
+    p = Path(path)
+    if p.suffix.lower() not in (".jpg", ".jpeg", ".png") or not _inside(p, config.OUTPUT_DIR, config.UPLOAD_DIR) \
+            or not p.exists():
+        raise HTTPException(404)
+    return FileResponse(p)
+
+
 def _inside(path, *roots):
     p = Path(path).resolve()
     return any(r.resolve() in p.parents for r in roots)
@@ -207,12 +247,17 @@ def _inside(path, *roots):
 
 def _clean(platform, opts):
     opts = {k: v for k, v in (opts or {}).items() if k in ALLOWED[platform]}
+    roots = (config.OUTPUT_DIR, config.UPLOAD_DIR)
+    if opts.get("thumbnail") and not _inside(opts["thumbnail"], *roots):
+        opts["thumbnail"] = ""
+    if "cover_ms" in opts:
+        try:
+            opts["cover_ms"] = max(0, int(float(opts["cover_ms"])))
+        except (TypeError, ValueError):
+            opts.pop("cover_ms")
     if platform == "youtube":
-        roots = (config.OUTPUT_DIR, config.UPLOAD_DIR)
         opts["captions"] = [c for c in opts.get("captions") or []
                             if isinstance(c, dict) and c.get("path") and _inside(c["path"], *roots)]
-        if opts.get("thumbnail") and not _inside(opts["thumbnail"], *roots):
-            opts["thumbnail"] = ""
         if opts.get("privacy") not in ("private", "unlisted", "public"):
             opts["privacy"] = "private"
         if isinstance(opts.get("tags"), str):

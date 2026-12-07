@@ -40,6 +40,19 @@
       <p id="upmsg" class="muted"></p>
       <label class="check"><input type="checkbox" id="filevertical"> This is a vertical short (9:16)</label>
     </div>
+    <div id="thumbbox" class="thumbbox" hidden>
+      <h3>Thumbnail and cover</h3>
+      <p class="muted">Play or drag the video to a good moment, then press <b>Use this frame</b>. Or choose your own picture (JPG or PNG, under 2 MB, best 1280×720).</p>
+      <video id="preview" controls muted playsinline preload="metadata"></video>
+      <div class="btns">
+        <button id="useframe">Use this frame</button>
+        <label class="filebtn">Choose a picture…<input type="file" id="thumbfile" accept=".jpg,.jpeg,.png,image/jpeg,image/png" hidden></label>
+      </div>
+      <div class="thumbnow">
+        <img id="thumbimg" alt="Chosen thumbnail" hidden>
+        <div><p id="thumbmsg"></p><button id="thumbclear" class="link" hidden>Remove thumbnail</button></div>
+      </div>
+    </div>
   </section>
 
   <section>

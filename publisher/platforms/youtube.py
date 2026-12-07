@@ -175,7 +175,8 @@ class YouTube(Platform):
                                  headers={**auth, "Content-Type": ctype}, content=thumb.read_bytes()),
                           "Thumbnail")
                 except (PublishError, OSError) as e:
-                    notes.append(f"thumbnail skipped: {e} (custom thumbnails need a phone-verified channel)")
+                    notes.append(f"thumbnail not set: {e}. Custom thumbnails need a phone-verified "
+                                 "channel: verify at youtube.com/verify, then set it in YouTube Studio")
 
         is_short = bool(opts.get("short"))
         url = f"https://youtube.com/shorts/{video_id}" if is_short else f"https://youtu.be/{video_id}"
