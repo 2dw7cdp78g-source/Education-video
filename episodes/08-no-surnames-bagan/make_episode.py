@@ -232,12 +232,13 @@ add("h3", chap("Konbaung: the *last* dynasty", L("Part three: Konbaung, the last
                "shwebo_palace"))
 
 add("konbaung_empire", story([
-    {"img": "images/map_konbaung.png", "years": "AD 1752 – 1885", "title": "The *Konbaung* Empire", "ref": REF["map_konbaung"]},
+    # the Konbaung map (Commons) stayed rate-limited, so this card uses Shwebo Palace, Alaungpaya's first capital
+    {"big": "*AD 1752–1885*: the Konbaung Empire", "small": "11 kings · 133 years", "ref": "Wikipedia: _Konbaung dynasty_ · Photo: Shwebo Palace, Alaungpaya's first capital"},
 ], "shwebo_palace", [
     L("The Konbaung dynasty, Myanmar's last, ruled from AD 1752 to 1885: eleven kings in 133 years.",
       "မြန်မာ့နောက်ဆုံး မင်းဆက်ဖြစ်တဲ့ ကုန်းဘောင်မင်းဆက်ဟာ အေဒီ ၁၇၅၂ ကနေ ၁၈၈၅ အထိ အုပ်ချုပ်ခဲ့ပါတယ်။ နှစ်ပေါင်း ၁၃၃ နှစ်အတွင်း ဘုရင် ၁၁ ပါး ရှိခဲ့ပါတယ်။",
       "The Konbaung dynasty, Myanmar's last, ruled from A.D. seventeen fifty-two to eighteen eighty-five: eleven kings in a hundred and thirty-three years."),
-], .3, right=120))
+], .3))
 
 add("mandalay", story([
     {"big": "Mandalay *Palace*", "ref": REF["mandalay"]},

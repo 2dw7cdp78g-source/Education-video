@@ -74,5 +74,13 @@
  "aung_san": {
   "short": "Unknown author / Public domain",
   "full": "Aung San in uniform.jpg by unknown author, Public domain, https://commons.wikimedia.org/wiki/File:Aung_San_in_uniform.jpg"
+ },
+ "map_pagan": {
+  "short": "Hybernator / CC BY-SA 3.0",
+  "full": "Pagan Empire -- Sithu II.PNG by Hybernator, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pagan_Empire_--_Sithu_II.PNG"
+ },
+ "map_toungoo": {
+  "short": "Soewinhan / CC BY-SA 3.0",
+  "full": "Map of Taungoo Empire (1580).png by Soewinhan, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Map_of_Taungoo_Empire_(1580).png"
  }
 }

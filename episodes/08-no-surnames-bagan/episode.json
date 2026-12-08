@@ -721,10 +721,9 @@
    "reveal": true,
    "items": [
     {
-     "img": "images/map_konbaung.png",
-     "years": "AD 1752 – 1885",
-     "title": "The *Konbaung* Empire",
-     "ref": "Map: the empire at its height. Assaf tal4, CC BY-SA 4.0, Wikimedia Commons"
+     "big": "*AD 1752–1885*: the Konbaung Empire",
+     "small": "11 kings · 133 years",
+     "ref": "Wikipedia: _Konbaung dynasty_ · Photo: Shwebo Palace, Alaungpaya's first capital"
     }
    ],
    "bg": {
@@ -739,8 +738,7 @@
      "my": "မြန်မာ့နောက်ဆုံး မင်းဆက်ဖြစ်တဲ့ ကုန်းဘောင်မင်းဆက်ဟာ အေဒီ ၁၇၅၂ ကနေ ၁၈၈၅ အထိ အုပ်ချုပ်ခဲ့ပါတယ်။ နှစ်ပေါင်း ၁၃၃ နှစ်အတွင်း ဘုရင် ၁၁ ပါး ရှိခဲ့ပါတယ်။",
      "say": "The Kone-baung dynasty, Myanmar's last, ruled from A.D. seventeen fifty-two to eighteen eighty-five: eleven kings in a hundred and thirty-three years."
     }
-   ],
-   "right": 120
+   ]
   },
   {
    "type": "story",
