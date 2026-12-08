@@ -1128,7 +1128,7 @@ def _beat(b, v, go):
         yrs = f"<div class='syears fu' style='--d:.35s'>{e(b['years'])}</div>" if b.get("years") else ""
         ttl = f"<div class='sbig' style='font-size:{b.get('size', 70 if v else 76)}px'>{_swords(b['title'], .15)[0]}</div>" if b.get("title") else ""
         body = (f"<div class='simg'><div class='simgf pp'><img src=\"file://{b['img']}\"></div>"
-                f"<div class='simgt'>{yrs}{ttl}</div></div>")
+                f"<div class='simgt'>{yrs}{ttl}@@REF@@</div></div>")
         t_end = .8
     elif "tree" in b:
         # family tree: one card per generation, newest card pops in; "born" shows the birth name behind the famous one
@@ -1160,6 +1160,8 @@ def _beat(b, v, go):
         book = ("<svg width='30' height='26' viewBox='0 0 30 26'><path d='M2 4 Q8 1 15 5 Q22 1 28 4 V23 Q22 20 15 24 Q8 20 2 23 Z' fill='none' "
                 f"stroke='{C['gold']}' stroke-width='2.6' stroke-linejoin='round'/><path d='M15 5 V24' stroke='{C['gold']}' stroke-width='2.4'/></svg>")
         ref = f"<div class='sref fu' style='--d:{t_end + .3:.2f}s'>{book}<span>{txt}</span></div>"
+    if "@@REF@@" in body:  # picture cards keep their credit beside the picture, clear of the subtitles
+        body, ref = body.replace("@@REF@@", ref), ""
     return f"<div class='beat{' go' if go else ''}'>{kick}{body}{small}{ref}</div>"
 
 
@@ -1278,7 +1280,7 @@ def scene_story(s, v, state):
 .tyr {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{28 if v else 24}px; color:{C['gold']}; text-align:{'left' if v else 'center'}; margin-top:2px; }}
 .simg {{ display:flex; flex-direction:{'column' if v else 'row'}; align-items:center; gap:{30 if v else 56}px; }}
 .simgf {{ background:#f6efe0; padding:14px; border-radius:10px; box-shadow:0 24px 70px rgba(0,0,0,.6); transform:rotate(-1.5deg); flex:none; }}
-.simgf img {{ display:block; max-height:{s.get('img_h', 760 if v else 650)}px; max-width:{900 if v else 760}px; }}
+.simgf img {{ display:block; max-height:{s.get('img_h', 760 if v else 560)}px; max-width:{900 if v else 760}px; }}
 .simgt {{ display:flex; flex-direction:column; align-items:{'center' if v else 'flex-start'}; gap:12px; max-width:{950 if v else 640}px; }}
 .syears {{ font-family:Lilita,InterDisplay,Inter,sans-serif; font-size:{62 if v else 66}px; color:{C['gold']}; background:rgba({SHADE},.88);
   padding:6px 24px; border-radius:12px; text-shadow:none; }}

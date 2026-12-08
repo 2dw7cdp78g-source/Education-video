@@ -427,9 +427,10 @@ def write_upload(ep, segs, total, out_dir, draft):
     seen = set()
     for si, stt, a, b, *_ in segs:
         sc = ep["scenes"][si]
-        if sc["type"] == "chapter" and si not in seen:
+        label = sc["title"] if sc["type"] == "chapter" else (sc.get("chapter_label") if si else None)
+        if label and si not in seen:
             seen.add(si)
-            chapters.append((a, sc["title"]))
+            chapters.append((a, label))
     up = ep.get("upload", {})
     lines = [f"# Upload kit: {ep['title']}", ""]
     if draft:
@@ -447,6 +448,13 @@ def write_upload(ep, segs, total, out_dir, draft):
         c = (sc.get("bg") or {}).get("credit_full")
         if c and c not in credits:
             credits.append(c)
+    for sc in ep["scenes"]:  # pictures shown inside a beat (e.g. maps) take their credit from credits.json beside them
+        for it in sc.get("items") or []:
+            if isinstance(it, dict) and it.get("img"):
+                cf = Path(it["img"]).parent / "credits.json"
+                c = (json.loads(cf.read_text()).get(Path(it["img"]).stem) or {}).get("full") if cf.exists() else None
+                if c and c not in credits:
+                    credits.append(c)
     for p in ep.get("people", {}).values():
         if p.get("credit_full") and p["credit_full"] not in credits:
             credits.append(p["credit_full"])
