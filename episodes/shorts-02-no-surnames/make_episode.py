@@ -78,7 +78,7 @@ P1 = short("bagan",
         {"big": "Their family name?"},
     ], "htilominlo", [
         L("In Europe, royal families had names, like Tudor or Habsburg.",
-          "ဥရောပမှာ တော်ဝင်မိသားစုတွေဟာ Tudor ဒါမှမဟုတ် Habsburg လို အမည်တွေ ရှိခဲ့ကြပါတယ်။"),
+          "ဥရောပမှာ တော်ဝင်မိသားစုတွေဟာ ကိုယ်ပိုင် မိသားစုအမည်တွေ ရှိခဲ့ကြပါတယ်။"),
         L("Bagan ruled Myanmar from AD 1044 to 1287, almost a thousand years ago.",
           "ပုဂံဟာ လွန်ခဲ့တဲ့ နှစ်တစ်ထောင်နီးပါးက အေဒီ ၁၀၄၄ ကနေ ၁၂၈၇ အထိ မြန်မာပြည်ကို အုပ်ချုပ်ခဲ့ပါတယ်။",
           "Bagan ruled Myanmar from A.D. ten forty-four to twelve eighty-seven, almost a thousand years ago."),
@@ -86,7 +86,7 @@ P1 = short("bagan",
     ], .55),
     evidence=[story([
         tree(["kunhsaw", "anawrahta"], ref=REF["chron"]),
-        {"big": "Kyansittha = a *title*", "ref": REF["kyansittha"]},
+        {"big": "Kyansittha: a *title*", "ref": REF["kyansittha"]},
     ], "shwezigon", [
         L("King Anawrahta was born Min Saw. His father was King Kunhsaw. No shared name.",
           "အနော်ရထာမင်းရဲ့ မွေးချင်းအမည်က မင်းစော ပါ။ သူ့ဖခင်က ကွမ်းဆော်မင်း ပါ။ မျှဝေတဲ့ နာမည် မရှိပါဘူး။"),
@@ -95,7 +95,7 @@ P1 = short("bagan",
     ], .55), story([
         tree(["kyansittha", "rajakumar"], ref=REF["unesco"]),
         {"big": "Father. Son. *No* shared name."},
-    ], "myazedi", [
+    ], "myazedi_rubbing", [
         L("And in AD 1113, Prince Rajakumar carved the Myazedi stone for his father, King Kyansittha. It is still in Bagan today.",
           "အေဒီ ၁၁၁၃ ခုနှစ်မှာ ရာဇကုမာရ်မင်းသားဟာ သူ့ဖခင် ကျန်စစ်သားမင်းအတွက် မြစေတီကျောက်စာကို ရေးထိုးခဲ့ပါတယ်။ ဒီနေ့အထိ ပုဂံမှာ ရှိနေဆဲပါ။",
           "And in A.D. eleven thirteen, Prince Rajakumar carved the Myazedi stone for his father, King Kyansittha. It is still in Bagan today."),

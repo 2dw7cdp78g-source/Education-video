@@ -80,7 +80,7 @@ add("setup", story([
     {"big": "Stones, chronicles, *historians*"},
 ], "parabaik", [
     L("Think about royal families around the world. In Europe, kings belonged to families with names, like Tudor, Habsburg or Windsor.",
-      "ကမ္ဘာ့ တော်ဝင်မိသားစုတွေကို စဉ်းစားကြည့်ပါ။ ဥရောပမှာ ဘုရင်တွေဟာ Tudor၊ Habsburg ဒါမှမဟုတ် Windsor လို အမည်ရှိတဲ့ မိသားစုတွေမှာ ပါဝင်ကြပါတယ်။"),
+      "ကမ္ဘာ့ တော်ဝင်မိသားစုတွေကို စဉ်းစားကြည့်ပါ။ ဥရောပမှာ ဘုရင်တွေဟာ ကိုယ်ပိုင် မိသားစုအမည်ရှိတဲ့ မင်းဆက်တွေမှာ ပါဝင်ကြပါတယ်။"),
     L("Even Myanmar's neighbours changed. Thailand, Laos and Cambodia brought in surnames in the early twentieth century. Myanmar never did.",
       "မြန်မာ့အိမ်နီးချင်းတွေတောင် ပြောင်းလဲခဲ့ကြပါတယ်။ ထိုင်း၊ လာအိုနဲ့ ကမ္ဘောဒီးယားတို့ဟာ ၂၀ ရာစု အစောပိုင်းမှာ မျိုးရိုးအမည်တွေကို စတင်သုံးစွဲခဲ့ကြပါတယ်။ မြန်မာကတော့ ဘယ်တုန်းကမှ မသုံးခဲ့ပါဘူး။"),
     L("So if anyone in Myanmar had a family name, it would be the kings. Let's follow three great dynasties, Bagan, Toungoo and Konbaung, father to son.",
@@ -141,7 +141,7 @@ add("myazedi", story([
     {"big": "The proof is *written in stone*"},
     tree(["kyansittha", "rajakumar"], title="1113 · the *Myazedi* inscription", ref=REF["unesco"]),
     {"big": "Four languages. *Zero* shared names."},
-], "myazedi", [
+], "myazedi_rubbing", [
     L("The best proof is literally written in stone.", "အကောင်းဆုံး အထောက်အထားကတော့ ကျောက်ပေါ်မှာ တကယ်ကို ရေးထိုးထားပါတယ်။"),
     L("In 1113, Prince Rajakumar carved the Myazedi inscription in honour of his father, King Kyansittha. UNESCO lists it as world documentary heritage.",
       "၁၁၁၃ ခုနှစ်မှာ ရာဇကုမာရ်မင်းသားဟာ သူ့ဖခင် ကျန်စစ်သားမင်းကို ဂုဏ်ပြုပြီး မြစေတီကျောက်စာကို ရေးထိုးခဲ့ပါတယ်။ UNESCO က ဒါကို ကမ္ဘာ့မှတ်တမ်းအမွေအနှစ်အဖြစ် သတ်မှတ်ထားပါတယ်။",
