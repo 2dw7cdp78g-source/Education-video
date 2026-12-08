@@ -117,7 +117,7 @@
    "lines": [
     {
      "en": "Think about royal families around the world. In Europe, kings belonged to families with names, like Tudor, Habsburg or Windsor.",
-     "my": "ကမ္ဘာ့ တော်ဝင်မိသားစုတွေကို စဉ်းစားကြည့်ပါ။ ဥရောပမှာ ဘုရင်တွေဟာ Tudor၊ Habsburg ဒါမှမဟုတ် Windsor လို အမည်ရှိတဲ့ မိသားစုတွေမှာ ပါဝင်ကြပါတယ်။"
+     "my": "ကမ္ဘာ့ တော်ဝင်မိသားစုတွေကို စဉ်းစားကြည့်ပါ။ ဥရောပမှာ ဘုရင်တွေဟာ ကိုယ်ပိုင် မိသားစုအမည်ရှိတဲ့ မင်းဆက်တွေမှာ ပါဝင်ကြပါတယ်။"
     },
     {
      "en": "Even Myanmar's neighbours changed. Thailand, Laos and Cambodia brought in surnames in the early twentieth century. Myanmar never did.",
@@ -163,6 +163,64 @@
    "reveal": true,
    "items": [
     {
+     "img": "images/map_pagan.png",
+     "years": "AD 1044 – 1287",
+     "title": "The *Bagan* Empire",
+     "ref": "Map: the empire under Sithu II (r. 1174–1211). Hybernator, CC BY-SA 3.0, Wikimedia Commons"
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_dusk.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "002 Sunrise over Pagodas, Bagan (8995446054).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:002_Sunrise_over_Pagodas,_Bagan_(8995446054).jpg",
+    "dim": 0.24
+   },
+   "lines": [
+    {
+     "en": "The Bagan Empire lasted from AD 1044 to 1287. It was the first kingdom to unite most of the lands of today's Myanmar.",
+     "my": "ပုဂံအင်ပါယာဟာ အေဒီ ၁၀၄၄ ကနေ ၁၂၈၇ အထိ တည်ရှိခဲ့ပါတယ်။ ယနေ့ မြန်မာနိုင်ငံရဲ့ နယ်မြေအများစုကို ပထမဆုံး စုစည်းခဲ့တဲ့ နိုင်ငံ ဖြစ်ပါတယ်။",
+     "say": "The Ba-gan Empire lasted from A.D. ten forty-four to twelve eighty-seven. It was the first kingdom to unite most of the lands of today's Myanmar."
+    }
+   ],
+   "right": 120
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "count": 3595,
+     "label": "monuments still standing in Bagan",
+     "ref": "UNESCO World Heritage List: _Bagan_ (inscribed 2019; 3,595 recorded monuments)"
+    },
+    {
+     "big": "UNESCO World Heritage · *2019*"
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_sunrise.jpg",
+    "credit": "Mrsoethuaung / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Its capital left us 3,595 monuments, temples and stupas that still stand more than seven hundred years later.",
+     "my": "ယင်းရဲ့ မြို့တော်က ဘုရား၊ စေတီ၊ ဂူဘုရား စတဲ့ အဆောက်အအုံ ၃,၅၉၅ ခုကို ချန်ထားခဲ့ပါတယ်။ နှစ်ပေါင်း ခုနစ်ရာကျော် ကြာတဲ့အထိ ရပ်တည်နေဆဲပါ။",
+     "say": "Its capital left us three thousand, five hundred and ninety-five monuments, temples and stupas that still stand more than seven hundred years later."
+    },
+    {
+     "en": "In 2019, UNESCO made Bagan a World Heritage Site.",
+     "my": "၂၀၁၉ ခုနှစ်မှာ UNESCO က ပုဂံကို ကမ္ဘာ့အမွေအနှစ်နေရာအဖြစ် သတ်မှတ်ခဲ့ပါတယ်။",
+     "say": "In twenty nineteen, UNESCO made Ba-gan a World Heritage Site."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
      "big": "1044: a prince called *Min Saw*",
      "ref": "Royal chronicles: _Zatadawbon Yazawin_; _Hmannan Yazawin_ (1832)"
     },
@@ -175,7 +233,8 @@
       {
        "n": "Anawrahta",
        "my": "အနော်ရထာ",
-       "born": "Min Saw"
+       "born": "Min Saw",
+       "yr": "AD 1044–1077"
       }
      ],
      "title": "Father → son"
@@ -189,11 +248,13 @@
       {
        "n": "Anawrahta",
        "my": "အနော်ရထာ",
-       "born": "Min Saw"
+       "born": "Min Saw",
+       "yr": "AD 1044–1077"
       },
       {
        "n": "Sawlu",
-       "my": "စောလူး"
+       "my": "စောလူး",
+       "yr": "AD 1077–1084"
       }
      ],
      "title": "Father → son → *son*"
@@ -266,11 +327,13 @@
      "tree": [
       {
        "n": "Kyansittha",
-       "my": "ကျန်စစ်သား"
+       "my": "ကျန်စစ်သား",
+       "yr": "AD 1084–1112"
       },
       {
        "n": "Prince Rajakumar",
-       "my": "ရာဇကုမာရ်"
+       "my": "ရာဇကုမာရ်",
+       "yr": "inscription · AD 1113"
       }
      ],
      "title": "1113 · the *Myazedi* inscription",
@@ -281,9 +344,9 @@
     }
    ],
    "bg": {
-    "src": "images/myazedi.jpg",
-    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
-    "credit_full": "Myazedi-Bagan-Myanmar-14-Rajakumarstele-Pali und Mon-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Myazedi-Bagan-Myanmar-14-Rajakumarstele-Pali_und_Mon-gje.jpg",
+    "src": "images/myazedi_rubbing.jpg",
+    "credit": "Unknown author / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Rubbing of Myazedi pillar A.jpg by Unknown author, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Rubbing_of_Myazedi_pillar_A.jpg",
     "dim": 0.39
    },
    "lines": [
@@ -311,17 +374,20 @@
      "tree": [
       {
        "n": "Kyansittha",
-       "my": "ကျန်စစ်သား"
+       "my": "ကျန်စစ်သား",
+       "yr": "AD 1084–1112"
       },
       {
        "n": "Alaungsithu",
        "my": "အလောင်းစည်သူ",
        "born": "Zeyathura Sithu",
+       "yr": "AD 1113–1167",
        "rel": "grandson"
       },
       {
        "n": "Narathu",
        "my": "နရသူ",
+       "yr": "AD 1167–1171",
        "rel": "son"
       }
      ],
@@ -331,15 +397,18 @@
      "tree": [
       {
        "n": "Narapatisithu",
-       "my": "နရပတိစည်သူ"
+       "my": "နရပတိစည်သူ",
+       "yr": "AD 1174–1211"
       },
       {
        "n": "Htilominlo",
-       "my": "ထီးလိုမင်းလို"
+       "my": "ထီးလိုမင်းလို",
+       "yr": "AD 1211–1235"
       },
       {
        "n": "Kyaswa",
-       "my": "ကျစွာ"
+       "my": "ကျစွာ",
+       "yr": "AD 1235–1251"
       }
      ],
      "title": "Three kings in a *row*"
@@ -440,14 +509,73 @@
    "reveal": true,
    "items": [
     {
+     "img": "images/map_toungoo.png",
+     "years": "AD 1510 – 1752",
+     "title": "The *Toungoo* Empire",
+     "ref": "Map: the empire in 1580. Soewinhan, CC BY-SA 3.0, Wikimedia Commons"
+    }
+   ],
+   "bg": {
+    "src": "images/kanbawzathadi.jpg",
+    "credit": "Hans A. Rosbach / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Kanbawzathadi Palace - Bago, Myanmar 20130219-01.jpg by Hans A. Rosbach, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kanbawzathadi_Palace_-_Bago,_Myanmar_20130219-01.jpg",
+    "dim": 0.21
+   },
+   "lines": [
+    {
+     "en": "The Toungoo dynasty ruled from AD 1510 to 1752. Under a king you will meet in a moment, it became one of the largest empires in Southeast Asian history.",
+     "my": "တောင်ငူမင်းဆက်ဟာ အေဒီ ၁၅၁၀ ကနေ ၁၇၅၂ အထိ အုပ်ချုပ်ခဲ့ပါတယ်။ ခဏနေရင် တွေ့ရမယ့် ဘုရင်တစ်ပါး လက်ထက်မှာ အရှေ့တောင်အာရှသမိုင်းရဲ့ အကြီးဆုံး အင်ပါယာတွေထဲက တစ်ခု ဖြစ်လာခဲ့ပါတယ်။",
+     "say": "The Taung-oo dynasty ruled from A.D. fifteen ten to seventeen fifty-two. Under a king you will meet in a moment, it became one of the largest empires in Southeast Asian history."
+    }
+   ],
+   "right": 120
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Kanbawzathadi *Palace*, Bago",
+     "ref": "Bago Region Government; Wikipedia: _Kanbawzathadi Palace_"
+    },
+    {
+     "big": "Built *1556* · rebuilt *1992*"
+    }
+   ],
+   "bg": {
+    "src": "images/kanbawzathadi.jpg",
+    "credit": "Hans A. Rosbach / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Kanbawzathadi Palace - Bago, Myanmar 20130219-01.jpg by Hans A. Rosbach, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kanbawzathadi_Palace_-_Bago,_Myanmar_20130219-01.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Its capital moved to Pegu, today's Bago. There, in 1556, the king built the Kanbawzathadi Palace.",
+     "my": "မြို့တော်ကို ယနေ့ ပဲခူးမြို့ ဖြစ်တဲ့ ဟံသာဝတီကို ရွှေ့ခဲ့ပါတယ်။ အဲဒီမှာ ၁၅၅၆ ခုနှစ်မှာ ဘုရင်က ကမ္ဘောဇသာဒီ နန်းတော်ကို တည်ဆောက်ခဲ့ပါတယ်။",
+     "say": "Its capital moved to Peh-goo, today's Ba-go. There, in fifteen fifty-six, the king built the Kanbaw-za-tha-dee Palace."
+    },
+    {
+     "en": "It burned down in 1599. Archaeologists later found its old teak pillars, and it was rebuilt on the original site in 1992. You can visit it today.",
+     "my": "၁၅၉၉ ခုနှစ်မှာ မီးလောင်ပျက်စီးခဲ့ပါတယ်။ နောက်ပိုင်း ရှေးဟောင်းသုတေသီတွေက မူလ ကျွန်းတိုင်တွေကို တူးဖော်တွေ့ရှိခဲ့ပြီး ၁၉၉၂ ခုနှစ်မှာ မူလနေရာမှာပဲ ပြန်လည်တည်ဆောက်ခဲ့ပါတယ်။ ဒီနေ့ သွားရောက်လည်ပတ်နိုင်ပါတယ်။",
+     "say": "It burned down in fifteen ninety-nine. Archaeologists later found its old teak pillars, and it was rebuilt on the original site in nineteen ninety-two. You can visit it today."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
      "tree": [
       {
        "n": "Mingyi Nyo",
-       "my": "မင်းကြီးညို"
+       "my": "မင်းကြီးညို",
+       "yr": "AD 1510–1530"
       },
       {
        "n": "Tabinshwehti",
-       "my": "တပင်ရွှေထီး"
+       "my": "တပင်ရွှေထီး",
+       "yr": "AD 1530–1550"
       }
      ],
      "title": "1530 · Toungoo",
@@ -502,11 +630,13 @@
       {
        "n": "Bayinnaung",
        "my": "ဘုရင့်နောင်",
-       "born": "Ye Htut"
+       "born": "Ye Htut",
+       "yr": "AD 1550–1581"
       },
       {
        "n": "Nanda Bayin",
-       "my": "နန္ဒဘုရင်"
+       "my": "နန္ဒဘုရင်",
+       "yr": "AD 1581–1599"
       }
      ],
      "ref": "_Hmannan Yazawin_ (Glass Palace Chronicle, 1832)"
@@ -516,17 +646,20 @@
       {
        "n": "Bayinnaung",
        "my": "ဘုရင့်နောင်",
-       "born": "Ye Htut"
+       "born": "Ye Htut",
+       "yr": "AD 1550–1581"
       },
       {
        "n": "Nyaungyan",
        "my": "ညောင်ရမ်းမင်း",
-       "born": "Shin Thissa"
+       "born": "Shin Thissa",
+       "yr": "AD 1599–1605"
       },
       {
        "n": "Anaukpetlun",
        "my": "အနောက်ဖက်လွန်",
-       "born": "Thakin Lat"
+       "born": "Thakin Lat",
+       "yr": "AD 1605–1628"
       }
      ]
     },
@@ -588,6 +721,64 @@
    "reveal": true,
    "items": [
     {
+     "img": "images/map_konbaung.png",
+     "years": "AD 1752 – 1885",
+     "title": "The *Konbaung* Empire",
+     "ref": "Map: the empire at its height. Assaf tal4, CC BY-SA 4.0, Wikimedia Commons"
+    }
+   ],
+   "bg": {
+    "src": "images/shwebo_palace.jpg",
+    "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwebo Palace.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwebo_Palace.jpg",
+    "dim": 0.21
+   },
+   "lines": [
+    {
+     "en": "The Konbaung dynasty, Myanmar's last, ruled from AD 1752 to 1885: eleven kings in 133 years.",
+     "my": "မြန်မာ့နောက်ဆုံး မင်းဆက်ဖြစ်တဲ့ ကုန်းဘောင်မင်းဆက်ဟာ အေဒီ ၁၇၅၂ ကနေ ၁၈၈၅ အထိ အုပ်ချုပ်ခဲ့ပါတယ်။ နှစ်ပေါင်း ၁၃၃ နှစ်အတွင်း ဘုရင် ၁၁ ပါး ရှိခဲ့ပါတယ်။",
+     "say": "The Kone-baung dynasty, Myanmar's last, ruled from A.D. seventeen fifty-two to eighteen eighty-five: eleven kings in a hundred and thirty-three years."
+    }
+   ],
+   "right": 120
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Mandalay *Palace*",
+     "ref": "Wikipedia: _Mandalay Palace_; _The Irrawaddy_ (2013)"
+    },
+    {
+     "big": "Built *1857* · rebuilt in the *1990s*"
+    }
+   ],
+   "bg": {
+    "src": "images/mandalay_palace.jpg",
+    "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace 1.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_1.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Its last great capital was Mandalay. King Mindon began building the city and its palace in 1857.",
+     "my": "နောက်ဆုံး မြို့တော်ကြီးကတော့ မန္တလေး ဖြစ်ပါတယ်။ မင်းတုန်းမင်းက ၁၈၅၇ ခုနှစ်မှာ မြို့တော်နဲ့ နန်းတော်ကို စတင်တည်ဆောက်ခဲ့ပါတယ်။",
+     "say": "Its last great capital was Mandalay. King Min-done began building the city and its palace in eighteen fifty-seven."
+    },
+    {
+     "en": "The palace was destroyed in World War Two and rebuilt in the 1990s. Its walls and moat still surround the heart of the city today.",
+     "my": "နန်းတော်ဟာ ဒုတိယကမ္ဘာစစ်အတွင်း ပျက်စီးခဲ့ပြီး ၁၉၉၀ ပြည့်လွန်နှစ်တွေမှာ ပြန်လည်တည်ဆောက်ခဲ့ပါတယ်။ မြို့ရိုးနဲ့ ကျုံးတွေက ဒီနေ့အထိ မြို့ရဲ့ အလယ်ဗဟိုကို ဝန်းရံထားဆဲပါ။",
+     "say": "The palace was destroyed in World War Two and rebuilt in the nineteen nineties. Its walls and moat still surround the heart of the city today."
+    }
+   ],
+   "chapter_label": "Mandalay Palace"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
      "big": "1752: a village headman, *Aung Zeya*",
      "ref": "_Encyclopaedia Britannica_, \"Alaungpaya\""
     },
@@ -600,12 +791,14 @@
       {
        "n": "Alaungpaya",
        "my": "အလောင်းဘုရား",
-       "born": "Aung Zeya"
+       "born": "Aung Zeya",
+       "yr": "AD 1752–1760"
       },
       {
        "n": "Hsinbyushin",
        "my": "ဆင်ဖြူရှင်",
-       "born": "Maung Ywa"
+       "born": "Maung Ywa",
+       "yr": "AD 1763–1776"
       }
      ]
     },
@@ -660,12 +853,14 @@
       {
        "n": "Bodawpaya",
        "my": "ဘိုးတော်ဘုရား",
-       "born": "Maung Shwe Waing"
+       "born": "Maung Shwe Waing",
+       "yr": "AD 1782–1819"
       },
       {
        "n": "Bagyidaw",
        "my": "ဘကြီးတော်",
        "born": "Maung Sein",
+       "yr": "AD 1819–1837",
        "rel": "grandson"
       }
      ]
@@ -711,17 +906,20 @@
       {
        "n": "Tharrawaddy",
        "my": "သာယာဝတီမင်း",
-       "born": "Maung Khin"
+       "born": "Maung Khin",
+       "yr": "AD 1837–1846"
       },
       {
        "n": "Mindon",
        "my": "မင်းတုန်းမင်း",
-       "born": "Maung Lwin"
+       "born": "Maung Lwin",
+       "yr": "AD 1853–1878"
       },
       {
        "n": "Thibaw",
        "my": "သီပေါမင်း",
-       "born": "Maung Yay Set"
+       "born": "Maung Yay Set",
+       "yr": "AD 1878–1885"
       }
      ],
      "lit": 1,
@@ -733,17 +931,20 @@
       {
        "n": "Tharrawaddy",
        "my": "သာယာဝတီမင်း",
-       "born": "Maung Khin"
+       "born": "Maung Khin",
+       "yr": "AD 1837–1846"
       },
       {
        "n": "Mindon",
        "my": "မင်းတုန်းမင်း",
-       "born": "Maung Lwin"
+       "born": "Maung Lwin",
+       "yr": "AD 1853–1878"
       },
       {
        "n": "Thibaw",
        "my": "သီပေါမင်း",
-       "born": "Maung Yay Set"
+       "born": "Maung Yay Set",
+       "yr": "AD 1878–1885"
       }
      ],
      "lit": 2,
@@ -755,17 +956,20 @@
       {
        "n": "Tharrawaddy",
        "my": "သာယာဝတီမင်း",
-       "born": "Maung Khin"
+       "born": "Maung Khin",
+       "yr": "AD 1837–1846"
       },
       {
        "n": "Mindon",
        "my": "မင်းတုန်းမင်း",
-       "born": "Maung Lwin"
+       "born": "Maung Lwin",
+       "yr": "AD 1853–1878"
       },
       {
        "n": "Thibaw",
        "my": "သီပေါမင်း",
-       "born": "Maung Yay Set"
+       "born": "Maung Yay Set",
+       "yr": "AD 1878–1885"
       }
      ],
      "lit": 3,
@@ -904,11 +1108,13 @@
        "n": "Aung San",
        "my": "အောင်ဆန်း",
        "born": "Htain Lin",
+       "yr": "1915–1947",
        "rel": "son"
       },
       {
        "n": "Aung San Suu Kyi",
        "my": "အောင်ဆန်းစုကြည်",
+       "yr": "born 1945",
        "rel": "daughter"
       }
      ],

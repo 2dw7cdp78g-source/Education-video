@@ -242,7 +242,7 @@ add("konbaung_empire", story([
 add("mandalay", story([
     {"big": "Mandalay *Palace*", "ref": REF["mandalay"]},
     {"big": "Built *1857* · rebuilt in the *1990s*"},
-], "mandalay_aerial", [
+], "mandalay_palace", [
     L("Its last great capital was Mandalay. King Mindon began building the city and its palace in 1857.",
       "နောက်ဆုံး မြို့တော်ကြီးကတော့ မန္တလေး ဖြစ်ပါတယ်။ မင်းတုန်းမင်းက ၁၈၅၇ ခုနှစ်မှာ မြို့တော်နဲ့ နန်းတော်ကို စတင်တည်ဆောက်ခဲ့ပါတယ်။",
       "Its last great capital was Mandalay. King Mindon began building the city and its palace in eighteen fifty-seven."),
