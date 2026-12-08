@@ -120,7 +120,7 @@ P2 = short("grandpa",
     q=story([{"big": "A king called *Grandpa*?"}], "mingun", [
         L("Was a king of Myanmar really called Grandpa?", "မြန်မာဘုရင်တစ်ပါးကို တကယ်ပဲ \"အဘိုး\" လို့ ခေါ်ခဲ့သလား။")], .5),
     mystery=story([
-        {"big": "Konbaung: AD *1752 – 1885*"},
+        {"big": "Konbaung: AD *1752–1885*"},
         {"big": "*11* kings. *133* years."},
         {"big": "One family name? *Or not?*"},
     ], "mandalay_palace", [
