@@ -80,7 +80,7 @@
    "lines": [
     {
      "en": "In Europe, royal families had names, like Tudor or Habsburg.",
-     "my": "ဥရောပမှာ တော်ဝင်မိသားစုတွေဟာ Tudor ဒါမှမဟုတ် Habsburg လို အမည်တွေ ရှိခဲ့ကြပါတယ်။"
+     "my": "ဥရောပမှာ တော်ဝင်မိသားစုတွေဟာ ကိုယ်ပိုင် မိသားစုအမည်တွေ ရှိခဲ့ကြပါတယ်။"
     },
     {
      "en": "Bagan ruled Myanmar from AD 1044 to 1287, almost a thousand years ago.",
@@ -115,7 +115,7 @@
      "ref": "Royal chronicles: _Zatadawbon Yazawin_; _Hmannan Yazawin_ (1832)"
     },
     {
-     "big": "Kyansittha = a *title*",
+     "big": "Kyansittha: a *title*",
      "ref": "Kyansittha's Shwezigon inscriptions; G. Coedès, _The Making of South East Asia_ (1966)"
     }
    ],
@@ -163,9 +163,9 @@
     }
    ],
    "bg": {
-    "src": "../08-no-surnames-bagan/images/myazedi.jpg",
-    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
-    "credit_full": "Myazedi-Bagan-Myanmar-14-Rajakumarstele-Pali und Mon-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Myazedi-Bagan-Myanmar-14-Rajakumarstele-Pali_und_Mon-gje.jpg",
+    "src": "../08-no-surnames-bagan/images/myazedi_rubbing.jpg",
+    "credit": "Unknown author / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Rubbing of Myazedi pillar A.jpg by Unknown author, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Rubbing_of_Myazedi_pillar_A.jpg",
     "dim": 0.39
    },
    "lines": [
@@ -264,7 +264,7 @@
    "reveal": true,
    "items": [
     {
-     "big": "Konbaung: AD *1752 – 1885*"
+     "big": "Konbaung: AD *1752–1885*"
     },
     {
      "big": "*11* kings. *133* years."
