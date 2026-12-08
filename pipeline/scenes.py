@@ -666,7 +666,47 @@ def scene_flow(s, v, state):
       <div style='display:flex;flex-direction:{direction};align-items:stretch'>{''.join(boxes)}</div></div>"""
 
 
+def thumbnail_form(t):
+    """Ep08 style: a tilted vintage photo beside a paper 'royal register' form whose surname line is stamped NONE."""
+    src = t["bg"]["src"]
+    head = e(t.get("headline", "")).split("|")
+    rows = "".join(f"<div class='fr'><span class='fl'>{e(a)}:</span><span class='fv'>{e(b)}</span></div>" for a, b in t.get("form_rows", []))
+    body = f"""<style>
+.tf-bg {{ position:absolute; inset:0; background:radial-gradient(circle at 30% 40%, #8c1c22 0%, #5a0d12 45%, #2a0507 100%); }}
+.tf-bg::after {{ content:''; position:absolute; inset:0; opacity:.16;
+  background:repeating-linear-gradient(45deg, #f2c14e 0 2px, transparent 2px 46px), repeating-linear-gradient(-45deg, #f2c14e 0 2px, transparent 2px 46px); }}
+.tf-photo {{ position:absolute; left:70px; top:120px; width:640px; height:840px; background:#f6efe0; padding:22px 22px 96px; transform:rotate(-4deg);
+  box-shadow:0 30px 80px rgba(0,0,0,.65); }}
+.tf-photo div {{ width:100%; height:100%; background:url("file://{src}") {t.get('photo_pos', 'center 25%')}/{t.get('photo_size', 'cover')} no-repeat; filter:sepia(.55) contrast(1.15) brightness(1.02); }}
+.tf-photo span {{ position:absolute; left:0; right:0; bottom:18px; text-align:center; font-family:Caveat,cursive; font-weight:700; font-size:58px; color:#3a2412; }}
+.tf-h {{ position:absolute; left:780px; right:50px; top:40px; font-family:Lilita,sans-serif; line-height:.98; text-shadow:0 8px 0 rgba(0,0,0,.35), 0 12px 40px rgba(0,0,0,.6); }}
+.tf-h b {{ display:block; font-weight:400; font-size:168px; color:#ffd23f; letter-spacing:.01em; text-transform:uppercase; }}
+.tf-h i {{ display:block; font-style:normal; font-size:96px; color:#fff; }}
+.tf-form {{ position:absolute; left:820px; top:462px; width:1010px; height:520px; background:#f3e7c9; transform:rotate(2.2deg); border-radius:8px;
+  box-shadow:0 30px 80px rgba(0,0,0,.6); padding:30px 50px; box-sizing:border-box;
+  background-image:linear-gradient(#f3e7c9 0 0), repeating-linear-gradient(transparent 0 98px, rgba(120,80,40,.18) 98px 100px); }}
+.tf-form .ft {{ font-family:Fredoka,sans-serif; font-weight:700; font-size:34px; letter-spacing:.18em; text-transform:uppercase; color:#8c1c22;
+  border-bottom:4px solid #8c1c22; padding-bottom:10px; margin-bottom:14px; }}
+.fr {{ display:flex; align-items:baseline; gap:22px; height:88px; border-bottom:2px dashed rgba(120,80,40,.35); }}
+.fl {{ font-family:Fredoka,sans-serif; font-weight:700; font-size:40px; color:#7a5a3a; width:230px; flex:none; }}
+.fv {{ font-family:Lilita,sans-serif; font-size:66px; color:#1d140c; }}
+.fr.sur .fl {{ color:#8c1c22; }}
+.tf-stamp {{ position:absolute; left:1270px; top:780px; transform:rotate(-13deg); border:12px solid #d0142c; border-radius:22px; padding:2px 34px 8px;
+  color:#d0142c; display:flex; align-items:center; gap:26px; opacity:.93; mix-blend-mode:multiply; }}
+.tf-stamp b {{ font-family:Lilita,sans-serif; font-weight:400; font-size:150px; line-height:1; letter-spacing:.04em; }}
+.tf-stamp i {{ font-family:MM,sans-serif; font-style:normal; font-weight:700; font-size:84px; line-height:1.5; }}
+</style>
+<div class='tf-bg'></div>
+<div class='tf-photo'><div></div><span>{e(t.get('caption', 'Thibaw, the last king'))}</span></div>
+<div class='tf-h'><b>{head[0]}</b><i>{head[1] if len(head) > 1 else ''}</i></div>
+<div class='tf-form'><div class='ft'>{e(t.get('form_title', ''))}</div>{rows}<div class='fr sur'><span class='fl'>Surname:</span><span class='fv'></span></div></div>
+<div class='tf-stamp'><b>{e(t.get('stamp', 'NONE'))}</b><i>{e(t.get('stamp_my', ''))}</i></div>"""
+    return page("h", body, brand=False, bg=None, shade="transparent")
+
+
 def thumbnail(t):
+    if t.get("form"):
+        return thumbnail_form(t)
     big = e(t["text"]).replace("|", "<br>")
     CTX.clear()
     if t.get("sagaing") or t.get("map"):
@@ -1018,7 +1058,9 @@ def _beat(b, v, go):
                 f"<div class='slabel fu' style='--d:.5s'>{e(b.get('label', ''))}</div>")
         t_end = .7
     elif "value" in b:
-        body = (f"<div class='snum pp' style='color:{C.get(b.get('color', 'gold'), b.get('color'))}'>{e(b['value'])}</div>"
+        n = len(b["value"])  # long words shrink to fit the text column
+        fs = b.get("vsize") or min(220 if v else 260, int((900 if v else 1240) / (0.5 * max(n, 1))))
+        body = (f"<div class='snum pp' style='font-size:{fs}px;color:{C.get(b.get('color', 'gold'), b.get('color'))}'>{e(b['value'])}</div>"
                 f"<div class='slabel fu' style='--d:.4s'>{e(b.get('label', ''))}</div>")
         t_end = .6
     elif "dots" in b:
@@ -1081,12 +1123,44 @@ def _beat(b, v, go):
         title = f"<div class='sbig' style='font-size:{b.get('size', 72 if v else 84)}px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
         body = f"{title}<div class='grow'>{''.join(cards)}</div>"
         t_end = len(parts) * .45
+    elif "img" in b:
+        # a framed picture (e.g. a historical map) with its title and era beside it
+        yrs = f"<div class='syears fu' style='--d:.35s'>{e(b['years'])}</div>" if b.get("years") else ""
+        ttl = f"<div class='sbig' style='font-size:{b.get('size', 70 if v else 76)}px'>{_swords(b['title'], .15)[0]}</div>" if b.get("title") else ""
+        body = (f"<div class='simg'><div class='simgf pp'><img src=\"file://{b['img']}\"></div>"
+                f"<div class='simgt'>{yrs}{ttl}</div></div>")
+        t_end = .8
+    elif "tree" in b:
+        # family tree: one card per generation, newest card pops in; "born" shows the birth name behind the famous one
+        cards, lit = b["tree"], b.get("lit", len(b["tree"]))
+        out = []
+        for i, c in enumerate(cards):
+            hid = " thid" if i >= lit else ""
+            cur = " tcur pp" if i == lit - 1 else ""
+            if i:
+                rel = c.get("rel", "son")
+                out.append(f"<div class='tarr{hid}'><span class='tai'>{'↓' if v else '→'}</span><span class='trel'>{e(rel)}</span></div>")
+            born = (f"<div class='tborn'><span>born</span> {e(c['born'])}</div>" if c.get("born") else "")
+            yr = f"<div class='tyr'>{e(c['yr'])}</div>" if c.get("yr") else ""
+            out.append(f"<div class='tcard{cur}{hid}'><div class='tnm'><div class='tn'>{e(c['n'])}</div>"
+                       f"<div class='tmy'>{e(c.get('my', ''))}</div>"
+                       f"{yr}</div>{born}</div>")
+        title = f"<div class='sbig' style='font-size:{b.get('size', 64 if v else 70)}px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        many = " many" if len(cards) > 4 else ""
+        body = f"{title}<div class='tree{many}'>{''.join(out)}</div>"
+        t_end = .7
     elif "quote" in b:
         words, t_end = _swords(b["quote"], .15, .05)
         body = (f"<div class='squote'><span class='qm'>“</span>{words}</div>"
                 f"<div class='swho fu' style='--d:{t_end + .1:.2f}s'>— {e(b.get('who', ''))}</div>")
     small = f"<div class='ssmall fu' style='--d:{t_end + .15:.2f}s'>{e(b['small'])}</div>" if b.get("small") else ""
-    return f"<div class='beat{' go' if go else ''}'>{kick}{body}{small}</div>"
+    ref = ""
+    if b.get("ref"):  # citation chip: "Author, _Title_, year" (underscores = italic title)
+        txt = re.sub(r"_([^_]+)_", r"<i>\1</i>", e(b["ref"]))
+        book = ("<svg width='30' height='26' viewBox='0 0 30 26'><path d='M2 4 Q8 1 15 5 Q22 1 28 4 V23 Q22 20 15 24 Q8 20 2 23 Z' fill='none' "
+                f"stroke='{C['gold']}' stroke-width='2.6' stroke-linejoin='round'/><path d='M15 5 V24' stroke='{C['gold']}' stroke-width='2.4'/></svg>")
+        ref = f"<div class='sref fu' style='--d:{t_end + .3:.2f}s'>{book}<span>{txt}</span></div>"
+    return f"<div class='beat{' go' if go else ''}'>{kick}{body}{small}{ref}</div>"
 
 
 SCRIPT_FONTS = {"NBrahmi": "noto-sans-brahmi-brahmi-400-normal.woff2", "NGrantha": "noto-sans-grantha-grantha-400-normal.woff2",
@@ -1186,6 +1260,36 @@ def scene_story(s, v, state):
 .glab {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:800; font-size:{28 if v else 28}px; margin-top:6px; }}
 .gsub {{ font-size:{22 if v else 22}px; color:{C['muted']}; margin-top:2px; }}
 .garrow {{ font-family:InterDisplay,Inter,sans-serif; font-weight:900; font-size:{54 if v else 60}px; color:{C['gold']}; }}
+.tree {{ display:flex; flex-direction:{'column' if v else 'row'}; align-items:center; margin-top:{18 if v else 34}px; gap:{4 if v else 6}px; }}
+.tcard {{ background:rgba({SHADE},.84); border:3px solid rgba(255,255,255,.16); border-radius:24px; box-shadow:0 14px 40px rgba(0,0,0,.45);
+  {'width:820px; padding:14px 30px; display:flex; align-items:center; justify-content:space-between; gap:20px;' if v else 'width:262px; padding:22px 14px; text-align:center;'} }}
+.tcard.tcur {{ border-color:{C['gold']}; background:rgba({SHADE},.94); }}
+.tn {{ font-family:Lilita,InterDisplay,Inter,MM,sans-serif; font-weight:900; font-size:{58 if v else 46}px; line-height:1.05; color:{C['text']}; text-align:{'left' if v else 'center'}; }}
+.tcur .tn {{ color:{C['gold']}; }}
+.tmy {{ font-family:MM,sans-serif; font-weight:700; font-size:{34 if v else 30}px; line-height:1.6; color:{C['muted']}; text-align:{'left' if v else 'center'}; }}
+.tborn {{ font-family:Fredoka,Inter,MM,sans-serif; font-weight:700; font-size:{38 if v else 32}px; color:{C['text']}; white-space:nowrap;
+  {'text-align:right;' if v else 'margin-top:12px;'} }}
+.tborn span {{ display:{'block' if v else 'block'}; font-size:.62em; color:{C['teal']}; text-transform:uppercase; letter-spacing:.12em; }}
+.tarr {{ display:flex; {'flex-direction:row; gap:14px; height:58px;' if v else 'flex-direction:column; width:76px;'} align-items:center; justify-content:center;
+  font-family:Fredoka,Inter,sans-serif; font-weight:700; color:{C['gold']}; text-shadow:0 3px 12px rgba(0,0,0,.85); }}
+.tai {{ font-size:{44 if v else 52}px; line-height:1; }}
+.trel {{ font-size:{30 if v else 24}px; text-align:center; line-height:1.1; }}
+.thid {{ visibility:hidden; }}
+.tyr {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{28 if v else 24}px; color:{C['gold']}; text-align:{'left' if v else 'center'}; margin-top:2px; }}
+.simg {{ display:flex; flex-direction:{'column' if v else 'row'}; align-items:center; gap:{30 if v else 56}px; }}
+.simgf {{ background:#f6efe0; padding:14px; border-radius:10px; box-shadow:0 24px 70px rgba(0,0,0,.6); transform:rotate(-1.5deg); flex:none; }}
+.simgf img {{ display:block; max-height:{s.get('img_h', 760 if v else 650)}px; max-width:{900 if v else 760}px; }}
+.simgt {{ display:flex; flex-direction:column; align-items:{'center' if v else 'flex-start'}; gap:12px; max-width:{950 if v else 640}px; }}
+.syears {{ font-family:Lilita,InterDisplay,Inter,sans-serif; font-size:{62 if v else 66}px; color:{C['gold']}; background:rgba({SHADE},.88);
+  padding:6px 24px; border-radius:12px; text-shadow:none; }}
+.sref {{ display:flex; align-items:center; gap:14px; margin-top:{26 if v else 30}px; padding:{'10px 22px' if v else '10px 24px'}; border-radius:14px;
+  background:rgba({SHADE},.86); border-left:6px solid {C['gold']}; font-family:Fredoka,Inter,MM,sans-serif; font-weight:700;
+  font-size:{30 if v else 30}px; line-height:1.2; color:#eef1f4; max-width:{900 if v else 1200}px; box-shadow:0 8px 26px rgba(0,0,0,.4); text-align:left; }}
+.sref svg {{ flex:none; }}
+.sref i {{ color:{C['gold']}; }}
+.tree.many .tcard {{ {'padding:8px 26px;' if v else 'width:232px;'} }}
+.tree.many .tarr {{ {'height:44px;' if v else 'width:56px;'} }}
+.tree.many .tn {{ font-size:{50 if v else 40}px; }}
 @keyframes swp {{ from {{ opacity:0; transform:translateY(.45em) scale(.8); }} }}
 @keyframes mkin {{ from {{ transform:skewX(-6deg) rotate(-1deg) scaleX(0); }} }}
 @keyframes sfu {{ from {{ opacity:0; transform:translateY(26px); }} }}

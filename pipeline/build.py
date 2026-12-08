@@ -211,7 +211,7 @@ def _timed(a, b, chunks):
 
 
 def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None, my_bold=False,
-              chunk=None, en_chunk=None):
+              chunk=None, en_chunk=None, pop=False):
     my_scale = my_scale or scale
     if vertical:
         W, H = 1080, 1920
@@ -241,13 +241,21 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     with open(path, "w", encoding="utf-8") as f:
         f.write(hdr)
         if chunk:  # one short phrase at a time; English and Burmese each follow their own rhythm
+            def zoom(x, y, big):
+                """Fast zoom: each phrase pops in from small, overshoots, settles, then zooms out as it leaves."""
+                if not pop:
+                    return ""
+                ms = round((y - 0.04 - x) * 1000)
+                o = 118 if big else 110
+                tail = f"\\t({ms - 110},{ms},\\fscx70\\fscy70\\alpha&HFF&)" if ms > 400 else ""
+                return f"{{\\fscx45\\fscy45\\t(0,110,\\fscx{o}\\fscy{o})\\t(110,200,\\fscx100\\fscy100){tail}}}"
             for a, b, l in items:
                 if english:
                     for x, y, c in _timed(a, b, _en_chunks(l["en"], en_chunk or 34)):
-                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},EN,,0,0,0,,{esc(c)}\n")
+                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},EN,,0,0,0,,{zoom(x, y, False)}{esc(c)}\n")
                 if burmese and l.get("my"):
                     for x, y, c in _timed(a, b, _my_chunks(l["my"], chunk)):
-                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},MY,,0,0,0,,{esc(c)}\n")
+                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},MY,,0,0,0,,{zoom(x, y, True)}{esc(c)}\n")
             return
         for a, b, l in items:
             if vertical and english and burmese and l.get("my"):
@@ -398,9 +406,11 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
     ass = work / f"{name}.ass"
     if english is None:
         english = (vertical and ep.get("burn_english_vertical", True)) or (not vertical and ep.get("burn_english_long", False))
-    write_ass(ass, items, vertical, english=english, scale=ep.get("subtitle_scale", 1.0),
-              my_scale=ep.get("subtitle_my_scale"), v_margins=ep.get("subtitle_v_margins"), my_bold=ep.get("subtitle_my_bold", False),
-              chunk=ep.get("subtitle_chunk"), en_chunk=ep.get("subtitle_en_chunk"))
+    sub = {**ep, **(ep.get("long_subtitles", {}) if not vertical else {})}  # the long video can override subtitle sizes
+    write_ass(ass, items, vertical, english=english, scale=sub.get("subtitle_scale", 1.0),
+              my_scale=sub.get("subtitle_my_scale"), v_margins=sub.get("subtitle_v_margins"), my_bold=sub.get("subtitle_my_bold", False),
+              chunk=sub.get("subtitle_chunk"), en_chunk=sub.get("subtitle_en_chunk"),
+              pop=sub.get("subtitle_pop", False))
     out = out_dir / f"{name}.mp4"
     assemble(files, audio, ass, out, fast, audio_filter)
     return out
@@ -511,6 +521,10 @@ def main():
             sc["src"] = str((ep_dir / sc["src"]).resolve())
     for f in (ep.get("thumbnail") or {}).get("faces", []):
         f["photo"] = str((ep_dir / f["photo"]).resolve())
+    for sc in ep["scenes"]:  # pictures inside story beats (maps etc.) are relative to the episode folder too
+        for it in sc.get("items") or []:
+            if isinstance(it, dict) and it.get("img") and not it["img"].startswith("/"):
+                it["img"] = str((ep_dir / it["img"]).resolve())
     for sc in ep["scenes"] + [ep.get("thumbnail") or {}]:  # image paths are relative to the episode folder
         if sc.get("bg"):
             p = (ep_dir / sc["bg"]["src"]).resolve()

@@ -1,0 +1,759 @@
+{
+ "id": "shorts-02-no-surnames",
+ "title": "Shorts pack 02: no surnames",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "theme": "punch",
+ "subtitle_en_chunk": 30,
+ "subtitle_chunk": 22,
+ "subtitle_my_bold": true,
+ "subtitle_pop": true,
+ "author_intro": false,
+ "short_endcard_kicker": "Follow for more",
+ "standard_outro": false,
+ "music": {
+  "style": "pulse",
+  "level_lufs": -27
+ },
+ "subtitle_scale": 1.3,
+ "subtitle_my_scale": 3.0,
+ "subtitle_v_margins": [
+  670,
+  400
+ ],
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Did Bagan's kings have a *surname*?"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/bagan_sunrise.jpg",
+    "credit": "Mrsoethuaung / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Did the kings of Bagan have a family name?",
+     "my": "ပုဂံဘုရင်တွေမှာ မိသားစုအမည် ရှိခဲ့သလား။",
+     "say": "Did the kings of Ba-gan have a family name?"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Europe: *Tudor*, Habsburg…"
+    },
+    {
+     "big": "Bagan: *1,000* years ago"
+    },
+    {
+     "big": "Their family name?"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/htilominlo.jpg",
+    "credit": "Jakub Hałun / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "20160801 - Htilominlo Temple, Bagan, Myanmar - 6718.jpg by Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20160801_-_Htilominlo_Temple,_Bagan,_Myanmar_-_6718.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "In Europe, royal families had names, like Tudor or Habsburg.",
+     "my": "ဥရောပမှာ တော်ဝင်မိသားစုတွေဟာ Tudor ဒါမှမဟုတ် Habsburg လို အမည်တွေ ရှိခဲ့ကြပါတယ်။"
+    },
+    {
+     "en": "Bagan ruled Myanmar from AD 1044 to 1287, almost a thousand years ago.",
+     "my": "ပုဂံဟာ လွန်ခဲ့တဲ့ နှစ်တစ်ထောင်နီးပါးက အေဒီ ၁၀၄၄ ကနေ ၁၂၈၇ အထိ မြန်မာပြည်ကို အုပ်ချုပ်ခဲ့ပါတယ်။",
+     "say": "Ba-gan ruled Myanmar from A.D. ten forty-four to twelve eighty-seven, almost a thousand years ago."
+    },
+    {
+     "en": "So what was the family name of Bagan's kings?",
+     "my": "ဒါဆို ပုဂံဘုရင်တွေရဲ့ မိသားစုအမည်က ဘာလဲ။",
+     "say": "So what was the family name of Ba-gan's kings?"
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "tree": [
+      {
+       "n": "Kunhsaw Kyaunghpyu",
+       "my": "ကွမ်းဆော်ကြောင်းဖြူ"
+      },
+      {
+       "n": "Anawrahta",
+       "my": "အနော်ရထာ",
+       "born": "Min Saw",
+       "yr": "AD 1044–1077"
+      }
+     ],
+     "ref": "Royal chronicles: _Zatadawbon Yazawin_; _Hmannan Yazawin_ (1832)"
+    },
+    {
+     "big": "Kyansittha = a *title*",
+     "ref": "Kyansittha's Shwezigon inscriptions; G. Coedès, _The Making of South East Asia_ (1966)"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/shwezigon.jpg",
+    "credit": "Civilgyi / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwezigon Pagoda at Bagan.jpg by Civilgyi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwezigon_Pagoda_at_Bagan.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "King Anawrahta was born Min Saw. His father was King Kunhsaw. No shared name.",
+     "my": "အနော်ရထာမင်းရဲ့ မွေးချင်းအမည်က မင်းစော ပါ။ သူ့ဖခင်က ကွမ်းဆော်မင်း ပါ။ မျှဝေတဲ့ နာမည် မရှိပါဘူး။",
+     "say": "King Ah-naw-ra-tha was born Min Saw. His father was King Kun-saw. No shared name."
+    },
+    {
+     "en": "His son Kyansittha? His own inscriptions say that name was a title, given by Anawrahta.",
+     "my": "သူ့သား ကျန်စစ်သား ကော။ သူကိုယ်တိုင်ရဲ့ ကျောက်စာတွေအရ အဲဒီနာမည်ဟာ အနော်ရထာ ပေးတဲ့ ဘွဲ့တစ်ခုပါ။",
+     "say": "His son Chan-sit-tha? His own inscriptions say that name was a title, given by Ah-naw-ra-tha."
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "tree": [
+      {
+       "n": "Kyansittha",
+       "my": "ကျန်စစ်သား",
+       "yr": "AD 1084–1112"
+      },
+      {
+       "n": "Prince Rajakumar",
+       "my": "ရာဇကုမာရ်",
+       "yr": "inscription · AD 1113"
+      }
+     ],
+     "ref": "UNESCO Memory of the World: _Myazedi inscription_ (Myanmar nomination, 2014)"
+    },
+    {
+     "big": "Father. Son. *No* shared name."
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/myazedi.jpg",
+    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Myazedi-Bagan-Myanmar-14-Rajakumarstele-Pali und Mon-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Myazedi-Bagan-Myanmar-14-Rajakumarstele-Pali_und_Mon-gje.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "And in AD 1113, Prince Rajakumar carved the Myazedi stone for his father, King Kyansittha. It is still in Bagan today.",
+     "my": "အေဒီ ၁၁၁၃ ခုနှစ်မှာ ရာဇကုမာရ်မင်းသားဟာ သူ့ဖခင် ကျန်စစ်သားမင်းအတွက် မြစေတီကျောက်စာကို ရေးထိုးခဲ့ပါတယ်။ ဒီနေ့အထိ ပုဂံမှာ ရှိနေဆဲပါ။",
+     "say": "And in A.D. eleven thirteen, Prince Ra-ja-koo-mar carved the Mya-zay-dee stone for his father, King Chan-sit-tha. It is still in Ba-gan today."
+    },
+    {
+     "en": "Father, son, grandson: not one shared family name.",
+     "my": "ဖခင်၊ သား၊ မြေး - မျှဝေတဲ့ မိသားစုအမည် တစ်ခုမှ မရှိပါဘူး။"
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "value": "Sri Tribhuvanaditya",
+     "label": "“Sun of the three worlds”",
+     "ref": "Royal styles in Bagan inscriptions, via Wikipedia: _Kyansittha_, _Kyaswa_"
+    },
+    {
+     "big": "Titles, yes. Surnames, *no*.",
+     "ref": "Thant Myint-U, _The Making of Modern Burma_ (Cambridge UP, 2001)"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/bagan_dusk.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "002 Sunrise over Pagodas, Bagan (8995446054).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:002_Sunrise_over_Pagodas,_Bagan_(8995446054).jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Historians do find one shared royal style: Sri Tribhuvanaditya, sun of the three worlds. But it was a title, like Your Majesty, never passed to children as a family name.",
+     "my": "သမိုင်းပညာရှင်တွေဟာ \"သုံးလောကရဲ့ နေမင်း\" ဆိုတဲ့ သီရိတြိဘုဝနာဒိတျ ဘွဲ့တော်ကို ဘုရင်အများ သုံးခဲ့တာ တွေ့ရပါတယ်။ ဒါပေမဲ့ ဒါဟာ \"အရှင်မင်းကြီး\" လို ဘွဲ့တစ်ခုသာ ဖြစ်ပြီး သားသမီးတွေဆီ မိသားစုအမည်အဖြစ် ဘယ်တော့မှ မလွှဲပေးခဲ့ပါဘူး။",
+     "say": "Historians do find one shared royal style: Shree Tri-boo-va-na-deet-ya, sun of the three worlds. But it was a title, like Your Majesty, never passed to children as a family name."
+    },
+    {
+     "en": "As historian Thant Myint-U writes, the Burmese cared about names and titles, but had no surname system.",
+     "my": "သမိုင်းပညာရှင် သန့်မြင့်ဦး ရေးသားထားသလို မြန်မာတွေဟာ နာမည်နဲ့ ဘွဲ့တွေကို အလေးထားကြပေမဲ့ မျိုးရိုးအမည်စနစ် မရှိခဲ့ပါဘူး။",
+     "say": "As historian Thant Myint Oo writes, the Burmese cared about names and titles, but had no surname system."
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "A *title* or a surname?"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/bagan_sunrise.jpg",
+    "credit": "Mrsoethuaung / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "So which would you rather have: a royal title, or a surname? Tell me in the comments.",
+     "my": "ဒါဆို သင် ဘာကို ပိုလိုချင်လဲ - တော်ဝင်ဘွဲ့လား၊ မျိုးရိုးအမည်လား။ comment မှာ ပြောပြပါ။"
+    }
+   ],
+   "part": "end"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "A king called *Grandpa*?"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/mingun.jpg",
+    "credit": "Movingsaletoday, Rich Torres, Burlingame, California, USA / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mingun Pahtodawgyi from the southeast.JPG by Movingsaletoday, Rich Torres, Burlingame, California, USA, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mingun_Pahtodawgyi_from_the_southeast.JPG",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Was a king of Myanmar really called Grandpa?",
+     "my": "မြန်မာဘုရင်တစ်ပါးကို တကယ်ပဲ \"အဘိုး\" လို့ ခေါ်ခဲ့သလား။"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Konbaung: AD *1752 – 1885*"
+    },
+    {
+     "big": "*11* kings. *133* years."
+    },
+    {
+     "big": "One family name? *Or not?*"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/mandalay_palace.jpg",
+    "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace 1.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_1.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Myanmar's last dynasty, Konbaung, ruled from AD 1752 to 1885.",
+     "my": "မြန်မာ့နောက်ဆုံး မင်းဆက် ကုန်းဘောင်ဟာ အေဒီ ၁၇၅၂ ကနေ ၁၈၈၅ အထိ အုပ်ချုပ်ခဲ့ပါတယ်။",
+     "say": "Myanmar's last dynasty, Kone-baung, ruled from A.D. seventeen fifty-two to eighteen eighty-five."
+    },
+    {
+     "en": "Eleven kings in a hundred and thirty-three years.",
+     "my": "နှစ်ပေါင်း ၁၃၃ နှစ်အတွင်း ဘုရင် ၁၁ ပါး။"
+    },
+    {
+     "en": "Surely they shared a family name? Or did they?",
+     "my": "သူတို့မှာ မိသားစုအမည် တစ်ခု ရှိမှာပေါ့။ ဒါမှမဟုတ် မရှိဘူးလား။"
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "value": "Bodawpaya",
+     "label": "= “Royal Grandfather”",
+     "ref": "U Thein Tin & Nyo Mya, _The Quest for Konbaung_ (2003)"
+    },
+    {
+     "tree": [
+      {
+       "n": "Bodawpaya",
+       "my": "ဘိုးတော်ဘုရား",
+       "born": "Maung Shwe Waing",
+       "yr": "AD 1782–1819"
+      },
+      {
+       "n": "Bagyidaw",
+       "my": "ဘကြီးတော်",
+       "born": "Maung Sein",
+       "yr": "AD 1819–1837",
+       "rel": "grandson"
+      }
+     ]
+    },
+    {
+     "value": "Bagyidaw",
+     "label": "= “Royal Elder Uncle”"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/mingun.jpg",
+    "credit": "Movingsaletoday, Rich Torres, Burlingame, California, USA / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mingun Pahtodawgyi from the southeast.JPG by Movingsaletoday, Rich Torres, Burlingame, California, USA, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mingun_Pahtodawgyi_from_the_southeast.JPG",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "King Bodawpaya was born Maung Shwe Waing. Bodawpaya means royal grandfather.",
+     "my": "ဘိုးတော်ဘုရားရဲ့ မွေးချင်းအမည်က မောင်ရွှေဝိုင်း ပါ။ ဘိုးတော်ဘုရား ဆိုတာ တော်ဝင်အဘိုး လို့ အဓိပ္ပာယ်ရပါတယ်။",
+     "say": "King Bo-daw-pa-ya was born Maung Shway Wine. Bo-daw-pa-ya means royal grandfather."
+    },
+    {
+     "en": "Why? Because the next king was his grandson, Bagyidaw.",
+     "my": "ဘာကြောင့်လဲ။ နောက်ဘုရင် ဘကြီးတော် ဟာ သူ့မြေး ဖြစ်လို့ပါ။",
+     "say": "Why? Because the next king was his grandson, Ba-jee-daw."
+    },
+    {
+     "en": "And Bagyidaw means royal elder uncle, because he was the uncle of a later king, Mindon.",
+     "my": "ဘကြီးတော် ဆိုတာကလည်း တော်ဝင်ဦးကြီး လို့ အဓိပ္ပာယ်ရပါတယ်။ နောက်ပိုင်းဘုရင် မင်းတုန်းရဲ့ ဦးလေး ဖြစ်လို့ပါ။",
+     "say": "And Ba-jee-daw means royal elder uncle, because he was the uncle of a later king, Min-done."
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "tree": [
+      {
+       "n": "Tharrawaddy",
+       "my": "သာယာဝတီမင်း",
+       "born": "Maung Khin",
+       "yr": "AD 1837–1846"
+      },
+      {
+       "n": "Mindon",
+       "my": "မင်းတုန်းမင်း",
+       "born": "Maung Lwin",
+       "yr": "AD 1853–1878"
+      },
+      {
+       "n": "Thibaw",
+       "my": "သီပေါမင်း",
+       "born": "Maung Yay Set",
+       "yr": "AD 1878–1885"
+      }
+     ],
+     "lit": 1,
+     "ref": "U Maung Maung Tin, _Konbaung Set Maha Yazawin_, vol. 3 (1905; 2004 ed.)"
+    },
+    {
+     "tree": [
+      {
+       "n": "Tharrawaddy",
+       "my": "သာယာဝတီမင်း",
+       "born": "Maung Khin",
+       "yr": "AD 1837–1846"
+      },
+      {
+       "n": "Mindon",
+       "my": "မင်းတုန်းမင်း",
+       "born": "Maung Lwin",
+       "yr": "AD 1853–1878"
+      },
+      {
+       "n": "Thibaw",
+       "my": "သီပေါမင်း",
+       "born": "Maung Yay Set",
+       "yr": "AD 1878–1885"
+      }
+     ],
+     "lit": 3,
+     "ref": "U Maung Maung Tin, _Konbaung Set Maha Yazawin_, vol. 3 (1905; 2004 ed.)"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/mandalay_palace.jpg",
+    "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace 1.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_1.jpg",
+    "dim": 0.42
+   },
+   "lines": [
+    {
+     "en": "The last three kings, father to son: Tharrawaddy, born Maung Khin.",
+     "my": "နောက်ဆုံးဘုရင် သုံးပါး၊ ဖခင်ကနေ သားဆီ - သာယာဝတီ၊ မွေးချင်းအမည် မောင်ခင်။",
+     "say": "The last three kings, father to son: Tha-ra-wad-dee, born Maung Kin."
+    },
+    {
+     "en": "Then Mindon, born Maung Lwin. And Thibaw, born Maung Yay Set.",
+     "my": "ပြီးတော့ မင်းတုန်း၊ မွေးချင်းအမည် မောင်လွင်။ နောက် သီပေါ၊ မွေးချင်းအမည် မောင်ရေစက်။",
+     "say": "Then Min-done, born Maung Lwin. And Thee-baw, born Maung Yay Set."
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Names from *family roles*",
+     "ref": "U Thein Tin & Nyo Mya, _The Quest for Konbaung_ (2003)"
+    },
+    {
+     "value": "Alaungpaya",
+     "label": "= “future Buddha” · born Aung Zeya",
+     "ref": "_Encyclopaedia Britannica_, \"Alaungpaya\""
+    },
+    {
+     "big": "1885: the *last* king",
+     "ref": "_Encyclopaedia Britannica_, \"Thibaw\""
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/thibaw.jpg",
+    "credit": "Watts and Skeen (c. 1885) / Public domain (Wikimedia Commons)",
+    "credit_full": "King Thibaw and Queen SupayaLat.jpg by Watts and Skeen, Public domain, https://commons.wikimedia.org/wiki/File:King_Thibaw_and_Queen_SupayaLat.jpg",
+    "dim": 0.35,
+    "pos": "72% 30%"
+   },
+   "lines": [
+    {
+     "en": "Historians explain that these famous names come from family relationships, not from any family name.",
+     "my": "ဒီနာမည်ကျော်တွေဟာ မိသားစုအမည်ကနေ မဟုတ်ဘဲ မိသားစုဆက်ဆံရေးကနေ လာတာလို့ သမိုင်းပညာရှင်တွေက ရှင်းပြကြပါတယ်။"
+    },
+    {
+     "en": "Even the founder, a village headman named Aung Zeya, ruled under a title: Alaungpaya, often translated as future Buddha.",
+     "my": "မင်းဆက်တည်ထောင်သူ ရွာသူကြီး အောင်ဇေယျ ကိုယ်တိုင်တောင် ဘွဲ့အမည်နဲ့ အုပ်ချုပ်ခဲ့ပါတယ် - အလောင်းဘုရား၊ \"ဘုရားလောင်း\" လို့ မကြာခဏ ဘာသာပြန်ကြပါတယ်။",
+     "say": "Even the founder, a village headman named Aung Zay-ya, ruled under a title: Ah-laung-pa-ya, often translated as future Buddha."
+    },
+    {
+     "en": "In 1885, the British sent Thibaw into exile in India. The last king of Myanmar, and still no surname.",
+     "my": "၁၈၈၅ ခုနှစ်မှာ ဗြိတိသျှတွေက သီပေါမင်းကို အိန္ဒိယကို ပြည်နှင်ခဲ့ပါတယ်။ မြန်မာ့နောက်ဆုံးဘုရင်၊ မျိုးရိုးအမည် မရှိသေးပါဘူး။",
+     "say": "In eighteen eighty-five, the British sent Thee-baw into exile in India. The last king of Myanmar, and still no surname."
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "What would history call *you*?"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/mandalay_palace.jpg",
+    "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace 1.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_1.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "If history remembered you by a family role, like Grandpa, what would yours be?",
+     "my": "သမိုင်းက သင့်ကို \"အဘိုး\" လို မိသားစုတာဝန်တစ်ခုနဲ့ မှတ်မိမယ်ဆိုရင် သင့်အတွက် ဘာဖြစ်မလဲ။"
+    }
+   ],
+   "part": "end"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Why are Burmese names *longer* now?"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/novices.jpg",
+    "credit": "LBM1948 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwe Yan Pyay 02.jpg by LBM1948, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwe_Yan_Pyay_02.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Why are Burmese names getting longer?",
+     "my": "မြန်မာနာမည်တွေ ဘာကြောင့် ပိုရှည်လာတာလဲ။"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Aung San's parents: *Pha* and *Suu*"
+    },
+    {
+     "big": "Aung San, born *Htain Lin*"
+    },
+    {
+     "big": "Today: *4 or 5* syllables"
+    },
+    {
+     "big": "What *happened*?"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/aung_san.jpg",
+    "credit": "Unknown author / Public domain (Wikimedia Commons)",
+    "credit_full": "Aung San in uniform.jpg by unknown author, Public domain, https://commons.wikimedia.org/wiki/File:Aung_San_in_uniform.jpg",
+    "dim": 0.42,
+    "pos": "center 25%"
+   },
+   "lines": [
+    {
+     "en": "Aung San's parents were called Pha and Suu. One syllable each.",
+     "my": "အောင်ဆန်းရဲ့ မိဘတွေကို ဖာ နဲ့ စု လို့ ခေါ်ပါတယ်။ တစ်လုံးစီပါ။",
+     "say": "Aung San's parents were called Pah and Soo. One syllable each."
+    },
+    {
+     "en": "He himself was born Htain Lin, and chose the name Aung San later.",
+     "my": "သူကိုယ်တိုင်ရဲ့ မွေးချင်းအမည်က ထိန်လင်း ဖြစ်ပြီး နောက်မှ အောင်ဆန်း ဆိုတဲ့ နာမည်ကို ရွေးခဲ့ပါတယ်။",
+     "say": "He himself was born Tane Lin, and chose the name Aung San later."
+    },
+    {
+     "en": "Today, many names have four or five syllables.",
+     "my": "ဒီနေ့ နာမည်အများအပြားမှာ ဝဏ္ဏ လေးလုံး ငါးလုံး ရှိပါတယ်။"
+    },
+    {
+     "en": "So what happened?",
+     "my": "ဒါဆို ဘာဖြစ်ခဲ့တာလဲ။"
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1897: *one or two* syllables",
+     "ref": "B. Houghton, _Journal of the Royal Asiatic Society_ (1897)"
+    },
+    {
+     "value": "U Nu · U Thant",
+     "label": "short, one-syllable names"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/parabaik.jpg",
+    "credit": "Court of King Mindon or Thibaw (MET) / CC0 (Wikimedia Commons)",
+    "credit_full": "Accordion fold paper manuscript (Burmese parabaik) MET DP-14374-040.jpg by Court of King Mindon or Thibaw or associated workshops, CC0, https://commons.wikimedia.org/wiki/File:Accordion_fold_paper_manuscript_(Burmese_parabaik)_MET_DP-14374-040.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "For centuries, Burmese names were short. In 1897, a British scholar noted that Burmans used one or two syllables at most.",
+     "my": "ရာစုနှစ်ပေါင်းများစွာ မြန်မာနာမည်တွေဟာ တိုတောင်းခဲ့ပါတယ်။ ၁၈၉၇ ခုနှစ်မှာ ဗြိတိသျှ ပညာရှင်တစ်ဦးက မြန်မာတွေဟာ အများဆုံး ဝဏ္ဏ တစ်လုံး နှစ်လုံးသာ သုံးကြတယ်လို့ မှတ်သားခဲ့ပါတယ်။",
+     "say": "For centuries, Burmese names were short. In eighteen ninety-seven, a British scholar noted that Burmans used one or two syllables at most."
+    },
+    {
+     "en": "Think of U Nu, or U Thant.",
+     "my": "ဦးနု၊ ဦးသန့် တို့ကို စဉ်းစားကြည့်ပါ။",
+     "say": "Think of Oo Noo, or Oo Thant."
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1885: the royal titles *vanished*"
+    },
+    {
+     "big": "Then: *2*, *3*, *4* syllables",
+     "ref": "Wikipedia: _Burmese names_"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/mandalay_palace.jpg",
+    "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace 1.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_1.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Then in 1885 the monarchy fell, and with it the royal titles that once showed who you were.",
+     "my": "၁၈၈၅ ခုနှစ်မှာ ဘုရင်စနစ် ပြိုလဲသွားပြီး သင် ဘယ်သူလဲဆိုတာ ပြခဲ့တဲ့ တော်ဝင်ဘွဲ့တွေလည်း ပျောက်ကွယ်သွားခဲ့ပါတယ်။",
+     "say": "Then in eighteen eighty-five the monarchy fell, and with it the royal titles that once showed who you were."
+    },
+    {
+     "en": "In the mid twentieth century, two-syllable names spread. Today, up to four for men and five for women is common.",
+     "my": "၂၀ ရာစု အလယ်ပိုင်းမှာ ဝဏ္ဏ နှစ်လုံးပါ နာမည်တွေ ပျံ့နှံ့လာပါတယ်။ ဒီနေ့ အမျိုးသားတွေအတွက် လေးလုံး၊ အမျိုးသမီးတွေအတွက် ငါးလုံးအထိ အဖြစ်များပါတယ်။"
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "No monarchy, *no* titles",
+     "ref": "Thant Myint-U, _The Making of Modern Burma_ (Cambridge UP, 2001)"
+    },
+    {
+     "big": "Still *no* surname"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/novice_smile.jpg",
+    "credit": "MarenHumburg / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Never stop discovering.jpg by MarenHumburg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Never_stop_discovering.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Historian Thant Myint-U argues that the end of the monarchy and its titles is one reason Burmese names grew longer.",
+     "my": "ဘုရင်စနစ်နဲ့ ဘွဲ့တွေ ပျောက်ကွယ်သွားတာဟာ မြန်မာနာမည်တွေ ပိုရှည်လာရတဲ့ အကြောင်းရင်း တစ်ခုလို့ သမိုင်းပညာရှင် သန့်မြင့်ဦးက ဆိုပါတယ်။",
+     "say": "Historian Thant Myint Oo argues that the end of the monarchy and its titles is one reason Burmese names grew longer."
+    },
+    {
+     "en": "Some parents now add a father's or mother's name. But even that is not a surname. Myanmar never adopted one.",
+     "my": "အခု မိဘအချို့က ဖခင် ဒါမှမဟုတ် မိခင်ရဲ့ နာမည်ကို ထည့်ကြပါတယ်။ ဒါပေမဲ့ ဒါတောင် မျိုးရိုးအမည် မဟုတ်ပါဘူး။ မြန်မာနိုင်ငံဟာ မျိုးရိုးအမည်ကို ဘယ်တော့မှ မကျင့်သုံးခဲ့ပါဘူး။"
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "How many syllables is *yours*?"
+    }
+   ],
+   "bg": {
+    "src": "../08-no-surnames-bagan/images/novices.jpg",
+    "credit": "LBM1948 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwe Yan Pyay 02.jpg by LBM1948, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwe_Yan_Pyay_02.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "So how many syllables is your name? Count them in the comments.",
+     "my": "ဒါဆို သင့်နာမည်မှာ ဝဏ္ဏ ဘယ်နှစ်လုံး ရှိလဲ။ comment မှာ ရေတွက်ပြပါ။"
+    }
+   ],
+   "part": "end"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-01-bagan-kings",
+   "hook": "Bagan kings: *no surname*?",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "caption": "Did the kings of Bagan have a family name? Anawrahta was born Min Saw, Kyansittha's name was a title, and the Myazedi stone (AD 1113) names a father and son with nothing in common. Full video on the channel.",
+   "hashtags": [
+    "#Myanmar",
+    "#Bagan",
+    "#History",
+    "#Burmese",
+    "#DidYouKnow"
+   ],
+   "endcard_title": "No surnames since Bagan"
+  },
+  {
+   "id": "short-02-king-grandpa",
+   "hook": "A king called *Grandpa*?",
+   "scenes": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "caption": "Bodawpaya means 'royal grandfather', and Bagyidaw means 'royal elder uncle'. Myanmar's last dynasty, Konbaung (AD 1752-1885), had no family name. Full video on the channel.",
+   "hashtags": [
+    "#Myanmar",
+    "#Konbaung",
+    "#History",
+    "#Burma",
+    "#DidYouKnow"
+   ],
+   "endcard_title": "No surnames since Bagan"
+  },
+  {
+   "id": "short-03-names-longer",
+   "hook": "Why names got *longer*",
+   "scenes": [
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "caption": "Aung San's parents were called Pha and Suu. Why are Burmese names so much longer today? Historian Thant Myint-U links it to the fall of the monarchy in 1885.",
+   "hashtags": [
+    "#Myanmar",
+    "#Burmese",
+    "#Names",
+    "#Culture",
+    "#DidYouKnow"
+   ],
+   "endcard_title": "How Burmese names work"
+  }
+ ],
+ "sources": [
+  "See episodes/08-no-surnames-bagan/RESEARCH.md for every claim and its source.",
+  "Photos: Wikimedia Commons (see episodes/08-no-surnames-bagan/images/CREDITS.md)."
+ ],
+ "upload": {
+  "titles": [
+   "Shorts pack 02"
+  ],
+  "description": "Three standalone Shorts. See UPLOAD.md for each title and caption.",
+  "footer": "Narration: AI voice. Music: original. Visuals: openly licensed photos and original animations.",
+  "tags": [],
+  "hashtags": [
+   "#Myanmar"
+  ]
+ }
+}
