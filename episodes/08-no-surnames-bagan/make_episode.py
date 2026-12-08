@@ -102,7 +102,7 @@ add("bagan_empire", story([
 ], .35, right=120))
 
 add("bagan_heritage", story([
-    {"count": 3595, "label": "monuments still standing in Bagan", "ref": REF["unesco_bagan"]},
+    {"value": "3,595", "label": "monuments still standing in Bagan", "ref": REF["unesco_bagan"]},
     {"big": "UNESCO World Heritage · *2019*"},
 ], "bagan_sunrise", [
     L("Its capital left us 3,595 monuments, temples and stupas that still stand more than seven hundred years later.",
