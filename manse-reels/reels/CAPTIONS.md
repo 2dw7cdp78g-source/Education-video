@@ -60,10 +60,10 @@ Honey 🍯 or spicy 🌶️? Comment below!
 Angle: Spice challenge + tag a friend
 
 ```
-SPICE CHALLENGE 🔥 Can you finish our Buldak Omelette? Fire noodles, juicy sausage & melty cheese wrapped in a fluffy omelette. Spicy or cheese · only 100฿.
+SPICE CHALLENGE 🔥 Can you finish our Buldak Omelette? Fire noodles, juicy sausage & melty cheese wrapped in a fluffy omelette. Spicy or cheese · only 120฿.
 Tag the friend who “can handle spicy” 👇
 
-เผ็ดไหวไหม? 🔥 บุลดักออมเล็ต มาม่าเผ็ดเกาหลี ไส้กรอก ชีสยืด ห่อด้วยไข่เจียวนุ่ม ๆ เลือกได้ รสเผ็ด หรือรสชีส ราคาเพียง 100 บาท
+เผ็ดไหวไหม? 🔥 บุลดักออมเล็ต มาม่าเผ็ดเกาหลี ไส้กรอก ชีสยืด ห่อด้วยไข่เจียวนุ่ม ๆ เลือกได้ รสเผ็ด หรือรสชีส ราคาเพียง 120 บาท
 
 📍 MANSE Korean Food, [your area]
 #buldak #spicychallenge #มาม่าเกาหลี #ManseKoreanFood #KoreanFood #อาหารเกาหลี #ร้านอาหารเกาหลี #KoreanFoodThailand #ของอร่อย #reels

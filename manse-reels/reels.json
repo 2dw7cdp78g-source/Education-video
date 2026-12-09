@@ -488,8 +488,8 @@
     },
     {
      "type": "price",
-     "say": "Only one hundred baht.",
-     "price": "100",
+     "say": "Only one hundred twenty baht.",
+     "price": "120",
      "focus": [
       50,
       55
@@ -505,8 +505,8 @@
      "cap": "Tag the friend who “can handle spicy” 👇"
     }
    ],
-   "caption_en": "SPICE CHALLENGE 🔥 Can you finish our Buldak Omelette? Fire noodles, juicy sausage & melty cheese wrapped in a fluffy omelette. Spicy or cheese · only 100฿.\nTag the friend who “can handle spicy” 👇",
-   "caption_th": "เผ็ดไหวไหม? 🔥 บุลดักออมเล็ต มาม่าเผ็ดเกาหลี ไส้กรอก ชีสยืด ห่อด้วยไข่เจียวนุ่ม ๆ เลือกได้ รสเผ็ด หรือรสชีส ราคาเพียง 100 บาท",
+   "caption_en": "SPICE CHALLENGE 🔥 Can you finish our Buldak Omelette? Fire noodles, juicy sausage & melty cheese wrapped in a fluffy omelette. Spicy or cheese · only 120฿.\nTag the friend who “can handle spicy” 👇",
+   "caption_th": "เผ็ดไหวไหม? 🔥 บุลดักออมเล็ต มาม่าเผ็ดเกาหลี ไส้กรอก ชีสยืด ห่อด้วยไข่เจียวนุ่ม ๆ เลือกได้ รสเผ็ด หรือรสชีส ราคาเพียง 120 บาท",
    "tags": "#buldak #spicychallenge #มาม่าเกาหลี",
    "name": "BULDAK OMELETTE",
    "th_name": "บุลดักออมเล็ต"
