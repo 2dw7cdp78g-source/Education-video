@@ -1,0 +1,983 @@
+{
+ "id": "04-sagaing-voices",
+ "title": "The Voice of the People in Sagaing",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "short_endcard_title": "The Voice of the People in Sagaing",
+ "theme": "f2y",
+ "music": {
+  "level_lufs": -27
+ },
+ "subtitle_scale": 1.15,
+ "subtitle_my_scale": 1.33,
+ "ai_voice": {
+  "voice": "george",
+  "speed": 1.15,
+  "gap_scale": 0.72,
+  "lead": 0.15
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "hook",
+   "brand": false,
+   "kicker": "Sagaing Region, Myanmar",
+   "big": "\"Who do we fear more: the *military*… or our *own side*?\"",
+   "sub": "20 people living in Myanmar's resistance heartland speak out",
+   "size": 104,
+   "size_v": 84,
+   "lines": [
+    {
+     "en": "Who should we fear more: the military, or the people who are supposed to protect us?",
+     "my": "စစ်အာဏာရှင်ကို ကြောက်ရမှာလား၊ ကာကွယ်ပေးရမယ့်သူတွေကို ကြောက်ရမှာလား။"
+    },
+    {
+     "en": "A villager in Sagaing told our researchers: \"We have to fear both sides.\"",
+     "my": "စစ်ကိုင်းမှ ရွာသားတစ်ဦးက ပြောခဲ့တယ် - \"ကျမတို့က နှစ်ဖက်လုံးကို ကြောက်ရတယ်။\""
+    },
+    {
+     "en": "This is what life is really like inside Myanmar's resistance heartland.",
+     "my": "ဒါဟာ မြန်မာ့တော်လှန်ရေး ဗဟိုချက်မ စစ်ကိုင်းဒေသထဲက တကယ့်ဘဝ ဖြစ်ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "title",
+   "kicker": "F2Y Research · 2024",
+   "title": "The Voice of the People in Sagaing",
+   "subtitle": "Ground realities, hardships and hopes for a federal future",
+   "byline": "Research lead: Maung Yel Hkawng · F2Y Research Team",
+   "brand": false,
+   "bg": {
+    "src": "images/p02.jpg",
+    "credit": "Vyacheslav Argenberg / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Sagaing Hill, Panoramic view, Myanmar.jpg by Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sagaing_Hill,_Panoramic_view,_Myanmar.jpg",
+    "dim": 0.5
+   },
+   "lines": [
+    {
+     "en": "The voice of the people in Sagaing: a research study by the F2Y team.",
+     "my": "စစ်ကိုင်းယူနစ်ဒေသအတွင်း လူထုအသံ - F2Y သုတေသနအဖွဲ့၏ သုတေသနလေ့လာချက်။"
+    }
+   ]
+  },
+  {
+   "type": "book",
+   "src": "images/cover.jpg",
+   "kicker": "The research",
+   "heading": "20 voices from inside Sagaing",
+   "reveal": true,
+   "reveal_at": [
+    0,
+    2,
+    3
+   ],
+   "items": [
+    "20 participants: farmers, workers, ethnic minorities",
+    "PDF members, CDM teachers and health workers",
+    "Names replaced with codes to protect them"
+   ],
+   "lines": [
+    {
+     "en": "In 2024, the F2Y research team interviewed twenty people living inside Sagaing Region.",
+     "my": "၂၀၂၄ ခုနှစ်တွင် F2Y သုတေသနအဖွဲ့က စစ်ကိုင်းတိုင်းဒေသကြီးအတွင်း နေထိုင်သူ ၂၀ ဦးကို တွေ့ဆုံမေးမြန်းခဲ့သည်။"
+    },
+    {
+     "en": "Fifteen men and five women, most of them young people between twenty and forty.",
+     "my": "အမျိုးသား ၁၅ ဦးနှင့် အမျိုးသမီး ၅ ဦးဖြစ်ပြီး အများစုမှာ အသက် ၂၀ မှ ၄၀ ကြား လူငယ်များ ဖြစ်ကြသည်။"
+    },
+    {
+     "en": "Farmers and workers, ethnic minorities, resistance fighters, striking teachers and health workers, and volunteers.",
+     "my": "လယ်သမား၊ အလုပ်သမား၊ တိုင်းရင်းသားများ၊ တော်လှန်ရေးတပ်သားများ၊ CDM ဆရာ ကျန်းမာရေးဝန်ထမ်းများနှင့် စေတနာ့ဝန်ထမ်းများ ပါဝင်သည်။"
+    },
+    {
+     "en": "Because of the danger, all interviews were done online, and every name was replaced with a code.",
+     "my": "လုံခြုံရေးအန္တရာယ်ကြောင့် အင်တာဗျူးအားလုံးကို အွန်လိုင်းမှ ပြုလုပ်ခဲ့ပြီး အမည်တိုင်းကို ကုဒ်နံပါတ်ဖြင့် အစားထိုးခဲ့သည်။"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "kicker": "Sagaing Region",
+   "heading": "Heartland of the resistance",
+   "caption": "Resistance forces have taken control of many villages and towns since late 2021.",
+   "highlight": {
+    "Sagaing": "red"
+   },
+   "focus": [
+    93.0,
+    21.4,
+    97.8,
+    27.2
+   ],
+   "labels": [
+    "Sagaing",
+    "Kachin",
+    "Chin",
+    "Mandalay",
+    "Magway"
+   ],
+   "markers": [
+    {
+     "name": "Monywa",
+     "lon": 95.13,
+     "lat": 22.11,
+     "dx": -1
+    },
+    {
+     "name": "Shwebo",
+     "lon": 95.7,
+     "lat": 22.57
+    },
+    {
+     "name": "Ye-U",
+     "lon": 95.43,
+     "lat": 22.76,
+     "dx": -1
+    },
+    {
+     "name": "Kale",
+     "lon": 94.06,
+     "lat": 23.19,
+     "dx": -1
+    },
+    {
+     "name": "Kanbalu",
+     "lon": 95.52,
+     "lat": 23.2
+    },
+    {
+     "name": "Katha",
+     "lon": 96.33,
+     "lat": 24.18
+    },
+    {
+     "name": "Myinmu",
+     "lon": 95.58,
+     "lat": 21.93
+    }
+   ],
+   "legend": [
+    {
+     "color": "red",
+     "label": "Sagaing Region"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Since the 2021 coup, Sagaing has been at the front line of the armed resistance.",
+     "my": "၂၀၂၁ အာဏာသိမ်းမှုနောက်ပိုင်း စစ်ကိုင်းသည် လက်နက်ကိုင်တော်လှန်ရေး၏ ရှေ့တန်းတွင် ရှိခဲ့သည်။"
+    },
+    {
+     "en": "Resistance forces now control many villages and towns, and the military answers with airstrikes and internet blackouts.",
+     "my": "တော်လှန်ရေးအင်အားစုများက ကျေးရွာနှင့် မြို့အများအပြားကို ထိန်းချုပ်ထားပြီး စစ်တပ်က လေကြောင်းတိုက်ခိုက်မှုနှင့် အင်တာနက်ဖြတ်တောက်မှုဖြင့် တုံ့ပြန်နေသည်။"
+    },
+    {
+     "en": "The junta calls areas like this \"Area 4\", and cuts them off from services and the internet.",
+     "my": "စစ်ကောင်စီက ဤကဲ့သို့ဒေသများကို \"ဧရိယာ ၄\" ဟုသတ်မှတ်ပြီး ဝန်ဆောင်မှုနှင့် အင်တာနက်ကို ဖြတ်တောက်ထားသည်။"
+    },
+    {
+     "en": "The study asked a simple question: what do people on the ground actually need from a new federal constitution?",
+     "my": "သုတေသနက ရိုးရှင်းသောမေးခွန်းတစ်ခုကို မေးခဲ့သည် - ဖက်ဒရယ်ဖွဲ့စည်းပုံအသစ်တစ်ခုထံမှ မြေပြင်ရှိ ပြည်သူများ အမှန်တကယ် ဘာလိုအပ်သလဲ။"
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "kicker": "Part 1 · Defence & administration",
+   "big": "Who really *runs* the villages now?",
+   "size": 120,
+   "size_v": 96,
+   "lines": [
+    {
+     "en": "Part one: who really runs the villages of Sagaing now?",
+     "my": "အပိုင်း ၁ - ယခု စစ်ကိုင်းကျေးရွာများကို တကယ်တမ်း ဘယ်သူ အုပ်ချုပ်နေသလဲ။"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "kicker": "The new system",
+   "heading": "Three teams, from township to village",
+   "bg": {
+    "src": "images/p07.jpg",
+    "credit": "Kate Fitzgerald / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Village Clinic Patain Myanmar.JPG by Kate Fitzgerald, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Village_Clinic_Patain_Myanmar.JPG",
+    "dim": 0.55
+   },
+   "reveal": true,
+   "reveal_at": [
+    0,
+    0,
+    1
+   ],
+   "items": [
+    {
+     "title": "Administration",
+     "text": "People's Administration Team (PAT)"
+    },
+    {
+     "title": "Defence",
+     "text": "People's Defence Team (PDT)"
+    },
+    {
+     "title": "Security",
+     "text": "People's Security Team (PST)"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In areas it controls, the National Unity Government set up three teams: for administration, defence and security.",
+     "my": "ထိန်းချုပ်နယ်မြေများတွင် အမျိုးသားညီညွတ်ရေးအစိုးရက ပအဖ၊ ပကဖ နှင့် ပလဖ ဟူသော အဖွဲ့သုံးဖွဲ့ကို ဖွဲ့စည်းခဲ့သည်။"
+    },
+    {
+     "en": "They reach from the township all the way down to every village.",
+     "my": "မြို့နယ်အဆင့်မှ ကျေးရွာတိုင်းအထိ ဖွဲ့စည်းထားသည်။"
+    },
+    {
+     "en": "Each village tract, of around ten villages, holds its own meetings and committees.",
+     "my": "ကျေးရွာ ၁၀ ရွာခန့်ပါဝင်သော ကျေးရွာအုပ်စုတိုင်းတွင် ကိုယ်ပိုင်အစည်းအဝေးနှင့် ကော်မတီများ ရှိသည်။"
+    },
+    {
+     "en": "In some places, people say local government now works better than before.",
+     "my": "အချို့နေရာများတွင် ဒေသအုပ်ချုပ်ရေး ယခင်ကထက် ပိုကောင်းလာသည်ဟု ပြည်သူများက ဆိုကြသည်။"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "When they were given a small position, power went to their heads.",
+   "who": "Participant 12 · resistance fighter",
+   "bg": {
+    "src": "images/p05.jpg",
+    "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwebo District.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwebo_District.jpg",
+    "dim": 0.6
+   },
+   "art": {
+    "name": "megaphone"
+   },
+   "lines": [
+    {
+     "en": "But many described a darker side.",
+     "my": "သို့သော် အများအပြားက အမှောင်ဘက်ခြမ်းကို ပြောပြခဲ့ကြသည်။"
+    },
+    {
+     "en": "\"When they were given a small position, power went to their heads.\"",
+     "my": "\"ရာထူးတာဝန်လုပ်ပိုင်ခွင့် သေးသေးလေးပေးလိုက်တဲ့အခါမှာ အာဏာအပေါ် ယစ်မူးသွားတယ်။\""
+    },
+    {
+     "en": "In one case, a group harassed the official in charge and simply took over his post.",
+     "my": "ဖြစ်ရပ်တစ်ခုတွင် အဖွဲ့တစ်ဖွဲ့က တာဝန်ခံကို နှောင့်ယှက်ပြီး ရာထူးကို သိမ်းယူခဲ့သည်။"
+    },
+    {
+     "en": "Others, participants said, were only names on paper, and never did the work at all.",
+     "my": "အချို့မှာ စာရင်းပေါ်တွင် နာမည်သာရှိပြီး လုံးဝအလုပ်မလုပ်ကြကြောင်း ပါဝင်သူများက ဆိုကြသည်။"
+    },
+    {
+     "en": "Some collected money at road gates, and nobody knew where it went.",
+     "my": "အချို့က လမ်းဂိတ်များတွင် ငွေကောက်ခံကြပြီး ထိုငွေ ဘယ်ရောက်သွားမှန်း မည်သူမျှ မသိကြပါ။"
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "What participants reported",
+   "heading": "Where the system breaks down",
+   "art": {
+    "name": "scales"
+   },
+   "reveal": true,
+   "reveal_at": [
+    0,
+    1,
+    2,
+    4
+   ],
+   "items": [
+    "Duties never explained to the public",
+    "Defence and administration roles mixed up",
+    "Leaders acting like \"local lords\"",
+    "Clashes with local defence forces"
+   ],
+   "lines": [
+    {
+     "en": "The teams rarely explain their duties to the public.",
+     "my": "အဖွဲ့များက ၎င်းတို့၏တာဝန်များကို ပြည်သူများအား ရှင်းပြခဲလှသည်။"
+    },
+    {
+     "en": "Defence and administration roles get mixed up, and they argue over who decides.",
+     "my": "ကာကွယ်ရေးနှင့် အုပ်ချုပ်ရေးတာဝန်များ ရောထွေးနေပြီး မည်သူဆုံးဖြတ်မည်ကို အငြင်းပွားကြသည်။"
+    },
+    {
+     "en": "Some leaders behave like local lords, and villagers dare not complain.",
+     "my": "အချို့ခေါင်းဆောင်များက ဒေသခံဘုရင်ကလေးများကဲ့သို့ ပြုမူကြပြီး ရွာသားများက မတိုင်ကြားရဲကြပါ။"
+    },
+    {
+     "en": "\"When people don't know the rules, it becomes like the old system, where the man at the top acts like a big boss.\"",
+     "my": "\"မသိတဲ့အခါကျ သူတို့အုပ်ချုပ်ပုံက ဟိုးအရင်တုန်းက သူကြီးအုပ်ချုပ်သလို ဖြစ်နေတယ်။\""
+    },
+    {
+     "en": "One local fighter said: \"Even to carry refugees to safety, we have to ask them for permission.\"",
+     "my": "ဒေသခံတပ်သားတစ်ဦးက - \"စစ်ရှောင်တွေကို ထမ်းကျွေးဖို့တောင် သူတို့ဆီက ခွင့်ပြုချက်ယူနေရတယ်။\""
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "kicker": "Part 2 · Healthcare",
+   "big": "They die from wounds that *could be treated*",
+   "size": 104,
+   "size_v": 86,
+   "lines": [
+    {
+     "en": "Part two: in Sagaing, people are dying from wounds that could be treated.",
+     "my": "အပိုင်း ၂ - စစ်ကိုင်းတွင် ကုသနိုင်သော ဒဏ်ရာများဖြင့် လူများ သေဆုံးနေကြသည်။"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Healthcare",
+   "heading": "Clinics run by striking doctors and volunteers",
+   "body": "Township hospitals, village clinics and volunteer medics, set up by health workers who joined the strike.",
+   "bg": {
+    "src": "images/illus_clinic.jpg",
+    "credit": "F2Y Program report illustration",
+    "dim": 0.25
+   },
+   "art": {
+    "name": "clinic"
+   },
+   "lines": [
+    {
+     "en": "Health workers were the first to join the strike against the coup in 2021.",
+     "my": "၂၀၂၁ တွင် အာဏာဖီဆန်ရေးလှုပ်ရှားမှုကို ပထမဆုံး စတင်ခဲ့သူများမှာ ကျန်းမာရေးဝန်ထမ်းများ ဖြစ်သည်။"
+    },
+    {
+     "en": "Now they run township hospitals, village clinics and volunteer medical teams in resistance areas.",
+     "my": "ယခု တော်လှန်ရေးနယ်မြေများတွင် မြို့နယ်ဆေးရုံ၊ ကျေးရွာဆေးခန်းနှင့် စေတနာ့ဆေးအဖွဲ့များကို လည်ပတ်နေကြသည်။"
+    },
+    {
+     "en": "In the north, one participant said, people no longer go to town hospitals. They go to the NUG's clinics instead.",
+     "my": "မြောက်ဘက်ခြမ်းတွင် မြို့ဆေးရုံများသို့ မသွားကြတော့ဘဲ NUG ၏ ဆေးခန်းများသို့သာ သွားကြကြောင်း ပါဝင်သူတစ်ဦးက ပြောသည်။"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "One township's reality",
+   "value": "1 doctor",
+   "label": "for about 10 villages",
+   "detail": "Only 2 striking doctors · an X-ray machine, but no ultrasound",
+   "bg": {
+    "src": "images/p08.jpg",
+    "credit": "Kate Fitzgerald / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Village in Patain Myanmar.JPG by Kate Fitzgerald, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Village_in_Patain_Myanmar.JPG",
+    "dim": 0.55
+   },
+   "lines": [
+    {
+     "en": "In one township, there were only two doctors, and each looked after about ten villages with volunteers.",
+     "my": "မြို့နယ်တစ်ခုတွင် CDM ဆရာဝန် နှစ်ဦးသာရှိပြီး ရွာ ၁၀ ရွာလောက်ကို ဆရာဝန်တစ်ယောက်နဲ့ volunteer တွေက ဆေးကုသပေးနေရသည်။"
+    },
+    {
+     "en": "Treatment is free, and the medicines are donated and collected by the villages themselves.",
+     "my": "ကုသမှုမှာ အခမဲ့ဖြစ်ပြီး လိုအပ်သောဆေးဝါးများကို ရပ်ရွာမှ အလှူခံ စုဆောင်းကြသည်။"
+    },
+    {
+     "en": "There is an X-ray machine, but no ultrasound, and never enough medicine.",
+     "my": "ဓာတ်မှန်ရိုက်စက်ရှိသော်လည်း Ultra Sound မရှိပါ။ ဆေးဝါးလည်း ဘယ်တော့မှ မလုံလောက်ပါ။"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Fighters and civilians are hit by heavy weapons, mines and drones. Some die who should not have died.",
+   "who": "Participant 14",
+   "bg": {
+    "src": "images/p03.jpg",
+    "credit": "SaiHtooKyaw / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Chin Dwin River Bank.jpg by SaiHtooKyaw, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Chin_Dwin_River_Bank.jpg",
+    "dim": 0.7
+   },
+   "lines": [
+    {
+     "en": "\"Fighters and civilians are hit by heavy weapons, mines and drones.\"",
+     "my": "\"တိုက်ခိုက်ရေးသမားဖြစ်ဖြစ်၊ ပြည်သူတွေဖြစ်ဖြစ် လက်နက်ကြီးထိလို့၊ မိုင်းနင်းမိလို့၊ ဒရုန်းထိလို့\""
+    },
+    {
+     "en": "\"Without medicine and surgical equipment, some die who should not have died.\"",
+     "my": "\"ဆေးဝါးနဲ့ ခွဲစိတ်ပစ္စည်းမရှိလို့ မသေသင့်ဘဲ သေဆုံးလိုက်ရတာတွေ ရှိတယ်။\""
+    },
+    {
+     "en": "For major surgery, patients must travel all the way to India or Myitkyina.",
+     "my": "ခွဲစိတ်မှုကြီးများအတွက် လူနာများမှာ အိန္ဒိယ သို့မဟုတ် မြစ်ကြီးနားအထိ သွားရောက်ကုသရသည်။"
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "What people need",
+   "heading": "Health: the recommendations",
+   "art": {
+    "name": "clinic"
+   },
+   "reveal": true,
+   "reveal_at": [
+    0,
+    1,
+    3
+   ],
+   "items": [
+    "Medicines and surgical equipment, urgently",
+    "Trained staff for major operations",
+    "Health services that reach every village"
+   ],
+   "lines": [
+    {
+     "en": "Participants asked the NUG's health ministry for medicines and surgical equipment, urgently.",
+     "my": "ပါဝင်သူများက NUG ကျန်းမာရေးဝန်ကြီးဌာနထံ ဆေးဝါးနှင့် ခွဲစိတ်ပစ္စည်းများကို အလျင်အမြန် တောင်းဆိုခဲ့ကြသည်။"
+    },
+    {
+     "en": "Trained staff who can carry out major operations.",
+     "my": "ခွဲစိတ်မှုကြီးများ ပြုလုပ်နိုင်သော လေ့ကျင့်ထားသည့် ဝန်ထမ်းများ။"
+    },
+    {
+     "en": "Help must reach the front lines fast, because casualties will rise as the fighting grows.",
+     "my": "တိုက်ပွဲများ ပြင်းထန်လာသည်နှင့်အမျှ ထိခိုက်သေဆုံးမှုများ များလာမည်ဖြစ်၍ ရှေ့တန်းဒေသများသို့ အကူအညီ အမြန်ရောက်ရမည်။"
+    },
+    {
+     "en": "And health services that reach every corner of Sagaing.",
+     "my": "စစ်ကိုင်းတစ်ခွင်လုံး ရောက်ရှိနိုင်သော ကျန်းမာရေးဝန်ဆောင်မှုများ။"
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "kicker": "Part 3 · Education",
+   "big": "School *closes* whenever the army comes",
+   "size": 108,
+   "size_v": 90,
+   "lines": [
+    {
+     "en": "Part three: in Sagaing, school closes whenever the army comes.",
+     "my": "အပိုင်း ၃ - စစ်ကိုင်းတွင် စစ်ကြောင်းလာတိုင်း ကျောင်းပိတ်ရသည်။"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Education",
+   "heading": "Classes in houses, monasteries and forests",
+   "body": "More than 90% of teachers and students joined the strike. Today they teach wherever it is safe.",
+   "bg": {
+    "src": "images/p09.jpg",
+    "credit": "MarenHumburg / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Make-believe.jpg by MarenHumburg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Make-believe.jpg",
+    "dim": 0.55
+   },
+   "art": {
+    "name": "school"
+   },
+   "lines": [
+    {
+     "en": "More than ninety percent of teachers and students joined the strike after the coup.",
+     "my": "အာဏာသိမ်းပြီးနောက် ဆရာ၊ ကျောင်းသား ၉၀ ရာခိုင်နှုန်းကျော် CDM လှုပ်ရှားမှုတွင် ပါဝင်ခဲ့ကြသည်။"
+    },
+    {
+     "en": "Today, classes run in houses, monasteries, forests and fields, wherever it is safe.",
+     "my": "ယနေ့ အိမ်များ၊ ဘုန်းကြီးကျောင်းများ၊ တောထဲနှင့် လယ်ကွင်းများတွင် လုံခြုံသည့်နေရာတိုင်း၌ စာသင်ကြသည်။"
+    },
+    {
+     "en": "Where there are not enough teachers, young volunteers, and even fighters from the camps, teach the children.",
+     "my": "ဆရာ/ဆရာမ အင်အားမလုံလောက်သည့်နေရာများတွင် စေတနာ့ဝန်ထမ်းလူငယ်များနှင့် စခန်းများမှ တပ်သားများပင် ကလေးများကို စာသင်ပေးကြသည်။"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "When a military column comes, the schools in the whole township have to close.",
+   "who": "Participant 05 · striking teacher",
+   "bg": {
+    "src": "images/p10.jpg",
+    "credit": "MarenHumburg / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Never stop discovering.jpg by MarenHumburg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Never_stop_discovering.jpg",
+    "dim": 0.6
+   },
+   "lines": [
+    {
+     "en": "A striking teacher said: \"When a military column comes, the schools in the whole township have to close.\"",
+     "my": "CDM ဆရာမတစ်ဦးက - \"စစ်ကြောင်းရှိရင် တစ်မြို့နယ်လုံးမှာရှိတဲ့ ကျောင်းတွေ ခဏနားထားရတယ်။\""
+    },
+    {
+     "en": "\"When things calm down, the schools open again.\"",
+     "my": "\"စစ်ရေးအခြေအနေ အေးဆေးသွားရင် ကျောင်းပြန်ဖွင့်တယ်။\""
+    },
+    {
+     "en": "Airstrikes and drones mean that children run with their parents, and some lose hope in their future.",
+     "my": "လေကြောင်းတိုက်ခိုက်မှုနှင့် ဒရုန်းများကြောင့် ကလေးများ မိဘများနှင့်အတူ ထွက်ပြေးရပြီး အချို့မှာ အနာဂတ်အပေါ် မျှော်လင့်ချက် ဆုံးရှုံးကြသည်။"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "The money problem",
+   "value": "10%",
+   "label": "of township funds go to education",
+   "detail": "Only enough to pay teachers for about half a year",
+   "bg": {
+    "src": "images/p04.jpg",
+    "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "BEHS 3, Shwebo.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:BEHS_3,_Shwebo.jpg",
+    "dim": 0.6
+   },
+   "lines": [
+    {
+     "en": "Townships can spend ten percent of their funds on education, but it pays teachers for only about half a year.",
+     "my": "မြို့နယ်များက ရန်ပုံငွေ၏ ၁၀ ရာခိုင်နှုန်းကို ပညာရေးအတွက် သုံးခွင့်ရှိသော်လည်း ဆရာများကို နှစ်ဝက်ခန့်သာ ထောက်ပံ့နိုင်သည်။"
+    },
+    {
+     "en": "So villagers collect money themselves, and buy textbooks from town at double the price.",
+     "my": "ထို့ကြောင့် ရွာသားများကိုယ်တိုင် ငွေစုကြပြီး ပြဋ္ဌာန်းစာအုပ်များကို မြို့မှ ဈေးနှစ်ဆဖြင့် ဝယ်ကြရသည်။"
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "What people need",
+   "heading": "Education: the recommendations",
+   "art": {
+    "name": "school"
+   },
+   "reveal": true,
+   "reveal_at": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "items": [
+    "Dropouts rising: a generation at risk",
+    "Teach in children's mother tongues",
+    "A recognised education policy",
+    "Welcome back every student"
+   ],
+   "lines": [
+    {
+     "en": "Dropouts are rising, and participants fear a whole educated generation could be lost.",
+     "my": "ကျောင်းထွက်နှုန်းများ မြင့်တက်လာပြီး ပညာတတ်မျိုးဆက်တစ်ဆက် ပျောက်ဆုံးသွားမည်ကို ပါဝင်သူများက စိုးရိမ်ကြသည်။"
+    },
+    {
+     "en": "They call for teaching in children's own mother tongues.",
+     "my": "ကလေးများ၏ မိခင်ဘာသာစကားဖြင့် သင်ကြားရန် တောင်းဆိုကြသည်။"
+    },
+    {
+     "en": "An education policy the state recognises.",
+     "my": "နိုင်ငံတော်က အသိအမှတ်ပြုသော ပညာရေးမူဝါဒ။"
+    },
+    {
+     "en": "And welcoming back every student, even those who studied in junta schools.",
+     "my": "စစ်ကောင်စီကျောင်းများတွင် တက်ခဲ့သူများ အပါအဝင် ကျောင်းသားတိုင်းကို ပြန်လည်လက်ခံရန်။"
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "kicker": "Part 4 · Human rights & justice",
+   "big": "Abuses by the junta, and by *some on their own side*",
+   "size": 96,
+   "size_v": 80,
+   "lines": [
+    {
+     "en": "Part four: participants described abuses by the junta, and by some on their own side.",
+     "my": "အပိုင်း ၄ - ပါဝင်သူများက စစ်ကောင်စီ၏ ချိုးဖောက်မှုများနှင့် ကိုယ့်ဘက်မှ အချို့၏ ချိုးဖောက်မှုများကို ပြောပြခဲ့ကြသည်။"
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "kicker": "Interim justice",
+   "heading": "A new justice system, built in wartime",
+   "reveal": true,
+   "reveal_at": [
+    0,
+    1,
+    1
+   ],
+   "art": {
+    "name": "scales"
+   },
+   "items": [
+    {
+     "title": "Security teams",
+     "text": "Local policing"
+    },
+    {
+     "title": "People's courts",
+     "text": "Township courts and judges"
+    },
+    {
+     "title": "Military courts",
+     "text": "For crimes by armed members"
+    }
+   ],
+   "lines": [
+    {
+     "en": "The NUG is building a justice system: local security teams, township courts and judges who joined the strike.",
+     "my": "NUG က လုံခြုံရေးအဖွဲ့များ၊ မြို့နယ်တရားရုံးများနှင့် CDM တရားသူကြီးများဖြင့် တရားစီရင်ရေးစနစ်ကို တည်ဆောက်နေသည်။"
+    },
+    {
+     "en": "Punishments include fines, detention and prison.",
+     "my": "ပြစ်ဒဏ်များတွင် ဒဏ်ငွေ၊ ချုပ်နှောင်ခြင်းနှင့် ထောင်ဒဏ်တို့ ပါဝင်သည်။"
+    },
+    {
+     "en": "Crimes by armed members are meant to go to military courts.",
+     "my": "လက်နက်ကိုင်အဖွဲ့ဝင်များ၏ ပြစ်မှုများကို စစ်ခုံရုံးသို့ တင်ပို့ရမည် ဖြစ်သည်။"
+    },
+    {
+     "en": "But participants said: \"Justice must be an independent institution.\"",
+     "my": "သို့သော် ပါဝင်သူများက - \"တရားစီရင်ရေးက လွတ်လပ်ပြီး အမှီအခိုကင်းတဲ့ Institution တစ်ခုဖြစ်ရမယ်။\""
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "2022 · The hunt for \"informers\"",
+   "heading": "Killed on rumours, without evidence",
+   "body": "The report also records serious crimes, including killings and sexual violence, by some members of local teams.",
+   "bg": {
+    "src": "images/illus_family.jpg",
+    "credit": "F2Y Program report illustration",
+    "dim": 0.45
+   },
+   "lines": [
+    {
+     "en": "In 2022, during the hunt for so-called informers, many civilians were killed on rumours, without evidence.",
+     "my": "၂၀၂၂ ခုနှစ် ဒလန်ရှင်းလင်းရေးကာလအတွင်း သက်သေအထောက်အထားမရှိဘဲ ကောလဟာလဖြင့် အရပ်သားများစွာ အသတ်ခံခဲ့ရသည်။"
+    },
+    {
+     "en": "The report also records serious crimes, including killings and sexual violence, by some members of local teams.",
+     "my": "ဒေသအဖွဲ့ဝင်အချို့၏ လူသတ်မှုနှင့် လိင်ပိုင်းဆိုင်ရာ အကြမ်းဖက်မှု အပါအဝင် ပြင်းထန်သောရာဇဝတ်မှုများကိုလည်း အစီရင်ခံစာက မှတ်တမ်းတင်ထားသည်။"
+    },
+    {
+     "en": "Some were reported to the armed groups by neighbours, simply because of a personal grudge.",
+     "my": "အချို့ကို ကိုယ်ရေးကိုယ်တာ မကျေနပ်မှုကြောင့်သာ အိမ်နီးချင်းများက လက်နက်ကိုင်အဖွဲ့ထံ သတင်းပေးခဲ့ကြသည်။"
+    },
+    {
+     "en": "Unarmed villagers say they now fear both the military and armed men on their own side.",
+     "my": "လက်နက်မဲ့ရွာသားများက ယခု စစ်တပ်ရော ကိုယ့်ဘက်မှ လက်နက်ကိုင်များကိုပါ ကြောက်နေရကြောင်း ဆိုကြသည်။"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Basic rights have been lost. The right to speak freely has been lost.",
+   "who": "Participant 07 · Ye-U",
+   "bg": {
+    "src": "images/p06.jpg",
+    "credit": "Solene Gl / CC BY 3.0 (Wikimedia Commons)",
+    "credit_full": "Casually Working (226860351).jpeg by Solene Gl, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Casually_Working_(226860351).jpeg",
+    "dim": 0.6
+   },
+   "lines": [
+    {
+     "en": "\"Basic rights have been lost. The right to speak freely has been lost.\"",
+     "my": "\"အခြေခံရပိုင်ခွင့်တွေ ဆုံးရှုံးတယ်။ လွတ်လပ်စွာ ပြောဆိုပိုင်ခွင့်တွေ ပျောက်ဆုံးတယ်။\""
+    },
+    {
+     "en": "Their recommendation: the law must stand above every armed group, with real ways to make complaints.",
+     "my": "၎င်းတို့၏ အကြံပြုချက် - တရားဥပဒေသည် လက်နက်ကိုင်အဖွဲ့တိုင်း၏ အထက်တွင် ရှိရမည်ဖြစ်ပြီး တိုင်ကြားနိုင်သည့် လမ်းကြောင်းများ ရှိရမည်။"
+    },
+    {
+     "en": "And respect for every ethnic group: Bamar, Shanni, Chin, Kadu, Naga, Kachin and more.",
+     "my": "ဗမာ၊ ရှမ်းနီ၊ ချင်း၊ ကတူး၊ နာဂ၊ ကချင် စသည့် တိုင်းရင်းသားတိုင်းကို လေးစားရမည်။"
+    }
+   ]
+  },
+  {
+   "type": "hook",
+   "kicker": "Part 5 · The voice of the people",
+   "big": "\"People's voices are *not being heard*\"",
+   "size": 108,
+   "size_v": 88,
+   "lines": [
+    {
+     "en": "Part five: after three years of revolution, what do the people of Sagaing want?",
+     "my": "အပိုင်း ၅ - တော်လှန်ရေး သုံးနှစ်အကြာတွင် စစ်ကိုင်းပြည်သူများ ဘာကိုလိုချင်ကြသလဲ။"
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "People's voices are not being heard. After three years, they are exhausted.",
+   "who": "Participant 11 · Kadu youth group",
+   "bg": {
+    "src": "images/p11.jpg",
+    "credit": "Vyacheslav Argenberg / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Tabu, Myanmar, Family in the kitchen, village life in rural remote area of Shan Hills.jpg by Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Tabu,_Myanmar,_Family_in_the_kitchen,_village_life_in_rural_remote_area_of_Shan_Hills.jpg",
+    "dim": 0.6
+   },
+   "lines": [
+    {
+     "en": "\"People's voices are not being heard. After three years of revolution, they are exhausted.\"",
+     "my": "\"လူထုအသံကို မကြားကြဘူး။ တော်လှန်ရေး သုံးနှစ်ကြာလာတော့ လူထုက ပင်ပန်းလာပြီ။\""
+    },
+    {
+     "en": "\"They have faced raids, running away, and homes burned. They are struggling just to eat.\"",
+     "my": "\"စစ်ကြောင်းထိုးခံရ၊ ပြေးလွှားရ၊ နေအိမ်မီးရှို့ခံရနဲ့ စားဝတ်နေရေးအတွက်ပဲ ရုန်းကန်နေရတယ်။\""
+    },
+    {
+     "en": "Another asked: \"How long will this revolution take? And what will the interim government do to meet people's needs?\"",
+     "my": "အခြားတစ်ဦးက - \"လက်ရှိတော်လှန်ရေးကြီးကို ဘယ်လောက်အထိ အချိန်ယူမလဲ? ကြားကာလအစိုးရအနေနဲ့ လူထုအခက်အခဲကို ဘယ်လိုကျော်လွှားမလဲ?\""
+    },
+    {
+     "en": "\"Help the refugees as much as you can.\"",
+     "my": "\"စစ်ရှောင်တွေအတွက်လည်း ထိထိမိမိ ကူညီဆောင်ရွက်ပေးစေချင်တယ်။\""
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "Recommendations to the NUG",
+   "heading": "What Sagaing is asking for",
+   "art": {
+    "name": "voices"
+   },
+   "reveal": true,
+   "reveal_at": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "items": [
+    "Come down to the ground and listen",
+    "Decide by the views of the majority",
+    "Fix the chain of command",
+    "Support every group equally",
+    "Work with ethnic armed groups"
+   ],
+   "lines": [
+    {
+     "en": "Come down to the ground, and listen.",
+     "my": "မြေပြင်သို့ ဆင်းလာပြီး နားထောင်ပါ။"
+    },
+    {
+     "en": "Make decisions based on the views of the majority.",
+     "my": "ပြည်သူအများစု၏ သဘောဆန္ဒအတိုင်း ဆုံးဖြတ်ပါ။"
+    },
+    {
+     "en": "Fix the chain of command, so that leaders are chosen on the ground, not only from above.",
+     "my": "အထက်မှ ခန့်အပ်ရုံသာမက မြေပြင်မှ ရွေးချယ်နိုင်ရန် Chain of Command ကို ပြင်ဆင်ပါ။"
+    },
+    {
+     "en": "Support every resistance group equally, whether or not it is under the NUG.",
+     "my": "NUG လက်အောက်ရှိ မရှိ မခွဲခြားဘဲ တော်လှန်ရေးအဖွဲ့တိုင်းကို တန်းတူ ထောက်ပံ့ပါ။"
+    },
+    {
+     "en": "And work closely with ethnic armed organisations, with clear plans for the future.",
+     "my": "အနာဂတ်အတွက် ရှင်းလင်းသော အစီအစဉ်ဖြင့် တိုင်းရင်းသားလက်နက်ကိုင်အဖွဲ့အစည်းများနှင့် နီးကပ်စွာ ပူးပေါင်းဆောင်ရွက်ပါ။"
+    },
+    {
+     "en": "One participant summed it up: \"It is time for the NUG's people to come in person.\"",
+     "my": "ပါဝင်သူတစ်ဦးက အနှစ်ချုပ်ပြောခဲ့သည် - \"မြေပြင်ကို ရောက်သင့်တဲ့ကာလလို့ ထင်ပါတယ်။\""
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "If the NUG wants to succeed, it must manage things carefully, right down to the village.",
+   "who": "Participant 14 · local resistance group",
+   "bg": {
+    "src": "images/p00.jpg",
+    "credit": "Colegota / CC BY-SA 2.5 es (Wikimedia Commons)",
+    "credit_full": "Monywa-chindwin-d01.jpg by Colegota, CC BY-SA 2.5 es, https://commons.wikimedia.org/wiki/File:Monywa-chindwin-d01.jpg",
+    "dim": 0.55
+   },
+   "lines": [
+    {
+     "en": "\"If the NUG wants to succeed, it must manage things carefully, right down to the village.\"",
+     "my": "\"NUG ကိုဖြစ်စေချင်တာက ရပ်ကျေးတွေထဲထိ သေသေချာချာလေး စီစစ်ဆောင်ရွက်ပေးစေချင်ပါတယ်။\""
+    },
+    {
+     "en": "\"And support every group in Sagaing equally, without dividing them into 'ours' and 'not ours'.\"",
+     "my": "\"စစ်ကိုင်းတိုင်းထဲက အဖွဲ့အစည်းတွေ အားလုံးကို မခွဲခြားဘဲ မျှမျှတတ ကူညီထောက်ပံ့ပေးစေချင်ပါတယ်။\""
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Conclusion",
+   "heading": "A federal future must start by listening",
+   "body": "The people of Sagaing are not only fighting a dictatorship. They are asking to be heard by the people who will govern them next.",
+   "bg": {
+    "src": "images/p01.jpg",
+    "credit": "Vyacheslav Argenberg / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Sagaing, Myanmar.jpg by Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sagaing,_Myanmar.jpg",
+    "dim": 0.55
+   },
+   "lines": [
+    {
+     "en": "The people of Sagaing are not only fighting a dictatorship.",
+     "my": "စစ်ကိုင်းပြည်သူများသည် အာဏာရှင်စနစ်ကိုသာ တိုက်နေကြသည် မဟုတ်ပါ။"
+    },
+    {
+     "en": "They have organised schools, clinics, courts and local government under constant attack.",
+     "my": "အဆက်မပြတ် တိုက်ခိုက်ခံနေရချိန်တွင်ပင် ကျောင်း၊ ဆေးခန်း၊ တရားရုံးနှင့် ဒေသအုပ်ချုပ်ရေးကို စီစဉ်ဖွဲ့စည်းခဲ့ကြသည်။"
+    },
+    {
+     "en": "They are asking to be heard by those who will govern them next.",
+     "my": "နောင်တွင် ၎င်းတို့ကို အုပ်ချုပ်မည့်သူများက ၎င်းတို့၏အသံကို နားထောင်ရန် တောင်းဆိုနေကြခြင်း ဖြစ်သည်။"
+    },
+    {
+     "en": "This research was written to inform the committee drafting Sagaing's interim federal constitution.",
+     "my": "ဤသုတေသနကို စစ်ကိုင်းကြားကာလဖက်ဒရယ်ဖွဲ့စည်းပုံ ရေးဆွဲရေးကော်မတီထံ အကြံပြုရန် ရည်ရွယ်ရေးသားခဲ့သည်။"
+    },
+    {
+     "en": "A federal future, they say, has to start with listening.",
+     "my": "ဖက်ဒရယ်အနာဂတ်သည် နားထောင်ခြင်းဖြင့် စတင်ရမည်ဟု ၎င်းတို့က ဆိုကြသည်။"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-01-defence",
+   "hook": "Who *really* runs Sagaing now?",
+   "scenes": [
+    4,
+    5,
+    6,
+    7
+   ],
+   "caption": "Inside Myanmar's resistance heartland, new teams run the villages. Here's what 20 locals told researchers.",
+   "hashtags": [
+    "#Myanmar",
+    "#Sagaing",
+    "#Burma",
+    "#Federalism",
+    "#Research"
+   ]
+  },
+  {
+   "id": "short-02-healthcare",
+   "hook": "1 doctor for *10 villages*",
+   "scenes": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "caption": "Clinics run by striking doctors, no ultrasound, and people dying from treatable wounds. Sagaing's health crisis.",
+   "hashtags": [
+    "#Myanmar",
+    "#Sagaing",
+    "#Healthcare",
+    "#HumanRights"
+   ]
+  },
+  {
+   "id": "short-03-education",
+   "hook": "School in the *forest*",
+   "scenes": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "caption": "Classes in houses, monasteries and forests, and schools that close whenever the army comes.",
+   "hashtags": [
+    "#Myanmar",
+    "#Sagaing",
+    "#Education",
+    "#Burma"
+   ]
+  },
+  {
+   "id": "short-04-human-rights",
+   "hook": "\"We fear *both sides*\"",
+   "scenes": [
+    18,
+    19,
+    20,
+    21
+   ],
+   "caption": "Abuses by the junta, and by some on the resistance side. What Sagaing residents told researchers.",
+   "hashtags": [
+    "#Myanmar",
+    "#Sagaing",
+    "#HumanRights",
+    "#Justice"
+   ]
+  },
+  {
+   "id": "short-05-voice-of-people",
+   "hook": "What Sagaing *wants*",
+   "scenes": [
+    22,
+    23,
+    24,
+    25
+   ],
+   "caption": "After three years of revolution, the people of Sagaing have five requests for the NUG.",
+   "hashtags": [
+    "#Myanmar",
+    "#Sagaing",
+    "#NUG",
+    "#Federalism",
+    "#VoiceOfThePeople"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "kicker": "Sagaing · Myanmar",
+  "text": "\"We fear|both|sides\"",
+  "size": 170,
+  "sagaing": true
+ },
+ "sources": [
+  "F2Y Research Team (2024). The Voice of the People in the Sagaing Unit Region: ground realities, challenges and the interim federal constitution. Authors: Maung Yel Hkawng, Ma Zin. F2Y (Federalism for Youth) Program.",
+  "Interviews with 20 participants living inside Sagaing Region (15 men, 5 women), conducted online in 2024. Names withheld for safety.",
+  "Map data: Natural Earth (public domain). Report cover and illustrations: F2Y Program (design: Mee Nar)."
+ ],
+ "upload": {
+  "titles": [
+   "Who Do We Fear More? Life Inside Myanmar's Resistance Heartland (Sagaing Research)",
+   "The Voice of the People in Sagaing: What 20 Locals Told Researchers | Myanmar 2024",
+   "Inside Sagaing: Schools in Forests, Clinics Without Doctors, and a Revolution's Hard Questions"
+  ],
+  "description": "\"Who do we fear more: the military, or the people who are supposed to protect us?\"\n\nIn 2024, the F2Y research team interviewed 20 people living inside Sagaing Region, the heartland of Myanmar's armed resistance. Farmers, ethnic minorities, resistance fighters, striking teachers and health workers describe how villages are governed, how schools and clinics survive the war, the abuses they face, and what they want from the National Unity Government (NUG) and a new federal constitution.\n\nBased on the research report \"The Voice of the People in the Sagaing Unit Region\" (F2Y Program, 2024). Participants' names are withheld for their safety.\n\nEnglish narration · မြန်မာစာတန်းထိုး (Burmese subtitles)",
+  "footer": "Research lead and narration script: Maung Yel Hkawng, Myanmar Community Researcher.\nResearch team: Maung Yel Hkawng, Ma Zin, Ko Kadu Myo, Ko Naing Thaw (F2Y Program).\nNarration: AI voice. Music: original. Visuals: openly licensed photos, original animations, F2Y report artwork.\nHave a similar experience? Share it in the comments, but don't post details that could identify you.",
+  "tags": [
+   "Myanmar",
+   "Burma",
+   "Sagaing",
+   "Sagaing Region",
+   "Myanmar civil war",
+   "NUG",
+   "National Unity Government",
+   "People's Defence Force",
+   "PDF",
+   "federalism",
+   "federal constitution",
+   "Myanmar education",
+   "Myanmar healthcare",
+   "human rights Myanmar",
+   "CDM",
+   "Myanmar revolution",
+   "Myanmar documentary",
+   "F2Y",
+   "research"
+  ],
+  "hashtags": [
+   "#Myanmar",
+   "#Sagaing",
+   "#Burma",
+   "#Federalism",
+   "#HumanRights"
+  ]
+ }
+}

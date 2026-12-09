@@ -1,0 +1,286 @@
+<meta charset="utf-8">
+<title>Shorts Idea Bank</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700;800;900&family=Inter:wght@400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday working tool for one creator, with the channel's own energy
+   IDEA the channel's video style: dark photo frames, yellow marker over the key word, handwritten notes
+   PICTURE an opportunity grid: every idea placed by audience demand x shareability, click a cell to filter
+   COLOUR warm paper ground, near-black ink, marker yellow #ffc93c, coral for "care", teal for "safe"
+   TYPE Inter Tight 900 display + Inter text + Caveat notes
+   LAYOUT laptop: title + finding left, grid right; phone: title, grid, filters, list */
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#111317);--ink:light-dark(#15161a,#f3f1ec);--soft:light-dark(#5d5f66,#a9adb5);--line:light-dark(#e4ded0,#2a2e35);--card:light-dark(#ffffff,#181b21);--mk:#ffc93c;--mkink:#15161a;--care:light-dark(#d8433f,#ff7a72);--safe:light-dark(#1f8f8a,#4fd1c9);--cell:light-dark(#f1ecdf,#1d2027)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,5vw,52px);font-weight:900}
+h2{font-size:clamp(26px,3.2vw,34px);font-weight:900;margin-bottom:18px}
+h3{font-size:19px;font-weight:800;margin-bottom:6px}
+.mk{background:linear-gradient(transparent 12%,var(--mk) 12%,var(--mk) 92%,transparent 92%);color:var(--mkink);padding:0 .12em;border-radius:3px}
+.note{font-family:Caveat,cursive;font-size:26px;color:light-dark(#9a6b00,var(--mk));line-height:1.1}
+.lede{font-size:18px;max-width:62ch;margin:14px 0 0}
+.first{display:grid;gap:clamp(24px,4vw,56px);align-items:start}
+@media(min-width:900px){.first{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5em,1fr));gap:12px;margin-top:22px}
+.kpi{border-top:3px solid var(--ink);padding-top:8px}
+.kpi b{display:block;font:900 30px/1 "Inter Tight",sans-serif;white-space:nowrap}
+.kpi span{font-size:14px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:44px repeat(5,minmax(0,1fr));gap:6px}
+.grid .ax{font-size:13px;color:var(--soft);display:flex;align-items:center;justify-content:center;text-align:center}
+.cellb{aspect-ratio:1/0.78;background:var(--cell);border:0;border-radius:8px;cursor:pointer;display:flex;align-items:center;justify-content:center;position:relative;color:var(--ink);font:inherit;padding:0}
+.cellb:hover,.cellb:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.cellb.on{outline:3px solid var(--ink)}
+.cellb i{position:absolute;border-radius:50%;background:var(--mk);opacity:.95}
+.cellb b{position:relative;font:800 16px "Inter Tight",sans-serif;color:var(--mkink)}
+.cellb.zero b{color:var(--soft);font-weight:500}
+.gridcap{display:flex;justify-content:space-between;gap:12px;margin-top:8px;font-size:14px;color:var(--soft);flex-wrap:wrap}
+.cols{display:grid;gap:clamp(20px,3vw,40px)}
+@media(min-width:760px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1080px){.cols.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px}
+.row p{grid-column:1/-1;margin:0;font-size:15px;color:var(--soft)}
+.bar{grid-column:1/-1;height:8px;background:var(--cell);border-radius:4px;overflow:hidden}
+.bar span{display:block;height:100%;background:var(--ink)}
+.num{font:800 15px "Inter Tight",sans-serif;white-space:nowrap}
+ol.hooks{margin:0;padding-left:1.3em;display:grid;gap:12px}
+ol.hooks b{font-family:"Inter Tight",sans-serif}
+ol.hooks span{display:block;color:var(--soft);font-size:15px}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tl li{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:12px;font-size:15px}
+.tl b{white-space:nowrap}
+.dark{background:light-dark(#15161a,#0b0c0f);color:#f3f1ec}
+.dark .row p,.dark ol.hooks span{color:#b8bcc4}
+.dark .row{border-color:#2c3038}
+.dark .bar{background:#2a2d34}.dark .bar span{background:var(--mk)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:14px}
+.filters label{display:grid;gap:4px;font-size:13px;color:var(--soft);font-weight:600}
+select,input{font:16px Inter,sans-serif;padding:9px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);min-height:44px}
+input[type=search]{width:min(100%,16em)}
+button.reset{font:600 15px Inter,sans-serif;min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+button.reset:hover{background:var(--ink);color:var(--bg)}
+.count{font-size:15px;color:var(--soft);margin:0 0 14px}
+.list{display:grid;gap:12px}
+@media(min-width:820px){.list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px}
+.rk{font:900 30px/1 "Inter Tight",sans-serif;min-width:1.6em;color:var(--soft)}
+.card.top .rk{color:var(--ink)}
+.card h3{font-size:19px;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 6px}
+.tag{font-size:13px;padding:2px 9px;border-radius:99px;border:1px solid var(--line);white-space:nowrap}
+.tag.care{border-color:var(--care);color:var(--care)}
+.tag.safe{border-color:var(--safe);color:var(--safe)}
+.tag.ep{background:var(--mk);color:var(--mkink);border-color:var(--mk)}
+.card p{margin:0;font-size:15px}
+.sc{display:flex;gap:16px;font-size:13px;color:var(--soft);margin-top:8px;flex-wrap:wrap}
+.sc b{color:var(--ink);font-weight:700}
+.dots{letter-spacing:1px;color:var(--mk);text-shadow:0 0 0 light-dark(#c99400,transparent)}
+.empty{padding:30px;border:1px dashed var(--line);border-radius:12px;text-align:center;color:var(--soft)}
+.src{font-size:14px;color:var(--soft)}
+.src a{color:inherit}
+details summary{cursor:pointer;font-weight:600}
+</style>
+
+<section class="band"><div class="wrap first">
+  <div>
+    <div class="note">Myanmar research channel · Shorts research, December 2026</div>
+    <h1>Utility and identity spread. <span class="mk">Pure news</span> doesn't.</h1>
+    <p class="lede">Your niche is an English-language Myanmar explainer channel with Burmese subtitles, a faceless presenter and animated true stories. The Shorts that travel furthest in this niche either <b>protect someone</b> (scam red flags, papers, rights) or <b>say who we are</b> (names, thanaka, untranslatable words). News works best when it is a fresh peg for one of those two. Below are 200 ideas, ranked.</p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+  <div>
+    <h3>Opportunity grid</h3>
+    <p class="src" style="margin:0 0 10px">Each idea sits by audience demand (rows) and shareability (columns). The yellow dot grows with the number of ideas. Click a cell to filter the list.</p>
+    <div class="grid" id="grid" role="group" aria-label="Opportunity grid"></div>
+    <div class="gridcap"><span>← less shareable</span><span>Shareability →</span><span>more shareable →</span></div>
+  </div>
+</div></section>
+
+<section class="band dark"><div class="wrap">
+  <h2>The playbook for this niche</h2>
+  <div class="cols three">
+    <div>
+      <h3>Formats, by average idea score</h3>
+      <p class="src" style="margin:0 0 12px">Worked out from the 200 ideas below. Checklists and word stories lead because people save and forward them.</p>
+      <div class="rows" id="fmtRows"></div>
+    </div>
+    <div>
+      <h3>10 hook patterns that stop the scroll</h3>
+      <ol class="hooks">
+        <li><b>"This job ad is a trap."</b><span>Point at the danger. Protection beats curiosity in the first 2 seconds.</span></li>
+        <li><b>"Why do Myanmar people have no surnames?"</b><span>Ask the question outsiders already have. The answer arrives by second 10.</span></li>
+        <li><b>"$15 a day. Or $3.70."</b><span>Two numbers, no context. The gap does the work.</span></li>
+        <li><b>"I can't use my real name anymore."</b><span>A real (anonymous) voice first, explanation second.</span></li>
+        <li><b>"Foreigners think… Actually…"</b><span>A myth stated, then stamped. Both sides comment.</span></li>
+        <li><b>"Comment the day you were born."</b><span>Give the viewer a job to do. Comments rank Shorts.</span></li>
+        <li><b>"In 1987, money disappeared overnight."</b><span>A date plus an impossible event creates a curiosity gap.</span></li>
+        <li><b>"There's no English word for this."</b><span>Untranslatable words travel worldwide.</span></li>
+        <li><b>"Do this if a friend is trapped."</b><span>An instruction that promises a usable answer.</span></li>
+        <li><b>"Before. After."</b><span>A split frame of 2020 against now. No narration needed for the first second.</span></li>
+      </ol>
+    </div>
+    <div>
+      <h3>Emotional triggers in the bank</h3>
+      <p class="src" style="margin:0 0 12px">What makes a viewer send it on. Protection and pride carry this niche.</p>
+      <div class="rows" id="trigRows"></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap cols">
+  <div>
+    <h2>Editing style that holds viewers</h2>
+    <div class="rows">
+      <div class="row"><b>Text on screen in the first 0.5 s</b><p>Many viewers watch muted. The kinetic hook with its yellow marker word, as in Episode 06, is the right look. Make the hook line the first frame.</p></div>
+      <div class="row"><b>A new beat every 1.5 to 3 seconds</b><p>One idea per narration line: a counter, a dot grid, a bar race or a cartoon move. A static frame for more than 3 seconds is where swipes happen.</p></div>
+      <div class="row"><b>Payoff before second 10</b><p>Give the answer early, then the "and here's the twist". A late payoff loses half the audience.</p></div>
+      <div class="row"><b>30 to 60 s for explainers, 15 to 25 s for facts and quizzes</b><p>Your 43 to 74 s cuts suit explainers. Fact Shorts ("no surnames") should be under 25 s, because short videos loop and replays count.</p></div>
+      <div class="row"><b>A loop ending</b><p>Make the last line lead back into the first ("…and that's why she still can't go to the corner of the road").</p></div>
+      <div class="row"><b>Bilingual captions, burned in</b><p>English and Burmese stacked, clear of the bottom UI. This is your edge: two audiences per video.</p></div>
+      <div class="row"><b>No graphic footage, ever</b><p>Violent imagery gets age-restricted, which removes it from the Shorts feed and from ads. Cartoons and maps carry the same emotion safely.</p></div>
+      <div class="row"><b>Voice at 1.05 to 1.1 speed, music ducked</b><p>Brisk and warm. Add a soft "pop" sound on each reveal to mark beats.</p></div>
+    </div>
+  </div>
+  <div>
+    <h2>Content mix and calendar</h2>
+    <div class="rows" id="mixRows"></div>
+    <p class="note" style="margin:22px 0 10px">Dates that bring yearly search spikes</p>
+    <ul class="tl">
+      <li><b>1 Feb</b><span>Coup anniversary (6 years in 2027): the "6 numbers" Short</span></li>
+      <li><b>8 Mar</b><span>Women's Day: women of the Spring Revolution</span></li>
+      <li><b>28 Mar</b><span>Sagaing earthquake anniversary (2025)</span></li>
+      <li><b>Mid-Apr</b><span>Thingyan: culture Shorts at the peak of nostalgia</span></li>
+      <li><b>19 Jul</b><span>Martyrs' Day: Aung San</span></li>
+      <li><b>8 Aug</b><span>The 8888 uprising</span></li>
+      <li><b>25 Aug</b><span>Rohingya exodus anniversary (2017)</span></li>
+      <li><b>Late Sep</b><span>Saffron Revolution (2007)</span></li>
+      <li><b>27 Oct</b><span>Operation 1027</span></li>
+      <li><b>19 Nov</b><span>ICJ genocide ruling (2026)</span></li>
+      <li><b>Late Dec</b><span>Year in 60 seconds</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section class="band" id="ideas" style="padding-top:0"><div class="wrap">
+  <h2>200 ideas, ranked by demand and shareability</h2>
+  <form class="filters" id="filters">
+    <label>Search<input type="search" id="q" placeholder="passport, scam, culture…"></label>
+    <label>Pillar<select id="fPillar"></select></label>
+    <label>Format<select id="fFormat"></select></label>
+    <label>Trigger<select id="fTrig"></select></label>
+    <label>Ads<select id="fAds"><option value="">All</option><option value="safe">Safe</option><option value="care">Care</option></select></label>
+    <label>Sort<select id="fSort"><option value="rank">Rank</option><option value="demand">Demand</option><option value="share">Shareability</option></select></label>
+    <button type="button" class="reset" id="reset">Reset</button>
+  </form>
+  <p class="count" id="count">Loading ideas…</p>
+  <div class="list" id="list"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap cols">
+  <div>
+    <h3>How the ranking works</h3>
+    <p class="src">Rank = 0.55 × demand + 0.45 × shareability, each scored 1 to 10. Ties go to ad-safe ideas first. <b>Demand</b> reflects how many people already want the topic: diaspora size (about 4.1 million Myanmar nationals in Thailand alone), news spikes and global curiosity. <b>Shareability</b> reflects whether watching it makes someone want to send it on: it protects someone, proves identity, provokes debate or surprises. These are editorial estimates, not platform data. Test them: post, check the "viewed vs swiped away" rate in YouTube Studio after 48 hours, and make more of whatever beats your channel average. "Care" topics are fine for YouTube when they are educational and non-graphic, but may sometimes earn limited ads. "From Ep" means the Short can be cut from an existing episode.</p>
+  </div>
+  <div>
+    <h3>Sources</h3>
+    <p class="src">Current events: <a href="https://www.hrw.org/news/2026/11/19/world-court-finds-myanmar-committed-rohingya-genocide">HRW on the ICJ ruling</a>, <a href="https://www.aljazeera.com/news/2026/11/30/hundreds-of-myanmar-nationalists-protest-un-courts-genocide-ruling">Al Jazeera on the protests</a>, <a href="https://www.aljazeera.com/news/2026/11/28/dozens-reported-killed-in-series-of-myanmar-air-attacks">Al Jazeera on the airstrikes</a>, <a href="https://www.aljazeera.com/news/2026/4/3/myanmars-coup-leader-elected-president-by-pro-military-parliament">Al Jazeera on the presidency</a>, <a href="https://myanmar-now.org/en/">Myanmar Now</a>. Shorts practice: <a href="https://vidiq.com/blog/post/get-more-views-youtube-shorts/">vidIQ</a>, <a href="https://www.opus.pro/blog/youtube-shorts-hook-formulas">Opus hook formulas</a>, <a href="https://joinbrands.com/blog/youtube-shorts-best-practices/">JoinBrands</a>. Check every figure against its primary source before production.</p>
+  </div>
+</div></section>
+
+<script>
+{
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let DATA = null, cellFilter = null;
+const MIX = [["Protect & practical (scams, papers, rights)", 35, "Highest saves and forwards; builds trust"],
+  ["Culture & identity facts", 25, "Ad-safe, global reach, best for new subscribers"],
+  ["News explained", 20, "Rides spikes; always link the long video"],
+  ["History & anniversaries", 10, "Yearly re-posts on fixed dates"],
+  ["Hope & resilience", 10, "Balances a heavy channel; shareable relief"]];
+
+function bars(el, rows) {
+  const mx = Math.max(...rows.map((r) => r.v));
+  el.innerHTML = rows.map((r) => `<div class="row"><b>${esc(r.k)}</b><span class="num">${esc(r.label)}</span><div class="bar"><span style="width:${(r.v / mx * 100).toFixed(1)}%"></span></div>${r.p ? `<p>${esc(r.p)}</p>` : ""}</div>`).join("");
+}
+
+function setup(d) {
+  DATA = d;
+  const I = d.ideas;
+  const safe = I.filter((x) => x.ads === "safe").length;
+  const fromEp = I.filter((x) => x.ep).length;
+  const top = I.filter((x) => x.score >= 9).length;
+  $("kpis").innerHTML = [[I.length, "ranked ideas"], [top, "score 9 or higher"], [safe, "ad-safe as written"], [fromEp, "cut from your episodes"]]
+    .map(([n, l]) => `<div class="kpi"><b>${n}</b><span>${l}</span></div>`).join("");
+  const avg = (arr) => arr.reduce((a, b) => a + b, 0) / arr.length;
+  const byFmt = Object.entries(d.formats).map(([k, f]) => {
+    const xs = I.filter((x) => x.format === k);
+    return { k: f.name, v: xs.length ? avg(xs.map((x) => x.score)) : 0, label: xs.length ? `${avg(xs.map((x) => x.score)).toFixed(1)} · ${xs.length}` : "–", p: f.how };
+  }).sort((a, b) => b.v - a.v).slice(0, 7);
+  bars($("fmtRows"), byFmt.map((r) => ({ ...r, v: r.v - 6 })));
+  const byTrig = Object.entries(d.triggers).map(([k, why]) => ({ k, v: I.filter((x) => x.trigger === k).length, p: why }))
+    .sort((a, b) => b.v - a.v).map((r) => ({ ...r, label: `${r.v} ideas` })).slice(0, 7);
+  bars($("trigRows"), byTrig);
+  bars($("mixRows"), MIX.map(([k, v, p]) => ({ k, v, label: `${v}%`, p })));
+  const opt = (el, vals, all) => { el.innerHTML = `<option value="">${all}</option>` + vals.map(([v, l]) => `<option value="${esc(v)}">${esc(l)}</option>`).join(""); };
+  opt($("fPillar"), [...new Set(I.map((x) => x.pillar))].sort().map((p) => [p, p]), "All pillars");
+  opt($("fFormat"), Object.entries(d.formats).map(([k, f]) => [k, f.name]), "All formats");
+  opt($("fTrig"), Object.keys(d.triggers).map((t) => [t, t]), "All triggers");
+  drawGrid();
+  render();
+}
+
+function drawGrid() {
+  const I = DATA.ideas, levels = [10, 9, 8, 7, 6], shares = [6, 7, 8, 9, 10];
+  const n = (dm, sh) => I.filter((x) => x.demand === dm && x.share === sh).length;
+  const mx = Math.max(...levels.flatMap((dm) => shares.map((sh) => n(dm, sh))));
+  let h = "";
+  levels.forEach((dm, ri) => {
+    h += `<div class="ax">${ri === 0 ? "Demand " : ""}${dm}</div>`;
+    shares.forEach((sh) => {
+      const c = n(dm, sh), on = cellFilter && cellFilter[0] === dm && cellFilter[1] === sh;
+      const s = c ? 22 + 58 * Math.sqrt(c / mx) : 0;
+      h += `<button type="button" class="cellb${c ? "" : " zero"}${on ? " on" : ""}" data-d="${dm}" data-s="${sh}" aria-label="Demand ${dm}, shareability ${sh}: ${c} ideas" ${c ? "" : "disabled"}>${c ? `<i style="width:${s}%;aspect-ratio:1"></i>` : ""}<b>${c || "·"}</b></button>`;
+    });
+  });
+  h += `<div></div>` + shares.map((s) => `<div class="ax">${s}</div>`).join("");
+  $("grid").innerHTML = h;
+}
+
+function render() {
+  const q = $("q").value.trim().toLowerCase(), p = $("fPillar").value, f = $("fFormat").value, t = $("fTrig").value, a = $("fAds").value, so = $("fSort").value;
+  let xs = DATA.ideas.filter((x) => (!p || x.pillar === p) && (!f || x.format === f) && (!t || x.trigger === t) && (!a || x.ads === a)
+    && (!cellFilter || (x.demand === cellFilter[0] && x.share === cellFilter[1]))
+    && (!q || (x.hook + " " + x.why + " " + x.pillar).toLowerCase().includes(q)));
+  if (so !== "rank") xs = [...xs].sort((m, n) => n[so] - m[so] || m.rank - n.rank);
+  const cellTxt = cellFilter ? ` · grid cell: demand ${cellFilter[0]}, shareability ${cellFilter[1]}` : "";
+  $("count").textContent = `Showing ${xs.length} of ${DATA.ideas.length}${cellTxt}`;
+  if (!xs.length) { $("list").innerHTML = `<div class="empty">No ideas match. Try Reset.</div>`; return; }
+  $("list").innerHTML = xs.map((x) => `<article class="card${x.rank <= 10 ? " top" : ""}">
+    <div class="rk">${x.rank}</div>
+    <div><h3>${esc(x.hook)}</h3>
+      <div class="tags"><span class="tag">${esc(x.pillar)}</span><span class="tag">${esc(DATA.formats[x.format].name)}</span><span class="tag">${esc(x.trigger)}</span><span class="tag ${x.ads}">${x.ads === "safe" ? "Ad-safe" : "Care"}</span>${x.ep ? `<span class="tag ep">From Ep ${esc(x.ep.slice(0, 2))}</span>` : ""}</div>
+      <p>${esc(x.why)}</p>
+      <div class="sc"><span>Demand <b>${x.demand}</b></span><span>Shareability <b>${x.share}</b></span><span>Score <b>${x.score.toFixed(2)}</b></span></div>
+    </div></article>`).join("");
+}
+
+$("grid").addEventListener("click", (e) => {
+  const b = e.target.closest(".cellb"); if (!b || b.disabled) return;
+  const k = [+b.dataset.d, +b.dataset.s];
+  cellFilter = cellFilter && cellFilter[0] === k[0] && cellFilter[1] === k[1] ? null : k;
+  drawGrid(); render();
+  if (cellFilter) $("ideas").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+});
+["q", "fPillar", "fFormat", "fTrig", "fAds", "fSort"].forEach((id) => $(id).addEventListener("input", render));
+$("filters").addEventListener("submit", (e) => e.preventDefault());
+$("reset").addEventListener("click", () => { $("filters").reset(); cellFilter = null; drawGrid(); render(); });
+
+fetch("ideas.json").then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  .then(setup)
+  .catch(() => { $("count").textContent = "The idea list could not load. Reload the page to try again."; });
+}
+</script>

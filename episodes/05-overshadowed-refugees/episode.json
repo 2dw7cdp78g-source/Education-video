@@ -1,0 +1,1093 @@
+{
+ "id": "05-overshadowed-refugees",
+ "title": "Overshadowed and Underfunded",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "short_endcard_title": "Overshadowed and Underfunded",
+ "theme": "sorrow",
+ "music": {
+  "style": "sorrow",
+  "level_lufs": -25
+ },
+ "subtitle_scale": 1.15,
+ "subtitle_my_scale": 1.33,
+ "subtitle_v_margins": [
+  560,
+  330
+ ],
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 0.88,
+  "gap_scale": 1.15,
+  "lead": 0.3,
+  "fx": "highpass=f=70,lowpass=f=7600,equalizer=f=200:t=q:w=1:g=2,aecho=0.8:0.5:40|75:0.12|0.07"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "hook",
+   "brand": false,
+   "kicker": "Mae La refugee camp, Thailand",
+   "map": {
+    "labels": false,
+    "countries": false,
+    "country_hl": {
+     "Thailand": "teal"
+    },
+    "country_opacity": 0.7,
+    "markers": [
+     {
+      "name": "",
+      "lon": 97.87,
+      "lat": 19.27,
+      "r": 10
+     },
+     {
+      "name": "",
+      "lon": 97.93,
+      "lat": 18.86,
+      "r": 10
+     },
+     {
+      "name": "",
+      "lon": 97.67,
+      "lat": 17.95,
+      "r": 10
+     },
+     {
+      "name": "",
+      "lon": 97.75,
+      "lat": 17.67,
+      "r": 10
+     },
+     {
+      "name": "",
+      "lon": 98.38,
+      "lat": 17.12,
+      "r": 10
+     },
+     {
+      "name": "",
+      "lon": 98.73,
+      "lat": 16.6,
+      "r": 10
+     },
+     {
+      "name": "",
+      "lon": 98.73,
+      "lat": 15.95,
+      "r": 10
+     },
+     {
+      "name": "",
+      "lon": 98.48,
+      "lat": 15.22,
+      "r": 10
+     },
+     {
+      "name": "",
+      "lon": 99.27,
+      "lat": 13.55,
+      "r": 10
+     }
+    ],
+    "focus": [
+     95.4,
+     12.6,
+     102.2,
+     20.8
+    ]
+   },
+   "big": "A hospital closed *overnight*. 108,000 refugees, *forgotten*.",
+   "sub": "Myanmar's refugees in Thailand, and the war that made the world look away",
+   "size": 96,
+   "size_v": 78,
+   "lines": [
+    {
+     "en": "A man falls from a roof and badly injures his head. The camp hospital that should have treated him closed the night before.",
+     "my": "အမိုးပေါ်မှ ပြုတ်ကျပြီး ခေါင်းကို ပြင်းထန်စွာ ဒဏ်ရာရသူ တစ်ဦး။ သူ့ကို ကုသပေးရမယ့် စခန်းဆေးရုံက တစ်ညတည်းနဲ့ ပိတ်သွားခဲ့ပြီ။"
+    },
+    {
+     "en": "Across nine camps on the Thai-Myanmar border, 108,000 refugees are losing their hospitals, their food, and their hope.",
+     "my": "ထိုင်း-မြန်မာ နယ်စပ်ရှိ စခန်း ၉ ခုမှာ ဒုက္ခသည် ၁၀၈,၀၀၀ ဟာ ဆေးရုံ၊ စားနပ်ရိက္ခာနဲ့ မျှော်လင့်ချက်တွေကို ဆုံးရှုံးနေကြတယ်။",
+     "say": "Across nine camps on the Thai-Myanmar border, one hundred and eight thousand refugees are losing their hospitals, their food, and their hope."
+    },
+    {
+     "en": "And now, a war in the Middle East is making sure almost nobody is watching.",
+     "my": "အခု အရှေ့အလယ်ပိုင်းက စစ်ပွဲကြောင့် သူတို့ကို ကြည့်နေသူ မရှိသလောက် ဖြစ်သွားပြီ။"
+    }
+   ],
+   "plain": true,
+   "bg": {
+    "src": "images/r3_01.jpg",
+    "credit": "Mikhail Esteves from Bangalore, India / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Mae La refugee camp.jpg by Mikhail Esteves from Bangalore, India, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mae_La_refugee_camp.jpg",
+    "dim": 0.66,
+    "pos": "70% center"
+   }
+  },
+  {
+   "type": "title",
+   "kicker": "Op-ed · YCU Research Institute",
+   "title": "Overshadowed and Underfunded",
+   "subtitle": "How the US-Iran war is accelerating the erasure of Myanmar's political refugees in Thailand",
+   "byline": "By Maung Yel Hkawng · Myanmar Community Researcher",
+   "brand": false,
+   "bg": {
+    "src": "images/r3_02.jpg",
+    "credit": "Mikhail Esteves from Bangalore, India / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Mae La refugee camp2.jpg by Mikhail Esteves from Bangalore, India, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mae_La_refugee_camp2.jpg",
+    "dim": 0.55
+   },
+   "lines": [
+    {
+     "en": "Overshadowed and underfunded: how the US-Iran war is accelerating the erasure of Myanmar's political refugees in Thailand.",
+     "my": "လွှမ်းမိုးခံရပြီး ရန်ပုံငွေပြတ်လပ်ခြင်း - အမေရိကန်-အီရန် စစ်ပွဲက ထိုင်းနိုင်ငံရှိ မြန်မာနိုင်ငံရေးဒုက္ခသည်များကို မေ့ပျောက်ခံရမှု ပိုမိုမြန်ဆန်စေပုံ။"
+    }
+   ]
+  },
+  {
+   "type": "shot",
+   "wide": true,
+   "src": "images/article.jpg",
+   "kicker": "The research",
+   "heading": "Published by YCU Research Institute",
+   "caption": "An op-ed by Maung Yel Hkawng, drawing on Human Rights Watch, the UN, CFR, Refugees International and others.",
+   "lines": [
+    {
+     "en": "This video is based on an op-ed by Maung Yel Hkawng, published by the YCU Research Institute in Bangkok.",
+     "my": "ဤဗီဒီယိုသည် ဘန်ကောက်အခြေစိုက် YCU Research Institute မှ ထုတ်ဝေသော Maung Yel Hkawng ၏ ဆောင်းပါးကို အခြေခံထားပါသည်။"
+    },
+    {
+     "en": "It draws on reporting from Human Rights Watch, the United Nations, the Council on Foreign Relations and Refugees International.",
+     "my": "Human Rights Watch၊ ကုလသမဂ္ဂ၊ Council on Foreign Relations နှင့် Refugees International တို့၏ အစီရင်ခံစာများကို ကိုးကားထားပါသည်။"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "kicker": "Thailand–Myanmar border",
+   "heading": "Nine camps, 108,000 people",
+   "caption": "Camp locations are approximate. Many residents fled fighting in Myanmar decades ago.",
+   "countries": true,
+   "country_hl": {
+    "Thailand": "teal"
+   },
+   "country_opacity": 0.55,
+   "focus": [
+    95.6,
+    12.8,
+    101.6,
+    20.4
+   ],
+   "labels": [
+    "Kayin",
+    "Kayah",
+    "Mon",
+    "Tanintharyi",
+    "Shan"
+   ],
+   "markers": [
+    {
+     "name": "",
+     "lon": 97.87,
+     "lat": 19.27,
+     "r": 10
+    },
+    {
+     "name": "",
+     "lon": 97.93,
+     "lat": 18.86,
+     "r": 10
+    },
+    {
+     "name": "",
+     "lon": 97.67,
+     "lat": 17.95,
+     "r": 10
+    },
+    {
+     "name": "",
+     "lon": 97.75,
+     "lat": 17.67,
+     "r": 10
+    },
+    {
+     "name": "Mae La",
+     "lon": 98.38,
+     "lat": 17.12,
+     "r": 10
+    },
+    {
+     "name": "",
+     "lon": 98.73,
+     "lat": 16.6,
+     "r": 10
+    },
+    {
+     "name": "",
+     "lon": 98.73,
+     "lat": 15.95,
+     "r": 10
+    },
+    {
+     "name": "",
+     "lon": 98.48,
+     "lat": 15.22,
+     "r": 10
+    },
+    {
+     "name": "",
+     "lon": 99.27,
+     "lat": 13.55,
+     "r": 10
+    }
+   ],
+   "legend": [
+    {
+     "color": "teal",
+     "label": "Thailand"
+    },
+    {
+     "color": "gold",
+     "label": "Refugee camps (approx.)"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Along Thailand's mountainous border with Myanmar, nine camps hold more than 108,000 refugees.",
+     "my": "ထိုင်းနိုင်ငံ၏ တောင်တန်းထူထပ်သော မြန်မာနယ်စပ်တလျှောက် စခန်း ၉ ခုတွင် ဒုက္ခသည် ၁၀၈,၀၀၀ ကျော် နေထိုင်ကြသည်။",
+     "say": "Along Thailand's mountainous border with Myanmar, nine camps hold more than one hundred and eight thousand refugees."
+    },
+    {
+     "en": "Many fled fighting in Myanmar decades ago. Some children here have never lived anywhere else.",
+     "my": "အများအပြားမှာ ဆယ်စုနှစ်များစွာကတည်းက မြန်မာပြည်ရှိ တိုက်ပွဲများမှ ထွက်ပြေးလာသူများ ဖြစ်ပြီး ဤနေရာမှလွဲ၍ ဘယ်မှာမှ မနေဖူးသော ကလေးများလည်း ရှိသည်။"
+    },
+    {
+     "en": "The largest is Mae La, home to tens of thousands of people.",
+     "my": "အကြီးဆုံးမှာ လူသောင်းနှင့်ချီ နေထိုင်သော မယ်လ စခန်း ဖြစ်သည်။",
+     "say": "The largest is May Lah, home to tens of thousands of people."
+    },
+    {
+     "en": "For years, these camps survived on international aid. Then, one by one, the lifelines were cut.",
+     "my": "နှစ်ပေါင်းများစွာ ဤစခန်းများသည် နိုင်ငံတကာအကူအညီဖြင့် ရပ်တည်ခဲ့ကြသည်။ ထို့နောက် အသက်ကယ်ကြိုးများကို တစ်ချောင်းပြီးတစ်ချောင်း ဖြတ်တောက်ခံခဲ့ရသည်။"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "number": "1",
+   "title": "The night the hospital closed",
+   "bg": {
+    "src": "images/r3_05.jpg",
+    "credit": "Meneerke bloem / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Um Piam02.JPG by Meneerke bloem, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Um_Piam02.JPG",
+    "dim": 0.72
+   },
+   "lines": [
+    {
+     "en": "Part one: the night the hospital closed.",
+     "my": "အပိုင်း ၁ - ဆေးရုံပိတ်သွားသော ညတစ်ည။"
+    }
+   ]
+  },
+  {
+   "type": "cartoon",
+   "cartoon": "roof",
+   "kicker": "Mae La camp",
+   "heading": "Mahn fell from a roof",
+   "lines": [
+    {
+     "en": "In Mae La camp, a man named Mahn fell from a roof and suffered a serious head injury.",
+     "my": "မယ်လစခန်းတွင် မန်း ဆိုသူ အမျိုးသားတစ်ဦး အမိုးပေါ်မှ ပြုတ်ကျပြီး ခေါင်းကို ပြင်းထန်စွာ ဒဏ်ရာရခဲ့သည်။",
+     "say": "In May Lah camp, a man named Mahn fell from a roof and suffered a serious head injury."
+    },
+    {
+     "en": "In normal times, the camp hospital would have treated him for free.",
+     "my": "ပုံမှန်အချိန်ဆိုလျှင် စခန်းဆေးရုံက သူ့ကို အခမဲ့ ကုသပေးမည် ဖြစ်သည်။"
+    }
+   ]
+  },
+  {
+   "type": "cartoon",
+   "cartoon": "closed",
+   "kicker": "That same night",
+   "heading": "The hospital had shut its doors",
+   "lines": [
+    {
+     "en": "But the hospital had just shut its doors overnight. Its American funding was cut by President Trump's executive order.",
+     "my": "သို့သော် ထိုဆေးရုံသည် တစ်ညတည်းဖြင့် တံခါးပိတ်လိုက်ရပြီ။ သမ္မတ ထရမ့်၏ အမိန့်ဖြင့် အမေရိကန်ရန်ပုံငွေ ဖြတ်တောက်ခံရ၍ ဖြစ်သည်။"
+    },
+    {
+     "en": "Mahn had nowhere to go.",
+     "my": "မန်းအတွက် သွားစရာနေရာ မရှိတော့ပါ။"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Not an outlier",
+   "value": "108,000",
+   "label": "Myanmar refugees in nine border camps",
+   "detail": "Hospitals closed · food rations cut · resettlement flights cancelled",
+   "bg": {
+    "src": "images/r3_07.jpg",
+    "credit": "Meneerke bloem / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Um Piam04.JPG by Meneerke bloem, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Um_Piam04.JPG",
+    "dim": 0.6
+   },
+   "lines": [
+    {
+     "en": "His story is not an outlier.",
+     "my": "သူ့ဇာတ်လမ်းသည် ထူးခြားသော တစ်ခုတည်းသော ဖြစ်ရပ် မဟုတ်ပါ။"
+    },
+    {
+     "en": "Across nine border camps, more than 108,000 refugees have watched hospitals close, food rations disappear, and resettlement flights get cancelled, one by one.",
+     "my": "နယ်စပ်စခန်း ၉ ခုရှိ ဒုက္ခသည် ၁၀၈,၀၀၀ ကျော်သည် ဆေးရုံများပိတ်၊ ရိက္ခာများပျောက်ကွယ်၊ နိုင်ငံသစ်သို့ ပြောင်းရွှေ့ရေး လေယာဉ်ခရီးစဉ်များ တစ်ခုပြီးတစ်ခု ဖျက်သိမ်းခံရသည်ကို ကြုံတွေ့ခဲ့ရသည်။",
+     "say": "Across nine border camps, more than one hundred and eight thousand refugees have watched hospitals close, food rations disappear, and resettlement flights get cancelled, one by one."
+    },
+    {
+     "en": "This slow unravelling rarely gets the attention it desperately needs.",
+     "my": "ဤဖြည်းဖြည်းချင်း ပြိုကွဲလာမှုသည် အလွန်လိုအပ်သော နိုင်ငံတကာ၏ အာရုံစိုက်မှုကို ရခဲလှသည်။"
+    }
+   ]
+  },
+  {
+   "type": "headlines",
+   "note": "February 2026: the world looks away",
+   "items": [
+    {
+     "outlet": "AP News",
+     "date": "Feb 28, 2026",
+     "text": "What to know about the new US-Israel attacks on Iran"
+    },
+    {
+     "outlet": "Christian Science Monitor",
+     "date": "Feb 28, 2026",
+     "text": "Israel and US launch strikes on Iran, pushing Middle East into new conflict"
+    },
+    {
+     "outlet": "Semafor",
+     "date": "Feb 28, 2026",
+     "text": "US, Israel launch strikes on Iran as nuclear talks falter"
+    },
+    {
+     "outlet": "The Jakarta Post",
+     "date": "Feb 28, 2026",
+     "text": "US and Israel launch strikes against Iran"
+    },
+    {
+     "outlet": "Al Jazeera",
+     "date": "Feb 28, 2026",
+     "text": "US, Israel bomb Iran: A timeline of talks and threats leading up to attacks"
+    }
+   ],
+   "buried": {
+    "outlet": "Human Rights Watch",
+    "date": "Aug 11, 2025",
+    "text": "Thailand: Aid Cuts Put Myanmar Refugees at Grave Risk"
+   },
+   "lines": [
+    {
+     "en": "Then, in February 2026, the United States and Israel launched military strikes against Iran.",
+     "my": "ထို့နောက် ၂၀၂၆ ဖေဖော်ဝါရီလတွင် အမေရိကန်နှင့် အစ္စရေးတို့က အီရန်ကို စစ်ရေးအရ တိုက်ခိုက်ခဲ့ကြသည်။"
+    },
+    {
+     "en": "The world's attention snapped to the Middle East. Television screens filled with missile strikes and diplomatic summits.",
+     "my": "ကမ္ဘာ့အာရုံသည် အရှေ့အလယ်ပိုင်းသို့ ချက်ချင်း ရောက်သွားသည်။ ရုပ်မြင်သံကြားများတွင် ဒုံးကျည်တိုက်ခိုက်မှုများနှင့် သံတမန်ထိပ်သီးဆွေးနွေးပွဲများ ပြည့်နှက်နေသည်။"
+    }
+   ]
+  },
+  {
+   "type": "cartoon",
+   "cartoon": "tvwall",
+   "kicker": "Every screen, every phone",
+   "heading": "…but not the camps",
+   "lines": [
+    {
+     "en": "But in the border camps, a catastrophe that was already unfolding became even harder to see.",
+     "my": "သို့သော် နယ်စပ်စခန်းများတွင်မူ ဖြစ်ပေါ်နေပြီးသော ဘေးဒုက္ခကြီးကို မြင်ရန် ပို၍ ခက်ခဲလာသည်။"
+    },
+    {
+     "en": "This is a story about the world letting the lifelines of these refugees collapse, one by one, while looking somewhere else.",
+     "my": "ဤသည်မှာ ကမ္ဘာကြီးက အခြားတစ်နေရာကို ကြည့်နေစဉ် ဤဒုက္ခသည်များ၏ အသက်ရှင်ရေး အထောက်အပံ့များကို တစ်ခုပြီးတစ်ခု ပြိုလဲခွင့်ပြုခဲ့ပုံ ဇာတ်လမ်း ဖြစ်သည်။"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "number": "2",
+   "title": "The lifelines were cut",
+   "bg": {
+    "src": "images/r3_09.jpg",
+    "credit": "Meneerke bloem / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Um Piam06.JPG by Meneerke bloem, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Um_Piam06.JPG",
+    "dim": 0.72
+   },
+   "lines": [
+    {
+     "en": "Part two: the collapse started before the war.",
+     "my": "အပိုင်း ၂ - ပြိုလဲမှုသည် စစ်ပွဲမတိုင်မီကတည်းက စတင်ခဲ့သည်။"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "Early 2025",
+   "heading": "USAID gutted: $14 billion → $4 billion",
+   "body": "US humanitarian spending fell by more than two thirds, almost overnight.",
+   "bg": {
+    "src": "images/r1_34.jpg",
+    "credit": "G. Edward Johnson / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "USAID Agency for International Development sign Washington DC 2025-02-04 11-32-51.jpg by G. Edward Johnson, CC BY 4.0, https://commons.wikimedia.org/wiki/File:USAID_Agency_for_International_Development_sign_Washington_DC_2025-02-04_11-32-51.jpg",
+    "dim": 0.55
+   },
+   "art": {
+    "name": "budget"
+   },
+   "lines": [
+    {
+     "en": "When the Trump administration gutted USAID in early 2025, US humanitarian spending fell from fourteen billion dollars to four billion, almost overnight.",
+     "my": "၂၀၂၅ အစောပိုင်းတွင် ထရမ့်အစိုးရက USAID ကို ဖြိုဖျက်လိုက်သောအခါ အမေရိကန်၏ လူသားချင်းစာနာမှု အသုံးစရိတ်သည် ဒေါ်လာ ၁၄ ဘီလီယံမှ ၄ ဘီလီယံသို့ ရုတ်တရက် ကျဆင်းသွားခဲ့သည်။"
+    },
+    {
+     "en": "That is a cut of more than two thirds.",
+     "my": "သုံးပုံနှစ်ပုံကျော် လျှော့ချလိုက်ခြင်း ဖြစ်သည်။"
+    }
+   ]
+  },
+  {
+   "type": "cartoon",
+   "cartoon": "balloons",
+   "kicker": "In the camps",
+   "heading": "Hospitals. Food. Flights.",
+   "lines": [
+    {
+     "en": "In the camps, the effects were immediate.",
+     "my": "စခန်းများတွင် အကျိုးဆက်များကို ချက်ချင်း ခံစားခဲ့ရသည်။"
+    },
+    {
+     "en": "Camp hospitals closed.",
+     "my": "စခန်းဆေးရုံများ ပိတ်သွားသည်။"
+    },
+    {
+     "en": "Resettlement flights to new countries were cancelled.",
+     "my": "နိုင်ငံသစ်များသို့ ပြောင်းရွှေ့နေထိုင်ရေး လေယာဉ်ခရီးစဉ်များ ဖျက်သိမ်းခံရသည်။"
+    }
+   ],
+   "cap": "tr"
+  },
+  {
+   "type": "cartoon",
+   "cartoon": "river",
+   "kicker": "No health care left",
+   "heading": "She crossed back to give birth",
+   "lines": [
+    {
+     "en": "One pregnant woman, stripped of her health coverage, crossed illegally back into Myanmar just to give birth.",
+     "my": "ကျန်းမာရေးစောင့်ရှောက်မှု ဆုံးရှုံးသွားသော ကိုယ်ဝန်ဆောင် အမျိုးသမီးတစ်ဦးသည် ကလေးမွေးရန်အတွက်သာ မြန်မာပြည်ဘက်သို့ တရားမဝင် ပြန်ဖြတ်ကူးခဲ့ရသည်။"
+    },
+    {
+     "en": "Back across the border, to the country she had fled.",
+     "my": "သူမ ထွက်ပြေးလာခဲ့သော နိုင်ငံဆီသို့ နယ်စပ်ကို ပြန်ဖြတ်ခဲ့ရသည်။"
+    }
+   ]
+  },
+  {
+   "type": "image",
+   "kicker": "Resettlement",
+   "caption": "The door to a new life, closed",
+   "detail": "A Karen refugee family resettled in Colorado, USA (2012).",
+   "bg": {
+    "src": "images/r2_10.jpg",
+    "credit": "USDAgov / Public domain (Wikimedia Commons)",
+    "credit_full": "Karen Refugees become Homeowners (20120718-RD-LSC-1117).jpg by USDAgov, Public domain, https://commons.wikimedia.org/wiki/File:Karen_Refugees_become_Homeowners_(20120718-RD-LSC-1117).jpg",
+    "dim": 0.25,
+    "pos": "center 30%"
+   },
+   "lines": [
+    {
+     "en": "For years, resettlement offered a way out. Thousands of Karen refugees built new lives abroad, like this family in Colorado.",
+     "my": "နှစ်ပေါင်းများစွာ နိုင်ငံသစ်သို့ ပြောင်းရွှေ့နေထိုင်ခွင့်သည် ထွက်ပေါက်တစ်ခု ဖြစ်ခဲ့သည်။ ကရင်ဒုက္ခသည် ထောင်ပေါင်းများစွာသည် ကော်လိုရာဒိုရှိ ဤမိသားစုကဲ့သို့ နိုင်ငံရပ်ခြားတွင် ဘဝသစ် တည်ဆောက်ခဲ့ကြသည်။"
+    },
+    {
+     "en": "In 2025, that door closed too.",
+     "my": "၂၀၂၅ တွင် ထိုတံခါးလည်း ပိတ်သွားခဲ့သည်။"
+    }
+   ]
+  },
+  {
+   "type": "headlines",
+   "note": "The warnings were there",
+   "items": [
+    {
+     "outlet": "Global Voices",
+     "date": "Feb 4, 2025",
+     "text": "Refugee hospitals on the Thai-Myanmar border affected by US aid freeze"
+    },
+    {
+     "outlet": "Radio Free Asia",
+     "date": "May 7, 2025",
+     "text": "Myanmar's ethnic Karen face food shortages amid aid cuts to camps on Thai border"
+    },
+    {
+     "outlet": "Human Rights Watch",
+     "date": "Aug 11, 2025",
+     "text": "Thailand: Aid Cuts Put Myanmar Refugees at Grave Risk"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Reporters and rights groups warned what these cuts would mean.",
+     "my": "သတင်းထောက်များနှင့် လူ့အခွင့်အရေးအဖွဲ့များက ဤဖြတ်တောက်မှုများ၏ အကျိုးဆက်ကို သတိပေးခဲ့ကြသည်။"
+    },
+    {
+     "en": "But their stories were small, and they were quickly forgotten.",
+     "my": "သို့သော် ထိုသတင်းများမှာ သေးငယ်ပြီး မကြာမီ မေ့ပျောက်ခံခဲ့ရသည်။"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "A month's food for one adult",
+   "value": "฿77",
+   "label": "about $2.30, for a whole month",
+   "detail": "From 31 July 2025, food aid was suspended for over 80% of camp families (HRW, 2025)",
+   "bg": {
+    "src": "images/r3_00.jpg",
+    "credit": "Jackol / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Aid at Mae La Refugee Camp.jpeg by Jackol, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Aid_at_Mae_La_Refugee_Camp.jpeg",
+    "dim": 0.62
+   },
+   "lines": [
+    {
+     "en": "By July thirty-first, 2025, The Border Consortium and the International Rescue Committee had suspended food aid for over eighty percent of camp families.",
+     "my": "၂၀၂၅ ဇူလိုင် ၃၁ ရက်နေ့တွင် The Border Consortium နှင့် International Rescue Committee တို့က စခန်းမိသားစု ၈၀ ရာခိုင်နှုန်းကျော်အတွက် စားနပ်ရိက္ခာအကူအညီကို ရပ်ဆိုင်းခဲ့ကြသည်။"
+    },
+    {
+     "en": "Even before that, the monthly food allowance for one adult had been slashed to seventy-seven baht. About two dollars thirty.",
+     "my": "ထိုမတိုင်မီကပင် လူကြီးတစ်ဦးအတွက် လစဉ်စားနပ်ရိက္ခာငွေကို ဘတ် ၇၇ (ဒေါ်လာ ၂.၃၀ ခန့်) အထိ လျှော့ချထားပြီး ဖြစ်သည်။"
+    },
+    {
+     "en": "For a whole month.",
+     "my": "တစ်လလုံးအတွက် ဖြစ်သည်။"
+    }
+   ]
+  },
+  {
+   "type": "cartoon",
+   "cartoon": "bowl",
+   "kicker": "Human Rights Watch, 2025",
+   "heading": "“You can't buy anything with that.”",
+   "lines": [
+    {
+     "en": "One refugee told Human Rights Watch:",
+     "my": "ဒုက္ခသည်တစ်ဦးက Human Rights Watch ကို ပြောခဲ့သည် -"
+    },
+    {
+     "en": "\"The cash decreased and prices went up. You can't buy anything with that.\"",
+     "my": "\"ငွေက လျော့သွားတယ်၊ ဈေးတွေက တက်လာတယ်။ အဲဒီငွေနဲ့ ဘာမှ ဝယ်လို့မရဘူး။\""
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "number": "3",
+   "title": "Then came the war",
+   "bg": {
+    "src": "images/r1_23.jpg",
+    "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "The road to Myawaddy through the Dawna Mountains 40.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:The_road_to_Myawaddy_through_the_Dawna_Mountains_40.jpg",
+    "dim": 0.72
+   },
+   "lines": [
+    {
+     "en": "Part three: how the Iran war made everything worse.",
+     "my": "အပိုင်း ၃ - အီရန်စစ်ပွဲက အရာအားလုံးကို ပိုဆိုးစေခဲ့ပုံ။"
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "kicker": "How it unravelled",
+   "heading": "Eighteen months, one lifeline at a time",
+   "reveal": true,
+   "reveal_at": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "items": [
+    {
+     "date": "Early 2025",
+     "text": "USAID gutted, camp hospitals close"
+    },
+    {
+     "date": "Jul 2025",
+     "text": "Food aid stops for over 80% of families"
+    },
+    {
+     "date": "Jan 2026",
+     "text": "Thailand lets some refugees work, to fill a labour shortage"
+    },
+    {
+     "date": "Feb 2026",
+     "text": "US and Israel strike Iran; attention moves on"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Let's put the timeline together.",
+     "my": "အချိန်ဇယားကို စုစည်းကြည့်ကြရအောင်။"
+    },
+    {
+     "en": "Early 2025: USAID is gutted, and camp hospitals close.",
+     "my": "၂၀၂၅ အစောပိုင်း - USAID ကို ဖြိုဖျက်လိုက်ပြီး စခန်းဆေးရုံများ ပိတ်သွားသည်။",
+     "say": "Early twenty twenty-five: USAID is gutted, and camp hospitals close."
+    },
+    {
+     "en": "July 2025: food aid stops for most camp families.",
+     "my": "၂၀၂၅ ဇူလိုင် - စခန်းမိသားစု အများစုအတွက် စားနပ်ရိက္ခာအကူအညီ ရပ်သွားသည်။",
+     "say": "July twenty twenty-five: food aid stops for most camp families."
+    },
+    {
+     "en": "By January 2026, Thailand lets some refugees work, because it needs the workers.",
+     "my": "၂၀၂၆ ဇန်နဝါရီတွင် ထိုင်းနိုင်ငံက အလုပ်သမားလိုအပ်၍ ဒုက္ခသည်အချို့ကို အလုပ်လုပ်ခွင့် ပြုသည်။",
+     "say": "By January twenty twenty-six, Thailand lets some refugees work, because it needs the workers."
+    },
+    {
+     "en": "And in February 2026, the US and Israel strike Iran, and the world's attention moves on.",
+     "my": "၂၀၂၆ ဖေဖော်ဝါရီတွင် အမေရိကန်နှင့် အစ္စရေးတို့က အီရန်ကို တိုက်ခိုက်ပြီး ကမ္ဘာ့အာရုံသည် အခြားဆီသို့ ရွေ့သွားသည်။",
+     "say": "And in February twenty twenty-six, the US and Israel strike Iran, and the world's attention moves on."
+    }
+   ]
+  },
+  {
+   "type": "flow",
+   "kicker": "Specific and measurable",
+   "heading": "Three ways the war deepened the damage",
+   "art": {
+    "name": "oil"
+   },
+   "reveal": true,
+   "reveal_at": [
+    1,
+    2,
+    3
+   ],
+   "items": [
+    {
+     "title": "Oil prices up",
+     "text": "Delivering aid costs more"
+    },
+    {
+     "title": "Shipping delays",
+     "text": "Aid supply chains across Asia slow down"
+    },
+    {
+     "title": "Budgets frozen",
+     "text": "Restoring aid becomes politically harder"
+    }
+   ],
+   "lines": [
+    {
+     "en": "About a year later, the US-Iran war arrived, and the damage sped up in ways that are specific and measurable.",
+     "my": "တစ်နှစ်ခန့်အကြာတွင် အမေရိကန်-အီရန် စစ်ပွဲ ရောက်လာပြီး ပျက်စီးမှုကို တိကျစွာ တိုင်းတာနိုင်သော နည်းလမ်းများဖြင့် ပိုမိုမြန်ဆန်စေခဲ့သည်။"
+    },
+    {
+     "en": "First, higher oil prices raised the cost of delivering whatever aid remains.",
+     "my": "ပထမ - ရေနံဈေး မြင့်တက်လာခြင်းကြောင့် ကျန်ရှိနေသေးသော အကူအညီများကို ပို့ဆောင်ရန် ကုန်ကျစရိတ် မြင့်တက်လာသည်။"
+    },
+    {
+     "en": "Second, shipping delays are slowing humanitarian supply chains across Asia.",
+     "my": "ဒုတိယ - သင်္ဘောပို့ဆောင်ရေး နှောင့်နှေးမှုများကြောင့် အာရှတစ်ခွင်ရှိ လူသားချင်းစာနာမှု ထောက်ပံ့ရေးကွင်းဆက်များ နှေးကွေးလာသည်။"
+    },
+    {
+     "en": "And third, the war has made it politically harder to bring aid budgets back.",
+     "my": "တတိယ - စစ်ပွဲကြောင့် အကူအညီဘတ်ဂျက်များ ပြန်လည်ရရှိရန် နိုင်ငံရေးအရ ပိုခက်ခဲလာသည်။"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Where the money went",
+   "value": "$37 billion",
+   "label": "spent by the US in the first months of the Iran war",
+   "detail": "…while billions in State Department humanitarian funds sit unspent (CFR, 2026)",
+   "lines": [
+    {
+     "en": "The United States has spent an estimated thirty-seven billion dollars in the first months of the Iran war.",
+     "my": "အီရန်စစ်ပွဲ၏ ပထမလများအတွင်း အမေရိကန်သည် ဒေါ်လာ ဘီလီယံ ၃၇ ခန့် သုံးစွဲခဲ့သည်ဟု ခန့်မှန်းရသည်။"
+    },
+    {
+     "en": "Meanwhile, billions in State Department humanitarian funds sit unspent and unallocated.",
+     "my": "တစ်ချိန်တည်းမှာပင် နိုင်ငံခြားရေးဌာန၏ လူသားချင်းစာနာမှု ရန်ပုံငွေ ဘီလီယံနှင့်ချီ မသုံးစွဲရသေး၊ ခွဲဝေမပေးရသေးဘဲ ကျန်နေသည်။"
+    },
+    {
+     "en": "And European donors, already cutting their own aid, now point to a louder emergency as a reason to stay the course.",
+     "my": "မိမိတို့အကူအညီကို လျှော့ချနေပြီဖြစ်သော ဥရောပအလှူရှင်များကလည်း ပိုမိုဆူညံသော အရေးပေါ်အခြေအနေကို အကြောင်းပြကာ လက်ရှိလမ်းကြောင်းအတိုင်း ဆက်သွားနေကြသည်။"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "The real damage",
+   "heading": "Not stolen attention, but a closing window",
+   "body": "The war did not create this crisis. It is shutting down the chance to reverse it.",
+   "bg": {
+    "src": "images/r3_03.jpg",
+    "credit": "User:Lerdsuwa / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Um Piam camp.jpg by User:Lerdsuwa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Um_Piam_camp.jpg",
+    "dim": 0.6
+   },
+   "lines": [
+    {
+     "en": "This is not to say the Iran war simply stole attention from Myanmar's refugees. It is one of the most consequential events of the decade in its own right.",
+     "my": "အီရန်စစ်ပွဲက မြန်မာဒုက္ခသည်များထံမှ အာရုံစိုက်မှုကို ခိုးယူသွားသည်ဟု ဆိုလိုခြင်း မဟုတ်ပါ။ ၎င်းကိုယ်တိုင်က ဤဆယ်စုနှစ်၏ အကျိုးသက်ရောက်မှု အကြီးမားဆုံး ဖြစ်ရပ်များထဲမှ တစ်ခု ဖြစ်သည်။"
+    },
+    {
+     "en": "What it really did was crush the remaining chances of restoring the support these refugees desperately need.",
+     "my": "၎င်းက အမှန်တကယ် လုပ်ခဲ့သည်မှာ ဤဒုက္ခသည်များ အလွန်လိုအပ်နေသော ထောက်ပံ့မှုများကို ပြန်လည်ရရှိနိုင်မည့် ကျန်ရှိနေသော အခွင့်အလမ်းများကို ချေမှုန်းလိုက်ခြင်း ဖြစ်သည်။"
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "The counter-argument",
+   "heading": "Wasn't it already a crisis? Yes. But…",
+   "bg": {
+    "src": "images/r1_17.jpg",
+    "credit": "Manop / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Moei River.jpg by Manop, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Moei_River.jpg",
+    "dim": 0.55
+   },
+   "reveal": true,
+   "reveal_at": [
+    1,
+    3,
+    4
+   ],
+   "items": [
+    "Without the war: still no food, no doctors",
+    "Advocacy could still pressure donors",
+    "Exiled journalists could keep the story alive"
+   ],
+   "lines": [
+    {
+     "en": "Some will argue these refugees would be in serious trouble even without the Iran war. And that is true.",
+     "my": "အီရန်စစ်ပွဲ မရှိလျှင်တောင် ဤဒုက္ခသည်များ ဒုက္ခကြီးကြီး ရောက်နေမည်ဟု အချို့က ငြင်းကြလိမ့်မည်။ ထိုအချက်မှာ မှန်ပါသည်။"
+    },
+    {
+     "en": "The USAID collapse alone had already ended food aid, closed hospitals, and shut the resettlement program.",
+     "my": "USAID ပြိုလဲမှု တစ်ခုတည်းကပင် စားနပ်ရိက္ခာအကူအညီကို ရပ်စေ၊ ဆေးရုံများကို ပိတ်စေ၊ ပြောင်းရွှေ့နေထိုင်ရေး အစီအစဉ်ကို ရပ်ဆိုင်းစေခဲ့ပြီ။"
+    },
+    {
+     "en": "But without the war, the chance of reversing some of that damage was still alive.",
+     "my": "သို့သော် စစ်ပွဲသာ မရှိခဲ့လျှင် ထိုပျက်စီးမှုအချို့ကို ပြန်လည်ပြုပြင်နိုင်မည့် အခွင့်အလမ်း ရှိနေသေးသည်။"
+    },
+    {
+     "en": "Advocacy could have pressured donors.",
+     "my": "ထောက်ခံအားပေးမှုများက အလှူရှင်များကို ဖိအားပေးနိုင်ခဲ့သည်။"
+    },
+    {
+     "en": "And journalists in Chiang Mai, already losing their own funding, could have kept the story moving.",
+     "my": "ကိုယ်ပိုင်ရန်ပုံငွေ ဆုံးရှုံးနေကြပြီဖြစ်သော ချင်းမိုင်ရှိ သတင်းထောက်များကလည်း ဤဇာတ်လမ်းကို ဆက်လက် ဖော်ပြနိုင်ခဲ့မည် ဖြစ်သည်။"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "number": "4",
+   "title": "Nowhere to go",
+   "bg": {
+    "src": "images/r1_22.jpg",
+    "credit": "Lerdsuwa / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Thai-Myanmar friendship bridge.jpg by Lerdsuwa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Thai-Myanmar_friendship_bridge.jpg",
+    "dim": 0.72
+   },
+   "lines": [
+    {
+     "en": "Part four: trapped, with nowhere to go.",
+     "my": "အပိုင်း ၄ - သွားစရာနေရာမရှိဘဲ ပိတ်မိနေခြင်း။"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "kicker": "In Thailand",
+   "heading": "Not refugees in the eyes of the law",
+   "body": "Thailand does not recognise them under the 1951 Refugee Convention. It classifies them as illegal migrants.",
+   "bg": {
+    "src": "images/r1_22.jpg",
+    "credit": "Lerdsuwa / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Thai-Myanmar friendship bridge.jpg by Lerdsuwa, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Thai-Myanmar_friendship_bridge.jpg",
+    "dim": 0.55
+   },
+   "lines": [
+    {
+     "en": "In Thailand, they are not recognised as legal refugees under the 1951 Refugee Convention.",
+     "my": "ထိုင်းနိုင်ငံတွင် ၎င်းတို့ကို ၁၉၅၁ ဒုက္ခသည်ဆိုင်ရာ ကွန်ဗင်းရှင်းအရ တရားဝင် ဒုက္ခသည်များအဖြစ် အသိအမှတ်မပြုပါ။",
+     "say": "In Thailand, they are not recognised as legal refugees under the nineteen fifty-one Refugee Convention."
+    },
+    {
+     "en": "Instead, they are classified as illegal migrants.",
+     "my": "ယင်းအစား တရားမဝင် ရွှေ့ပြောင်းနေထိုင်သူများအဖြစ် သတ်မှတ်ထားသည်။"
+    }
+   ]
+  },
+  {
+   "type": "stat",
+   "kicker": "Since the 2021 coup",
+   "value": "6,231+",
+   "label": "civilians killed by Myanmar's military",
+   "detail": "The military still bombs civilian areas (UN Human Rights Office, 2025)",
+   "lines": [
+    {
+     "en": "But they cannot go home either.",
+     "my": "သို့သော် ၎င်းတို့ အိမ်ပြန်လည်း မပြန်နိုင်ပါ။"
+    },
+    {
+     "en": "Since the 2021 coup, Myanmar's military has killed at least 6,231 civilians, and it still bombs civilian areas.",
+     "my": "၂၀၂၁ အာဏာသိမ်းမှုနောက်ပိုင်း မြန်မာစစ်တပ်သည် အရပ်သား အနည်းဆုံး ၆,၂၃၁ ဦးကို သတ်ဖြတ်ခဲ့ပြီး အရပ်သားနေထိုင်ရာ ဒေသများကို ယခုထိ ဗုံးကြဲနေဆဲ ဖြစ်သည်။",
+     "say": "Since the twenty twenty-one coup, Myanmar's military has killed at least six thousand, two hundred and thirty-one civilians, and it still bombs civilian areas."
+    }
+   ]
+  },
+  {
+   "type": "quote",
+   "text": "Having the card means we can't go anywhere, we can't apply for jobs, we can't study.",
+   "who": "A teacher, 17 years in Mae La camp (HRW, 2025)",
+   "art": {
+    "name": "refcard"
+   },
+   "lines": [
+    {
+     "en": "Many have carried UN refugee cards for years, even decades. But those cards open no doors in Thailand.",
+     "my": "အများအပြားသည် ကုလသမဂ္ဂ ဒုက္ခသည်ကတ်များကို နှစ်ပေါင်းများစွာ၊ ဆယ်စုနှစ်ချီ၍ပင် ကိုင်ဆောင်ထားကြသည်။ သို့သော် ထိုကတ်များသည် ထိုင်းနိုင်ငံတွင် မည်သည့်တံခါးကိုမျှ မဖွင့်ပေးနိုင်ပါ။"
+    },
+    {
+     "en": "A teacher who has spent seventeen years in Mae La camp said:",
+     "my": "မယ်လစခန်းတွင် ၁၇ နှစ်ကြာ နေထိုင်ခဲ့သော ဆရာတစ်ဦးက ပြောခဲ့သည် -",
+     "say": "A teacher who has spent seventeen years in May Lah camp said:"
+    },
+    {
+     "en": "\"Having the card means we can't go anywhere, we can't apply for jobs, we can't study.\"",
+     "my": "\"ကတ်ရှိတယ်ဆိုတာ ဘယ်မှသွားလို့မရ၊ အလုပ်လျှောက်လို့မရ၊ ကျောင်းတက်လို့မရတာပဲ။\""
+    }
+   ]
+  },
+  {
+   "type": "cartoon",
+   "cartoon": "work",
+   "kicker": "2026 · A new policy",
+   "heading": "Allowed to work, but who is left behind?",
+   "lines": [
+    {
+     "en": "Thailand recently allowed some camp refugees to work legally for the first time.",
+     "my": "ထိုင်းနိုင်ငံက မကြာသေးမီက စခန်းဒုက္ခသည် အချို့ကို ပထမဆုံးအကြိမ် တရားဝင် အလုပ်လုပ်ခွင့် ပြုခဲ့သည်။"
+    },
+    {
+     "en": "But only because a domestic labour shortage left the government no other choice.",
+     "my": "သို့သော် ပြည်တွင်း အလုပ်သမားရှားပါးမှုကြောင့် အစိုးရအတွက် အခြားရွေးချယ်စရာ မရှိတော့၍သာ ဖြစ်သည်။"
+    },
+    {
+     "en": "It should be watched closely. But it is a labour policy, not a protection policy that puts refugees and their needs at the centre.",
+     "my": "ဤမူဝါဒကို အနီးကပ် စောင့်ကြည့်သင့်သည်။ သို့သော် ၎င်းသည် ဒုက္ခသည်များနှင့် ၎င်းတို့၏ လိုအပ်ချက်များကို ဗဟိုပြုသော ကာကွယ်ရေးမူဝါဒ မဟုတ်ဘဲ အလုပ်သမားမူဝါဒ တစ်ခုသာ ဖြစ်သည်။"
+    }
+   ]
+  },
+  {
+   "type": "chapter",
+   "number": "5",
+   "title": "There is still time",
+   "bg": {
+    "src": "images/r1_26.jpg",
+    "credit": "Trocaire from Ireland / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Burma 1, Emergencies-Humanitarian 13 (10268169293).jpg by Trocaire from Ireland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Burma_1,_Emergencies-Humanitarian_13_(10268169293).jpg",
+    "dim": 0.72
+   },
+   "lines": [
+    {
+     "en": "Part five: there is still time to act.",
+     "my": "အပိုင်း ၅ - လုပ်ဆောင်ရန် အချိန်ရှိသေးသည်။"
+    }
+   ]
+  },
+  {
+   "type": "points",
+   "kicker": "Recommendations",
+   "heading": "None of this needs the war to end first",
+   "bg": {
+    "src": "images/r1_27.jpg",
+    "credit": "Trocaire from Ireland / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Burma 2, Emergencies-Humanitarian 15 (10268240826).jpg by Trocaire from Ireland, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Burma_2,_Emergencies-Humanitarian_15_(10268240826).jpg",
+    "dim": 0.62
+   },
+   "reveal": true,
+   "reveal_at": [
+    0,
+    1,
+    2
+   ],
+   "items": [
+    "Donors: restore funding to border programs now",
+    "Treat the camps as a long-term commitment, not a lower priority",
+    "Thailand: expand work permits to reach the most vulnerable"
+   ],
+   "lines": [
+    {
+     "en": "Donor governments can restore funding to border programs without waiting for the Iran war to end.",
+     "my": "အလှူရှင်အစိုးရများသည် အီရန်စစ်ပွဲ ပြီးဆုံးရန် မစောင့်ဘဲ နယ်စပ်အစီအစဉ်များအတွက် ရန်ပုံငွေကို ပြန်လည်ပေးနိုင်သည်။"
+    },
+    {
+     "en": "They can treat Myanmar's camps not as a lower-priority emergency, but as a long-running commitment that began long before this crisis.",
+     "my": "မြန်မာစခန်းများကို ဦးစားပေးမှုနိမ့်သော အရေးပေါ်အခြေအနေအဖြစ် မဟုတ်ဘဲ ယခုအကျပ်အတည်း မတိုင်မီကတည်းက ရှိခဲ့သော ရေရှည်ကတိကဝတ်တစ်ခုအဖြစ် သဘောထားနိုင်သည်။"
+    },
+    {
+     "en": "Thailand can expand its work permit policy for camp refugees, and make sure it reaches the most vulnerable.",
+     "my": "ထိုင်းနိုင်ငံသည် စခန်းဒုက္ခသည်များအတွက် အလုပ်လုပ်ခွင့်မူဝါဒကို တိုးချဲ့ပြီး အားအနည်းဆုံးသူများထံ ရောက်ရှိစေရန် လုပ်ဆောင်နိုင်သည်။"
+    },
+    {
+     "en": "None of this requires solving the Iran war first.",
+     "my": "ဤအရာများအနက် မည်သည့်အရာမျှ အီရန်စစ်ပွဲကို ဦးစွာ ဖြေရှင်းရန် မလိုအပ်ပါ။"
+    }
+   ]
+  },
+  {
+   "type": "cartoon",
+   "cartoon": "hope",
+   "kicker": "Conclusion",
+   "heading": "108,000 people are still there",
+   "lines": [
+    {
+     "en": "Mahn fell from a roof, and there was no hospital to treat him.",
+     "my": "မန်းသည် အမိုးပေါ်မှ ပြုတ်ကျခဲ့ပြီး သူ့ကို ကုသပေးမည့် ဆေးရုံ မရှိခဲ့ပါ။"
+    },
+    {
+     "en": "That was already true before a single missile was fired at Iran.",
+     "my": "ထိုအရာမှာ အီရန်ကို ဒုံးကျည်တစ်စင်းမှ မပစ်ခင်ကတည်းက မှန်ကန်ခဲ့ပြီး ဖြစ်သည်။"
+    },
+    {
+     "en": "The war did not create this catastrophe. But it has made sure that fewer people are watching, fewer budgets are available, and fewer political conversations are possible.",
+     "my": "စစ်ပွဲက ဤဘေးဒုက္ခကို ဖန်တီးခဲ့ခြင်း မဟုတ်ပါ။ သို့သော် ကြည့်ရှုသူ ပိုနည်းလာစေရန်၊ ဘတ်ဂျက် ပိုနည်းလာစေရန်နှင့် နိုင်ငံရေးဆွေးနွေးမှုများ ပိုနည်းလာစေရန် သေချာစေခဲ့သည်။"
+    },
+    {
+     "en": "There are still 108,000 people in those camps. It is not too late to make different choices.",
+     "my": "ထိုစခန်းများတွင် လူ ၁၀၈,၀၀၀ ရှိနေဆဲ ဖြစ်သည်။ ကွဲပြားသော ရွေးချယ်မှုများ ပြုလုပ်ရန် နောက်မကျသေးပါ။",
+     "say": "There are still one hundred and eight thousand people in those camps. It is not too late to make different choices."
+    }
+   ],
+   "cap": "none"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-01-hospital-closed",
+   "hook": "The hospital closed *overnight*",
+   "scenes": [
+    5,
+    6,
+    7,
+    11,
+    12,
+    17
+   ],
+   "caption": "A man falls from a roof in Mae La camp. The hospital that would have treated him closed the night before. 108,000 Myanmar refugees in Thailand are losing everything.",
+   "hashtags": [
+    "#Myanmar",
+    "#Refugees",
+    "#Thailand",
+    "#MaeLa",
+    "#USAID"
+   ]
+  },
+  {
+   "id": "short-02-world-looked-away",
+   "hook": "The world *looked away*",
+   "scenes": [
+    8,
+    9,
+    27,
+    31
+   ],
+   "caption": "When the US-Iran war began, every screen turned to the Middle East. 108,000 Myanmar refugees in Thailand were forgotten.",
+   "hashtags": [
+    "#Myanmar",
+    "#Refugees",
+    "#Iran",
+    "#Thailand",
+    "#HumanRights"
+   ]
+  }
+ ],
+ "thumbnail": {
+  "kicker": "Myanmar refugees · Thailand",
+  "text": "108,000|forgotten",
+  "size": 170,
+  "bg": {
+   "src": "images/r3_01.jpg",
+   "credit": "Mikhail Esteves from Bangalore, India / CC BY 2.0 (Wikimedia Commons)",
+   "credit_full": "Mae La refugee camp.jpg by Mikhail Esteves from Bangalore, India, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Mae_La_refugee_camp.jpg",
+   "dim": 0.3,
+   "pos": "center 30%"
+  }
+ },
+ "sources": [
+  "Maung Yel Hkawng. \"Overshadowed and underfunded: How the US-Iran War is Accelerating the Erasure of Myanmar Political Refugees in Thailand.\" Op-ed, YCU Research Institute (YRI), Bangkok. https://yri-mm.org/overshadowed-and-underfunded-how-the-us-iran-war-is-accelerating-the-erasure-of-myanmar-political-refugees-in-thailand/",
+  "Alternatives Humanitaires. \"Aid Interrupted: What Myanmar's Crisis Reveals about Humanitarian System's Fragility.\" 13 Nov 2025.",
+  "ASEAN Parliamentarians for Human Rights (APHR). \"Funding Cuts Endanger Thai-Myanmar Refugee Camps.\" 21 Jul 2025.",
+  "Devex. \"As Aid Dries Up, Thailand Now Lets Refugees Work Legally.\" 9 Jan 2026.",
+  "Human Rights Watch. \"Thailand: Aid Cuts Put Myanmar Refugees at Grave Risk.\" 11 Aug 2025.",
+  "Michigan Journal of International Law. \"Disregarding Non-Refoulement: Thailand's International Law Violations Against Refugees and Asylum Seekers.\" 8 Apr 2024.",
+  "Nieman Reports, Harvard University. \"Myanmar's Independent Media Innovates to Survive.\" 23 Mar 2026.",
+  "OHCHR. \"Myanmar: Four Years On, Coup Leaders Ramp Up Violations to Unprecedented Levels, UN Finds.\" 31 Jan 2025.",
+  "Refugees International. \"Humanitarian and Displacement Implications of the U.S./Israel-Iran War.\" 20 Mar 2026.",
+  "Vigersky, Sam. \"The Iran War's Forgotten Front: Global Food Insecurity and the Limits of U.S. Aid.\" Council on Foreign Relations, 12 May 2026.",
+  "Headlines shown on screen (text only): AP News, Christian Science Monitor, Semafor, The Jakarta Post, Al Jazeera (28 Feb 2026); Global Voices (4 Feb 2025), Radio Free Asia (7 May 2025), Human Rights Watch (11 Aug 2025).",
+  "Map data: Natural Earth (public domain). Camp locations approximate. Cartoons and music: original."
+ ],
+ "upload": {
+  "titles": [
+   "108,000 Refugees the World Forgot: How the Iran War Hit Myanmar's Border Camps",
+   "Overshadowed and Underfunded: Myanmar Refugees in Thailand After USAID and the Iran War",
+   "The Hospital Closed Overnight: Inside the Collapse of Myanmar's Refugee Camps in Thailand"
+  ],
+  "description": "A man falls from a roof in Mae La refugee camp. The hospital that would have treated him for free closed the night before.\n\nAcross nine camps on the Thailand-Myanmar border, more than 108,000 Myanmar refugees have lost hospitals, food rations and resettlement after USAID was gutted in 2025. Then the US-Iran war arrived: higher oil prices, shipping delays, $37 billion in war spending, and a world looking elsewhere.\n\nBased on the op-ed \"Overshadowed and underfunded\" by Maung Yel Hkawng, published by the YCU Research Institute (YRI), drawing on Human Rights Watch, the UN, the Council on Foreign Relations, Refugees International and others.\n\nRead the full article: https://yri-mm.org/overshadowed-and-underfunded-how-the-us-iran-war-is-accelerating-the-erasure-of-myanmar-political-refugees-in-thailand/\n\nEnglish narration · မြန်မာစာတန်းထိုး (Burmese subtitles)",
+  "footer": "Author and narration script: Maung Yel Hkawng, Myanmar Community Researcher.\nNarration: AI voice. Music: original. Visuals: openly licensed photos and original animations.\nHave a similar experience? Share it in the comments, but don't post details that could identify you.",
+  "tags": [
+   "Myanmar",
+   "Burma",
+   "Myanmar refugees",
+   "Thailand",
+   "Mae La",
+   "Mae La camp",
+   "refugee camp",
+   "Karen refugees",
+   "Thai Myanmar border",
+   "USAID",
+   "USAID cuts",
+   "foreign aid cuts",
+   "Iran war",
+   "US Iran war",
+   "humanitarian aid",
+   "Human Rights Watch",
+   "The Border Consortium",
+   "refugees",
+   "Myanmar civil war",
+   "human rights",
+   "Maung Yel Hkawng"
+  ],
+  "hashtags": [
+   "#Myanmar",
+   "#Refugees",
+   "#Thailand",
+   "#USAID",
+   "#HumanRights"
+  ]
+ }
+}

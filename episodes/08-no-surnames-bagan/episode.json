@@ -1,0 +1,1263 @@
+{
+ "id": "08-no-surnames-bagan",
+ "title": "No surnames since Bagan",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "short_endcard_title": "No surnames since Bagan",
+ "theme": "punch",
+ "author_intro": false,
+ "music": {
+  "style": "pulse",
+  "level_lufs": -27
+ },
+ "burn_english_long": true,
+ "subtitle_pop": true,
+ "subtitle_my_bold": true,
+ "subtitle_chunk": 30,
+ "subtitle_en_chunk": 42,
+ "subtitle_scale": 1.25,
+ "subtitle_my_scale": 1.9,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "What if you had *no surname*?"
+    },
+    {
+     "big": "Not you. Not your *father*."
+    },
+    {
+     "big": "Not even the *kings*."
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_dusk.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "002 Sunrise over Pagodas, Bagan (8995446054).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:002_Sunrise_over_Pagodas,_Bagan_(8995446054).jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "What if you had no surname? No family name at all.",
+     "my": "သင့်မှာ မျိုးရိုးအမည် မရှိဘူးဆိုရင် ဘယ်လိုလဲ။ မိသားစုအမည် လုံးဝ မရှိဘူး။"
+    },
+    {
+     "en": "Not you, not your father, not your grandfather.",
+     "my": "သင်လည်း မရှိ၊ သင့်အဖေလည်း မရှိ၊ သင့်အဘိုးလည်း မရှိ။"
+    },
+    {
+     "en": "In Myanmar, that is normal. And the strangest part? Even the kings had no family name. Not for almost a thousand years.",
+     "my": "မြန်မာနိုင်ငံမှာ ဒါဟာ ပုံမှန်ပါပဲ။ အထူးဆန်းဆုံးကတော့ ဘုရင်တွေမှာတောင် မျိုးရိုးအမည် မရှိခဲ့ပါဘူး။ နှစ်ပေါင်း တစ်ထောင်နီးပါး ကြာခဲ့ပါပြီ။"
+    }
+   ],
+   "brand": false,
+   "chapter_label": "What if you had no surname?"
+  },
+  {
+   "type": "hook",
+   "brand": false,
+   "plain": true,
+   "bg": {
+    "src": "images/bagan_sunrise.jpg",
+    "credit": "Mrsoethuaung / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg",
+    "dim": 0.42
+   },
+   "kicker": "Myanmar · History",
+   "big": "No surnames since *Bagan*",
+   "sub": "Kings, titles and the names that were never passed down",
+   "size": 112,
+   "size_v": 88,
+   "lines": [
+    {
+     "en": "Today we test that claim, king by king, from Bagan to the very last king of Myanmar.",
+     "my": "ဒီနေ့ ဒီအဆိုကို ပုဂံကနေ မြန်မာ့နောက်ဆုံးဘုရင်အထိ ဘုရင်တစ်ပါးချင်း စစ်ဆေးကြည့်ကြမယ်။",
+     "say": "Today we test that claim, king by king, from Ba-gan to the very last king of Myanmar."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Kings *everywhere* had family names"
+    },
+    {
+     "big": "Thailand: surnames. Myanmar: *never*",
+     "ref": "Wikipedia: _Burmese names_"
+    },
+    {
+     "big": "Bagan → Toungoo → *Konbaung*"
+    },
+    {
+     "big": "Stones, chronicles, *historians*"
+    }
+   ],
+   "bg": {
+    "src": "images/parabaik.jpg",
+    "credit": "Court of King Mindon or Thibaw (MET) / CC0 (Wikimedia Commons)",
+    "credit_full": "Accordion fold paper manuscript (Burmese parabaik) MET DP-14374-040.jpg by Court of King Mindon or Thibaw or associated workshops, CC0, https://commons.wikimedia.org/wiki/File:Accordion_fold_paper_manuscript_(Burmese_parabaik)_MET_DP-14374-040.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Think about royal families around the world. In Europe, kings belonged to families with names, like Tudor, Habsburg or Windsor.",
+     "my": "ကမ္ဘာ့ တော်ဝင်မိသားစုတွေကို စဉ်းစားကြည့်ပါ။ ဥရောပမှာ ဘုရင်တွေဟာ ကိုယ်ပိုင် မိသားစုအမည်ရှိတဲ့ မင်းဆက်တွေမှာ ပါဝင်ကြပါတယ်။"
+    },
+    {
+     "en": "Even Myanmar's neighbours changed. Thailand, Laos and Cambodia brought in surnames in the early twentieth century. Myanmar never did.",
+     "my": "မြန်မာ့အိမ်နီးချင်းတွေတောင် ပြောင်းလဲခဲ့ကြပါတယ်။ ထိုင်း၊ လာအိုနဲ့ ကမ္ဘောဒီးယားတို့ဟာ ၂၀ ရာစု အစောပိုင်းမှာ မျိုးရိုးအမည်တွေကို စတင်သုံးစွဲခဲ့ကြပါတယ်။ မြန်မာကတော့ ဘယ်တုန်းကမှ မသုံးခဲ့ပါဘူး။"
+    },
+    {
+     "en": "So if anyone in Myanmar had a family name, it would be the kings. Let's follow three great dynasties, Bagan, Toungoo and Konbaung, father to son.",
+     "my": "ဒါကြောင့် မြန်မာနိုင်ငံမှာ မိသားစုအမည် ရှိခဲ့ရင် ဘုရင်တွေမှာ ရှိမှာပေါ့။ ပုဂံ၊ တောင်ငူနဲ့ ကုန်းဘောင် ဆိုတဲ့ မင်းဆက်ကြီး သုံးခုကို ဖခင်ကနေ သားဆီ လိုက်ကြည့်ကြရအောင်။",
+     "say": "So if anyone in Myanmar had a family name, it would be the kings. Let's follow three great dynasties, Ba-gan, Taung-oo and Kone-baung, father to son."
+    },
+    {
+     "en": "Our evidence comes from stone inscriptions, the royal chronicles, and the work of historians.",
+     "my": "ကျွန်တော်တို့ရဲ့ အထောက်အထားတွေဟာ ကျောက်စာတွေ၊ မင်းဆက်ရာဇဝင်တွေနဲ့ သမိုင်းပညာရှင်တွေရဲ့ လက်ရာတွေက လာပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Bagan: the *first* empire"
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_sunrise.jpg",
+    "credit": "Mrsoethuaung / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg",
+    "dim": 0.42
+   },
+   "brand": false,
+   "lines": [
+    {
+     "en": "Part one: Bagan, the first Burmese empire.",
+     "my": "အပိုင်း ၁ - ပုဂံ၊ ပထမ မြန်မာအင်ပါယာ။",
+     "say": "Part one: Ba-gan, the first Burmese empire."
+    }
+   ],
+   "chapter_label": "Bagan"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "img": "images/map_pagan.png",
+     "years": "AD 1044 – 1287",
+     "title": "The *Bagan* Empire",
+     "ref": "Map: the empire under Sithu II (r. 1174–1211). Hybernator, CC BY-SA 3.0, Wikimedia Commons"
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_dusk.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "002 Sunrise over Pagodas, Bagan (8995446054).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:002_Sunrise_over_Pagodas,_Bagan_(8995446054).jpg",
+    "dim": 0.24
+   },
+   "lines": [
+    {
+     "en": "The Bagan Empire lasted from AD 1044 to 1287. It was the first kingdom to unite most of the lands of today's Myanmar.",
+     "my": "ပုဂံအင်ပါယာဟာ အေဒီ ၁၀၄၄ ကနေ ၁၂၈၇ အထိ တည်ရှိခဲ့ပါတယ်။ ယနေ့ မြန်မာနိုင်ငံရဲ့ နယ်မြေအများစုကို ပထမဆုံး စုစည်းခဲ့တဲ့ နိုင်ငံ ဖြစ်ပါတယ်။",
+     "say": "The Ba-gan Empire lasted from A.D. ten forty-four to twelve eighty-seven. It was the first kingdom to unite most of the lands of today's Myanmar."
+    }
+   ],
+   "right": 120
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "value": "3,595",
+     "label": "monuments still standing in Bagan",
+     "ref": "UNESCO World Heritage List: _Bagan_ (inscribed 2019; 3,595 recorded monuments)"
+    },
+    {
+     "big": "UNESCO World Heritage · *2019*"
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_sunrise.jpg",
+    "credit": "Mrsoethuaung / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Its capital left us 3,595 monuments, temples and stupas that still stand more than seven hundred years later.",
+     "my": "ယင်းရဲ့ မြို့တော်က ဘုရား၊ စေတီ၊ ဂူဘုရား စတဲ့ အဆောက်အအုံ ၃,၅၉၅ ခုကို ချန်ထားခဲ့ပါတယ်။ နှစ်ပေါင်း ခုနစ်ရာကျော် ကြာတဲ့အထိ ရပ်တည်နေဆဲပါ။",
+     "say": "Its capital left us three thousand, five hundred and ninety-five monuments, temples and stupas that still stand more than seven hundred years later."
+    },
+    {
+     "en": "In 2019, UNESCO made Bagan a World Heritage Site.",
+     "my": "၂၀၁၉ ခုနှစ်မှာ UNESCO က ပုဂံကို ကမ္ဘာ့အမွေအနှစ်နေရာအဖြစ် သတ်မှတ်ခဲ့ပါတယ်။",
+     "say": "In twenty nineteen, UNESCO made Ba-gan a World Heritage Site."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1044: a prince called *Min Saw*",
+     "ref": "Royal chronicles: _Zatadawbon Yazawin_; _Hmannan Yazawin_ (1832)"
+    },
+    {
+     "tree": [
+      {
+       "n": "Kunhsaw Kyaunghpyu",
+       "my": "ကွမ်းဆော်ကြောင်းဖြူ"
+      },
+      {
+       "n": "Anawrahta",
+       "my": "အနော်ရထာ",
+       "born": "Min Saw",
+       "yr": "AD 1044–1077"
+      }
+     ],
+     "title": "Father → son"
+    },
+    {
+     "tree": [
+      {
+       "n": "Kunhsaw Kyaunghpyu",
+       "my": "ကွမ်းဆော်ကြောင်းဖြူ"
+      },
+      {
+       "n": "Anawrahta",
+       "my": "အနော်ရထာ",
+       "born": "Min Saw",
+       "yr": "AD 1044–1077"
+      },
+      {
+       "n": "Sawlu",
+       "my": "စောလူး",
+       "yr": "AD 1077–1084"
+      }
+     ],
+     "title": "Father → son → *son*"
+    }
+   ],
+   "bg": {
+    "src": "images/shwezigon.jpg",
+    "credit": "Civilgyi / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwezigon Pagoda at Bagan.jpg by Civilgyi, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwezigon_Pagoda_at_Bagan.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Our story starts in 1044. A prince named Min Saw takes the throne of Bagan.",
+     "my": "ကျွန်တော်တို့ ဇာတ်လမ်းက ၁၀၄၄ ခုနှစ်မှာ စတင်ပါတယ်။ မင်းစော လို့ အမည်ရတဲ့ မင်းသားတစ်ပါး ပုဂံထီးနန်းကို ရယူပါတယ်။",
+     "say": "Our story starts in ten forty-four. A prince named Min Saw takes the throne of Ba-gan."
+    },
+    {
+     "en": "You know him as Anawrahta. That is the name history remembers, not his birth name. His father was King Kunhsaw Kyaunghpyu. Min Saw and Kunhsaw: no shared family name.",
+     "my": "သူ့ကို အနော်ရထာ လို့ သိကြပါတယ်။ ဒါဟာ သမိုင်းက မှတ်မိတဲ့ နာမည်ပါ၊ မွေးချင်းအမည် မဟုတ်ပါဘူး။ သူ့ဖခင်က ကွမ်းဆော်ကြောင်းဖြူမင်း ပါ။ မင်းစောနဲ့ ကွမ်းဆော် - မျှဝေတဲ့ မိသားစုအမည် မရှိပါဘူး။",
+     "say": "You know him as Ah-naw-ra-tha. That is the name history remembers, not his birth name. His father was King Kun-saw Chaung-pyoo. Min Saw and Kun-saw: no shared family name."
+    },
+    {
+     "en": "When Anawrahta died in 1077, his son Sawlu became king. A different name again.",
+     "my": "၁၀၇၇ ခုနှစ်မှာ အနော်ရထာ ကွယ်လွန်တော့ သူ့သား စောလူး ဘုရင်ဖြစ်လာပါတယ်။ နာမည် ထပ်ပြီး မတူပြန်ပါဘူး။",
+     "say": "When Ah-naw-ra-tha died in ten seventy-seven, his son Saw-loo became king. A different name again."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Kyansittha: a *title*, not a name",
+     "ref": "Kyansittha's Shwezigon inscriptions; G. Coedès, _The Making of South East Asia_ (1966)"
+    },
+    {
+     "big": "Even his *father* is debated",
+     "ref": "_Hmannan Yazawin_ (Glass Palace Chronicle, 1832)"
+    }
+   ],
+   "bg": {
+    "src": "images/ananda.jpg",
+    "credit": "Jakub Hałun / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "20160801 Ananda Temple Bagan Myanmar 6682.jpg by Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20160801_Ananda_Temple_Bagan_Myanmar_6682.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Then comes one of Bagan's most famous kings: Kyansittha, builder of the Ananda Temple. But his own inscriptions at the Shwezigon Pagoda say that Kyansittha was a title, given to him by Anawrahta.",
+     "my": "နောက်တော့ အာနန္ဒာဘုရားကို တည်ခဲ့တဲ့ ပုဂံရဲ့ အကျော်ကြားဆုံး ဘုရင်တစ်ပါး ကျန်စစ်သား ရောက်လာပါတယ်။ ဒါပေမဲ့ ရွှေစည်းခုံဘုရားမှာရှိတဲ့ သူကိုယ်တိုင်ရဲ့ ကျောက်စာတွေအရ ကျန်စစ်သား ဆိုတာ အနော်ရထာ ပေးအပ်ခဲ့တဲ့ ဘွဲ့အမည်တစ်ခုပါ။",
+     "say": "Then comes one of Ba-gan's most famous kings: Chan-sit-tha, builder of the Ah-nan-da Temple. But his own inscriptions at the Shway-zee-gone Pagoda say that Chan-sit-tha was a title, given to him by Ah-naw-ra-tha."
+    },
+    {
+     "en": "And here is a twist: the chronicles even doubt whether Anawrahta was his real father. By customary law he was Anawrahta's son, and that was enough.",
+     "my": "ဒီမှာ အံ့ဩစရာ တစ်ခုရှိပါတယ်။ အနော်ရထာဟာ သူ့ရဲ့ အရင်း ဖခင် ဟုတ်မဟုတ်ကို ရာဇဝင်တွေကတောင် သံသယ ရှိကြပါတယ်။ ဓလေ့ထုံးတမ်းဥပဒေအရတော့ သူဟာ အနော်ရထာရဲ့ သားပါ၊ ဒါနဲ့ လုံလောက်ခဲ့ပါတယ်။",
+     "say": "And here is a twist: the chronicles even doubt whether Ah-naw-ra-tha was his real father. By customary law he was Ah-naw-ra-tha's son, and that was enough."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "The proof is *written in stone*"
+    },
+    {
+     "tree": [
+      {
+       "n": "Kyansittha",
+       "my": "ကျန်စစ်သား",
+       "yr": "AD 1084–1112"
+      },
+      {
+       "n": "Prince Rajakumar",
+       "my": "ရာဇကုမာရ်",
+       "yr": "inscription · AD 1113"
+      }
+     ],
+     "title": "1113 · the *Myazedi* inscription",
+     "ref": "UNESCO Memory of the World: _Myazedi inscription_ (Myanmar nomination, 2014)"
+    },
+    {
+     "big": "Four languages. *Zero* shared names."
+    }
+   ],
+   "bg": {
+    "src": "images/myazedi_rubbing.jpg",
+    "credit": "Unknown author / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Rubbing of Myazedi pillar A.jpg by Unknown author, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Rubbing_of_Myazedi_pillar_A.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "The best proof is literally written in stone.",
+     "my": "အကောင်းဆုံး အထောက်အထားကတော့ ကျောက်ပေါ်မှာ တကယ်ကို ရေးထိုးထားပါတယ်။"
+    },
+    {
+     "en": "In 1113, Prince Rajakumar carved the Myazedi inscription in honour of his father, King Kyansittha. UNESCO lists it as world documentary heritage.",
+     "my": "၁၁၁၃ ခုနှစ်မှာ ရာဇကုမာရ်မင်းသားဟာ သူ့ဖခင် ကျန်စစ်သားမင်းကို ဂုဏ်ပြုပြီး မြစေတီကျောက်စာကို ရေးထိုးခဲ့ပါတယ်။ UNESCO က ဒါကို ကမ္ဘာ့မှတ်တမ်းအမွေအနှစ်အဖြစ် သတ်မှတ်ထားပါတယ်။",
+     "say": "In eleven thirteen, Prince Ra-ja-koo-mar carved the Mya-zay-dee inscription in honour of his father, King Chan-sit-tha. UNESCO lists it as world documentary heritage."
+    },
+    {
+     "en": "Four languages, one father, one son, and not a single shared name.",
+     "my": "ဘာသာစကား လေးမျိုး၊ ဖခင်တစ်ယောက်၊ သားတစ်ယောက်၊ မျှဝေတဲ့ နာမည် တစ်လုံးမှ မပါပါဘူး။"
+    }
+   ],
+   "chapter_label": "Proof in stone: the Myazedi inscription"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "tree": [
+      {
+       "n": "Kyansittha",
+       "my": "ကျန်စစ်သား",
+       "yr": "AD 1084–1112"
+      },
+      {
+       "n": "Alaungsithu",
+       "my": "အလောင်းစည်သူ",
+       "born": "Zeyathura Sithu",
+       "yr": "AD 1113–1167",
+       "rel": "grandson"
+      },
+      {
+       "n": "Narathu",
+       "my": "နရသူ",
+       "yr": "AD 1167–1171",
+       "rel": "son"
+      }
+     ],
+     "ref": "_Zatadawbon Yazawin_ (royal chronicle; 1960 ed.)"
+    },
+    {
+     "tree": [
+      {
+       "n": "Narapatisithu",
+       "my": "နရပတိစည်သူ",
+       "yr": "AD 1174–1211"
+      },
+      {
+       "n": "Htilominlo",
+       "my": "ထီးလိုမင်းလို",
+       "yr": "AD 1211–1235"
+      },
+      {
+       "n": "Kyaswa",
+       "my": "ကျစွာ",
+       "yr": "AD 1235–1251"
+      }
+     ],
+     "title": "Three kings in a *row*"
+    },
+    {
+     "big": "A temple with his *own name*"
+    }
+   ],
+   "bg": {
+    "src": "images/htilominlo.jpg",
+    "credit": "Jakub Hałun / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "20160801 - Htilominlo Temple, Bagan, Myanmar - 6718.jpg by Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20160801_-_Htilominlo_Temple,_Bagan,_Myanmar_-_6718.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Kyansittha's grandson was born Zeyathura Sithu. History calls him Alaungsithu. His son was Narathu.",
+     "my": "ကျန်စစ်သားရဲ့ မြေးကို ဇေယျသူရ စည်သူ လို့ နာမည်ပေးခဲ့ပါတယ်။ သမိုင်းက သူ့ကို အလောင်းစည်သူ လို့ ခေါ်ပါတယ်။ သူ့သားကတော့ နရသူ ပါ။",
+     "say": "Chan-sit-tha's grandson was born Zay-ya-thoo-ra See-thoo. History calls him Ah-laung-see-thoo. His son was Na-ra-thoo."
+    },
+    {
+     "en": "Later came three kings in a row, father to son: Narapatisithu, Htilominlo, and Kyaswa.",
+     "my": "နောက်ပိုင်းမှာ ဖခင်ကနေ သားဆီ ဆက်တိုက် ဘုရင်သုံးပါး ရှိခဲ့ပါတယ် - နရပတိစည်သူ၊ ထီးလိုမင်းလို နဲ့ ကျစွာ။",
+     "say": "Later came three kings in a row, father to son: Na-ra-pa-tee-see-thoo, Tee-lo-min-lo, and Cha-zwa."
+    },
+    {
+     "en": "Htilominlo even built a temple named after himself. It still stands in Bagan today. But his son did not inherit the name. He was simply Kyaswa.",
+     "my": "ထီးလိုမင်းလိုဟာ သူ့နာမည်နဲ့ ဘုရားတစ်ဆူတောင် တည်ခဲ့ပါတယ်။ ဒီနေ့အထိ ပုဂံမှာ ရှိနေဆဲပါ။ ဒါပေမဲ့ သူ့သားက အဲဒီနာမည်ကို အမွေမဆက်ခံပါဘူး။ ကျစွာ လို့သာ ခေါ်ပါတယ်။",
+     "say": "Tee-lo-min-lo even built a temple named after himself. It still stands in Ba-gan today. But his son did not inherit the name. He was simply Cha-zwa."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Wait… some kings *shared* a name?"
+    },
+    {
+     "value": "Sri Tribhuvanaditya",
+     "label": "“Sun of the three worlds”",
+     "ref": "Royal styles in Bagan inscriptions, via Wikipedia: _Kyansittha_, _Kyaswa_"
+    },
+    {
+     "big": "A *title*, like “Your Majesty”"
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_dusk.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "002 Sunrise over Pagodas, Bagan (8995446054).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:002_Sunrise_over_Pagodas,_Bagan_(8995446054).jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Wait. Some Bagan kings did share a few words.",
+     "my": "ခဏနေပါဦး။ ပုဂံဘုရင်အချို့ဟာ စကားလုံးအချို့ကို မျှဝေသုံးစွဲခဲ့ကြပါတယ်။",
+     "say": "Wait. Some Ba-gan kings did share a few words."
+    },
+    {
+     "en": "Kyansittha, Kyaswa and others used the royal style Sri Tribhuvanaditya, meaning sun of the three worlds.",
+     "my": "ကျန်စစ်သား၊ ကျစွာ နဲ့ အခြားဘုရင်တွေဟာ \"သုံးလောကရဲ့ နေမင်း\" လို့ အဓိပ္ပာယ်ရတဲ့ သီရိတြိဘုဝနာဒိတျ ဆိုတဲ့ ဘွဲ့တော်ကို သုံးခဲ့ကြပါတယ်။",
+     "say": "Chan-sit-tha, Cha-zwa and others used the royal style Shree Tri-boo-va-na-deet-ya, meaning sun of the three worlds."
+    },
+    {
+     "en": "But that was a title of office, like Your Majesty, used by king after king. It was never a family name for their children.",
+     "my": "ဒါပေမဲ့ ဒါဟာ \"အရှင်မင်းကြီး\" လိုမျိုး ဘုရင်တစ်ပါးပြီး တစ်ပါး သုံးခဲ့တဲ့ ရာထူးဘွဲ့ပါ။ သူတို့ရဲ့ သားသမီးတွေအတွက် မိသားစုအမည် ဘယ်တော့မှ မဖြစ်ခဲ့ပါဘူး။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Toungoo: the *brother* king"
+    }
+   ],
+   "bg": {
+    "src": "images/kanbawzathadi.jpg",
+    "credit": "Hans A. Rosbach / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Kanbawzathadi Palace - Bago, Myanmar 20130219-01.jpg by Hans A. Rosbach, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kanbawzathadi_Palace_-_Bago,_Myanmar_20130219-01.jpg",
+    "dim": 0.42
+   },
+   "brand": false,
+   "lines": [
+    {
+     "en": "Part two: Toungoo.",
+     "my": "အပိုင်း ၂ - တောင်ငူ။",
+     "say": "Part two: Taung-oo."
+    }
+   ],
+   "chapter_label": "Toungoo"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "img": "images/map_toungoo.png",
+     "years": "AD 1510 – 1752",
+     "title": "The *Toungoo* Empire",
+     "ref": "Map: the empire in 1580. Soewinhan, CC BY-SA 3.0, Wikimedia Commons"
+    }
+   ],
+   "bg": {
+    "src": "images/kanbawzathadi.jpg",
+    "credit": "Hans A. Rosbach / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Kanbawzathadi Palace - Bago, Myanmar 20130219-01.jpg by Hans A. Rosbach, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kanbawzathadi_Palace_-_Bago,_Myanmar_20130219-01.jpg",
+    "dim": 0.21
+   },
+   "lines": [
+    {
+     "en": "The Toungoo dynasty ruled from AD 1510 to 1752. Under a king you will meet in a moment, it became one of the largest empires in Southeast Asian history.",
+     "my": "တောင်ငူမင်းဆက်ဟာ အေဒီ ၁၅၁၀ ကနေ ၁၇၅၂ အထိ အုပ်ချုပ်ခဲ့ပါတယ်။ ခဏနေရင် တွေ့ရမယ့် ဘုရင်တစ်ပါး လက်ထက်မှာ အရှေ့တောင်အာရှသမိုင်းရဲ့ အကြီးဆုံး အင်ပါယာတွေထဲက တစ်ခု ဖြစ်လာခဲ့ပါတယ်။",
+     "say": "The Taung-oo dynasty ruled from A.D. fifteen ten to seventeen fifty-two. Under a king you will meet in a moment, it became one of the largest empires in Southeast Asian history."
+    }
+   ],
+   "right": 120
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Kanbawzathadi *Palace*, Bago",
+     "ref": "Bago Region Government; Wikipedia: _Kanbawzathadi Palace_"
+    },
+    {
+     "big": "Built *1556* · rebuilt *1992*"
+    }
+   ],
+   "bg": {
+    "src": "images/kanbawzathadi.jpg",
+    "credit": "Hans A. Rosbach / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Kanbawzathadi Palace - Bago, Myanmar 20130219-01.jpg by Hans A. Rosbach, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kanbawzathadi_Palace_-_Bago,_Myanmar_20130219-01.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Its capital moved to Pegu, today's Bago. There, in 1556, the king built the Kanbawzathadi Palace.",
+     "my": "မြို့တော်ကို ယနေ့ ပဲခူးမြို့ ဖြစ်တဲ့ ဟံသာဝတီကို ရွှေ့ခဲ့ပါတယ်။ အဲဒီမှာ ၁၅၅၆ ခုနှစ်မှာ ဘုရင်က ကမ္ဘောဇသာဒီ နန်းတော်ကို တည်ဆောက်ခဲ့ပါတယ်။",
+     "say": "Its capital moved to Peh-goo, today's Ba-go. There, in fifteen fifty-six, the king built the Kanbaw-za-tha-dee Palace."
+    },
+    {
+     "en": "It burned down in 1599. Archaeologists later found its old teak pillars, and it was rebuilt on the original site in 1992. You can visit it today.",
+     "my": "၁၅၉၉ ခုနှစ်မှာ မီးလောင်ပျက်စီးခဲ့ပါတယ်။ နောက်ပိုင်း ရှေးဟောင်းသုတေသီတွေက မူလ ကျွန်းတိုင်တွေကို တူးဖော်တွေ့ရှိခဲ့ပြီး ၁၉၉၂ ခုနှစ်မှာ မူလနေရာမှာပဲ ပြန်လည်တည်ဆောက်ခဲ့ပါတယ်။ ဒီနေ့ သွားရောက်လည်ပတ်နိုင်ပါတယ်။",
+     "say": "It burned down in fifteen ninety-nine. Archaeologists later found its old teak pillars, and it was rebuilt on the original site in nineteen ninety-two. You can visit it today."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "tree": [
+      {
+       "n": "Mingyi Nyo",
+       "my": "မင်းကြီးညို",
+       "yr": "AD 1510–1530"
+      },
+      {
+       "n": "Tabinshwehti",
+       "my": "တပင်ရွှေထီး",
+       "yr": "AD 1530–1550"
+      }
+     ],
+     "title": "1530 · Toungoo",
+     "ref": "U Kala, _Maha Yazawin_ (royal chronicle, 1724)"
+    },
+    {
+     "big": "His best friend: *Ye Htut*"
+    },
+    {
+     "value": "Bayinnaung",
+     "label": "= “King's Elder Brother”",
+     "ref": "G. E. Harvey, _History of Burma_ (1925); _Hmannan Yazawin_ (1832)"
+    },
+    {
+     "big": "A famous name that is a *relationship*"
+    }
+   ],
+   "bg": {
+    "src": "images/kanbawzathadi.jpg",
+    "credit": "Hans A. Rosbach / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Kanbawzathadi Palace - Bago, Myanmar 20130219-01.jpg by Hans A. Rosbach, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kanbawzathadi_Palace_-_Bago,_Myanmar_20130219-01.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Fast forward to 1530. In Toungoo, King Mingyi Nyo dies, and his son Tabinshwehti takes the throne. Again, father and son share nothing.",
+     "my": "၁၅၃၀ ခုနှစ်ကို ကျော်သွားကြရအောင်။ တောင်ငူမှာ မင်းကြီးညို ကွယ်လွန်ပြီး သူ့သား တပင်ရွှေထီး နန်းတက်ပါတယ်။ ဖခင်နဲ့ သား ထပ်ပြီး ဘာမှ မတူပါဘူး။",
+     "say": "Fast forward to fifteen thirty. In Taung-oo, King Min-jee Nyo dies, and his son Ta-bin-shway-tee takes the throne. Again, father and son share nothing."
+    },
+    {
+     "en": "Tabinshwehti grew up with a boy named Ye Htut. Ye Htut married the king's sister and became his greatest general.",
+     "my": "တပင်ရွှေထီးဟာ ရဲထွတ် လို့ခေါ်တဲ့ ကောင်လေးတစ်ယောက်နဲ့ အတူ ကြီးပြင်းခဲ့ပါတယ်။ ရဲထွတ်ဟာ ဘုရင့်နှမနဲ့ လက်ထပ်ပြီး သူ့ရဲ့ အကြီးမြတ်ဆုံး စစ်သူကြီး ဖြစ်လာပါတယ်။",
+     "say": "Ta-bin-shway-tee grew up with a boy named Yay Tut. Yay Tut married the king's sister and became his greatest general."
+    },
+    {
+     "en": "The king gave him a new name: Bayinnaung, which means the King's Elder Brother.",
+     "my": "ဘုရင်က သူ့ကို နာမည်သစ်တစ်ခု ပေးပါတယ် - ဘုရင့်နောင်၊ ဆိုလိုတာက ဘုရင့်အစ်ကို ပါ။",
+     "say": "The king gave him a new name: Ba-yin-naung, which means the King's Elder Brother."
+    },
+    {
+     "en": "So one of the most famous names in Myanmar's history is not a family name at all. It describes a relationship.",
+     "my": "ဒါကြောင့် မြန်မာ့သမိုင်းမှာ အကျော်ကြားဆုံး နာမည်တစ်ခုဟာ မိသားစုအမည် လုံးဝ မဟုတ်ပါဘူး။ ဆက်ဆံရေး တစ်ခုကို ဖော်ပြတာပါ။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "tree": [
+      {
+       "n": "Bayinnaung",
+       "my": "ဘုရင့်နောင်",
+       "born": "Ye Htut",
+       "yr": "AD 1550–1581"
+      },
+      {
+       "n": "Nanda Bayin",
+       "my": "နန္ဒဘုရင်",
+       "yr": "AD 1581–1599"
+      }
+     ],
+     "ref": "_Hmannan Yazawin_ (Glass Palace Chronicle, 1832)"
+    },
+    {
+     "tree": [
+      {
+       "n": "Bayinnaung",
+       "my": "ဘုရင့်နောင်",
+       "born": "Ye Htut",
+       "yr": "AD 1550–1581"
+      },
+      {
+       "n": "Nyaungyan",
+       "my": "ညောင်ရမ်းမင်း",
+       "born": "Shin Thissa",
+       "yr": "AD 1599–1605"
+      },
+      {
+       "n": "Anaukpetlun",
+       "my": "အနောက်ဖက်လွန်",
+       "born": "Thakin Lat",
+       "yr": "AD 1605–1628"
+      }
+     ]
+    },
+    {
+     "big": "Ye Htut → Shin Thissa → *Thakin Lat*"
+    }
+   ],
+   "bg": {
+    "src": "images/kanbawzathadi.jpg",
+    "credit": "Hans A. Rosbach / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Kanbawzathadi Palace - Bago, Myanmar 20130219-01.jpg by Hans A. Rosbach, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kanbawzathadi_Palace_-_Bago,_Myanmar_20130219-01.jpg",
+    "dim": 0.42,
+    "pos": "center 30%"
+   },
+   "lines": [
+    {
+     "en": "Bayinnaung's son Nanda became the next king.",
+     "my": "ဘုရင့်နောင်ရဲ့ သား နန္ဒ ဟာ နောက်ဘုရင် ဖြစ်လာပါတယ်။",
+     "say": "Ba-yin-naung's son Nan-da became the next king."
+    },
+    {
+     "en": "Another son, born Shin Thissa, became King Nyaungyan. And his son, born Thakin Lat, became King Anaukpetlun.",
+     "my": "ရှင်သစ္စာ လို့ နာမည်ပေးခံရတဲ့ နောက်ထပ်သားတစ်ပါးက ညောင်ရမ်းမင်း ဖြစ်လာပါတယ်။ သူ့သား သခင်လတ် ကတော့ အနောက်ဖက်လွန်မင်း ဖြစ်လာပါတယ်။",
+     "say": "Another son, born Shin Thit-sa, became King Nyaung-yan. And his son, born Tha-kin Lat, became King Ah-nauk-pet-loon."
+    },
+    {
+     "en": "Three generations: Ye Htut, Shin Thissa, Thakin Lat. Three kings, three royal names, and no family name.",
+     "my": "မျိုးဆက်သုံးဆက် - ရဲထွတ်၊ ရှင်သစ္စာ၊ သခင်လတ်။ ဘုရင်သုံးပါး၊ ဘွဲ့အမည် သုံးမျိုး၊ မိသားစုအမည် မရှိပါဘူး။",
+     "say": "Three generations: Yay Tut, Shin Thit-sa, Tha-kin Lat. Three kings, three royal names, and no family name."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Konbaung: the *last* dynasty"
+    }
+   ],
+   "bg": {
+    "src": "images/shwebo_palace.jpg",
+    "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwebo Palace.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwebo_Palace.jpg",
+    "dim": 0.42
+   },
+   "brand": false,
+   "lines": [
+    {
+     "en": "Part three: Konbaung, the last dynasty.",
+     "my": "အပိုင်း ၃ - ကုန်းဘောင်၊ နောက်ဆုံး မင်းဆက်။",
+     "say": "Part three: Kone-baung, the last dynasty."
+    }
+   ],
+   "chapter_label": "Konbaung"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "*AD 1752–1885*: the Konbaung Empire",
+     "small": "11 kings · 133 years",
+     "ref": "Wikipedia: _Konbaung dynasty_ · Photo: Shwebo Palace, Alaungpaya's first capital"
+    }
+   ],
+   "bg": {
+    "src": "images/shwebo_palace.jpg",
+    "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwebo Palace.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwebo_Palace.jpg",
+    "dim": 0.21
+   },
+   "lines": [
+    {
+     "en": "The Konbaung dynasty, Myanmar's last, ruled from AD 1752 to 1885: eleven kings in 133 years.",
+     "my": "မြန်မာ့နောက်ဆုံး မင်းဆက်ဖြစ်တဲ့ ကုန်းဘောင်မင်းဆက်ဟာ အေဒီ ၁၇၅၂ ကနေ ၁၈၈၅ အထိ အုပ်ချုပ်ခဲ့ပါတယ်။ နှစ်ပေါင်း ၁၃၃ နှစ်အတွင်း ဘုရင် ၁၁ ပါး ရှိခဲ့ပါတယ်။",
+     "say": "The Kone-baung dynasty, Myanmar's last, ruled from A.D. seventeen fifty-two to eighteen eighty-five: eleven kings in a hundred and thirty-three years."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Mandalay *Palace*",
+     "ref": "Wikipedia: _Mandalay Palace_; _The Irrawaddy_ (2013)"
+    },
+    {
+     "big": "Built *1857* · rebuilt in the *1990s*"
+    }
+   ],
+   "bg": {
+    "src": "images/mandalay_palace.jpg",
+    "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace 1.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_1.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Its last great capital was Mandalay. King Mindon began building the city and its palace in 1857.",
+     "my": "နောက်ဆုံး မြို့တော်ကြီးကတော့ မန္တလေး ဖြစ်ပါတယ်။ မင်းတုန်းမင်းက ၁၈၅၇ ခုနှစ်မှာ မြို့တော်နဲ့ နန်းတော်ကို စတင်တည်ဆောက်ခဲ့ပါတယ်။",
+     "say": "Its last great capital was Mandalay. King Min-done began building the city and its palace in eighteen fifty-seven."
+    },
+    {
+     "en": "The palace was destroyed in World War Two and rebuilt in the 1990s. Its walls and moat still surround the heart of the city today.",
+     "my": "နန်းတော်ဟာ ဒုတိယကမ္ဘာစစ်အတွင်း ပျက်စီးခဲ့ပြီး ၁၉၉၀ ပြည့်လွန်နှစ်တွေမှာ ပြန်လည်တည်ဆောက်ခဲ့ပါတယ်။ မြို့ရိုးနဲ့ ကျုံးတွေက ဒီနေ့အထိ မြို့ရဲ့ အလယ်ဗဟိုကို ဝန်းရံထားဆဲပါ။",
+     "say": "The palace was destroyed in World War Two and rebuilt in the nineteen nineties. Its walls and moat still surround the heart of the city today."
+    }
+   ],
+   "chapter_label": "Mandalay Palace"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1752: a village headman, *Aung Zeya*",
+     "ref": "_Encyclopaedia Britannica_, \"Alaungpaya\""
+    },
+    {
+     "value": "Alaungpaya",
+     "label": "= “future Buddha”"
+    },
+    {
+     "tree": [
+      {
+       "n": "Alaungpaya",
+       "my": "အလောင်းဘုရား",
+       "born": "Aung Zeya",
+       "yr": "AD 1752–1760"
+      },
+      {
+       "n": "Hsinbyushin",
+       "my": "ဆင်ဖြူရှင်",
+       "born": "Maung Ywa",
+       "yr": "AD 1763–1776"
+      }
+     ]
+    },
+    {
+     "value": "Hsinbyushin",
+     "label": "= “Lord of the White Elephant”"
+    }
+   ],
+   "bg": {
+    "src": "images/shwebo_palace.jpg",
+    "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwebo Palace.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwebo_Palace.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "In 1752, a village headman named Aung Zeya, from Moksobo, today's Shwebo, rose up and founded a new dynasty.",
+     "my": "၁၇၅၂ ခုနှစ်မှာ ယနေ့ ရွှေဘိုမြို့ ဖြစ်တဲ့ မုဆိုးဘိုရွာက ရွာသူကြီး အောင်ဇေယျ ဟာ ထကြွပြီး မင်းဆက်သစ်တစ်ခုကို တည်ထောင်ခဲ့ပါတယ်။",
+     "say": "In seventeen fifty-two, a village headman named Aung Zay-ya, from Mouk-so-bo, today's Shway-bo, rose up and founded a new dynasty."
+    },
+    {
+     "en": "He took the name Alaungpaya, often translated as future Buddha.",
+     "my": "သူဟာ အလောင်းဘုရား ဆိုတဲ့ အမည်ကို ခံယူခဲ့ပါတယ်။ \"ဘုရားလောင်း\" လို့ မကြာခဏ ဘာသာပြန်ကြပါတယ်။",
+     "say": "He took the name Ah-laung-pa-ya, often translated as future Buddha."
+    },
+    {
+     "en": "His son, born Maung Ywa, became King Hsinbyushin.",
+     "my": "မောင်ရွ လို့ နာမည်ပေးခံရတဲ့ သူ့သားက ဆင်ဖြူရှင်မင်း ဖြစ်လာပါတယ်။",
+     "say": "His son, born Maung Ywa, became King Sin-byoo-shin."
+    },
+    {
+     "en": "Hsinbyushin means Lord of the White Elephant. Even the kings' names were titles.",
+     "my": "ဆင်ဖြူရှင် ဆိုတာ ဆင်ဖြူတော်ရဲ့ အရှင် လို့ အဓိပ္ပာယ်ရပါတယ်။ ဘုရင်တွေရဲ့ နာမည်တွေတောင် ဘွဲ့တွေပါပဲ။",
+     "say": "Sin-byoo-shin means Lord of the White Elephant. Even the kings' names were titles."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "A king remembered as *Grandpa*"
+    },
+    {
+     "value": "Bodawpaya",
+     "label": "= “Royal Grandfather”",
+     "ref": "U Thein Tin & Nyo Mya, _The Quest for Konbaung_ (2003)"
+    },
+    {
+     "tree": [
+      {
+       "n": "Bodawpaya",
+       "my": "ဘိုးတော်ဘုရား",
+       "born": "Maung Shwe Waing",
+       "yr": "AD 1782–1819"
+      },
+      {
+       "n": "Bagyidaw",
+       "my": "ဘကြီးတော်",
+       "born": "Maung Sein",
+       "yr": "AD 1819–1837",
+       "rel": "grandson"
+      }
+     ]
+    },
+    {
+     "big": "Named after *family roles*"
+    }
+   ],
+   "bg": {
+    "src": "images/mingun.jpg",
+    "credit": "Movingsaletoday, Rich Torres, Burlingame, California, USA / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mingun Pahtodawgyi from the southeast.JPG by Movingsaletoday, Rich Torres, Burlingame, California, USA, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mingun_Pahtodawgyi_from_the_southeast.JPG",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Now my favourite. Alaungpaya's son Maung Shwe Waing, who began the giant Mingun Pagoda, is remembered as Bodawpaya.",
+     "my": "အခု ကျွန်တော် အကြိုက်ဆုံး တစ်ခု။ မင်းကွန်းဘုရားကြီးကို စတင်တည်ခဲ့တဲ့ အလောင်းဘုရားရဲ့ သား မောင်ရွှေဝိုင်း ကို ဘိုးတော်ဘုရား လို့ မှတ်မိကြပါတယ်။",
+     "say": "Now my favourite. Ah-laung-pa-ya's son Maung Shway Wine, who began the giant Min-goon Pagoda, is remembered as Bo-daw-pa-ya."
+    },
+    {
+     "en": "Bodawpaya means royal grandfather.",
+     "my": "ဘိုးတော်ဘုရား ဆိုတာ တော်ဝင်အဘိုး လို့ အဓိပ္ပာယ်ရပါတယ်။",
+     "say": "Bo-daw-pa-ya means royal grandfather."
+    },
+    {
+     "en": "Why grandfather? Because the next king, Bagyidaw, was his grandson. And Bagyidaw means royal elder uncle, because he was the uncle of a later king, Mindon.",
+     "my": "ဘာကြောင့် အဘိုးလဲ။ နောက်ဘုရင် ဘကြီးတော် ဟာ သူ့မြေး ဖြစ်လို့ပါ။ ဘကြီးတော် ဆိုတာကလည်း တော်ဝင်ဦးကြီး လို့ အဓိပ္ပာယ်ရပါတယ်။ နောက်ပိုင်းဘုရင် မင်းတုန်းရဲ့ ဦးလေး ဖြစ်လို့ပါ။",
+     "say": "Why grandfather? Because the next king, Ba-jee-daw, was his grandson. And Ba-jee-daw means royal elder uncle, because he was the uncle of a later king, Min-done."
+    },
+    {
+     "en": "Imagine being remembered in history as Grandpa. No surname needed.",
+     "my": "သမိုင်းမှာ \"အဘိုး\" လို့ မှတ်မိခံရတာကို စိတ်ကူးကြည့်ပါ။ မျိုးရိုးအမည် မလိုပါဘူး။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "tree": [
+      {
+       "n": "Tharrawaddy",
+       "my": "သာယာဝတီမင်း",
+       "born": "Maung Khin",
+       "yr": "AD 1837–1846"
+      },
+      {
+       "n": "Mindon",
+       "my": "မင်းတုန်းမင်း",
+       "born": "Maung Lwin",
+       "yr": "AD 1853–1878"
+      },
+      {
+       "n": "Thibaw",
+       "my": "သီပေါမင်း",
+       "born": "Maung Yay Set",
+       "yr": "AD 1878–1885"
+      }
+     ],
+     "lit": 1,
+     "title": "The *last* three kings",
+     "ref": "U Maung Maung Tin, _Konbaung Set Maha Yazawin_, vol. 3 (1905; 2004 ed.)"
+    },
+    {
+     "tree": [
+      {
+       "n": "Tharrawaddy",
+       "my": "သာယာဝတီမင်း",
+       "born": "Maung Khin",
+       "yr": "AD 1837–1846"
+      },
+      {
+       "n": "Mindon",
+       "my": "မင်းတုန်းမင်း",
+       "born": "Maung Lwin",
+       "yr": "AD 1853–1878"
+      },
+      {
+       "n": "Thibaw",
+       "my": "သီပေါမင်း",
+       "born": "Maung Yay Set",
+       "yr": "AD 1878–1885"
+      }
+     ],
+     "lit": 2,
+     "title": "The *last* three kings",
+     "ref": "U Maung Maung Tin, _Konbaung Set Maha Yazawin_, vol. 3 (1905; 2004 ed.)"
+    },
+    {
+     "tree": [
+      {
+       "n": "Tharrawaddy",
+       "my": "သာယာဝတီမင်း",
+       "born": "Maung Khin",
+       "yr": "AD 1837–1846"
+      },
+      {
+       "n": "Mindon",
+       "my": "မင်းတုန်းမင်း",
+       "born": "Maung Lwin",
+       "yr": "AD 1853–1878"
+      },
+      {
+       "n": "Thibaw",
+       "my": "သီပေါမင်း",
+       "born": "Maung Yay Set",
+       "yr": "AD 1878–1885"
+      }
+     ],
+     "lit": 3,
+     "title": "The *last* three kings",
+     "ref": "U Maung Maung Tin, _Konbaung Set Maha Yazawin_, vol. 3 (1905; 2004 ed.)"
+    },
+    {
+     "big": "Khin. Lwin. *Yay Set.*"
+    }
+   ],
+   "bg": {
+    "src": "images/mandalay_palace.jpg",
+    "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace 1.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_1.jpg",
+    "dim": 0.42
+   },
+   "lines": [
+    {
+     "en": "And now, the last three kings, father to son. Tharrawaddy was born Maung Khin.",
+     "my": "အခု နောက်ဆုံးဘုရင် သုံးပါး၊ ဖခင်ကနေ သားဆီ။ သာယာဝတီမင်းရဲ့ မွေးချင်းအမည်က မောင်ခင် ပါ။",
+     "say": "And now, the last three kings, father to son. Tha-ra-wad-dee was born Maung Kin."
+    },
+    {
+     "en": "His son Mindon was born Maung Lwin.",
+     "my": "သူ့သား မင်းတုန်းမင်းရဲ့ မွေးချင်းအမည်က မောင်လွင် ပါ။",
+     "say": "His son Min-done was born Maung Lwin."
+    },
+    {
+     "en": "And Mindon's son, the last king of Myanmar, Thibaw, was born Maung Yay Set.",
+     "my": "မင်းတုန်းရဲ့ သား၊ မြန်မာ့နောက်ဆုံးဘုရင် သီပေါမင်းရဲ့ မွေးချင်းအမည်ကတော့ မောင်ရေစက် ပါ။",
+     "say": "And Min-done's son, the last king of Myanmar, Thee-baw, was born Maung Yay Set."
+    },
+    {
+     "en": "Khin, Lwin, Yay Set. Three generations, and still no family name.",
+     "my": "ခင်၊ လွင်၊ ရေစက်။ မျိုးဆက်သုံးဆက်၊ မိသားစုအမည် မရှိသေးပါဘူး။"
+    }
+   ],
+   "chapter_label": "The last king, Thibaw"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1885: the *last* king",
+     "ref": "_Encyclopaedia Britannica_, \"Thibaw\""
+    },
+    {
+     "count": 841,
+     "suf": " years",
+     "label": "1044 → 1885 · zero family names"
+    }
+   ],
+   "bg": {
+    "src": "images/thibaw.jpg",
+    "credit": "Watts and Skeen (c. 1885) / Public domain (Wikimedia Commons)",
+    "credit_full": "King Thibaw and Queen SupayaLat.jpg by Watts and Skeen, Public domain, https://commons.wikimedia.org/wiki/File:King_Thibaw_and_Queen_SupayaLat.jpg",
+    "dim": 0.35,
+    "pos": "72% 30%"
+   },
+   "lines": [
+    {
+     "en": "In 1885, the British took Mandalay. Thibaw was sent into exile in Ratnagiri, India, where he died in 1916.",
+     "my": "၁၈၈၅ ခုနှစ်မှာ ဗြိတိသျှတွေ မန္တလေးကို သိမ်းယူခဲ့ပါတယ်။ သီပေါမင်းကို အိန္ဒိယနိုင်ငံ ရတနာဂီရိကို ပြည်နှင်ခဲ့ပြီး ၁၉၁၆ ခုနှစ်မှာ အဲဒီမှာပဲ ကွယ်လွန်ခဲ့ပါတယ်။",
+     "say": "In eighteen eighty-five, the British took Mandalay. Thee-baw was sent into exile in Rat-na-giri, India, where he died in nineteen sixteen."
+    },
+    {
+     "en": "From Anawrahta in 1044 to Thibaw in 1885: more than eight hundred and forty years, three great dynasties, and not one family name.",
+     "my": "၁၀၄၄ ခုနှစ် အနော်ရထာကနေ ၁၈၈၅ ခုနှစ် သီပေါအထိ - နှစ်ပေါင်း ရှစ်ရာ လေးဆယ်ကျော်၊ မင်းဆက်ကြီး သုံးဆက်၊ မိသားစုအမည် တစ်ခုမှ မရှိပါဘူး။",
+     "say": "From Ah-naw-ra-tha in ten forty-four to Thee-baw in eighteen eighty-five: more than eight hundred and forty years, three great dynasties, and not one family name."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Titles, yes. Surnames, *no*.",
+     "ref": "Thant Myint-U, _The Making of Modern Burma_ (Cambridge UP, 2001)"
+    },
+    {
+     "big": "1885: the titles *vanished*"
+    },
+    {
+     "value": "U Nu · U Thant",
+     "label": "short, one-syllable names",
+     "ref": "B. Houghton, _Journal of the Royal Asiatic Society_ (1897)"
+    },
+    {
+     "big": "Then names grew *longer*",
+     "ref": "Thant Myint-U, _The Making of Modern Burma_ (Cambridge UP, 2001)"
+    }
+   ],
+   "bg": {
+    "src": "images/mandalay_palace.jpg",
+    "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace 1.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_1.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "So what do historians say? Historian Thant Myint-U, in his 2001 book The Making of Modern Burma, explains that the Burmese cared a lot about names and titles, but had no surname system.",
+     "my": "ဒါဆို သမိုင်းပညာရှင်တွေက ဘာပြောလဲ။ သမိုင်းပညာရှင် သန့်မြင့်ဦး ရဲ့ ၂၀၀၁ ခုနှစ်ထုတ် The Making of Modern Burma စာအုပ်မှာ မြန်မာတွေဟာ နာမည်နဲ့ ဘွဲ့တွေကို အလေးထားကြပေမဲ့ မျိုးရိုးအမည်စနစ် မရှိခဲ့ဘူးလို့ ရှင်းပြထားပါတယ်။",
+     "say": "So what do historians say? Historian Thant Myint Oo, in his two thousand and one book The Making of Modern Burma, explains that the Burmese cared a lot about names and titles, but had no surname system."
+    },
+    {
+     "en": "Under the kings, your title told people who you were. When the monarchy fell in 1885, that whole system of royal titles disappeared.",
+     "my": "ဘုရင်တွေလက်ထက်မှာ သင့်ရဲ့ ဘွဲ့က သင် ဘယ်သူလဲဆိုတာ ပြောပြပါတယ်။ ၁၈၈၅ ခုနှစ်မှာ ဘုရင်စနစ် ပြိုလဲသွားတော့ တော်ဝင်ဘွဲ့စနစ် တစ်ခုလုံး ပျောက်ကွယ်သွားပါတယ်။",
+     "say": "Under the kings, your title told people who you were. When the monarchy fell in eighteen eighty-five, that whole system of royal titles disappeared."
+    },
+    {
+     "en": "Most people were left with short, one-syllable names, like U Nu and U Thant.",
+     "my": "လူအများစုမှာ ဦးနု၊ ဦးသန့် လိုမျိုး တစ်လုံးတည်းသော တိုတောင်းတဲ့ နာမည်တွေသာ ကျန်ခဲ့ပါတယ်။",
+     "say": "Most people were left with short, one-syllable names, like Oo Noo and Oo Thant."
+    },
+    {
+     "en": "Thant Myint-U argues that this is one reason Burmese names grew longer in the twentieth century.",
+     "my": "ဒါဟာ မြန်မာနာမည်တွေ ၂၀ ရာစုမှာ ပိုရှည်လာရတဲ့ အကြောင်းရင်း တစ်ခုလို့ သန့်မြင့်ဦးက ဆိုပါတယ်။",
+     "say": "Thant Myint Oo argues that this is one reason Burmese names grew longer in the twentieth century."
+    }
+   ],
+   "chapter_label": "What historians say"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "tree": [
+      {
+       "n": "Pha + Suu",
+       "my": "ဖာ + စု"
+      },
+      {
+       "n": "Aung San",
+       "my": "အောင်ဆန်း",
+       "born": "Htain Lin",
+       "yr": "1915–1947",
+       "rel": "son"
+      },
+      {
+       "n": "Aung San Suu Kyi",
+       "my": "အောင်ဆန်းစုကြည်",
+       "yr": "born 1945",
+       "rel": "daughter"
+      }
+     ],
+     "ref": "Wikipedia: _Burmese names_"
+    },
+    {
+     "big": "A parent's name, but *not* a surname"
+    }
+   ],
+   "bg": {
+    "src": "images/aung_san.jpg",
+    "credit": "Unknown author / Public domain (Wikimedia Commons)",
+    "credit_full": "Aung San in uniform.jpg by unknown author, Public domain, https://commons.wikimedia.org/wiki/File:Aung_San_in_uniform.jpg",
+    "dim": 0.42,
+    "pos": "center 25%"
+   },
+   "lines": [
+    {
+     "en": "Look at Aung San, the father of Myanmar's independence. His parents were simply Pha and Suu. He was born Htain Lin, and later chose the name Aung San.",
+     "my": "မြန်မာ့လွတ်လပ်ရေးဖခင် အောင်ဆန်းကို ကြည့်ပါ။ သူ့မိဘတွေရဲ့ နာမည်က ဖာ နဲ့ စု ပဲ ဖြစ်ပါတယ်။ သူ့မွေးချင်းအမည်က ထိန်လင်း ဖြစ်ပြီး နောက်မှ အောင်ဆန်း ဆိုတဲ့ နာမည်ကို ရွေးချယ်ခဲ့ပါတယ်။",
+     "say": "Look at Aung San, the father of Myanmar's independence. His parents were simply Pah and Soo. He was born Tane Lin, and later chose the name Aung San."
+    },
+    {
+     "en": "His daughter Aung San Suu Kyi carries her father's name, her grandmother's and her mother's. Many families do this today. But it is still a personal name, not a surname.",
+     "my": "သူ့သမီး အောင်ဆန်းစုကြည် ရဲ့ နာမည်မှာ ဖခင်၊ အဖွားနဲ့ မိခင်တို့ရဲ့ နာမည်တွေ ပါဝင်ပါတယ်။ ဒီနေ့ မိသားစု အများအပြား ဒီလိုလုပ်ကြပါတယ်။ ဒါပေမဲ့ ဒါဟာ ကိုယ်ပိုင်နာမည်သာ ဖြစ်ပြီး မျိုးရိုးအမည် မဟုတ်ပါဘူး။",
+     "say": "His daughter Aung San Soo Chee carries her father's name, her grandmother's and her mother's. Many families do this today. But it is still a personal name, not a surname."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Nearly *1,000 years*. No surnames."
+    },
+    {
+     "big": "If you had to *pick* one…"
+    },
+    {
+     "big": "What would *yours* be?"
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_sunrise.jpg",
+    "credit": "Mrsoethuaung / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "So almost a thousand years after Anawrahta, most people in Myanmar still have no surname. And for many, that is part of who they are.",
+     "my": "ဒါကြောင့် အနော်ရထာ နောက်ပိုင်း နှစ်ပေါင်း တစ်ထောင်နီးပါး ကြာတဲ့အထိ မြန်မာလူအများစုမှာ မျိုးရိုးအမည် မရှိသေးပါဘူး။ လူအများအတွက်တော့ ဒါဟာ သူတို့ရဲ့ ဝိသေသ တစ်စိတ်တစ်ပိုင်း ဖြစ်ပါတယ်။",
+     "say": "So almost a thousand years after Ah-naw-ra-tha, most people in Myanmar still have no surname. And for many, that is part of who they are."
+    },
+    {
+     "en": "But here's my question. If Myanmar made everyone choose a surname tomorrow, what would yours be?",
+     "my": "ဒါပေမဲ့ ကျွန်တော့်မေးခွန်းက ဒါပါ။ မနက်ဖြန်ကစပြီး မြန်မာနိုင်ငံက လူတိုင်းကို မျိုးရိုးအမည် ရွေးခိုင်းရင် သင့်မျိုးရိုးအမည်က ဘာဖြစ်မလဲ။"
+    },
+    {
+     "en": "A king's name? Your village? Your grandmother's name? Tell me in the comments.",
+     "my": "ဘုရင့်နာမည်လား။ သင့်ရွာလား။ သင့်အဖွားရဲ့ နာမည်လား။ comment မှာ ပြောပြပါ။"
+    }
+   ],
+   "chapter_label": "Your turn"
+  }
+ ],
+ "shorts": [],
+ "thumbnail": {
+  "form": true,
+  "bg": {
+   "src": "images/thibaw.jpg",
+   "credit": "Watts and Skeen (c. 1885) / Public domain (Wikimedia Commons)",
+   "credit_full": "King Thibaw and Queen SupayaLat.jpg by Watts and Skeen, Public domain, https://commons.wikimedia.org/wiki/File:King_Thibaw_and_Queen_SupayaLat.jpg",
+   "dim": 0.1
+  },
+  "photo_pos": "92% 22%",
+  "photo_size": "205% auto",
+  "caption": "King Thibaw, 1885",
+  "headline": "No surname|for 1,000 years?",
+  "form_rows": [
+   [
+    "Name",
+    "King Thibaw"
+   ],
+   [
+    "Born as",
+    "Maung Yay Set"
+   ],
+   [
+    "Father",
+    "King Mindon"
+   ]
+  ],
+  "form_title": "Royal register · 1878",
+  "stamp": "NONE",
+  "stamp_my": "မရှိ"
+ },
+ "sources": [
+  "Thant Myint-U, The Making of Modern Burma (Cambridge University Press, 2001).",
+  "UNESCO Memory of the World: Myazedi Quadrilingual Stone Inscription (Myanmar nomination, 2014). https://media.unesco.org/sites/default/files/webform/mow001/myanmar_myazedi_quadrilingual_stone_inscription_en.pdf",
+  "G. Coedès, The Making of South East Asia (1966): Kyansittha's name as a title in his Shwezigon inscriptions.",
+  "G. E. Harvey, History of Burma (1925).",
+  "U Thein Tin & Nyo Mya, The Quest for Konbaung (2003).",
+  "Royal chronicles: Zatadawbon Yazawin; U Kala, Maha Yazawin (1724); Hmannan Yazawin (1832); U Maung Maung Tin, Konbaung Set Maha Yazawin (1905).",
+  "B. Houghton, Journal of the Royal Asiatic Society (July 1897), on one- and two-syllable Burmese names.",
+  "Encyclopaedia Britannica: \"Alaungpaya\", \"Thibaw\". https://www.britannica.com/biography/Thibaw",
+  "Wikipedia: \"Burmese names\", \"Anawrahta\", \"Kyansittha\", \"Alaungsithu\", \"Htilominlo\", \"Bayinnaung\", \"Nyaungyan Min\", \"Bodawpaya\", \"Bagyidaw\", \"Mindon Min\", \"Thibaw Min\" (with the chronicle and historian citations listed there). https://en.wikipedia.org/wiki/Burmese_names",
+  "Full claim-by-claim fact check: RESEARCH.md in the project files.",
+  "Photos: Wikimedia Commons (see images/CREDITS.md). Animations and music: original."
+ ],
+ "upload": {
+  "titles": [
+   "No Surnames for 1,000 Years: The Burmese Kings Who Had No Family Name",
+   "Why Myanmar Has No Surnames: From Bagan to the Last King, Thibaw",
+   "What If You Had No Surname? 1,000 Years of Burmese Kings"
+  ],
+  "description": "What if you had no surname? In Myanmar that's normal, and it was normal even for the kings.\n\nWe follow three great dynasties, Bagan, Toungoo and Konbaung, father to son, from Anawrahta (born Min Saw) in 1044 to the last king, Thibaw (born Maung Yay Set), in 1885. Evidence: the 1113 Myazedi inscription, the royal chronicles, and historians including Thant Myint-U, G. Coedès and G. E. Harvey. Plus: why Bayinnaung means \"King's Elder Brother\", and the king remembered as \"Grandpa\".\n\nYOUR TURN: if Myanmar made everyone choose a surname tomorrow, what would yours be? Tell us in the comments.\n\nEnglish narration · မြန်မာစာတန်းထိုး (Burmese subtitles)",
+  "footer": "Narration: AI voice. Music: original. Visuals: openly licensed photos (Wikimedia Commons) and original animations.",
+  "tags": [
+   "Burmese names",
+   "Myanmar names",
+   "no surname",
+   "Burmese kings",
+   "Myanmar history",
+   "Bagan",
+   "Pagan dynasty",
+   "Toungoo dynasty",
+   "Konbaung dynasty",
+   "King Thibaw",
+   "Anawrahta",
+   "Bayinnaung",
+   "Kyansittha",
+   "Myazedi inscription",
+   "Burmese history",
+   "Myanmar culture",
+   "Burma history",
+   "why Burmese have no surname"
+  ],
+  "hashtags": [
+   "#Myanmar",
+   "#Burma",
+   "#History",
+   "#Names",
+   "#DidYouKnow"
+  ]
+ }
+}

@@ -67,6 +67,61 @@ h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif; font-weight: 900; te
 }
 
 
+THEMES["f2y"] = {
+    # Inspired by the F2Y report design: red map, orange sunset, charcoal stripes, full-colour photos
+    "colors": {"bg": "#170d10", "panel": "#26161b", "land": "#4a2f35", "land_line": "#170d10",
+               "neighbour": "#21141a", "neighbour_line": "#3a252b", "muted": "#f1cfc2", "gold": "#ff8c1a",
+               "red": "#e3262f", "text": "#fff7f0"},
+    "shade": "23,13,16",
+    "css": """
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-Black.otf'); font-weight: 900; }}
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-ExtraBold.otf'); font-weight: 800; }}
+h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif; font-weight: 900; letter-spacing: -.01em; }}
+.bgimg {{ filter: saturate(1.25) contrast(1.06) brightness(.98) !important; }}
+.amb {{ background: radial-gradient(circle at 80% 72%, rgba(255,140,26,.38), transparent 30%),
+        radial-gradient(circle at 18% 22%, rgba(227,38,47,.34), transparent 42%),
+        linear-gradient(155deg, #33111a 0%, #170d10 58%, #24100f 100%) !important; }}
+.kicker {{ color: #ff8c1a !important; letter-spacing: .22em !important; }}
+.hook {{ text-shadow: 0 4px 18px rgba(0,0,0,.8) !important; }}
+.hook span {{ background: #ff8c1a !important; color: #1a0d10 !important; }}
+.bars {{ position: absolute; left: -30px; bottom: 16px; display: flex; gap: 12px; transform: skewX(-38deg); z-index: 4; }}
+.bars i {{ display: block; width: 120px; height: 12px; background: #e3262f; }}
+.bars i:nth-child(2) {{ background: #ff8c1a; width: 70px; }}
+.bars i:nth-child(3) {{ background: #3a2a2e; width: 160px; }}
+.p {{ background: rgba(255,190,120,.6) !important; }}
+""",
+    "decor": "<div class='bars'><i></i><i></i><i></i></div>",
+    "art": {"GOLD": "#ff8c1a", "NAVY": "#170d10", "PANEL": "#26161b", "LAND": "#5a3a40", "LINE": "#6a4248", "RED": "#e3262f"},
+}
+
+
+THEMES["border"] = {
+    # Thai-Myanmar border camps: deep teal night, sunflower gold, coral alerts, teal for Thailand
+    "colors": {"bg": "#0b1a22", "panel": "#12303b", "land": "#35525c", "land_line": "#0b1a22",
+               "neighbour": "#10262e", "neighbour_line": "#24434d", "muted": "#cfe6ea", "gold": "#ffc23d",
+               "red": "#ff5a4e", "teal": "#2ec4b6", "text": "#f6fbfb"},
+    "shade": "11,26,34",
+    "css": """
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-Black.otf'); font-weight: 900; }}
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-ExtraBold.otf'); font-weight: 800; }}
+h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif; font-weight: 900; letter-spacing: -.01em; }}
+.bgimg {{ filter: saturate(1.2) contrast(1.05) !important; }}
+.amb {{ background: radial-gradient(circle at 78% 70%, rgba(255,194,61,.30), transparent 32%),
+        radial-gradient(circle at 18% 22%, rgba(46,196,182,.30), transparent 42%),
+        linear-gradient(155deg, #0f2e38 0%, #0b1a22 58%, #1a1a10 100%) !important; }}
+.kicker {{ color: #ffc23d !important; letter-spacing: .22em !important; }}
+.hook {{ text-shadow: 0 4px 18px rgba(0,0,0,.8) !important; }}
+.hook span {{ background: #ffc23d !important; color: #0b1a22 !important; }}
+.bars {{ position: absolute; left: -30px; bottom: 16px; display: flex; gap: 12px; transform: skewX(-38deg); z-index: 4; }}
+.bars i {{ display: block; width: 120px; height: 12px; background: #2ec4b6; }}
+.bars i:nth-child(2) {{ background: #ffc23d; width: 70px; }}
+.bars i:nth-child(3) {{ background: #ff5a4e; width: 160px; }}
+.p {{ background: rgba(255,214,120,.6) !important; }}
+""",
+    "decor": "<div class='bars'><i></i><i></i><i></i></div>",
+    "art": {"GOLD": "#ffc23d", "NAVY": "#0b1a22", "PANEL": "#12303b", "LAND": "#3d5c66", "LINE": "#2d4d57", "RED": "#ff5a4e"},
+}
+
 def set_theme(name):
     """Switch colours/fonts for an episode. Art colours follow the theme too."""
     global SHADE, EXTRA_CSS
@@ -75,7 +130,7 @@ def set_theme(name):
     COLORS.clear(); COLORS.update(_DEFAULT); COLORS.update(t.get("colors", {}))
     SHADE = t.get("shade", "14,20,27")
     EXTRA_CSS = t.get("css", "").format(fonts=FONTS) if t.get("css") else ""
-    for k, v in {"GOLD": "#e8b04b", "NAVY": "#0e141b", "PANEL": "#16202b", "LAND": "#26384a", "LINE": "#2b3947",
+    for k, v in {"GOLD": "#e8b04b", "NAVY": "#0e141b", "PANEL": "#16202b", "LAND": "#26384a", "LINE": "#2b3947", "RED": "#d1495b",
                  **t.get("art", {})}.items():
         setattr(_art, k, v)
     THEME[0] = name or "default"
@@ -247,7 +302,7 @@ def page(orient, body, source="", hook="", brand=True, bg=None, seed=0, shade=No
                     f"rgba({SHADE},{dark - .15}) 45%, rgba({SHADE},{min(1, dark + .3)}) 70%, rgba({SHADE},.95) 100%)")
         else:
             grad = (shade or f"linear-gradient(90deg, rgba({SHADE},{min(1, dark + .3)}) 0%, rgba({SHADE},{dark}) 50%, rgba({SHADE},{max(0, dark - .25)}) 100%)")
-            grad += ", linear-gradient(0deg, rgba({SHADE},.85) 0%, rgba({SHADE},0) 30%)"
+            grad += f", linear-gradient(0deg, rgba({SHADE},.85) 0%, rgba({SHADE},0) 30%)"
         parts.append(f"<div class='shade' style='background:{grad}'></div><div class='vignette'></div>")
     else:
         parts.append("<div class='amb'></div><div class='vignette'></div>")
@@ -265,6 +320,7 @@ def page(orient, body, source="", hook="", brand=True, bg=None, seed=0, shade=No
     parts.append(person_card(v))
     if THEME[0] == "cinema" and not v:
         parts.append("<div class='lbx' style='top:0'></div><div class='lbx' style='bottom:0'></div>")
+    parts.append(THEMES.get(THEME[0], {}).get("decor", ""))
     parts.append("<div class='fade'></div></body></html>")
     return "".join(parts)
 
@@ -323,7 +379,9 @@ def map_svg(scene, w, h, focus=None):
     for f in neighbours["features"]:
         if f["properties"]["iso"] == "MMR":
             continue
-        out.append(f"<path d='{path(f['geometry'])}' fill='{COLORS['neighbour']}' stroke='{COLORS['neighbour_line']}' stroke-width='2'/>")
+        ch = scene.get("country_hl", {}).get(f["properties"]["name"])
+        fill = COLORS.get(ch, ch) if ch else COLORS['neighbour']
+        out.append(f"<path class='{'hl' if ch else ''}' d='{path(f['geometry'])}' fill='{fill}' fill-opacity='{scene.get('country_opacity', .55) if ch else 1}' stroke='{COLORS['neighbour_line']}' stroke-width='2'/>")
     if scene.get("countries", True):
         for name, (lo, la) in COUNTRY_POS.items():
             x, y = P(lo, la)
@@ -347,12 +405,12 @@ def map_svg(scene, w, h, focus=None):
             x, y = P(lo, la)
             on = name in hl
             out.append(f"<text x='{x:.0f}' y='{y:.0f}' fill='{'#fff' if on else '#b7c2cc'}' font-size='{fs*(1.12 if on else 1):.0f}' font-weight='{700 if on else 600}' text-anchor='middle' paint-order='stroke' stroke='rgba(14,20,27,.7)' stroke-width='4'>{e(name)}</text>")
-    for k, r in enumerate(scene.get("routes", [])):
+    for ri, r in enumerate(scene.get("routes", [])):
         (x1, y1), (x2, y2) = P(*r["from"]), P(*r["to"])
         mx, my = (x1 + x2) / 2, (y1 + y2) / 2 - abs(x2 - x1) * r.get("bend", .35)
         L = sum(math.dist(_q(x1, y1, mx, my, x2, y2, i / 40), _q(x1, y1, mx, my, x2, y2, (i + 1) / 40)) for i in range(40))
         d = f"M{x1:.0f},{y1:.0f} Q{mx:.0f},{my:.0f} {x2:.0f},{y2:.0f}"
-        dl = r.get("delay", k * .6)
+        dl = r.get("delay", ri * .6)
         out.append(f"<path d='{d}' fill='none' stroke='{COLORS["gold"]}' stroke-width='5' stroke-dasharray='14 12' stroke-linecap='round' opacity='.85' "
                    f"style='animation:dash 1s linear infinite;animation-delay:calc(var(--t0)*-1s)'/>")
         out.append(f"<path d='{d}' fill='none' stroke='#fff' stroke-width='16' stroke-linecap='round' stroke-dasharray='1 {L + 40:.0f}' "
@@ -360,11 +418,12 @@ def map_svg(scene, w, h, focus=None):
     for m in scene.get("markers", []):
         x, y = P(m["lon"], m["lat"])
         col = COLORS.get(m.get("color", "gold"), m.get("color"))
-        r = min(13, max(9, s * 0.14))
+        r = m.get("r") or min(13, max(9, s * 0.14))
         out.append(f"<circle class='ring' cx='{x:.0f}' cy='{y:.0f}' r='{r:.0f}' fill='none' stroke='{col}' stroke-width='3'/>")
         out.append(f"<circle cx='{x:.0f}' cy='{y:.0f}' r='{r:.0f}' fill='{col}' stroke='#0e141b' stroke-width='4'/>")
         dx = m.get("dx", 1)
-        out.append(f"<text x='{x + dx*min(24, max(18, s*0.25)):.0f}' y='{y + 9:.0f}' fill='#fff' font-size='{min(38, max(22, s*0.34)):.0f}' font-weight='800' text-anchor='{'start' if dx > 0 else 'end'}' paint-order='stroke' stroke='#0e141b' stroke-width='6'>{e(m['name'])}</text>")
+        if m.get("name"):
+          out.append(f"<text x='{x + dx*min(24, max(18, s*0.25)):.0f}' y='{y + 9:.0f}' fill='#fff' font-size='{min(38, max(22, s*0.34)):.0f}' font-weight='800' text-anchor='{'start' if dx > 0 else 'end'}' paint-order='stroke' stroke='#0e141b' stroke-width='6'>{e(m['name'])}</text>")
     out.append("</svg>")
     return "".join(out)
 
@@ -392,7 +451,7 @@ def render_scene(scene, orient, state=None, hook="", ctx=None, seed=0):
             body = (f"<style>.stage{{right:860px !important;padding:0 !important}}</style>{body}"
                     f"<div class='artwrap' style='position:absolute;right:90px;top:170px;width:700px;height:700px'>{svg}</div>")
         elif mode == "side" and v:
-            body = f"<div class='artwrap' style='position:absolute;left:190px;top:290px;width:700px;height:700px;opacity:.22'>{svg}</div>{body}"
+            body = f"<div class='artwrap' style='position:absolute;left:190px;top:290px;width:700px;height:700px;opacity:.1'>{svg}</div>{body}"
         elif mode == "top":
             sz = 330 if not v else 300
             disc = (f"background:radial-gradient(circle, rgba(14,20,27,.92) 0%, rgba(14,20,27,.85) 58%, rgba(14,20,27,0) 71%);"
@@ -419,7 +478,7 @@ def render_scene(scene, orient, state=None, hook="", ctx=None, seed=0):
                 brand=scene.get("brand", True), bg=scene.get("bg"), seed=seed)
 
 
-READABLE = {"points", "timeline", "flow", "quote", "text", "image"}
+READABLE = {"points", "timeline", "flow", "quote", "text", "image", "stat"}
 # image captions sit low on the frame (placed after the readable panel style)
 
 
@@ -496,7 +555,7 @@ def scene_points(s, v, state):
     for i, it in enumerate(s["items"]):
         on, cur = i < shown, i == shown - 1
         rows.append(f"""<div class='{_new(cur)}' style='display:flex;gap:28px;align-items:flex-start;opacity:{1 if on else .14};margin-bottom:{26 if v else 34}px'>
-          <div class='badge' style='min-width:62px;height:62px;border-radius:14px;background:{COLORS['gold'] if cur else 'rgba(42,56,70,.9)'};color:{COLORS['bg'] if cur else COLORS['text']};font-weight:800;font-size:32px;display:flex;align-items:center;justify-content:center'>{i + 1}</div>
+          <div class='badge' style='min-width:62px;height:62px;border-radius:14px;background:{COLORS['gold'] if cur else COLORS['land']};color:{COLORS['bg'] if cur else COLORS['text']};font-weight:800;font-size:32px;display:flex;align-items:center;justify-content:center'>{i + 1}</div>
           <div style='font-size:{38 if v else 46}px;line-height:1.3;font-weight:{700 if cur else 500};padding-top:6px;text-shadow:0 3px 18px rgba(0,0,0,.6)'>{e(it)}</div></div>""")
     return f"""<div class='stage' style='display:flex;flex-direction:column;justify-content:center'><div class='kicker'>{e(s.get('kicker', ''))}</div>
       <h2 style='margin:16px 0 {40 if v else 54}px'>{e(s.get('heading', ''))}</h2>{''.join(rows)}</div>"""
@@ -585,7 +644,7 @@ def scene_flow(s, v, state):
     for i, it in enumerate(s["items"]):
         on, cur = i < shown, i == shown - 1
         col = COLORS.get(it.get("color", ""), it.get("color")) or ("#2a3846")
-        boxes.append(f"""<div class='{_new(cur).strip()} badge' style='opacity:{1 if on else .12};flex:1;background:rgba(22,32,43,.92);border:3px solid {COLORS['gold'] if cur else col};border-radius:24px;
+        boxes.append(f"""<div class='{_new(cur).strip()} badge' style='opacity:{1 if on else .12};flex:1;background:{COLORS['panel']};border:3px solid {COLORS['gold'] if cur else col};border-radius:24px;
             padding:{(12 if s.get('art') else 20) if v else (26 if s.get('art') else 38)}px;text-align:center'>
             <div style='font-size:{36 if v else 46}px;font-weight:800'>{e(it['title'])}</div>
             <div class='muted' style='font-size:{28 if v else 29}px;margin-top:12px;line-height:1.3'>{e(it.get('text', ''))}</div></div>""")
@@ -596,7 +655,7 @@ def scene_flow(s, v, state):
     direction = "column" if v else "row"
     art_html = ""
     if s.get("art"):
-        hh = 250 if v else 400
+        hh = 170 if v else 400
         svg = ART[s["art"]["name"]]().replace("viewBox='0 0 600 600'", "viewBox='0 60 600 480' preserveAspectRatio='xMidYMid meet'")
         art_html = (f"<div class='artwrap' style='height:{hh}px;margin:{'0 0 10px' if v else '6px 0 10px'};display:flex;justify-content:center'>"
                     f"<div style='width:{hh * 1.25:.0f}px;height:{hh}px'>{svg}</div></div>")
@@ -607,21 +666,73 @@ def scene_flow(s, v, state):
       <div style='display:flex;flex-direction:{direction};align-items:stretch'>{''.join(boxes)}</div></div>"""
 
 
+def thumbnail_form(t):
+    """Ep08 style: a tilted vintage photo beside a paper 'royal register' form whose surname line is stamped NONE."""
+    src = t["bg"]["src"]
+    head = e(t.get("headline", "")).split("|")
+    rows = "".join(f"<div class='fr'><span class='fl'>{e(a)}:</span><span class='fv'>{e(b)}</span></div>" for a, b in t.get("form_rows", []))
+    body = f"""<style>
+.tf-bg {{ position:absolute; inset:0; background:radial-gradient(circle at 30% 40%, #8c1c22 0%, #5a0d12 45%, #2a0507 100%); }}
+.tf-bg::after {{ content:''; position:absolute; inset:0; opacity:.16;
+  background:repeating-linear-gradient(45deg, #f2c14e 0 2px, transparent 2px 46px), repeating-linear-gradient(-45deg, #f2c14e 0 2px, transparent 2px 46px); }}
+.tf-photo {{ position:absolute; left:70px; top:120px; width:640px; height:840px; background:#f6efe0; padding:22px 22px 96px; transform:rotate(-4deg);
+  box-shadow:0 30px 80px rgba(0,0,0,.65); }}
+.tf-photo div {{ width:100%; height:100%; background:url("file://{src}") {t.get('photo_pos', 'center 25%')}/{t.get('photo_size', 'cover')} no-repeat; filter:sepia(.55) contrast(1.15) brightness(1.02); }}
+.tf-photo span {{ position:absolute; left:0; right:0; bottom:18px; text-align:center; font-family:Caveat,cursive; font-weight:700; font-size:58px; color:#3a2412; }}
+.tf-h {{ position:absolute; left:780px; right:50px; top:40px; font-family:Lilita,sans-serif; line-height:.98; text-shadow:0 8px 0 rgba(0,0,0,.35), 0 12px 40px rgba(0,0,0,.6); }}
+.tf-h b {{ display:block; font-weight:400; font-size:168px; color:#ffd23f; letter-spacing:.01em; text-transform:uppercase; }}
+.tf-h i {{ display:block; font-style:normal; font-size:96px; color:#fff; }}
+.tf-form {{ position:absolute; left:820px; top:462px; width:1010px; height:520px; background:#f3e7c9; transform:rotate(2.2deg); border-radius:8px;
+  box-shadow:0 30px 80px rgba(0,0,0,.6); padding:30px 50px; box-sizing:border-box;
+  background-image:linear-gradient(#f3e7c9 0 0), repeating-linear-gradient(transparent 0 98px, rgba(120,80,40,.18) 98px 100px); }}
+.tf-form .ft {{ font-family:Fredoka,sans-serif; font-weight:700; font-size:34px; letter-spacing:.18em; text-transform:uppercase; color:#8c1c22;
+  border-bottom:4px solid #8c1c22; padding-bottom:10px; margin-bottom:14px; }}
+.fr {{ display:flex; align-items:baseline; gap:22px; height:88px; border-bottom:2px dashed rgba(120,80,40,.35); }}
+.fl {{ font-family:Fredoka,sans-serif; font-weight:700; font-size:40px; color:#7a5a3a; width:230px; flex:none; }}
+.fv {{ font-family:Lilita,sans-serif; font-size:66px; color:#1d140c; }}
+.fr.sur .fl {{ color:#8c1c22; }}
+.tf-stamp {{ position:absolute; left:1270px; top:780px; transform:rotate(-13deg); border:12px solid #d0142c; border-radius:22px; padding:2px 34px 8px;
+  color:#d0142c; display:flex; align-items:center; gap:26px; opacity:.93; mix-blend-mode:multiply; }}
+.tf-stamp b {{ font-family:Lilita,sans-serif; font-weight:400; font-size:150px; line-height:1; letter-spacing:.04em; }}
+.tf-stamp i {{ font-family:MM,sans-serif; font-style:normal; font-weight:700; font-size:84px; line-height:1.5; }}
+</style>
+<div class='tf-bg'></div>
+<div class='tf-photo'><div></div><span>{e(t.get('caption', 'Thibaw, the last king'))}</span></div>
+<div class='tf-h'><b>{head[0]}</b><i>{head[1] if len(head) > 1 else ''}</i></div>
+<div class='tf-form'><div class='ft'>{e(t.get('form_title', ''))}</div>{rows}<div class='fr sur'><span class='fl'>Surname:</span><span class='fv'></span></div></div>
+<div class='tf-stamp'><b>{e(t.get('stamp', 'NONE'))}</b><i>{e(t.get('stamp_my', ''))}</i></div>"""
+    return page("h", body, brand=False, bg=None, shade="transparent")
+
+
 def thumbnail(t):
+    if t.get("form"):
+        return thumbnail_form(t)
     big = e(t["text"]).replace("|", "<br>")
     CTX.clear()
-    if t.get("faces"):
+    if t.get("sagaing") or t.get("map"):
+        mp = map_svg(t.get("map") or {"labels": False, "countries": False, "highlight": {"Sagaing": "red"}, "dim_others": True,
+                                      "focus": (91.8, 20.6, 98.6, 27.8)}, 900, 1000)
+        art = (f"<div style='position:absolute;right:20px;top:20px;width:900px;height:1000px'>{mp}</div>"
+               f"<div style='position:absolute;right:150px;top:500px;width:500px;height:500px;border-radius:50%;mix-blend-mode:screen;opacity:.9;"
+               f"background:radial-gradient(circle,#ffc061 0%,#ff8c1a 50%,rgba(227,38,47,.6) 100%)'></div>")
+        body_extra = True
+    elif t.get("faces"):
         n = len(t["faces"])
         gray = "filter:grayscale(1) contrast(1.2);" if THEME[0] == "cinema" else ""
         panels = "".join(
             f"<div style='flex:1;background:url(\"file://{f['photo']}\") {f.get('pos', 'center 15%')}/cover;{gray}"
             f"{'border-left:10px solid ' + COLORS['gold'] + ';' if i else ''}'></div>" for i, f in enumerate(t["faces"]))
         art = f"<div style='position:absolute;right:0;top:0;bottom:0;width:{560 * n}px;display:flex'>{panels}</div>"
+    elif t.get("letters"):
+        art = (f"<div style='position:absolute;right:40px;top:0;bottom:0;width:900px;display:flex;align-items:center;justify-content:center;"
+               f"font-family:MM,sans-serif;font-size:{t.get('letter_size', 330)}px;line-height:1.1;color:{COLORS['gold']};text-align:center;"
+               f"text-shadow:0 10px 60px rgba(0,0,0,.8)'>{e(t['letters'])}</div>")
     elif t.get("bg"):
         art = ""
     else:
         art = f"<div style='position:absolute;right:-40px;top:-30px;width:720px;height:1140px'>{map_svg({'labels': False, 'countries': False, 'highlight': t.get('highlight', {}), 'dim_others': False}, 720, 1140)}</div>"
-    grad = (f"linear-gradient(90deg,rgba({SHADE},1) 0%,rgba({SHADE},.96) 40%,rgba({SHADE},0) 47%)" if t.get("faces")
+    grad = ("linear-gradient(90deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 60%)" if t.get("sagaing") or t.get("map") else
+            f"linear-gradient(90deg,rgba({SHADE},1) 0%,rgba({SHADE},.96) 40%,rgba({SHADE},0) 47%)" if t.get("faces")
             else f"linear-gradient(90deg,rgba({SHADE},.95) 0%,rgba({SHADE},.75) 45%,rgba({SHADE},0) 80%)")
     body = f"""{art}
       <div style='position:absolute;inset:0;background:{grad}'></div>
@@ -683,3 +794,507 @@ def scene_outro(s, v, state):
       <div style='margin-top:26px;font-size:{36 if v else 36}px;font-weight:800;color:#111;background:{COLORS['gold']};padding:14px 40px;border-radius:60px'>Subscribe</div>
       <div style='max-width:1300px'>{acts}</div>
       <div style='margin-top:26px;font-size:{24 if v else 24}px;color:{COLORS['muted']}'>{e(s.get('safety', ''))}</div></div>"""
+
+
+def scene_shot(s, v, state):
+    """A real screenshot inside a phone frame (or a wide card), slowly scrolling, with a caption."""
+    src = s["src"]
+    if s.get("wide"):
+        frame = (f"<div class='phonewrap' style='width:{960 if v else 1100}px;border:6px solid {COLORS['gold']};border-radius:18px;overflow:hidden;"
+                 f"box-shadow:0 40px 120px rgba(0,0,0,.7);background:#fff'><img src='file://{src}' style='display:block;width:100%'></div>")
+    else:
+        h = 1000 if not v else 760
+        frame = (f"<div class='phonewrap' style='width:{int(h * .5)}px;height:{h}px;border-radius:60px;border:14px solid #2c2c31;background:#000;"
+                 f"overflow:hidden;box-shadow:0 40px 140px rgba(0,0,0,.75), 0 0 0 3px {COLORS['gold']}'>"
+                 f"<img class='scroll' src='file://{src}' style='display:block;width:100%;height:100%;object-fit:cover;--sy:{s.get('scroll', 0)}%'></div>")
+    tag = (f"<div style='position:absolute;{'left:50%;transform:translateX(-50%);top:-28px' if v else 'left:-26px;top:40px'};"
+           f"background:{COLORS['gold']};color:#fff;font-weight:800;font-size:22px;letter-spacing:.14em;padding:8px 16px;text-transform:uppercase;z-index:2'>"
+           f"{e(s.get('stamp', 'Real screenshot'))}</div>")
+    css_ = ("<style>@keyframes scr { from { object-position: 50% 0%; } to { object-position: 50% calc(var(--sy) * 4); } }"
+            ".scroll { animation: scr calc(var(--sd) * 1s) ease-in-out both; animation-delay: calc(var(--t0) * -1s); }</style>")
+    if v:
+        return (css_ + f"<div style='position:absolute;top:{300 if not s.get('wide') else 420}px;left:0;right:0;display:flex;justify-content:center;"
+                f"transform:scale(1);transform-origin:top center'>"
+                f"<div style='position:relative'>{tag}{frame}</div></div>")
+    left = (f"<div class='col' style='position:absolute;left:110px;top:0;bottom:0;width:{620 if s.get('wide') else 820}px;display:flex;flex-direction:column;justify-content:center'>"
+            f"<div class='kicker'>{e(s.get('kicker', ''))}</div><h2 style='margin-top:18px'>{e(s.get('heading', ''))}</h2>"
+            f"<div class='muted' style='font-size:32px;line-height:1.4;margin-top:24px'>{e(s.get('caption', ''))}</div></div>")
+    if s.get("wide"):
+        return css_ + left + f"<div style='position:absolute;right:70px;top:50%;transform:translateY(-50%) scale(.95)'><div style='position:relative'>{tag}{frame}</div></div>"
+    return css_ + left + f"<div style='position:absolute;right:240px;top:40px'><div style='position:relative'>{tag}{frame}</div></div>"
+
+
+def _words(text, start=0.0, step=0.09):
+    """Kinetic words: each word pops in after the previous; *word* is highlighted."""
+    out, i = [], 0
+    for chunk in re.split(r"(\*[^*]+\*)", text):
+        if not chunk:
+            continue
+        hl = chunk.startswith("*")
+        for w in chunk.strip("*").split():
+            st = f"color:{COLORS['gold']};" if hl else ""
+            span = f"<span class='w' style='{st}animation-delay:{start + i * step:.2f}s'>{e(w)}</span>"
+            if out and not w[0].isalnum() and w[0] not in "\"'(":
+                out[-1] += span  # punctuation sticks to the previous word
+            else:
+                out.append(span)
+            i += 1
+    return " ".join(out), start + i * step
+
+
+def scene_hook(s, v, state):
+    """Scroll-stopping opener: huge kinetic words over a glowing Sagaing silhouette and orange sun."""
+    big, t = _words(s["big"])
+    sub, _ = _words(s.get("sub", ""), t + .15, .05) if s.get("sub") else ("", t)
+    if s.get("plain"):
+        mp = ""
+    else:
+        mp = map_svg(s.get("map") or {"labels": False, "countries": False, "highlight": {"Sagaing": "red"}, "dim_others": True,
+                                      "focus": (91.8, 20.6, 98.6, 27.8)}, 900, 1000)
+    css_ = (f"<style>.w{{display:inline-block}} body.enter .w{{animation:wpop .5s cubic-bezier(.2,.9,.3,1.35) both}}"
+            f"@keyframes wpop{{from{{opacity:0;transform:translateY(40px) scale(.7)}}}}"
+            f"@keyframes sunp{{0%,100%{{transform:scale(1)}}50%{{transform:scale(1.06)}}}}"
+            f".sun{{animation:sunp 3s ease-in-out infinite;animation-delay:calc(var(--t0)*-1s)}}</style>")
+    sun = (f"<div class='sun' style='position:absolute;{'left:290px;top:880px;width:500px;height:500px' if v else 'right:250px;top:560px;width:460px;height:460px'};"
+           f"border-radius:50%;background:radial-gradient(circle,#ffb347 0%,#ff8c1a 45%,#e3262f 100%);opacity:.85;filter:blur(1px)'></div>")
+    mask = ";-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 60%,transparent 100%)" if s.get("map") else ""
+    art = (f"<div class='mapbox' style='position:absolute;{'left:90px;top:520px;width:900px;height:1000px;opacity:.55' if v else 'right:60px;top:40px;width:900px;height:1000px;opacity:.9'}{mask}'>{mp}</div>")
+    if s.get("plain"):
+        sun = art = ""
+    kick = f"<div class='kicker' style='font-size:{30 if v else 28}px'>{e(s.get('kicker', ''))}</div>" if s.get("kicker") else ""
+    if v:
+        text = (f"<div style='position:absolute;left:60px;right:60px;top:330px;text-align:center'>{kick}"
+                f"<div style='font-family:InterDisplay,Inter,MM;font-weight:900;font-size:{s.get('size_v', 92)}px;line-height:1.02;margin-top:20px;text-shadow:0 6px 30px rgba(0,0,0,.7)'>{big}</div>"
+                f"<div style='font-size:38px;font-weight:700;margin-top:30px;color:{COLORS['muted']}'>{sub}</div></div>")
+    else:
+        text = (f"<div style='position:absolute;left:110px;top:0;bottom:120px;width:1080px;display:flex;flex-direction:column;justify-content:center'>{kick}"
+                f"<div style='font-family:InterDisplay,Inter,MM;font-weight:900;font-size:{s.get('size', 112)}px;line-height:1.0;margin-top:22px;text-shadow:0 6px 30px rgba(0,0,0,.7)'>{big}</div>"
+                f"<div style='font-size:40px;font-weight:700;margin-top:34px;color:{COLORS['muted']};max-width:1000px;line-height:1.3'>{sub}</div></div>")
+    return css_ + sun + art + text
+
+
+def scene_book(s, v, state):
+    """The research report: tilted cover with shadow, plus key facts."""
+    shown = len(s.get("items", [])) if state is None else state
+    rows = "".join(
+        f"<div class='{_new(i == shown - 1).strip()}' style='opacity:{1 if i < shown else .15};display:flex;gap:16px;align-items:center;margin-top:18px'>"
+        f"<span class='badge' style='min-width:16px;height:16px;border-radius:50%;background:{COLORS['gold']}'></span>"
+        f"<span style='font-size:{32 if v else 36}px;font-weight:600'>{e(it)}</span></div>" for i, it in enumerate(s.get("items", [])))
+    cover = (f"<div class='phonewrap' style='width:{400 if v else 470}px;height:{600 if v else 705}px;background:url(\"file://{s['src']}\") center/cover;"
+             f"border-radius:6px 16px 16px 6px;box-shadow:-18px 30px 80px rgba(0,0,0,.7), inset 8px 0 14px rgba(0,0,0,.35);"
+             f"transform:perspective(1400px) rotateY(-16deg) rotateZ(-2deg)'></div>")
+    text = (f"<div class='col'><div class='kicker'>{e(s.get('kicker', ''))}</div>"
+            f"<h2 style='margin-top:14px;font-size:{56 if v else 64}px'>{e(s.get('heading', ''))}</h2>{rows}</div>")
+    if v:
+        return f"<div class='stage' style='display:flex;flex-direction:column;align-items:center;gap:40px;text-align:left'>{cover}{text}</div>"
+    return f"<div class='stage' style='display:flex;align-items:center;gap:100px'>{cover}{text}</div>"
+
+
+# ---------------------------------------------------------------- storybook cartoon: full-frame animated illustration + caption
+def scene_cartoon(s, v, state):
+    import cartoon
+    svg = cartoon.CARTOONS[s["cartoon"]]()
+    kick = f"<div class='kicker ckick'>{e(s.get('kicker', ''))}</div>" if s.get("kicker") else ""
+    head = f"<h2 class='chead'>{e(s.get('heading', ''))}</h2>" if s.get("heading") else ""
+    if v:
+        return (f"<div style='position:absolute;left:0;right:0;top:400px;height:608px;"
+                f"-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 8%,#000 92%,transparent 100%)'>{svg}</div>"
+                f"<div class='col' style='position:absolute;top:200px;left:60px;right:60px;text-align:center'>{kick}"
+                f"<h2 style='font-size:56px;margin-top:8px'>{e(s.get('heading', ''))}</h2></div>")
+    cap = ""
+    where = s.get("cap", "tl")
+    if (kick or head) and where != "none":
+        side = "left:70px" if where == "tl" else "right:70px"
+        cap = (f"<div class='col capcard' style='position:absolute;{side};top:70px;max-width:760px;padding:26px 34px 30px;"
+               f"background:rgba(20,22,30,.62);border-left:6px solid {COLORS['gold']};border-radius:6px;backdrop-filter:blur(3px)'>"
+               f"{kick}<h2 style='font-size:52px;margin-top:6px'>{e(s.get('heading', ''))}</h2></div>")
+    return f"<div style='position:absolute;inset:0'>{svg}</div>{cap}"
+
+
+# ---------------------------------------------------------------- headline wall: war headlines pile up and bury the refugee story
+def scene_headlines(s, v, state):
+    items = s["items"]
+    buried = s.get("buried")
+    css_ = ("<style>@keyframes hdrop{0%{opacity:0;transform:var(--r) translateY(-120px) scale(1.15)}"
+            "60%{opacity:1;transform:var(--r) translateY(8px) scale(.99)}100%{opacity:1;transform:var(--r)}}"
+            "@keyframes bury{0%{filter:none;opacity:1}100%{filter:grayscale(1) brightness(.6);opacity:.55}}"
+            ".hcard{position:absolute;background:#f3ede4;color:#1c1a18;border-radius:4px;box-shadow:0 18px 50px rgba(0,0,0,.55);"
+            "padding:20px 26px 24px;font-family:Lora,Georgia,serif}"
+            ".hcard .o{font-family:Inter,sans-serif;font-weight:800;font-size:17px;letter-spacing:.14em;text-transform:uppercase;color:#a12a22;"
+            "border-bottom:2px solid #1c1a18;padding-bottom:8px;margin-bottom:12px;display:flex;justify-content:space-between}"
+            ".hcard .t{font-weight:700;line-height:1.15}</style>")
+    W = 1080 if v else 1920
+    pos_h = [(120, 150, -4), (1040, 120, 3), (560, 330, -2), (180, 560, 2), (1060, 520, -3), (620, 640, 4)]
+    pos_v = [(60, 290, -3), (260, 430, 3), (40, 570, -2), (280, 710, 2), (70, 850, -3), (260, 990, 3)]
+    pos = pos_v if v else pos_h
+    out = [css_]
+    t0 = s.get("start", 0.4)
+    if buried:
+        bx, by = (140, 760) if v else (650, 420)
+        out.append(f"<div class='hcard' style='left:{bx}px;top:{by}px;width:{800 if v else 640}px;--r:rotate(0deg);z-index:1;"
+                   f"animation:hdrop .7s cubic-bezier(.2,.9,.3,1.1) both, bury 1.2s ease {t0 + 1.2 + .7 * len(items):.2f}s both;"
+                   f"animation-delay:calc(var(--t0)*-1s + {t0:.2f}s), calc(var(--t0)*-1s + {t0 + 1.2 + .7 * len(items):.2f}s)'>"
+                   f"<div class='o'><span>{e(buried['outlet'])}</span><span>{e(buried.get('date', ''))}</span></div>"
+                   f"<div class='t' style='font-size:{36 if v else 34}px'>{e(buried['text'])}</div></div>")
+        t0 += 1.4
+    for i, it in enumerate(items):
+        x, y, r = pos[i % len(pos)]
+        w = 760 if v else 760
+        out.append(f"<div class='hcard' style='left:{x}px;top:{y}px;width:{w}px;--r:rotate({r}deg);z-index:{2 + i};"
+                   f"animation:hdrop .6s cubic-bezier(.2,.9,.3,1.2) both;animation-delay:calc(var(--t0)*-1s + {t0 + .7 * i:.2f}s)'>"
+                   f"<div class='o'><span>{e(it['outlet'])}</span><span>{e(it.get('date', ''))}</span></div>"
+                   f"<div class='t' style='font-size:{40 if v else 40}px'>{e(it['text'])}</div></div>")
+    if s.get("note"):
+        out.append(f"<div class='kicker' style='position:absolute;{'top:215px;left:0;right:0;text-align:center' if v else 'left:80px;bottom:200px'};z-index:20;"
+                   f"font-size:{40 if v else 38}px;text-shadow:0 3px 14px #000'>{e(s['note'])}</div>")
+    return "".join(out)
+
+
+THEMES["sorrow"] = {
+    # Storybook dusk: muted blue-violet night, candle gold, rose; serif headings, handwritten kickers, softened photos
+    "colors": {"bg": "#141821", "panel": "#1f2533", "land": "#3a4254", "land_line": "#141821",
+               "neighbour": "#1a1f2b", "neighbour_line": "#2b3243", "muted": "#cfc7bb", "gold": "#e8b46a",
+               "red": "#c96a6a", "teal": "#6f9aa8", "text": "#f3ede4"},
+    "shade": "20,24,33",
+    "css": """
+@font-face {{ font-family: Lora; src: url('file://{fonts}/lora-latin-600-normal.woff2'); font-weight: 600; }}
+@font-face {{ font-family: Lora; src: url('file://{fonts}/lora-latin-700-normal.woff2'); font-weight: 700 900; }}
+@font-face {{ font-family: Lora; src: url('file://{fonts}/lora-latin-400-italic.woff2'); font-style: italic; }}
+@font-face {{ font-family: Caveat; src: url('file://{fonts}/caveat-latin-700-normal.woff2'); font-weight: 700; }}
+h1, h2 {{ font-family: Lora, Georgia, MM, serif !important; font-weight: 700 !important; letter-spacing: 0 !important; text-transform: none !important; }}
+.kicker {{ font-family: Caveat, Lora, MM, cursive !important; text-transform: none !important; letter-spacing: .01em !important;
+  font-size: 46px !important; color: #e8b46a !important; font-weight: 700 !important; }}
+.bgimg {{ filter: saturate(.72) sepia(.14) brightness(.9) contrast(1.04) !important; }}
+.amb {{ background: radial-gradient(circle at 75% 30%, rgba(232,180,106,.14), transparent 40%),
+        radial-gradient(circle at 20% 75%, rgba(111,154,168,.16), transparent 45%),
+        linear-gradient(160deg, #1d2232 0%, #141821 60%, #1b1720 100%) !important; }}
+.vignette {{ background: radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.7) 100%) !important; }}
+.hook {{ font-family: Lora, Georgia, MM, serif !important; font-weight: 700 !important; }}
+.hook span {{ background: none !important; color: #e8b46a !important; padding: 0 !important; }}
+.p {{ background: rgba(255,230,190,.45) !important; }}
+""",
+    "art": {"GOLD": "#e8b46a", "NAVY": "#141821", "PANEL": "#1f2533", "LAND": "#3a4254", "LINE": "#2f3647", "RED": "#c96a6a"},
+}
+
+
+THEMES["pop"] = {
+    # Edu-tainment documentary: full-bleed colour photos, bold display type, yellow marker highlights, handwritten notes,
+    # tape-label captions. No panels, no bullet lists: one idea on screen at a time.
+    "colors": {"bg": "#101317", "panel": "#1b2027", "land": "#3a4250", "land_line": "#101317",
+               "neighbour": "#181c22", "neighbour_line": "#2a303a", "muted": "#d3d8de", "gold": "#ffc93c",
+               "red": "#ff5a5f", "teal": "#3ec7c2", "text": "#fbfaf7"},
+    "shade": "12,14,18",
+    "css": """
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-Black.otf'); font-weight: 900; }}
+@font-face {{ font-family: InterDisplay; src: url('file://{fonts}/InterDisplay-ExtraBold.otf'); font-weight: 800; }}
+@font-face {{ font-family: Caveat; src: url('file://{fonts}/caveat-latin-700-normal.woff2'); font-weight: 700; }}
+h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif !important; font-weight: 900 !important; letter-spacing: -.01em !important; }}
+.kicker {{ font-family: Caveat, Inter, MM, cursive !important; text-transform: none !important; letter-spacing: .01em !important;
+  font-size: 50px !important; color: #ffc93c !important; font-weight: 700 !important; }}
+.bgimg {{ filter: saturate(1.08) contrast(1.06) brightness(.95) !important; }}
+.amb {{ background: radial-gradient(circle at 78% 28%, rgba(255,201,60,.16), transparent 38%),
+        radial-gradient(circle at 18% 78%, rgba(62,199,194,.14), transparent 44%),
+        linear-gradient(160deg, #1a1f27 0%, #101317 60%, #19141a 100%) !important; }}
+.hook {{ font-family: InterDisplay, Inter, MM, sans-serif !important; font-weight: 900 !important; text-shadow: 0 4px 18px rgba(0,0,0,.85) !important; }}
+.hook span {{ background: #ffc93c !important; color: #101317 !important; }}
+.capcard {{ background: #ffc93c !important; border-left: none !important; border-radius: 3px !important; backdrop-filter: none !important;
+  transform: rotate(-1.6deg); padding: 14px 26px 18px !important; box-shadow: 0 14px 40px rgba(0,0,0,.45); max-width: 700px !important; }}
+.capcard .kicker {{ color: #3a2a00 !important; font-size: 38px !important; }}
+.capcard h2 {{ color: #101317 !important; font-size: 42px !important; text-shadow: none !important; line-height: 1.08 !important; }}
+.p {{ background: rgba(255,225,150,.5) !important; }}
+""",
+    "art": {"GOLD": "#e8b46a", "NAVY": "#141821", "PANEL": "#1f2533", "LAND": "#3a4254", "LINE": "#2f3647", "RED": "#c96a6a"},
+}
+
+
+THEMES["punch"] = dict(THEMES["pop"])
+THEMES["punch"]["css"] = THEMES["pop"]["css"] + """
+@font-face {{ font-family: Lilita; src: url('file://{fonts}/lilita-one-latin-400-normal.woff2'); }}
+@font-face {{ font-family: Fredoka; src: url('file://{fonts}/fredoka-latin-700-normal.woff2'); font-weight: 700; }}
+/* Shorts style: one short phrase on screen at a time, playful type */
+h1, h2, .hook, .sbig, .cnt, .sval {{ font-family: Lilita, Fredoka, MM, sans-serif !important; font-weight: 400 !important; letter-spacing: .005em !important; }}
+.sbig {{ line-height: 1.08 !important; }}
+.slabel, .glab, .gsub, .ssearch, .cta, .btn {{ font-family: Fredoka, Inter, MM, sans-serif !important; }}
+.skick, .ssmall, .ckick, .kicker {{ display: none !important; }}
+.sbig {{ zoom: 1.15; }}
+.phonewrap div[style*='border-radius:26px'] {{ font-family: Fredoka, Inter, MM, sans-serif !important; font-size: 44px !important; line-height: 1.2 !important; }}
+"""
+
+
+# ---------------------------------------------------------------- story: full-bleed photo, one beat per narration line
+def _swords(text, d0=0.0, step=0.07):
+    """Kinetic words for story beats; *word* gets a yellow marker stroke that draws in."""
+    out, i = [], 0
+    for chunk in re.split(r"(\*[^*]+\*)", text):
+        if not chunk:
+            continue
+        hl = chunk.startswith("*")
+        for w in chunk.strip("*").split():
+            d = d0 + i * step
+            inner = f"<span class='mk' style='--d:{d + .25:.2f}s'>{e(w)}</span>" if hl else e(w)
+            span = f"<span class='w' style='--d:{d:.2f}s'>{inner}</span>"
+            if out and not w[0].isalnum() and w[0] not in "\"'(“$฿":
+                out[-1] += span
+            else:
+                out.append(span)
+            i += 1
+    return " ".join(out), d0 + i * step
+
+
+def _beat(b, v, go):
+    C = COLORS
+    kick = f"<div class='skick fu' style='--d:0s'>{e(b['kick'])}</div>" if b.get("kick") else ""
+    t_end = 0.25
+    body = ""
+    if "big" in b:
+        n = len(b["big"])
+        size = b.get("size") or ((96 if n < 34 else 80 if n < 60 else 66) if v else (118 if n < 30 else 98 if n < 52 else 80))
+        words, t_end = _swords(b["big"], .1)
+        body = f"<div class='sbig' style='font-size:{size}px'>{words}</div>"
+    elif "count" in b:
+        to, frm = int(b["count"]), int(b.get("from", 0))
+        num = f"<span class='cnt' style='--from:{frm};--to:{to};--n:{to}'></span>"
+        body = (f"<div class='snum'><span class='pre'>{e(b.get('pre', ''))}</span>{num}<span class='suf'>{e(b.get('suf', ''))}</span></div>"
+                f"<div class='slabel fu' style='--d:.5s'>{e(b.get('label', ''))}</div>")
+        t_end = .7
+    elif "value" in b:
+        n = len(b["value"])  # long words shrink to fit the text column
+        fs = b.get("vsize") or min(220 if v else 260, int((900 if v else 1240) / (0.5 * max(n, 1))))
+        body = (f"<div class='snum pp' style='font-size:{fs}px;color:{C.get(b.get('color', 'gold'), b.get('color'))}'>{e(b['value'])}</div>"
+                f"<div class='slabel fu' style='--d:.4s'>{e(b.get('label', ''))}</div>")
+        t_end = .6
+    elif "dots" in b:
+        lit, groups = b.get("lit", len(b["dots"])), b["dots"]
+        dots, k = [], 0
+        for gi, (cnt, col, _lab) in enumerate(groups):
+            for _ in range(cnt):
+                on = gi < lit
+                c = C.get(col, col) if on else "rgba(255,255,255,.42)"
+                anim = " dp" if (gi == lit - 1 or lit == 0 or b.get("all_pop")) else ""
+                dots.append(f"<i class='{anim.strip()}' style='background:{c};--d:{.1 + (k % 60) * .025:.3f}s'></i>")
+                k += 1
+        leg = "".join(f"<span class='{'fu' if gi == lit - 1 else ''}' style='--d:.5s'><i style='background:{C.get(col, col)}'></i>{e(lab)}</span>"
+                      for gi, (cnt, col, lab) in enumerate(groups) if gi < lit and lab)
+        body = (f"<div class='sbig' style='font-size:{78 if v else 92}px'>{_swords(b.get('title', ''), .05)[0]}</div>"
+                f"<div class='sdots' style='--cols:{b.get('cols', 9 if v else 14)}'>{''.join(dots)}</div>"
+                f"<div class='sleg'>{leg}</div>")
+        t_end = .6
+    elif "bars" in b:
+        mx = max(x[2] for x in b["bars"])
+        rows = "".join(
+            f"<div class='sbar'><div class='sbl'>{e(lab)}</div><div class='sbt'><div class='sbf' style='width:{val / mx * 100:.1f}%;"
+            f"background:{C.get(col, col)};--d:{.15 + i * .45:.2f}s'></div><div class='sbv fu' style='--d:{.6 + i * .45:.2f}s;color:{C.get(col, col)}'>{e(txt)}</div></div></div>"
+            for i, (lab, txt, val, col) in enumerate(b["bars"]))
+        body = f"<div class='sbars'>{rows}</div>"
+        t_end = 1.2
+    elif "search" in b:
+        q = b["search"]
+        body = (f"<div class='ssearch pp'><svg width='46' height='46' viewBox='0 0 46 46'><circle cx='19' cy='19' r='13' fill='none' stroke='#5f6368' stroke-width='5'/>"
+                f"<path d='M29,29 L41,41' stroke='#5f6368' stroke-width='5' stroke-linecap='round'/></svg>"
+                f"<span class='styped' style='--n:{len(q)}'>{e(q)}</span><i class='scaret'></i></div>")
+        t_end = .4 + len(q) * .045
+    elif "glyph" in b:
+        size = b.get("gsize", 400 if v else 440)
+        fam = b.get("font", "MM")
+        gw, gh = size * b.get("wmul", 1.25), size * 1.05
+        title = f"<div class='sbig' style='font-size:{b.get('size', 84 if v else 96)}px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        body = (f"{title}<svg class='sglyph' width='{gw:.0f}' height='{gh:.0f}' viewBox='0 0 {gw:.0f} {gh:.0f}'>"
+                f"<text x='50%' y='{size * b.get('base', .78):.0f}' text-anchor='middle' font-family='{fam},MM,sans-serif' font-size='{size}' "
+                f"class='gtxt'>{e(b['glyph'])}</text></svg>"
+                f"<div class='slabel fu' style='--d:1.4s'>{e(b.get('label', ''))}</div>")
+        t_end = 1.6
+    elif "glyphs" in b:
+        gl, lit = b["glyphs"], b.get("lit", len(b["glyphs"]))
+        cards = []
+        for i, (ch, fam, lab, sub) in enumerate(gl):
+            cls = ("gcur pp" if i == lit - 1 else "") + (" goff" if i >= lit else "")
+            cards.append(_gcard(ch, fam, lab, sub, cls))
+        sep = "<div class='garrow'>→</div>" if b.get("arrows") else ""
+        title = f"<div class='sbig' style='font-size:{b.get('size', 72 if v else 84)}px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        body = f"{title}<div class='grow{' many' if len(gl) > 4 else ''}'>{sep.join(cards)}</div>"
+        t_end = .7
+    elif "compose" in b:
+        parts = b["compose"]
+        cards = []
+        for i, (ch, lab) in enumerate(parts):
+            if i:
+                cards.append(f"<div class='garrow fu' style='--d:{i * .45 - .2:.2f}s'>{'+' if i < len(parts) - 1 else '='}</div>")
+            cards.append(f"<div class='fu' style='--d:{i * .45:.2f}s'>{_gcard(ch, 'MM', lab, '', 'gcur' if i == len(parts) - 1 else '')}</div>")
+        title = f"<div class='sbig' style='font-size:{b.get('size', 72 if v else 84)}px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        body = f"{title}<div class='grow'>{''.join(cards)}</div>"
+        t_end = len(parts) * .45
+    elif "img" in b:
+        # a framed picture (e.g. a historical map) with its title and era beside it
+        yrs = f"<div class='syears fu' style='--d:.35s'>{e(b['years'])}</div>" if b.get("years") else ""
+        ttl = f"<div class='sbig' style='font-size:{b.get('size', 70 if v else 76)}px'>{_swords(b['title'], .15)[0]}</div>" if b.get("title") else ""
+        body = (f"<div class='simg'><div class='simgf pp'><img src=\"file://{b['img']}\"></div>"
+                f"<div class='simgt'>{yrs}{ttl}@@REF@@</div></div>")
+        t_end = .8
+    elif "tree" in b:
+        # family tree: one card per generation, newest card pops in; "born" shows the birth name behind the famous one
+        cards, lit = b["tree"], b.get("lit", len(b["tree"]))
+        out = []
+        for i, c in enumerate(cards):
+            hid = " thid" if i >= lit else ""
+            cur = " tcur pp" if i == lit - 1 else ""
+            if i:
+                rel = c.get("rel", "son")
+                out.append(f"<div class='tarr{hid}'><span class='tai'>{'↓' if v else '→'}</span><span class='trel'>{e(rel)}</span></div>")
+            born = (f"<div class='tborn'><span>born</span> {e(c['born'])}</div>" if c.get("born") else "")
+            yr = f"<div class='tyr'>{e(c['yr'])}</div>" if c.get("yr") else ""
+            out.append(f"<div class='tcard{cur}{hid}'><div class='tnm'><div class='tn'>{e(c['n'])}</div>"
+                       f"<div class='tmy'>{e(c.get('my', ''))}</div>"
+                       f"{yr}</div>{born}</div>")
+        title = f"<div class='sbig' style='font-size:{b.get('size', 64 if v else 70)}px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        many = " many" if len(cards) > 4 else ""
+        body = f"{title}<div class='tree{many}'>{''.join(out)}</div>"
+        t_end = .7
+    elif "quote" in b:
+        words, t_end = _swords(b["quote"], .15, .05)
+        body = (f"<div class='squote'><span class='qm'>“</span>{words}</div>"
+                f"<div class='swho fu' style='--d:{t_end + .1:.2f}s'>— {e(b.get('who', ''))}</div>")
+    small = f"<div class='ssmall fu' style='--d:{t_end + .15:.2f}s'>{e(b['small'])}</div>" if b.get("small") else ""
+    ref = ""
+    if b.get("ref"):  # citation chip: "Author, _Title_, year" (underscores = italic title)
+        txt = re.sub(r"_([^_]+)_", r"<i>\1</i>", e(b["ref"]))
+        book = ("<svg width='30' height='26' viewBox='0 0 30 26'><path d='M2 4 Q8 1 15 5 Q22 1 28 4 V23 Q22 20 15 24 Q8 20 2 23 Z' fill='none' "
+                f"stroke='{C['gold']}' stroke-width='2.6' stroke-linejoin='round'/><path d='M15 5 V24' stroke='{C['gold']}' stroke-width='2.4'/></svg>")
+        ref = f"<div class='sref fu' style='--d:{t_end + .3:.2f}s'>{book}<span>{txt}</span></div>"
+    if "@@REF@@" in body:  # picture cards keep their credit beside the picture, clear of the subtitles
+        body, ref = body.replace("@@REF@@", ref), ""
+    return f"<div class='beat{' go' if go else ''}'>{kick}{body}{small}{ref}</div>"
+
+
+SCRIPT_FONTS = {"NBrahmi": "noto-sans-brahmi-brahmi-400-normal.woff2", "NGrantha": "noto-sans-grantha-grantha-400-normal.woff2",
+                "NThai": "noto-sans-thai-thai-700-normal.woff2", "NKhmer": "noto-sans-khmer-khmer-700-normal.woff2",
+                "NTamil": "noto-sans-tamil-tamil-700-normal.woff2", "NTibetan": "noto-serif-tibetan-tibetan-700-normal.woff2"}
+
+
+def _script_fonts():
+    return "".join(f"@font-face {{ font-family: {k}; src: url('file://{FONTS}/{f}'); }}" for k, f in SCRIPT_FONTS.items()
+                   if (FONTS / f).exists())
+
+
+def _gcard(ch, fam, lab, sub, cls=""):
+    return (f"<div class='gcard {cls}'><div class='gch' style=\"font-family:{fam},MM,sans-serif\">{e(ch)}</div>"
+            f"<div class='glab'>{e(lab)}</div>{f'<div class=gsub>{e(sub)}</div>' if sub else ''}</div>")
+
+
+def scene_story(s, v, state):
+    beats = s["items"]
+    i = (len(beats) if state is None else max(1, state)) - 1
+    go = bool(CTX.get("new") or CTX.get("enter"))
+    C = COLORS
+    align = "center" if v else "left"
+    box = ("left:64px;right:64px;top:210px;bottom:900px;align-items:center;text-align:center" if v else
+           f"left:120px;right:{s.get('right', 560)}px;top:120px;bottom:250px;align-items:flex-start;text-align:left")
+    tag = f"<div class='stag'>{e(s['tag'])}</div>" if s.get("tag") else ""
+    css_ = f"""<style>
+.story {{ position:absolute; {box}; display:flex; flex-direction:column; justify-content:center; }}
+.beat {{ display:flex; flex-direction:column; align-items:{'center' if v else 'flex-start'}; position:relative; }}
+.beat::before {{ content:''; position:absolute; z-index:-1; inset:{'-120px -140px' if v else '-140px -260px -140px -220px'};
+  background:radial-gradient(ellipse closest-side, rgba({SHADE},.72), rgba({SHADE},.45) 55%, rgba({SHADE},0)); }}
+.story {{ z-index:1; }}
+.stag {{ position:absolute; {'top:150px;left:0;right:0;text-align:center' if v else 'top:96px;left:120px'}; font-family:Caveat,Inter,MM,cursive;
+  font-size:{44 if v else 44}px; font-weight:700; color:{C['gold']}; text-shadow:0 3px 14px rgba(0,0,0,.8); }}
+.skick {{ font-family:Caveat,Inter,MM,cursive; font-weight:700; font-size:{50 if v else 54}px; color:{C['gold']}; margin-bottom:6px;
+  text-shadow:0 3px 14px rgba(0,0,0,.8); transform:rotate(-1.5deg); }}
+.sbig {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:900; line-height:1.02; letter-spacing:-.015em;
+  text-shadow:0 6px 34px rgba(0,0,0,.75), 0 2px 6px rgba(0,0,0,.6); max-width:{950 if v else 1250}px; }}
+.sbig .w, .squote .w {{ display:inline-block; }}
+.mk {{ position:relative; display:inline-block; color:#101317; text-shadow:none; padding:0 .08em; z-index:0; }}
+.mk::before {{ content:''; position:absolute; left:-.04em; right:-.04em; top:.12em; bottom:.02em; background:{C['gold']}; z-index:-1;
+  transform:skewX(-6deg) rotate(-1deg); border-radius:4px; transform-origin:left; }}
+.ssmall {{ font-size:{38 if v else 40}px; font-weight:600; line-height:1.3; color:#eef1f4; margin-top:26px; max-width:{900 if v else 1100}px;
+  text-shadow:0 3px 18px rgba(0,0,0,.85); }}
+.snum {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:900; font-size:{220 if v else 260}px; line-height:.95; color:{C['gold']};
+  letter-spacing:-.04em; text-shadow:0 10px 50px rgba(0,0,0,.6); }}
+.snum .pre, .snum .suf {{ font-size:.55em; vertical-align:.32em; }}
+.cnt {{ counter-reset:n var(--n); }} .cnt::after {{ content:counter(n); }}
+.slabel {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:800; font-size:{52 if v else 58}px; line-height:1.1; margin-top:14px;
+  max-width:{950 if v else 1150}px; text-shadow:0 4px 24px rgba(0,0,0,.8); }}
+.sdots {{ display:grid; grid-template-columns:repeat(var(--cols), {40 if v else 44}px); gap:{14 if v else 16}px; margin-top:34px; }}
+.sdots i {{ width:{40 if v else 44}px; height:{40 if v else 44}px; border-radius:50%; display:block; box-shadow:0 4px 14px rgba(0,0,0,.45); }}
+.sleg {{ display:flex; flex-wrap:wrap; gap:16px 34px; margin-top:30px; font-size:{36 if v else 38}px; font-weight:700; {'justify-content:center;' if v else ''}
+  text-shadow:0 3px 14px rgba(0,0,0,.85); }}
+.sleg i {{ display:inline-block; width:26px; height:26px; border-radius:50%; margin-right:12px; vertical-align:-3px; }}
+.sbars {{ width:{940 if v else 1180}px; }}
+.sbar {{ margin-bottom:36px; text-align:left; }}
+.sbl {{ font-size:{38 if v else 40}px; font-weight:700; margin-bottom:12px; text-shadow:0 3px 14px rgba(0,0,0,.85); }}
+.sbt {{ display:flex; align-items:center; gap:24px; }}
+.sbf {{ height:{70 if v else 78}px; border-radius:6px; transform-origin:left; box-shadow:0 8px 30px rgba(0,0,0,.45); }}
+.sbv {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:900; font-size:{64 if v else 74}px; white-space:nowrap; text-shadow:0 4px 20px rgba(0,0,0,.8); }}
+.squote {{ font-family:Caveat,Inter,MM,cursive; font-weight:700; font-size:{s.get('qsize', 84 if v else 96)}px; line-height:1.08; max-width:{960 if v else 1250}px;
+  text-shadow:0 5px 26px rgba(0,0,0,.85); position:relative; }}
+.qm {{ font-family:Caveat,cursive; color:{C['gold']}; font-size:1.5em; line-height:0; vertical-align:-.32em; margin-right:.06em; }}
+.swho {{ font-size:{34 if v else 34}px; font-weight:700; color:{C['gold']}; margin-top:24px; text-shadow:0 3px 14px rgba(0,0,0,.85); }}
+.go .w {{ animation:swp .5s cubic-bezier(.2,.9,.3,1.35) both; animation-delay:var(--d); }}
+.go .mk::before {{ animation:mkin .45s cubic-bezier(.3,.8,.3,1) both; animation-delay:var(--d); }}
+.go .fu {{ animation:sfu .6s cubic-bezier(.2,.8,.2,1) both; animation-delay:var(--d); }}
+.go .pp {{ animation:pop .7s cubic-bezier(.2,.9,.3,1.25) both; }}
+.go .cnt {{ animation:count 1.5s .1s cubic-bezier(.15,.8,.25,1) both; }}
+.go .snum {{ animation:pop .6s cubic-bezier(.2,.9,.3,1.25) both; }}
+.go .dp {{ animation:dpop .45s cubic-bezier(.2,.9,.3,1.5) both; animation-delay:var(--d); }}
+.go .sbf {{ animation:grow .9s cubic-bezier(.2,.8,.2,1) both; animation-delay:var(--d); }}
+.go .skick {{ animation:sfu .5s both; }}
+{_script_fonts()}
+.ssearch {{ display:flex; align-items:center; gap:22px; background:#fff; color:#202124; border-radius:60px; padding:{'22px 30px' if v else '26px 40px'};
+  width:{900 if v else 1120}px; max-width:100%; margin-top:26px; box-shadow:0 18px 60px rgba(0,0,0,.5); font-family:Inter,sans-serif; font-size:{40 if v else 46}px; font-weight:500; }}
+.styped {{ white-space:nowrap; overflow:hidden; display:inline-block; }}
+.go .styped {{ animation:typing calc(var(--n) * .045s) .4s steps(30) both; }}
+@keyframes typing {{ from {{ max-width:0; }} to {{ max-width:100%; }} }}
+.scaret {{ display:inline-block; width:4px; height:1.1em; background:#1a73e8; margin-left:-14px; animation:blink 1s steps(1) infinite; }}
+@keyframes blink {{ 50% {{ opacity:0; }} }}
+.sglyph {{ display:block; margin:6px 0 -10px; overflow:visible; {'margin-left:auto;margin-right:auto;' if v else 'margin-left:-30px;'} }}
+.gtxt {{ fill:{C['text']}; stroke:{C['gold']}; stroke-width:4; stroke-dasharray:5200; stroke-dashoffset:0; paint-order:stroke;
+  filter:drop-shadow(0 10px 40px rgba(0,0,0,.55)); }}
+.go .gtxt {{ animation:gdraw 2.4s .1s cubic-bezier(.4,0,.2,1) both, gfill .9s 1.1s ease-out both; }}
+@keyframes gdraw {{ from {{ stroke-dashoffset:5200; }} }}
+@keyframes gfill {{ from {{ fill-opacity:0; stroke-width:7; }} }}
+.grow {{ display:flex; flex-wrap:wrap; gap:{16 if v else 18}px; align-items:center; margin-top:30px; {'justify-content:center;' if v else ''} }}
+.gcard {{ width:{200 if v else 196}px; padding:16px 10px 16px; border-radius:18px; background:rgba({SHADE},.72); border:2px solid rgba(255,255,255,.14);
+  text-align:center; box-shadow:0 14px 40px rgba(0,0,0,.4); }}
+.gcard.gcur {{ border-color:{C['gold']}; background:rgba({SHADE},.86); }}
+.gcard.goff {{ opacity:.16; }}
+{'.grow.many { gap:12px; } .grow.many .gcard { width:142px; padding:12px 4px; } .grow.many .gch { font-size:86px; height:112px; }' if v else ''}
+.gch {{ font-size:{116 if v else 112}px; line-height:1.25; height:{150 if v else 144}px; display:flex; align-items:center; justify-content:center; color:{C['text']}; }}
+.gcur .gch {{ color:{C['gold']}; }}
+.glab {{ font-family:InterDisplay,Inter,MM,sans-serif; font-weight:800; font-size:{28 if v else 28}px; margin-top:6px; }}
+.gsub {{ font-size:{22 if v else 22}px; color:{C['muted']}; margin-top:2px; }}
+.garrow {{ font-family:InterDisplay,Inter,sans-serif; font-weight:900; font-size:{54 if v else 60}px; color:{C['gold']}; }}
+.tree {{ display:flex; flex-direction:{'column' if v else 'row'}; align-items:center; margin-top:{18 if v else 34}px; gap:{4 if v else 6}px; }}
+.tcard {{ background:rgba({SHADE},.84); border:3px solid rgba(255,255,255,.16); border-radius:24px; box-shadow:0 14px 40px rgba(0,0,0,.45);
+  {'width:820px; padding:14px 30px; display:flex; align-items:center; justify-content:space-between; gap:20px;' if v else 'width:262px; padding:22px 14px; text-align:center;'} }}
+.tcard.tcur {{ border-color:{C['gold']}; background:rgba({SHADE},.94); }}
+.tn {{ font-family:Lilita,InterDisplay,Inter,MM,sans-serif; font-weight:900; font-size:{58 if v else 46}px; line-height:1.05; color:{C['text']}; text-align:{'left' if v else 'center'}; }}
+.tcur .tn {{ color:{C['gold']}; }}
+.tmy {{ font-family:MM,sans-serif; font-weight:700; font-size:{34 if v else 30}px; line-height:1.6; color:{C['muted']}; text-align:{'left' if v else 'center'}; }}
+.tborn {{ font-family:Fredoka,Inter,MM,sans-serif; font-weight:700; font-size:{38 if v else 32}px; color:{C['text']}; white-space:nowrap;
+  {'text-align:right;' if v else 'margin-top:12px;'} }}
+.tborn span {{ display:{'block' if v else 'block'}; font-size:.62em; color:{C['teal']}; text-transform:uppercase; letter-spacing:.12em; }}
+.tarr {{ display:flex; {'flex-direction:row; gap:14px; height:58px;' if v else 'flex-direction:column; width:76px;'} align-items:center; justify-content:center;
+  font-family:Fredoka,Inter,sans-serif; font-weight:700; color:{C['gold']}; text-shadow:0 3px 12px rgba(0,0,0,.85); }}
+.tai {{ font-size:{44 if v else 52}px; line-height:1; }}
+.trel {{ font-size:{30 if v else 24}px; text-align:center; line-height:1.1; }}
+.thid {{ visibility:hidden; }}
+.tyr {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{28 if v else 24}px; color:{C['gold']}; text-align:{'left' if v else 'center'}; margin-top:2px; }}
+.simg {{ display:flex; flex-direction:{'column' if v else 'row'}; align-items:center; gap:{30 if v else 56}px; }}
+.simgf {{ background:#f6efe0; padding:14px; border-radius:10px; box-shadow:0 24px 70px rgba(0,0,0,.6); transform:rotate(-1.5deg); flex:none; }}
+.simgf img {{ display:block; max-height:{s.get('img_h', 760 if v else 560)}px; max-width:{900 if v else 760}px; }}
+.simgt {{ display:flex; flex-direction:column; align-items:{'center' if v else 'flex-start'}; gap:12px; max-width:{950 if v else 640}px; }}
+.syears {{ font-family:Lilita,InterDisplay,Inter,sans-serif; font-size:{62 if v else 66}px; color:{C['gold']}; background:rgba({SHADE},.88);
+  padding:6px 24px; border-radius:12px; text-shadow:none; }}
+.sref {{ display:flex; align-items:center; gap:14px; margin-top:{26 if v else 30}px; padding:{'10px 22px' if v else '10px 24px'}; border-radius:14px;
+  background:rgba({SHADE},.86); border-left:6px solid {C['gold']}; font-family:Fredoka,Inter,MM,sans-serif; font-weight:700;
+  font-size:{30 if v else 30}px; line-height:1.2; color:#eef1f4; max-width:{900 if v else 1200}px; box-shadow:0 8px 26px rgba(0,0,0,.4); text-align:left; }}
+.sref svg {{ flex:none; }}
+.sref i {{ color:{C['gold']}; }}
+.tree.many .tcard {{ {'padding:8px 26px;' if v else 'width:232px;'} }}
+.tree.many .tarr {{ {'height:44px;' if v else 'width:56px;'} }}
+.tree.many .tn {{ font-size:{50 if v else 40}px; }}
+@keyframes swp {{ from {{ opacity:0; transform:translateY(.45em) scale(.8); }} }}
+@keyframes mkin {{ from {{ transform:skewX(-6deg) rotate(-1deg) scaleX(0); }} }}
+@keyframes sfu {{ from {{ opacity:0; transform:translateY(26px); }} }}
+@keyframes dpop {{ 0% {{ opacity:0; transform:scale(0); }} 70% {{ transform:scale(1.25); }} }}
+</style>"""
+    return css_ + tag + f"<div class='story'>{_beat(beats[i], v, go)}</div>"

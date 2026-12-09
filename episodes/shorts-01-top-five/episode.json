@@ -1,0 +1,1095 @@
+{
+ "id": "shorts-01-top-five",
+ "title": "Shorts pack 01: top five ideas",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "theme": "punch",
+ "subtitle_en_chunk": 30,
+ "subtitle_chunk": 22,
+ "subtitle_my_bold": true,
+ "author_intro": false,
+ "short_endcard_kicker": "Follow for more",
+ "standard_outro": false,
+ "music": {
+  "style": "pulse",
+  "level_lufs": -27
+ },
+ "subtitle_scale": 1.3,
+ "subtitle_my_scale": 3.0,
+ "subtitle_v_margins": [
+  670,
+  400
+ ],
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Can a passport become *useless* overnight?"
+    }
+   ],
+   "bg": {
+    "src": "images/chiangmai_gate.jpg",
+    "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Tha Phae Gate 1.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tha_Phae_Gate_1.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Can a passport become useless overnight?",
+     "my": "နိုင်ငံကူးလက်မှတ်တစ်ခုဟာ တစ်ညတည်းနဲ့ အသုံးမဝင်တော့ဘဲ ဖြစ်သွားနိုင်သလား။"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Renewals *stuck*"
+    },
+    {
+     "big": "Some types *paused*"
+    },
+    {
+     "big": "So what *changed*?"
+    }
+   ],
+   "bg": {
+    "src": "images/chiangmai_gate.jpg",
+    "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Tha Phae Gate 1.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tha_Phae_Gate_1.jpg",
+    "dim": 0.42
+   },
+   "lines": [
+    {
+     "en": "This year, many Myanmar workers abroad found their passport renewals stuck.",
+     "my": "ဒီနှစ်မှာ ပြည်ပရောက် မြန်မာအလုပ်သမား အများအပြားရဲ့ နိုင်ငံကူးလက်မှတ် သက်တမ်းတိုးခြင်းတွေ ပိတ်မိနေခဲ့ပါတယ်။"
+    },
+    {
+     "en": "Some types were paused. Others suddenly needed approval from Nay Pyi Taw.",
+     "my": "အမျိုးအစားအချို့ကို ရပ်ဆိုင်းထားပြီး အချို့မှာ ရုတ်တရက် နေပြည်တော်ရဲ့ ခွင့်ပြုချက် လိုအပ်လာပါတယ်။",
+     "say": "Some types were paused. Others suddenly needed approval from Nay Pyi Daw."
+    },
+    {
+     "en": "So what changed?",
+     "my": "ဒါဆို ဘာတွေ ပြောင်းသွားတာလဲ။"
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "March 2026: a *new law*"
+    },
+    {
+     "big": "Approve, refuse, *cancel*"
+    },
+    {
+     "big": "*Digital ID* required"
+    },
+    {
+     "count": 25,
+     "suf": "%",
+     "label": "of your salary, sent home"
+    }
+   ],
+   "bg": {
+    "src": "images/border_post.jpg",
+    "credit": "Slleong / CC0 (Wikimedia Commons)",
+    "credit_full": "Chiang Saen Immigration Myanmar Crossing 3.jpg by Slleong, CC0, https://commons.wikimedia.org/wiki/File:Chiang_Saen_Immigration_Myanmar_Crossing_3.jpg",
+    "dim": 0.56
+   },
+   "lines": [
+    {
+     "en": "First, a new Passport Law, passed in March 2026, replaced the old law from 1920.",
+     "my": "ပထမအချက်က ၂၀၂၆ မတ်လမှာ ပြဋ္ဌာန်းခဲ့တဲ့ နိုင်ငံကူးလက်မှတ်ဥပဒေ အသစ်က ၁၉၂၀ ပြည့်နှစ် ဥပဒေဟောင်းကို အစားထိုးခဲ့ပါတယ်။",
+     "say": "First, a new Passport Law, passed in March twenty twenty-six, replaced the old law from nineteen twenty."
+    },
+    {
+     "en": "A central board can now approve, refuse, restrict or cancel passports.",
+     "my": "ဗဟိုအဖွဲ့တစ်ခုက နိုင်ငံကူးလက်မှတ်တွေကို ခွင့်ပြု၊ ငြင်းပယ်၊ ကန့်သတ် ဒါမှမဟုတ် ပယ်ဖျက်နိုင်ပါပြီ။"
+    },
+    {
+     "en": "Applicants also need a number from the new digital ID system.",
+     "my": "လျှောက်ထားသူတွေဟာ ဒစ်ဂျစ်တယ် မှတ်ပုံတင်စနစ်သစ်က နံပါတ်တစ်ခုလည်း လိုအပ်ပါတယ်။"
+    },
+    {
+     "en": "And some embassies ask workers renewing a job passport to prove they sent a quarter of their salary home, through approved banks.",
+     "my": "သံရုံးအချို့က အလုပ်သမား နိုင်ငံကူးလက်မှတ် သက်တမ်းတိုးသူတွေကို လစာရဲ့ လေးပုံတစ်ပုံကို ခွင့်ပြုထားတဲ့ ဘဏ်တွေကနေ အိမ်ကို ပို့ခဲ့ကြောင်း သက်သေပြခိုင်းပါတယ်။"
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "More *control* over people abroad"
+    },
+    {
+     "big": "Rules change *overnight*"
+    },
+    {
+     "big": "Never pay a *broker*"
+    }
+   ],
+   "bg": {
+    "src": "images/maesot_border.jpg",
+    "credit": "咽頭べさ / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Thailand, Burma Mae Sot border.jpg by 咽頭べさ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thailand,_Burma_Mae_Sot_border.jpg",
+    "dim": 0.43
+   },
+   "lines": [
+    {
+     "en": "Rights monitors say the new rules give the junta more control over people abroad: who can travel, who can work, and who can be tracked.",
+     "my": "လူ့အခွင့်အရေး စောင့်ကြည့်သူတွေက စည်းမျဉ်းသစ်တွေဟာ ပြည်ပရောက်သူတွေအပေါ် စစ်ကောင်စီကို ထိန်းချုပ်မှု ပိုပေးတယ်လို့ ဆိုပါတယ်။ ဘယ်သူ ခရီးသွားနိုင်မလဲ၊ ဘယ်သူ အလုပ်လုပ်နိုင်မလဲ၊ ဘယ်သူ့ကို ခြေရာခံနိုင်မလဲ ဆိုတာပါ။"
+    },
+    {
+     "en": "And the rules can change again overnight. Always check your embassy's latest notice.",
+     "my": "စည်းမျဉ်းတွေက တစ်ညတည်းနဲ့ ထပ်ပြောင်းနိုင်ပါတယ်။ သံရုံးရဲ့ နောက်ဆုံးထုတ်ပြန်ချက်ကို အမြဲ စစ်ဆေးပါ။"
+    },
+    {
+     "en": "And never pay a broker who promises a shortcut.",
+     "my": "အမြန်လမ်း ကတိပေးတဲ့ ပွဲစားကို ဘယ်တော့မှ ငွေမပေးပါနဲ့။"
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "A *right*, or a privilege?"
+    }
+   ],
+   "bg": {
+    "src": "images/border_post.jpg",
+    "credit": "Slleong / CC0 (Wikimedia Commons)",
+    "credit_full": "Chiang Saen Immigration Myanmar Crossing 3.jpg by Slleong, CC0, https://commons.wikimedia.org/wiki/File:Chiang_Saen_Immigration_Myanmar_Crossing_3.jpg",
+    "dim": 0.49
+   },
+   "lines": [
+    {
+     "en": "So here's the question: should a passport be a right, or a privilege? Tell me in the comments.",
+     "my": "ဒါဆို မေးခွန်းက - နိုင်ငံကူးလက်မှတ်ဟာ အခွင့်အရေးလား၊ အထူးခံစားခွင့်လား။ Comment မှာ ပြောပြပါ။"
+    }
+   ],
+   "part": "end"
+  },
+  {
+   "type": "phone",
+   "kicker": "Too good to be true",
+   "heading": "A job ad",
+   "bg": {
+    "src": "images/scam_13.jpg",
+    "credit": "Paingpeace / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Myanmar Thailand Border Myawaddy.jpg by Paingpeace, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Myanmar_Thailand_Border_Myawaddy.jpg",
+    "dim": 0.5
+   },
+   "reveal": true,
+   "reveal_at": [
+    0,
+    0,
+    0
+   ],
+   "messages": [
+    {
+     "text": "$1,500 a month. No experience!"
+    },
+    {
+     "text": "Free flight. Start next week."
+    },
+    {
+     "text": "Telegram only."
+    }
+   ],
+   "lines": [
+    {
+     "en": "Would you take a job that pays this much?",
+     "my": "ဒီလောက် လစာပေးတဲ့ အလုပ်ကို သင် လက်ခံမလား။"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "It looks like a *dream*"
+    },
+    {
+     "big": "Thousands said *yes*"
+    },
+    {
+     "big": "Locked *inside*. How?"
+    }
+   ],
+   "bg": {
+    "src": "images/scam_13.jpg",
+    "credit": "Paingpeace / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Myanmar Thailand Border Myawaddy.jpg by Paingpeace, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Myanmar_Thailand_Border_Myawaddy.jpg",
+    "dim": 0.43
+   },
+   "lines": [
+    {
+     "en": "It looks like a dream: fifteen hundred dollars a month, no experience, and a free flight.",
+     "my": "အိပ်မက်လိုပါပဲ။ တစ်လ ဒေါ်လာ ၁,၅၀၀၊ အတွေ့အကြုံ မလို၊ လေယာဉ်လက်မှတ် အခမဲ့။"
+    },
+    {
+     "en": "Thousands of people said yes to ads like this.",
+     "my": "ဒီလိုကြော်ငြာတွေကို လူထောင်ပေါင်းများစွာ လက်ခံခဲ့ကြပါတယ်။"
+    },
+    {
+     "en": "Many ended up locked inside guarded compounds. How does that happen?",
+     "my": "အများအပြားဟာ အစောင့်အကြပ်ထားတဲ့ ခြံဝင်းတွေထဲမှာ ပိတ်မိသွားခဲ့ကြပါတယ်။ ဒါ ဘယ်လိုဖြစ်တာလဲ။"
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Hundreds of *thousands* trafficked"
+    },
+    {
+     "big": "Recruited by *fake ads*"
+    },
+    {
+     "big": "Even *fake* interviews"
+    },
+    {
+     "big": "Passports *taken*"
+    }
+   ],
+   "bg": {
+    "src": "images/scam_16.jpg",
+    "credit": "Angshu2193 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwe Kokko Scam City, Myawaddy, Myanmar.jpg by Angshu2193, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwe_Kokko_Scam_City,_Myawaddy,_Myanmar.jpg",
+    "dim": 0.43
+   },
+   "lines": [
+    {
+     "en": "UN investigators say criminal gangs have trafficked hundreds of thousands of people into online scam centres in Southeast Asia, including on the Myanmar border.",
+     "my": "ရာဇဝတ်ဂိုဏ်းတွေဟာ မြန်မာနယ်စပ် အပါအဝင် အရှေ့တောင်အာရှရှိ အွန်လိုင်းလိမ်လည်ရေး စင်တာတွေထဲကို လူ သိန်းပေါင်းများစွာ လူကုန်ကူးခဲ့တယ်လို့ ကုလသမဂ္ဂ စုံစမ်းစစ်ဆေးသူတွေက ဆိုပါတယ်။"
+    },
+    {
+     "en": "Most were recruited through fake job ads on social media.",
+     "my": "အများစုကို ဆိုရှယ်မီဒီယာပေါ်က အလုပ်ကြော်ငြာအတုတွေကနေ စည်းရုံးခေါ်ယူခဲ့ပါတယ်။"
+    },
+    {
+     "en": "Some even went through several online interviews, to make the job look real.",
+     "my": "အချို့ဆိုရင် အလုပ်က အစစ်လို့ ထင်အောင် အွန်လိုင်း အင်တာဗျူး အကြိမ်ကြိမ်တောင် ဖြေခဲ့ရပါတယ်။"
+    },
+    {
+     "en": "Then their passports were taken, and they were forced to scam others.",
+     "my": "ပြီးတော့ သူတို့ရဲ့ နိုင်ငံကူးလက်မှတ်တွေကို သိမ်းယူပြီး အခြားသူတွေကို အတင်းအကျပ် လိမ်လည်ခိုင်းခဲ့ပါတယ်။"
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Big pay, *no* experience"
+    },
+    {
+     "big": "Chat apps *only*"
+    },
+    {
+     "big": "Free flight. Leave *now*."
+    },
+    {
+     "big": "They keep your *passport*"
+    }
+   ],
+   "bg": {
+    "src": "images/scam_16.jpg",
+    "credit": "Angshu2193 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwe Kokko Scam City, Myawaddy, Myanmar.jpg by Angshu2193, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwe_Kokko_Scam_City,_Myawaddy,_Myanmar.jpg",
+    "dim": 0.46
+   },
+   "lines": [
+    {
+     "en": "Researchers see the same red flags again and again. Big pay, with no experience needed.",
+     "my": "သုတေသီတွေဟာ တူညီတဲ့ သတိပေးလက္ခဏာတွေကို ထပ်ခါထပ်ခါ တွေ့ရပါတယ်။ လစာများပြီး အတွေ့အကြုံ မလိုခြင်း။"
+    },
+    {
+     "en": "Contact through chat apps only, with no real office and no contract.",
+     "my": "Chat app တွေကနေသာ ဆက်သွယ်ပြီး ရုံးအစစ် မရှိ၊ စာချုပ် မရှိခြင်း။"
+    },
+    {
+     "en": "A free flight, and pressure to leave fast, to a place that changes at the border.",
+     "my": "လေယာဉ်လက်မှတ် အခမဲ့ပေးပြီး မြန်မြန်ထွက်ဖို့ ဖိအားပေးခြင်း၊ နယ်စပ်ရောက်မှ နေရာပြောင်းသွားခြင်း။"
+    },
+    {
+     "en": "And anyone who wants to keep your passport.",
+     "my": "ပြီးတော့ သင့်နိုင်ငံကူးလက်မှတ်ကို သိမ်းထားချင်သူ မည်သူမဆို။"
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Would *you* spot the trap?"
+    }
+   ],
+   "bg": {
+    "src": "images/scam_13.jpg",
+    "credit": "Paingpeace / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Myanmar Thailand Border Myawaddy.jpg by Paingpeace, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Myanmar_Thailand_Border_Myawaddy.jpg",
+    "dim": 0.49
+   },
+   "lines": [
+    {
+     "en": "If a friend sent you this ad, would you spot the trap? Share this with someone job hunting.",
+     "my": "သူငယ်ချင်းတစ်ယောက်က ဒီကြော်ငြာကို ပို့လာရင် ထောင်ချောက်ကို သင် သိနိုင်မလား။ အလုပ်ရှာနေသူ တစ်ယောက်ယောက်ကို ဒါကို မျှဝေပေးပါ။"
+    }
+   ],
+   "part": "end"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Legal *and* illegal at once?"
+    }
+   ],
+   "bg": {
+    "src": "images/maesot_town.jpg",
+    "credit": "Mozhar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Mae Sot, Mae Sot District, Tak 63110, Thailand - panoramio (1).jpg by Mozhar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mae_Sot,_Mae_Sot_District,_Tak_63110,_Thailand_-_panoramio_(1).jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Can you be legal and illegal at the same time?",
+     "my": "တစ်ချိန်တည်းမှာ တရားဝင်ရော တရားမဝင်ရော ဖြစ်နိုင်သလား။"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Papers, and still *arrested*"
+    },
+    {
+     "big": "Or no papers at *all*"
+    },
+    {
+     "big": "*Three* documents"
+    }
+   ],
+   "bg": {
+    "src": "images/maesot_town.jpg",
+    "credit": "Mozhar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Mae Sot, Mae Sot District, Tak 63110, Thailand - panoramio (1).jpg by Mozhar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mae_Sot,_Mae_Sot_District,_Tak_63110,_Thailand_-_panoramio_(1).jpg",
+    "dim": 0.43
+   },
+   "lines": [
+    {
+     "en": "Many Myanmar workers in Thailand carry papers, and still get arrested.",
+     "my": "ထိုင်းရှိ မြန်မာအလုပ်သမား အများအပြားဟာ စာရွက်စာတမ်း ကိုင်ထားပေမယ့် အဖမ်းခံရဆဲပါ။"
+    },
+    {
+     "en": "Others can't get papers at all.",
+     "my": "အချို့ကတော့ စာရွက်စာတမ်း လုံးဝ မရနိုင်ကြပါဘူး။"
+    },
+    {
+     "en": "The confusion starts with three documents: a passport, a CI, and a pink card.",
+     "my": "ရှုပ်ထွေးမှုက စာရွက်စာတမ်း သုံးမျိုးကနေ စပါတယ်။ နိုင်ငံကူးလက်မှတ်၊ CI နဲ့ ပန်းရောင်ကတ်။",
+     "say": "The confusion starts with three documents: a passport, a C I, and a pink card."
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "*Passport*: from Myanmar"
+    }
+   ],
+   "bg": {
+    "src": "images/chiangmai_gate.jpg",
+    "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Tha Phae Gate 1.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Tha_Phae_Gate_1.jpg",
+    "dim": 0.42
+   },
+   "lines": [
+    {
+     "en": "A passport comes from the Myanmar government. You need it for a visa, and to travel.",
+     "my": "နိုင်ငံကူးလက်မှတ်ကို မြန်မာအစိုးရက ထုတ်ပေးပါတယ်။ ဗီဇာရဖို့နဲ့ ခရီးသွားဖို့ လိုအပ်ပါတယ်။"
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "cartoon",
+   "cartoon": "cicentre",
+   "kicker": "CI",
+   "heading": "Certificate of Identity",
+   "lines": [
+    {
+     "en": "A CI, or Certificate of Identity, is issued by the Myanmar embassy, at CI centres in Thailand.",
+     "my": "CI ခေါ် Certificate of Identity ကို ထိုင်းနိုင်ငံရှိ CI စင်တာတွေမှာ မြန်မာသံရုံးက ထုတ်ပေးပါတယ်။",
+     "say": "A C I, or Certificate of Identity, is issued by the Myanmar embassy, at C I centres in Thailand."
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "*Pink card*: a Thai card"
+    },
+    {
+     "big": "*Two* governments. Three papers."
+    }
+   ],
+   "bg": {
+    "src": "images/maesot_border.jpg",
+    "credit": "咽頭べさ / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Thailand, Burma Mae Sot border.jpg by 咽頭べさ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thailand,_Burma_Mae_Sot_border.jpg",
+    "dim": 0.42
+   },
+   "lines": [
+    {
+     "en": "And a pink card is a Thai registration card, tied to a work permit, mainly for manual jobs.",
+     "my": "ပန်းရောင်ကတ်ကတော့ အလုပ်လုပ်ခွင့်နဲ့ ချိတ်ဆက်ထားတဲ့ ထိုင်းမှတ်ပုံတင်ကတ် ဖြစ်ပြီး အဓိကအားဖြင့် ကာယလုပ်ငန်းတွေအတွက် ဖြစ်ပါတယ်။"
+    },
+    {
+     "en": "That's three papers, from two different governments, each with its own rules.",
+     "my": "ဒါဟာ မတူညီတဲ့ အစိုးရနှစ်ခုက ထုတ်ပေးတဲ့ စာရွက်စာတမ်း သုံးမျိုးဖြစ်ပြီး တစ်ခုချင်းစီမှာ ကိုယ်ပိုင်စည်းမျဉ်းတွေ ရှိပါတယ်။"
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Many cards were *fake*"
+    },
+    {
+     "big": "Checked against *databases*"
+    },
+    {
+     "big": "Ask *legal aid*, not a broker"
+    }
+   ],
+   "bg": {
+    "src": "images/maesot_border.jpg",
+    "credit": "咽頭べさ / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Thailand, Burma Mae Sot border.jpg by 咽頭べさ, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thailand,_Burma_Mae_Sot_border.jpg",
+    "dim": 0.46
+   },
+   "lines": [
+    {
+     "en": "Human Rights Watch found that many cards Myanmar workers paid for turned out to be fake.",
+     "my": "မြန်မာအလုပ်သမားတွေ ငွေပေးပြီး ရခဲ့တဲ့ ကတ်အများအပြားဟာ အတုဖြစ်နေတာကို Human Rights Watch က တွေ့ရှိခဲ့ပါတယ်။"
+    },
+    {
+     "en": "CI applicants are checked against the junta's databases, so many activists can't get one.",
+     "my": "CI လျှောက်ထားသူတွေကို စစ်ကောင်စီရဲ့ ဒေတာဘေ့စ်တွေနဲ့ စစ်ဆေးတဲ့အတွက် လှုပ်ရှားသူ အများအပြား မရနိုင်ကြပါဘူး။"
+    },
+    {
+     "en": "So before you pay anyone, ask a trusted legal aid group, not a broker.",
+     "my": "ဒါကြောင့် ဘယ်သူ့ကိုမဆို ငွေမပေးခင် ပွဲစားကို မမေးဘဲ ယုံကြည်ရတဲ့ ဥပဒေအကူအညီအဖွဲ့ကို မေးပါ။"
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Which was *hardest* to get?"
+    }
+   ],
+   "bg": {
+    "src": "images/maesot_town.jpg",
+    "credit": "Mozhar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Mae Sot, Mae Sot District, Tak 63110, Thailand - panoramio (1).jpg by Mozhar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mae_Sot,_Mae_Sot_District,_Tak_63110,_Thailand_-_panoramio_(1).jpg",
+    "dim": 0.49
+   },
+   "lines": [
+    {
+     "en": "Which of these three was hardest for you, or someone you know, to get? Tell me below.",
+     "my": "ဒီသုံးမျိုးထဲက ဘယ်ဟာက သင် ဒါမှမဟုတ် သင်သိတဲ့သူအတွက် ရဖို့ အခက်ဆုံးလဲ။ အောက်မှာ ပြောပြပါ။"
+    }
+   ],
+   "part": "end"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Did Myanmar *change* its name?"
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_sunrise.jpg",
+    "credit": "Mrsoethuaung / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Did Myanmar really change its name?",
+     "my": "မြန်မာနိုင်ငံက နာမည် တကယ် ပြောင်းခဲ့တာလား။"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1989: the world says *Myanmar*"
+    },
+    {
+     "big": "Some *refused*"
+    },
+    {
+     "big": "So which is *right*?"
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_sunrise.jpg",
+    "credit": "Mrsoethuaung / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "In 1989, the world started saying Myanmar instead of Burma.",
+     "my": "၁၉၈၉ မှာ ကမ္ဘာက Burma အစား Myanmar လို့ စခေါ်လာခဲ့ပါတယ်။",
+     "say": "In nineteen eighty-nine, the world started saying Myanmar instead of Burma."
+    },
+    {
+     "en": "Some countries refused. Even today, people argue about it.",
+     "my": "နိုင်ငံအချို့က ငြင်းဆန်ခဲ့ကြပါတယ်။ ယနေ့ထိ လူတွေ ငြင်းခုံနေကြဆဲပါ။"
+    },
+    {
+     "en": "So which name is right?",
+     "my": "ဒါဆို ဘယ်နာမည်က မှန်တာလဲ။"
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Here's the *twist*"
+    },
+    {
+     "big": "*Both* names are old"
+    },
+    {
+     "big": "Both mean the *Bamar*"
+    },
+    {
+     "big": "Only the *English* name changed"
+    },
+    {
+     "big": "Rangoon → *Yangon*"
+    }
+   ],
+   "bg": {
+    "src": "images/p02.jpg",
+    "credit": "Vyacheslav Argenberg / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Sagaing Hill, Panoramic view, Myanmar.jpg by Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sagaing_Hill,_Panoramic_view,_Myanmar.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Here's the twist.",
+     "my": "ဒီမှာ ထူးခြားချက် ရှိပါတယ်။"
+    },
+    {
+     "en": "In Burmese, both names are old. Myanma is the formal, written name. Bama is how people say it in everyday speech.",
+     "my": "မြန်မာဘာသာမှာ နာမည်နှစ်ခုလုံး ရှေးကတည်းက ရှိပါတယ်။ မြန်မာ က စာပေသုံး တရားဝင်နာမည်ဖြစ်ပြီး ဗမာ က နေ့စဉ်ပြောဆိုရာမှာ သုံးတဲ့နာမည် ဖြစ်ပါတယ်။",
+     "say": "In Burmese, both names are old. Myan-mah is the formal, written name. Bah-mah is how people say it in everyday speech."
+    },
+    {
+     "en": "And both words originally referred to the Bamar, the country's largest ethnic group.",
+     "my": "နာမည်နှစ်ခုလုံးဟာ မူလက နိုင်ငံရဲ့ အကြီးဆုံး လူမျိုးစုဖြစ်တဲ့ ဗမာလူမျိုးကို ရည်ညွှန်းခဲ့ပါတယ်။",
+     "say": "And both words originally referred to the Bah-mahr, the country's largest ethnic group."
+    },
+    {
+     "en": "In 1989, the military government only changed the English name, from the Union of Burma to the Union of Myanmar.",
+     "my": "၁၉၈၉ မှာ စစ်အစိုးရက အင်္ဂလိပ်အမည်ကိုသာ Union of Burma ကနေ Union of Myanmar သို့ ပြောင်းခဲ့တာပါ။",
+     "say": "In nineteen eighty-nine, the military government only changed the English name, from the Union of Burma to the Union of Myanmar."
+    },
+    {
+     "en": "The same law turned Rangoon into Yangon.",
+     "my": "အဲဒီဥပဒေကပဲ Rangoon ကို Yangon အဖြစ် ပြောင်းခဲ့ပါတယ်။"
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "More *inclusive*?"
+    },
+    {
+     "big": "Or no *right* to rename?"
+    },
+    {
+     "big": "The UN says *Myanmar*"
+    }
+   ],
+   "bg": {
+    "src": "images/p02.jpg",
+    "credit": "Vyacheslav Argenberg / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Sagaing Hill, Panoramic view, Myanmar.jpg by Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Sagaing_Hill,_Panoramic_view,_Myanmar.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "The government said Myanmar was more inclusive of ethnic minorities.",
+     "my": "မြန်မာ ဆိုတဲ့နာမည်က တိုင်းရင်းသားလူနည်းစုတွေကို ပိုပြီး အကျုံးဝင်တယ်လို့ အစိုးရက ပြောပါတယ်။"
+    },
+    {
+     "en": "Critics said the military had no right to rename the country without asking the people.",
+     "my": "ပြည်သူတွေကို မမေးဘဲ နိုင်ငံနာမည် ပြောင်းပိုင်ခွင့် စစ်တပ်မှာ မရှိဘူးလို့ ဝေဖန်သူတွေက ပြောပါတယ်။"
+    },
+    {
+     "en": "The United Nations accepted the change. Some opposition groups and foreign governments kept saying Burma.",
+     "my": "ကုလသမဂ္ဂက အပြောင်းအလဲကို လက်ခံခဲ့ပါတယ်။ အတိုက်အခံအဖွဲ့အချို့နဲ့ နိုင်ငံခြားအစိုးရအချို့ကတော့ Burma လို့ ဆက်ခေါ်ခဲ့ကြပါတယ်။"
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Which do *you* say?"
+    }
+   ],
+   "bg": {
+    "src": "images/bagan_sunrise.jpg",
+    "credit": "Mrsoethuaung / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "A Beautiful Morning.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:A_Beautiful_Morning.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "So both are correct. The real question is: which one do you say, and why?",
+     "my": "ဒါကြောင့် နှစ်ခုလုံး မှန်ပါတယ်။ တကယ့်မေးခွန်းကတော့ - သင် ဘယ်ဟာကို ခေါ်လဲ၊ ဘာကြောင့်လဲ။"
+    }
+   ],
+   "part": "end"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "What if you had no *family name*?"
+    }
+   ],
+   "bg": {
+    "src": "images/p11.jpg",
+    "credit": "Vyacheslav Argenberg / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Tabu, Myanmar, Family in the kitchen, village life in rural remote area of Shan Hills.jpg by Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Tabu,_Myanmar,_Family_in_the_kitchen,_village_life_in_rural_remote_area_of_Shan_Hills.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "What if you had no family name?",
+     "my": "သင့်မှာ မိသားစုအမည် မရှိဘူးဆိုရင် ဘယ်လိုလဲ။"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "No *surnames*. None."
+    },
+    {
+     "big": "Parents, children: *different* names"
+    },
+    {
+     "big": "So who's *who*?"
+    }
+   ],
+   "bg": {
+    "src": "images/p11.jpg",
+    "credit": "Vyacheslav Argenberg / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Tabu, Myanmar, Family in the kitchen, village life in rural remote area of Shan Hills.jpg by Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Tabu,_Myanmar,_Family_in_the_kitchen,_village_life_in_rural_remote_area_of_Shan_Hills.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "In Myanmar, most people have no surname at all.",
+     "my": "မြန်မာနိုင်ငံမှာ လူအများစုဟာ မျိုးရိုးအမည် လုံးဝ မရှိပါဘူး။"
+    },
+    {
+     "en": "Parents and children can have completely different names.",
+     "my": "မိဘနဲ့ သားသမီးတွေဟာ လုံးဝ မတူညီတဲ့ နာမည်တွေ ရှိနိုင်ပါတယ်။"
+    },
+    {
+     "en": "So how do people know who belongs to which family?",
+     "my": "ဒါဆို ဘယ်သူက ဘယ်မိသားစုလဲဆိုတာ ဘယ်လိုသိကြလဲ။"
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Each name is *chosen* alone"
+    },
+    {
+     "big": "Women *keep* their name"
+    },
+    {
+     "big": "Your *birthday* picks the letter"
+    },
+    {
+     "glyphs": [
+      [
+       "က",
+       "MM",
+       "ka",
+       ""
+      ],
+      [
+       "ခ",
+       "MM",
+       "kha",
+       ""
+      ],
+      [
+       "ဂ",
+       "MM",
+       "ga",
+       ""
+      ],
+      [
+       "ဃ",
+       "MM",
+       "ga",
+       ""
+      ],
+      [
+       "င",
+       "MM",
+       "nga",
+       ""
+      ]
+     ],
+     "lit": 5,
+     "title": "Born on a *Monday*?"
+    },
+    {
+     "glyphs": [
+      [
+       "တ",
+       "MM",
+       "ta",
+       ""
+      ],
+      [
+       "ထ",
+       "MM",
+       "hta",
+       ""
+      ],
+      [
+       "ဒ",
+       "MM",
+       "da",
+       ""
+      ],
+      [
+       "ဓ",
+       "MM",
+       "da",
+       ""
+      ],
+      [
+       "န",
+       "MM",
+       "na",
+       ""
+      ]
+     ],
+     "lit": 5,
+     "title": "Born on a *Saturday*?"
+    },
+    {
+     "big": "Brothers, *different* letters"
+    }
+   ],
+   "bg": {
+    "src": "images/novices.jpg",
+    "credit": "LBM1948 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shwe Yan Pyay 02.jpg by LBM1948, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shwe_Yan_Pyay_02.jpg",
+    "dim": 0.42
+   },
+   "lines": [
+    {
+     "en": "A child's name is chosen on its own.",
+     "my": "ကလေးရဲ့ နာမည်ကို သီးခြား ရွေးချယ်ပါတယ်။"
+    },
+    {
+     "en": "A woman keeps her own name when she marries.",
+     "my": "အမျိုးသမီးတွေ လက်ထပ်တဲ့အခါ ကိုယ့်နာမည်ကိုယ် ဆက်သုံးပါတယ်။"
+    },
+    {
+     "en": "Many parents pick the first letter from the day of the week the baby was born.",
+     "my": "မိဘအများအပြားက ကလေးမွေးတဲ့ နေ့နံကို ကြည့်ပြီး နာမည်ရဲ့ ပထမစာလုံးကို ရွေးကြပါတယ်။"
+    },
+    {
+     "en": "Born on a Monday? Your name might start with ka, kha, ga, or nga.",
+     "my": "တနင်္လာနေ့ မွေးသလား။ သင့်နာမည်က က၊ ခ၊ ဂ၊ ဃ ဒါမှမဟုတ် င နဲ့ စနိုင်ပါတယ်။",
+     "say": "Born on a Monday? Your name might start with kah, khah, gah, or ngah."
+    },
+    {
+     "en": "Each weekday has its own letters. Born on a Saturday? Your name might start with ta, hta, da, or na.",
+     "my": "နေ့တိုင်းမှာ ကိုယ်ပိုင်စာလုံးတွေ ရှိပါတယ်။ စနေနေ့ မွေးသလား။ သင့်နာမည်က တ၊ ထ၊ ဒ၊ ဓ ဒါမှမဟုတ် န နဲ့ စနိုင်ပါတယ်။",
+     "say": "Each weekday has its own letters. Born on a Saturday? Your name might start with tah, htah, dah, or nah."
+    },
+    {
+     "en": "So two brothers born on different days can have names that look nothing alike.",
+     "my": "ဒါကြောင့် မတူညီတဲ့နေ့တွေမှာ မွေးတဲ့ ညီအစ်ကိုနှစ်ယောက်ဟာ လုံးဝမတူတဲ့ နာမည်တွေ ရှိနိုင်ပါတယ်။"
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "U · Daw · Ko · Ma · *Maung*"
+    },
+    {
+     "big": "Aung San + Suu + *Kyi*"
+    }
+   ],
+   "bg": {
+    "src": "images/novice_smile.jpg",
+    "credit": "MarenHumburg / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Never stop discovering.jpg by MarenHumburg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Never_stop_discovering.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Instead of surnames, Burmese uses titles that change with age. U for older men, Daw for older women, Ko and Ma for younger adults, and Maung for boys.",
+     "my": "မျိုးရိုးအမည်အစား မြန်မာတွေဟာ အသက်အလိုက် ပြောင်းလဲတဲ့ ရှေ့ဆက်တွေကို သုံးပါတယ်။ အသက်ကြီးသူ အမျိုးသားတွေအတွက် ဦး၊ အသက်ကြီးသူ အမျိုးသမီးတွေအတွက် ဒေါ်၊ လူငယ်တွေအတွက် ကို နဲ့ မ၊ ကောင်လေးတွေအတွက် မောင် ဖြစ်ပါတယ်။",
+     "say": "Instead of surnames, Burmese uses titles that change with age. Oo for older men, Daw for older women, Ko and Mah for younger adults, and Maung for boys."
+    },
+    {
+     "en": "But some names still honour family. Aung San Suu Kyi's name combines her father's name, her grandmother's, and her mother's.",
+     "my": "ဒါပေမဲ့ နာမည်အချို့က မိသားစုကို ဂုဏ်ပြုဆဲပါ။ အောင်ဆန်းစုကြည်ရဲ့ နာမည်မှာ ဖခင်၊ အဖွားနဲ့ မိခင်တို့ရဲ့ နာမည်တွေ ပေါင်းစပ်ပါဝင်ပါတယ်။",
+     "say": "But some names still honour family. Aung San Soo Chee's name combines her father's name, her grandmother's, and her mother's."
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Does *your* name match?"
+    }
+   ],
+   "bg": {
+    "src": "images/p11.jpg",
+    "credit": "Vyacheslav Argenberg / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Tabu, Myanmar, Family in the kitchen, village life in rural remote area of Shan Hills.jpg by Vyacheslav Argenberg, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Tabu,_Myanmar,_Family_in_the_kitchen,_village_life_in_rural_remote_area_of_Shan_Hills.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "So, which day were you born, and does your name match? Tell me in the comments.",
+     "my": "ဒါဆို သင် ဘယ်နေ့ မွေးသလဲ၊ သင့်နာမည်နဲ့ ကိုက်ညီလား။ Comment မှာ ပြောပြပါ။"
+    }
+   ],
+   "part": "end"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-01-passport-rules",
+   "hook": "Passport rules *changed* again",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "caption": "Myanmar passport rules changed again in 2026: a new Passport Law, Nay Pyi Taw approvals, and remittance proof for job passports. Always check your embassy's latest notice.",
+   "hashtags": [
+    "#Myanmar",
+    "#Passport",
+    "#MigrantWorkers",
+    "#Thailand",
+    "#Burma"
+   ],
+   "endcard_title": "Myanmar passport rules: 2026"
+  },
+  {
+   "id": "short-02-job-ad-trap",
+   "hook": "This job ad is a *trap*",
+   "scenes": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "caption": "5 red flags that a job abroad is a scam-compound trap. Send this to someone looking for work.",
+   "hashtags": [
+    "#ScamAlert",
+    "#Myanmar",
+    "#HumanTrafficking",
+    "#JobScam",
+    "#Thailand"
+   ],
+   "endcard_title": "5 red flags in a job ad"
+  },
+  {
+   "id": "short-03-passport-ci-pink-card",
+   "hook": "Passport, CI or *pink card*?",
+   "scenes": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "caption": "Passport, CI or pink card: the three documents Myanmar workers in Thailand hear about, explained in under a minute.",
+   "hashtags": [
+    "#Myanmar",
+    "#Thailand",
+    "#PinkCard",
+    "#MigrantWorkers",
+    "#Passport"
+   ],
+   "endcard_title": "Passport, CI or pink card?"
+  },
+  {
+   "id": "short-04-burma-or-myanmar",
+   "hook": "Burma or *Myanmar*?",
+   "scenes": [
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "caption": "Burma or Myanmar: which name is right? Both are old Burmese names, but in English the choice became political. Which do you say?",
+   "hashtags": [
+    "#Myanmar",
+    "#Burma",
+    "#History",
+    "#Language",
+    "#DidYouKnow"
+   ],
+   "endcard_title": "Burma or Myanmar?"
+  },
+  {
+   "id": "short-05-no-surnames",
+   "hook": "No *surnames* in Myanmar?",
+   "scenes": [
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "caption": "Most people in Myanmar have no surname. Here's how Burmese names work, from birthday letters to U, Daw, Ko and Ma.",
+   "hashtags": [
+    "#Myanmar",
+    "#Burmese",
+    "#Names",
+    "#Culture",
+    "#DidYouKnow"
+   ],
+   "endcard_title": "Why Myanmar has no surnames"
+  }
+ ],
+ "sources": [
+  "EU SEE / Hivos, \"Junta's new passport law imposes digital surveillance and movement controls\" (Myanmar Passport Law, 17 March 2026). https://eusee.hivos.org/alert/juntas-new-passport-law-imposes-digital-surveillance-and-movement-controls/",
+  "DVB, \"Myanmar regime excluded from 49th ASEAN Summit; Embassies tighten passport renewal rules\". https://english.dvb.no/myanmar-regime-excluded-from-asean-summit-embassies-tighten-passport-renewal-rules-overseas/",
+  "Myanmar Tech Press, \"Myanmar Passport Renewal Now Needs Remittance Proof\". https://en.myanmartechpress.com/embassy-remittance-passport-rules/",
+  "Maung Yel Hkawng and Jesua Lynn, \"Illegal by force, not by choice\", Asia Democracy Chronicles (passport suspension, CI centres).",
+  "Human Rights Watch, \"'I'll Never Feel Secure'\", July 2025 (pink cards, CI). https://www.hrw.org/report/2025/07/15/ill-never-feel-secure/undocumented-and-exploited-myanmar-nationals-in-thailand",
+  "UN News, \"Hundreds of thousands trafficked into online criminality across SE Asia\" (OHCHR, 2023). https://news.un.org/en/node/1140187",
+  "UNODC, \"Trapped in scam crime\". https://www.unodc.org/roseap/en/TrappedInScamCrime/article3.html",
+  "Wikipedia, \"Names of Myanmar\". https://en.wikipedia.org/wiki/Names_of_Myanmar",
+  "UK Government, Myanmar (Burma) factfile. https://assets.publishing.service.gov.uk/media/654d01595d60950011bec8b7/Myanmar__Burma__factfile.pdf",
+  "Wikipedia, \"Burmese names\". https://en.wikipedia.org/wiki/Burmese_names",
+  "Photos: Wikimedia Commons (see images/CREDITS.md). Cartoons and music: original."
+ ],
+ "upload": {
+  "titles": [
+   "Shorts pack 01"
+  ],
+  "description": "Five standalone Shorts. See UPLOAD.md for each title and caption.",
+  "footer": "Narration: AI voice. Music: original. Visuals: openly licensed photos and original animations.",
+  "tags": [],
+  "hashtags": [
+   "#Myanmar"
+  ]
+ }
+}

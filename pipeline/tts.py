@@ -34,8 +34,12 @@ def narrate(lines, scene_of, chapter_scenes, cfg, out_wav):
     voice, lang = VOICES.get(cfg.get("voice", "george"), (cfg.get("voice"), cfg.get("lang", "en-us")))
     speed = cfg.get("speed", 0.95)
     k = _model()
-    sr, chunks, times, t = 24000, [], [], 0.6
-    chunks.append(np.zeros(int(sr * 0.6), dtype=np.float32))
+    if cfg.get("blend"):  # mix several voices' style vectors, e.g. {"am_michael": .6, "am_onyx": .4}
+        voice = sum(w * k.get_voice_style(v) for v, w in cfg["blend"].items())
+        lang = cfg.get("lang", lang)
+    lead = cfg.get("lead", 0.6)
+    sr, chunks, times, t = 24000, [], [], lead
+    chunks.append(np.zeros(int(sr * lead), dtype=np.float32))
     for i, l in enumerate(lines):
         audio, sr = k.create(l.get("say", l["en"]), voice=voice, speed=speed, lang=lang)
         audio = np.asarray(audio, dtype=np.float32)
@@ -47,6 +51,8 @@ def narrate(lines, scene_of, chapter_scenes, cfg, out_wav):
         if i + 1 < len(lines):
             nxt = scene_of[i + 1]
             gap = 1.3 if (nxt != scene_of[i] and nxt in chapter_scenes) else 0.9 if nxt != scene_of[i] else 0.45
+            if l.get("pause"):
+                gap += l["pause"]
         else:
             gap = 1.2
         gap *= cfg.get("gap_scale", 1.0)
@@ -57,7 +63,8 @@ def narrate(lines, scene_of, chapter_scenes, cfg, out_wav):
     print()
     raw = Path(out_wav).with_suffix(".raw.wav")
     sf.write(raw, np.concatenate(chunks), sr)
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", "loudnorm=I=-14:TP=-1.5:LRA=11",
+    fx = cfg.get("fx", "")  # optional colouring, e.g. a softer, warmer, slightly roomy voice
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(raw), "-af", (fx + "," if fx else "") + "loudnorm=I=-14:TP=-1.5:LRA=11",
                     "-ar", "48000", "-ac", "2", str(out_wav)], check=True)
     raw.unlink()
     # subtitles: each line runs until the next line starts (no flicker during short pauses)

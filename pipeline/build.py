@@ -162,11 +162,61 @@ def write_srt(path, items, key):
             f.write(f"{n}\n{ts_srt(a)} --> {ts_srt(b - 0.04)}\n{l[key]}\n\n")
 
 
-def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None):
+def _my_chunks(text, limit):
+    """Split a Burmese subtitle into short phrases: at ။ and ၊ first, then at the space nearest the middle."""
+    parts, cur = [], ""
+    for ch in text:
+        cur += ch
+        if ch in "။၊":
+            parts.append(cur.strip()); cur = ""
+    if cur.strip():
+        parts.append(cur.strip())
+    out = []
+
+    def cut(t):
+        if len(t) <= limit or " " not in t:
+            out.append(t); return
+        mid = len(t) / 2
+        sp = min((i for i, c in enumerate(t) if c == " "), key=lambda i: abs(i - mid))
+        cut(t[:sp].strip()); cut(t[sp + 1:].strip())
+    for pt in parts:
+        cut(pt)
+    return [o for o in out if o]
+
+
+def _en_chunks(text, limit):
+    """Split an English subtitle into short phrases: at sentence ends first, then at the word nearest the middle."""
+    import re
+    out = []
+
+    def cut(t):
+        ws = t.split()
+        if len(t) <= limit or len(ws) < 2:
+            out.append(t); return
+        best = min(range(1, len(ws)), key=lambda k: abs(len(" ".join(ws[:k])) - len(t) / 2))
+        cut(" ".join(ws[:best])); cut(" ".join(ws[best:]))
+    for pt in re.split(r"(?<=[.?!])\s+", text.strip()):
+        if pt:
+            cut(pt)
+    return out
+
+
+def _timed(a, b, chunks):
+    tot = sum(len(c) for c in chunks) or 1
+    t, res = a, []
+    for c in chunks:
+        d = (b - a) * len(c) / tot
+        res.append((t, t + d, c)); t += d
+    return res
+
+
+def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None, my_bold=False,
+              chunk=None, en_chunk=None, pop=False):
     my_scale = my_scale or scale
     if vertical:
         W, H = 1080, 1920
-        st = [("EN", "Inter", round(56 * scale), 1, 2, 640), ("MY", "Noto Sans Myanmar", round(52 * my_scale), 0, 2, 400)]
+        en_v, my_v = v_margins or (640, 400)
+        st = [("EN", "Inter", round(56 * scale), 1, 2, en_v), ("MY", "Noto Sans Myanmar", round(52 * my_scale), 0, 2, my_v)]
     else:
         W, H = 1920, 1080
         st = [("EN", "Inter", round(44 * scale), 1, 2, 150), ("MY", "Noto Sans Myanmar", round(48 * my_scale), 0, 2, 56)]
@@ -182,7 +232,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: EN,{st[0][1]},{st[0][2]},&H00FFFFFF,&H00FFFFFF,&H00141B0E,&H96141B0E,{-1 if vertical else 0},0,0,0,100,100,0,0,{3 if not vertical else 1},{10 if not vertical else 5},0,2,{90 if vertical else 200},{90 if vertical else 200},{en_margin},1
-Style: MY,{st[1][1]},{st[1][2]},&H0066E0FF,&H0066E0FF,&H00141B0E,&H50141B0E,0,0,0,0,100,100,0,0,3,12,0,2,{50 if vertical else 120},{50 if vertical else 120},{my_margin},1
+Style: MY,{st[1][1]},{st[1][2]},&H0066E0FF,&H0066E0FF,&H00141B0E,&H50141B0E,{-1 if my_bold else 0},0,0,0,100,100,0,0,3,12,0,2,{50 if vertical else 120},{50 if vertical else 120},{my_margin},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -190,7 +240,29 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
     esc = lambda s: s.replace("{", "(").replace("}", ")").replace("\n", "\\N")
     with open(path, "w", encoding="utf-8") as f:
         f.write(hdr)
+        if chunk:  # one short phrase at a time; English and Burmese each follow their own rhythm
+            def zoom(x, y, big):
+                """Fast zoom: each phrase pops in from small, overshoots, settles, then zooms out as it leaves."""
+                if not pop:
+                    return ""
+                ms = round((y - 0.04 - x) * 1000)
+                o = 118 if big else 110
+                tail = f"\\t({ms - 110},{ms},\\fscx70\\fscy70\\alpha&HFF&)" if ms > 400 else ""
+                return f"{{\\fscx45\\fscy45\\t(0,110,\\fscx{o}\\fscy{o})\\t(110,200,\\fscx100\\fscy100){tail}}}"
+            for a, b, l in items:
+                if english:
+                    for x, y, c in _timed(a, b, _en_chunks(l["en"], en_chunk or 34)):
+                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},EN,,0,0,0,,{zoom(x, y, False)}{esc(c)}\n")
+                if burmese and l.get("my"):
+                    for x, y, c in _timed(a, b, _my_chunks(l["my"], chunk)):
+                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},MY,,0,0,0,,{zoom(x, y, True)}{esc(c)}\n")
+            return
         for a, b, l in items:
+            if vertical and english and burmese and l.get("my"):
+                # one event, English stacked directly on the Burmese: libass can never shove them apart
+                f.write(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b - 0.04)},MY,,70,70,0,,"
+                        f"{{\\rEN}}{esc(l['en'])}\\N{{\\fs22}} \\N{{\\rMY}}{esc(l['my'])}\n")
+                continue
             if english:
                 f.write(f"Dialogue: 0,{ts_ass(a)},{ts_ass(b - 0.04)},EN,,0,0,0,,{esc(l['en'])}\n")
             if burmese and l.get("my"):
@@ -323,16 +395,22 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
         files.append(mp4)
         if mp4.exists() and sigf.exists() and sigf.read_text() == sig:
             continue  # unchanged since the last build: reuse the rendered segment
-        sigf.write_text(sig)
+        sigf.unlink(missing_ok=True)  # the marker is written only after this segment has rendered
         jobs.append({"html": str(htmlp), "mp4": str(mp4), "w": W, "h": H, "dur": frames / FPS, "fps": FPS,
-                     "preset": "ultrafast" if fast else "veryfast", "sig": str(sigf)})
+                     "preset": "ultrafast" if fast else "veryfast", "sig": str(sigf), "sigval": sig})
     print(f"  [{name}] rendering {len(jobs)} of {len(files)} animated segments (rest unchanged) ...", flush=True)
     render_parallel(jobs, work, name)
+    for j in jobs:  # mark as done only now, so an interrupted build never reuses a stale segment
+        if Path(j["mp4"]).exists():
+            Path(j["sig"]).write_text(j["sigval"])
     ass = work / f"{name}.ass"
     if english is None:
-        english = vertical or ep.get("burn_english_long", False)
-    write_ass(ass, items, vertical, english=english, scale=ep.get("subtitle_scale", 1.0),
-              my_scale=ep.get("subtitle_my_scale"))
+        english = (vertical and ep.get("burn_english_vertical", True)) or (not vertical and ep.get("burn_english_long", False))
+    sub = {**ep, **(ep.get("long_subtitles", {}) if not vertical else {})}  # the long video can override subtitle sizes
+    write_ass(ass, items, vertical, english=english, scale=sub.get("subtitle_scale", 1.0),
+              my_scale=sub.get("subtitle_my_scale"), v_margins=sub.get("subtitle_v_margins"), my_bold=sub.get("subtitle_my_bold", False),
+              chunk=sub.get("subtitle_chunk"), en_chunk=sub.get("subtitle_en_chunk"),
+              pop=sub.get("subtitle_pop", False))
     out = out_dir / f"{name}.mp4"
     assemble(files, audio, ass, out, fast, audio_filter)
     return out
@@ -349,9 +427,10 @@ def write_upload(ep, segs, total, out_dir, draft):
     seen = set()
     for si, stt, a, b, *_ in segs:
         sc = ep["scenes"][si]
-        if sc["type"] == "chapter" and si not in seen:
+        label = sc["title"] if sc["type"] == "chapter" else (sc.get("chapter_label") if si else None)
+        if label and si not in seen:
             seen.add(si)
-            chapters.append((a, sc["title"]))
+            chapters.append((a, label))
     up = ep.get("upload", {})
     lines = [f"# Upload kit: {ep['title']}", ""]
     if draft:
@@ -369,12 +448,20 @@ def write_upload(ep, segs, total, out_dir, draft):
         c = (sc.get("bg") or {}).get("credit_full")
         if c and c not in credits:
             credits.append(c)
+    for sc in ep["scenes"]:  # pictures shown inside a beat (e.g. maps) take their credit from credits.json beside them
+        for it in sc.get("items") or []:
+            if isinstance(it, dict) and it.get("img"):
+                cf = Path(it["img"]).parent / "credits.json"
+                c = (json.loads(cf.read_text()).get(Path(it["img"]).stem) or {}).get("full") if cf.exists() else None
+                if c and c not in credits:
+                    credits.append(c)
     for p in ep.get("people", {}).values():
         if p.get("credit_full") and p["credit_full"] not in credits:
             credits.append(p["credit_full"])
     if credits:
         desc += ["Photo credits (Wikimedia Commons)"] + [f"- {c}" for c in credits] + [""]
-    desc += ["About the author", CHANNEL["author"]["bio"], ""]
+    if ep.get("author_intro", True):
+        desc += ["About the author", CHANNEL["author"]["bio"], ""]
     desc += [up.get("footer", "")]
     lines += desc
     lines += ["```", "", f"**Tags:** {', '.join(up.get('tags', []))}", "",
@@ -449,8 +536,15 @@ def main():
     apply_channel_defaults(ep)
     for p in ep.get("people", {}).values():
         p["photo"] = str((ep_dir / p["photo"]).resolve())
+    for sc in ep["scenes"]:
+        if sc["type"] in ("shot", "book"):
+            sc["src"] = str((ep_dir / sc["src"]).resolve())
     for f in (ep.get("thumbnail") or {}).get("faces", []):
         f["photo"] = str((ep_dir / f["photo"]).resolve())
+    for sc in ep["scenes"]:  # pictures inside story beats (maps etc.) are relative to the episode folder too
+        for it in sc.get("items") or []:
+            if isinstance(it, dict) and it.get("img") and not it["img"].startswith("/"):
+                it["img"] = str((ep_dir / it["img"]).resolve())
     for sc in ep["scenes"] + [ep.get("thumbnail") or {}]:  # image paths are relative to the episode folder
         if sc.get("bg"):
             p = (ep_dir / sc["bg"]["src"]).resolve()
@@ -470,10 +564,10 @@ def main():
     src = join_audio(found, work / "narration_joined.wav") if found else None
     if use_ai:
         import tts
-        print(f"Generating AI narration (voice: {ep['ai_voice'].get('voice')})")
+        print(f"Generating AI narration (voice: {ep['ai_voice'].get('blend') or ep['ai_voice'].get('voice')})")
         audio = out_dir / "narration_ai.wav"
         chapters = {i for i, sc in enumerate(ep["scenes"]) if sc["type"] == "chapter"}
-        key = hashlib.sha1(json.dumps([[l.get("say", l["en"]), l["scene"]] for l in lines] + [ep["ai_voice"], sorted(chapters)]).encode()).hexdigest()
+        key = hashlib.sha1(json.dumps([[l.get("say", l["en"]), l["scene"], l.get("pause", 0)] for l in lines] + [ep["ai_voice"], sorted(chapters)]).encode()).hexdigest()
         cache = out_dir / "narration_ai.json"
         if audio.exists() and cache.exists() and json.loads(cache.read_text()).get("key") == key:
             c = json.loads(cache.read_text())
@@ -499,7 +593,12 @@ def main():
         bed = out_dir / "music_bed.wav"
         mixed = out_dir / "narration_music.wav"
         print("Composing background music and mixing it under the voice")
-        music.make_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -28))
+        if ep["music"].get("style") == "pulse":
+            music.make_pulse_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -27))
+        elif ep["music"].get("style") == "sorrow":
+            music.make_sorrow_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -26))
+        else:
+            music.make_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -28))
         music.mix_under(audio, bed, mixed)
         audio = mixed
     write_srt(out_dir / "en.srt", items, "en")
@@ -539,8 +638,10 @@ def main():
                 parts.append(f"atrim={a0:.3f}:{b0:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st={max(0, b0 - a0 - 0.12):.3f}:d=0.12")
                 off += b0 - a0
             end_len = 3.0
-            endcard = {"type": "endcard", "title": ep.get("short_endcard_title", ep["title"]),
+            endcard = {"type": "endcard", "title": sh.get("endcard_title") or ep.get("short_endcard_title", ep["title"]),
                        "cta": ep.get("short_cta", "Full video on YouTube")}
+            if ep.get("short_endcard_kicker"):
+                endcard["kicker"] = ep["short_endcard_kicker"]
             sh_segs.append([-1, None, off, off + end_len, None])
             n = len(parts)
             af = ";".join(f"[0:a]{p}[a{i}]" for i, p in enumerate(parts))
