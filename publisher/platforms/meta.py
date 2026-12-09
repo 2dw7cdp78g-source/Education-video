@@ -27,6 +27,19 @@ def selected_page(account):
     return account["pages"][0]
 
 
+def log_failure(platform, data):
+    """Keep a copy of a failure (no tokens) in data/logs/ so it can be shared for diagnosis."""
+    import json
+    import time
+    try:
+        d = config.DATA_DIR / "logs"
+        d.mkdir(parents=True, exist_ok=True)
+        (d / f"{platform}-{time.strftime('%Y%m%d-%H%M%S')}.json").write_text(
+            json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+    except OSError:
+        pass
+
+
 def rupload(c, url, token, video, what, plain=False):
     """Send the whole file to a rupload.facebook.com URL (used by Reels and Instagram).
 
@@ -208,6 +221,21 @@ class Instagram(_Meta):
                         return {"url": url}
                     tried.append(f"direct upload ({who} token): uploaded, then processing failed: {err}")
                     break   # the upload itself works; a second token won't change processing
+                else:
+                    # 1b) Same again with only the essential fields (no cover offset, no share-to-feed).
+                    minimal = {"media_type": "REELS", "caption": fields["caption"]}
+                    report(0.12, "Uploading to Instagram (direct, basic settings)")
+                    container = check(c.post(graph(f"{ig}/media"), data={
+                        **minimal, "upload_type": "resumable", "access_token": page["token"]}),
+                        "Creating the Instagram post")
+                    try:
+                        rupload(c, container["uri"], page["token"], video, "upload")
+                        url, err = process_and_publish(container["id"], page["token"])
+                        if url:
+                            return {"url": url, "note": "posted with basic settings (no cover frame)"}
+                        tried.append(f"direct upload (basic settings): processing failed: {err}")
+                    except PublishError as e:
+                        tried.append(f"direct upload (basic settings): refused: {e}")
 
                 # 2) A link to a hidden copy on the Facebook Page, without the cover offset this time.
                 report(0.15, "Trying another way: via a hidden copy on your Facebook Page")
@@ -232,6 +260,8 @@ class Instagram(_Meta):
                         pass
 
         info = describe_video(video)
+        log_failure("instagram", {"tried": tried, "video": info, "ig_user": ig, "page": page["name"],
+                                  "graph_version": config.GRAPH_VERSION, "app_version": config.VERSION})
         raise PublishError(
             "Instagram didn't accept the video. What was tried: " + " | ".join(tried)
             + f" | Video sent: {info}" + (" (converted copy)" if video != original else " (original file)")

@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-VERSION = "2026-12-07d"
+VERSION = "2026-12-09a"
 ROOT = HERE.parent
 
 

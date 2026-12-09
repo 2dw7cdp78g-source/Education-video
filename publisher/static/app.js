@@ -140,10 +140,11 @@ function buildForms() {
   }
   // TikTok
   {
-    const cap = area(), mode = select([["direct", "Post directly"], ["inbox", "Send to my TikTok inbox as a draft (finish in the app)"]]);
+    const cap = area(), mode = select([["inbox", "Send to my TikTok inbox as a draft (finish in the app)"], ["direct", "Post directly (only after TikTok has reviewed your app)"]]);
     const privacy = h("select"), who = h("p", { class: "muted" });
     const [c1, c1L] = box(" Allow comments"), [c2, c2L] = box(" Allow Duet"), [c3, c3L] = box(" Allow Stitch");
     const direct = h("div", {}, field("Who can see it (required)", privacy), h("div", { class: "row" }, c1L, c2L, c3L));
+    direct.hidden = true;   // inbox (draft) is the default until TikTok reviews the app
     const f = makePlatform("tiktok", [who, field("Caption", cap, 2200), field("Mode", mode), direct]);
     mode.addEventListener("change", () => { direct.hidden = mode.value === "inbox"; updateReview(); });
     privacy.addEventListener("change", updateReview);
