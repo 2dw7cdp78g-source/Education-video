@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RBS Studio</title>
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="/static/studio.css">
+</head>
+<body>
+<header>
+  <h1>RBS Studio <small class="muted">research · write · fact-check · make</small></h1>
+  <a class="navlink" href="/">Publisher</a>
+</header>
+<main>
+  <div id="flash" class="flash" hidden></div>
+
+  <section id="setup" hidden>
+    <h2>Before your first video</h2>
+    <div id="setup-body"></div>
+  </section>
+
+  <section id="new">
+    <h2>1. New video</h2>
+    <label>Your prompt: the topic and what the video should answer
+      <textarea id="topic" rows="4" placeholder="e.g. The Great Molasses Flood of 1919: how could a wave of syrup kill 21 people in Boston?"></textarea></label>
+    <label>Direction: angle, tone, things to include or avoid (optional)
+      <textarea id="direction" rows="3" placeholder="e.g. Focus on the company's negligence and the court case. Calm, serious tone. Include a map of Boston and a chart of the tank's size."></textarea></label>
+    <div class="grid2">
+      <label>Long video length
+        <select id="minutes">
+          <option value="5">5 minutes</option><option value="6">6 minutes</option><option value="7" selected>7 minutes</option>
+          <option value="8">8 minutes</option><option value="9">9 minutes</option><option value="10">10 minutes</option>
+        </select></label>
+      <label>Narrator voice (English)
+        <select id="voice">
+          <option value="documentary">Documentary (deep, calm male)</option>
+          <option value="george">George (British male)</option>
+          <option value="michael">Michael (American male)</option>
+          <option value="emma">Emma (British female)</option>
+          <option value="heart">Heart (American female)</option>
+        </select></label>
+    </div>
+    <details>
+      <summary>Exact guides for RBS content (edit once, remembered for next time)</summary>
+      <textarea id="guides" rows="12"></textarea>
+      <button id="resetguide" class="link">Restore the standard RBS guide</button>
+    </details>
+    <label class="check"><input type="checkbox" id="pause"> Stop after the script, so I can read it before the video is made</label>
+    <p class="muted small">You get: 1 long 16:9 video, 3 vertical 9:16 shorts, a new thumbnail, English narration,
+      English + Burmese pop-style subtitles, sources and upload text. Claude research and writing cost about $1–3 per video.
+      Making the video takes 20–60 minutes on a normal computer.</p>
+    <button id="go" class="primary">Research and make my video</button>
+  </section>
+
+  <section id="list">
+    <h2>2. My Studio videos</h2>
+    <div id="projects" class="projects"><p class="muted">Loading…</p></div>
+  </section>
+
+  <section id="proj" hidden>
+    <div class="row between">
+      <h2 id="p-title"></h2>
+      <button id="p-close" class="link">Close</button>
+    </div>
+    <p id="p-topic" class="muted small"></p>
+    <ol id="p-steps" class="steps"></ol>
+    <p id="p-cost" class="muted small"></p>
+    <div id="p-error" class="errbox" hidden></div>
+    <div id="p-actions" class="row"></div>
+    <details id="p-logbox"><summary>Progress messages</summary><pre id="p-log"></pre></details>
+
+    <div id="p-review" hidden>
+      <div id="p-videos"></div>
+      <div class="tabs">
+        <button class="tab active" data-tab="script">Script &amp; subtitles</button>
+        <button class="tab" data-tab="check">Fact check</button>
+        <button class="tab" data-tab="sources">Sources</button>
+        <button class="tab" data-tab="upload">Upload text</button>
+      </div>
+      <div id="t-script"></div>
+      <div id="t-check" hidden></div>
+      <div id="t-sources" hidden></div>
+      <div id="t-upload" hidden></div>
+    </div>
+  </section>
+</main>
+<script src="/static/studio.js"></script>
+</body>
+</html>

@@ -14,6 +14,7 @@ from starlette.middleware.sessions import SessionMiddleware
 from . import config, episodes, jobs, store
 from .platforms import PLATFORMS, META_KEY, PublishError, account_key
 from .platforms.meta import set_page, selected_page
+from .studio.routes import router as studio_router
 
 STATIC = config.HERE / "static"
 # Sign-in flows: Facebook and Instagram share one Meta login.
@@ -40,6 +41,7 @@ def _session_secret():
 
 app = FastAPI(title="One-click video publisher", docs_url=None, redoc_url=None)
 app.mount("/static", StaticFiles(directory=STATIC), name="static")
+app.include_router(studio_router)
 
 
 def logged_in(request):
@@ -247,7 +249,7 @@ def video_file(episode: str = "", file: str = "", upload: str = ""):
 @app.get("/api/image")
 def image_file(path: str):
     p = Path(path)
-    if p.suffix.lower() not in (".jpg", ".jpeg", ".png") or not _inside(p, config.OUTPUT_DIR, config.UPLOAD_DIR) \
+    if p.suffix.lower() not in (".jpg", ".jpeg", ".png") or not _inside(p, *config.OUTPUT_DIRS, config.UPLOAD_DIR) \
             or not p.exists():
         raise HTTPException(404)
     return FileResponse(p)
@@ -260,7 +262,7 @@ def _inside(path, *roots):
 
 def _clean(platform, opts):
     opts = {k: v for k, v in (opts or {}).items() if k in ALLOWED[platform]}
-    roots = (config.OUTPUT_DIR, config.UPLOAD_DIR)
+    roots = (*config.OUTPUT_DIRS, config.UPLOAD_DIR)
     if opts.get("thumbnail") and not _inside(opts["thumbnail"], *roots):
         opts["thumbnail"] = ""
     if "cover_ms" in opts:

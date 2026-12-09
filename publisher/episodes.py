@@ -71,10 +71,10 @@ def short_preset(short, kit):
 
 def list_episodes():
     out = []
-    if not config.OUTPUT_DIR.exists():
-        return out
-    for d in sorted(config.OUTPUT_DIR.iterdir()):
-        if not d.is_dir():
+    dirs = [d for root in config.OUTPUT_DIRS if root.exists() for d in root.iterdir()]
+    # newest first, so a video just made in the Studio is at the top
+    for d in sorted(dirs, key=lambda d: d.stat().st_mtime, reverse=True):
+        if not d.is_dir() or d.name.startswith("_"):
             continue
         kit = _kit(d)
         videos = []
@@ -95,9 +95,10 @@ def list_episodes():
 
 def resolve_video(episode_id, filename):
     """Path to a pipeline video, refusing anything outside the output folder."""
-    path = (config.OUTPUT_DIR / episode_id / filename).resolve()
-    if config.OUTPUT_DIR.resolve() not in path.parents or path.suffix.lower() not in (".mp4", ".mov"):
-        raise ValueError("Not a pipeline video")
-    if not path.exists():
-        raise FileNotFoundError(filename)
-    return path
+    for root in config.OUTPUT_DIRS:
+        path = (root / episode_id / filename).resolve()
+        if root.resolve() not in path.parents or path.suffix.lower() not in (".mp4", ".mov"):
+            raise ValueError("Not a pipeline video")
+        if path.exists():
+            return path
+    raise FileNotFoundError(filename)

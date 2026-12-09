@@ -6,3 +6,5 @@ pipeline/models/
 publisher/.env
 publisher/data/
 .pytest_cache/
+pipeline/node_modules/
+pipeline/package-lock.json

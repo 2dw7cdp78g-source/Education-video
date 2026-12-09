@@ -122,6 +122,15 @@ h1, h2 {{ font-family: InterDisplay, Inter, MM, sans-serif; font-weight: 900; le
     "art": {"GOLD": "#ffc23d", "NAVY": "#0b1a22", "PANEL": "#12303b", "LAND": "#3d5c66", "LINE": "#2d4d57", "RED": "#ff5a4e"},
 }
 
+# Research Based Story (RBS): deep navy, warm beige accent, calm documentary look
+THEMES["rbs"] = {
+    "colors": {"bg": "#172536", "panel": "#1d2e42", "land": "#2c4058", "land_line": "#172536", "neighbour": "#1f3045",
+               "neighbour_line": "#34495f", "muted": "#c9c0ae", "gold": "#e2bd7f", "red": "#d1675b", "green": "#6fae8c",
+               "blue": "#6fa0d0", "teal": "#7fb6b0", "text": "#f4efe6"},
+    "shade": "23,37,54",
+    "art": {"GOLD": "#e2bd7f", "NAVY": "#172536", "PANEL": "#1d2e42", "LAND": "#2c4058", "LINE": "#34495f", "RED": "#d1675b"},
+}
+
 def set_theme(name):
     """Switch colours/fonts for an episode. Art colours follow the theme too."""
     global SHADE, EXTRA_CSS
@@ -332,8 +341,8 @@ _GEO = None
 def _geo():
     global _GEO
     if _GEO is None:
-        regions = json.load(open(HERE / "data" / "myanmar_regions.geojson"))
-        neighbours = json.load(open(HERE / "data" / "neighbours.geojson"))
+        regions = json.load(open(HERE / "data" / "myanmar_regions.geojson", encoding="utf-8"))
+        neighbours = json.load(open(HERE / "data" / "neighbours.geojson", encoding="utf-8"))
         _GEO = (regions, neighbours)
     return _GEO
 
@@ -1087,6 +1096,47 @@ def _beat(b, v, go):
             for i, (lab, txt, val, col) in enumerate(b["bars"]))
         body = f"<div class='sbars'>{rows}</div>"
         t_end = 1.2
+    elif "table" in b:
+        # a small data table: header row, then rows slide in one after another
+        tb = b["table"]
+        head = "".join(f"<th>{e(x)}</th>" for x in tb.get("head", []))
+        rows = "".join(f"<tr class='fu' style='--d:{.2 + i * .25:.2f}s'>" + "".join(f"<td>{e(x)}</td>" for x in r) + "</tr>"
+                       for i, r in enumerate(tb.get("rows", [])[:8]))
+        title = f"<div class='sbig' style='font-size:{64 if v else 70}px;margin-bottom:26px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        body = (f"<style>.stab{{border-collapse:collapse;font-size:{38 if v else 42}px;background:rgba({SHADE},.86);border-radius:16px;"
+                f"overflow:hidden;box-shadow:0 18px 50px rgba(0,0,0,.45);min-width:{760 if v else 900}px;max-width:{960 if v else 1250}px}}"
+                f".stab th{{background:{C['gold']};color:#111;font-weight:800;text-align:left;padding:16px 26px}}"
+                f".stab td{{padding:14px 26px;border-top:1px solid rgba(255,255,255,.12);font-weight:600}}"
+                f".stab td:first-child{{color:{C['gold']};font-weight:800}}</style>"
+                f"{title}<table class='stab pp'><tr>{head}</tr>{rows}</table>")
+        t_end = .4 + len(tb.get("rows", [])) * .25
+    elif "line" in b:
+        # an animated line chart: the line draws itself, then the dots and the end value pop in
+        pts = [(str(x), float(y)) for x, y in b["line"]["points"]][:24]
+        unit = b["line"].get("unit", "")
+        W_, H_ = (900, 540) if v else (1180, 470)
+        lo, hi = min(min(y for _, y in pts), 0), max(y for _, y in pts) or 1
+        X = lambda i: 70 + i * (W_ - 140) / max(len(pts) - 1, 1)
+        Y = lambda y: H_ - 70 - (y - lo) / (hi - lo or 1) * (H_ - 150)
+        d = "M" + " L".join(f"{X(i):.0f},{Y(y):.0f}" for i, (_, y) in enumerate(pts))
+        show = {0, len(pts) - 1, max(range(len(pts)), key=lambda i: pts[i][1])}
+        fmt = lambda y: (f"{y:,.0f}" if abs(y) >= 100 or y == int(y) else f"{y:,.1f}") + unit
+        labels = "".join(f"<text x='{X(i):.0f}' y='{H_ - 22}' text-anchor='middle' class='lx'>{e(x)}</text>"
+                         for i, (x, _) in enumerate(pts) if len(pts) <= 8 or i in show or i % max(1, len(pts) // 6) == 0)
+        dots = "".join(f"<circle cx='{X(i):.0f}' cy='{Y(y):.0f}' r='{11 if i in show else 6}' class='ld fu' style='--d:{.8 + i * .04:.2f}s'/>"
+                       for i, (_, y) in enumerate(pts))
+        vals = "".join(f"<text x='{X(i):.0f}' y='{Y(y) - 26:.0f}' text-anchor='middle' class='lv fu' style='--d:1.1s'>{e(fmt(y))}</text>"
+                       for i, (_, y) in enumerate(pts) if i in show)
+        title = f"<div class='sbig' style='font-size:{64 if v else 70}px;margin-bottom:10px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        body = (f"<style>.lch path.ln{{fill:none;stroke:{C['gold']};stroke-width:9;stroke-linecap:round;stroke-linejoin:round;"
+                f"stroke-dasharray:4000;filter:drop-shadow(0 6px 18px rgba(0,0,0,.5))}}"
+                f".go .lch path.ln{{animation:ldraw 1.6s .2s cubic-bezier(.4,0,.2,1) both}}@keyframes ldraw{{from{{stroke-dashoffset:4000}}}}"
+                f".lch .ld{{fill:{C['text']};stroke:{C['gold']};stroke-width:4}} .lch .lx{{fill:{C['muted']};font:700 28px Inter,sans-serif}}"
+                f".lch .lv{{fill:{C['text']};font:900 40px InterDisplay,Inter,sans-serif;paint-order:stroke;stroke:rgba({SHADE},.9);stroke-width:8px}}"
+                f".lch .ax{{stroke:rgba(255,255,255,.25);stroke-width:3}}</style>{title}"
+                f"<svg class='lch' width='{W_}' height='{H_}' viewBox='0 0 {W_} {H_}' style='background:rgba({SHADE},.7);border-radius:18px'>"
+                f"<line class='ax' x1='50' y1='{H_ - 62}' x2='{W_ - 40}' y2='{H_ - 62}'/><path class='ln' d='{d}'/>{dots}{vals}{labels}</svg>")
+        t_end = 1.8
     elif "search" in b:
         q = b["search"]
         body = (f"<div class='ssearch pp'><svg width='46' height='46' viewBox='0 0 46 46'><circle cx='19' cy='19' r='13' fill='none' stroke='#5f6368' stroke-width='5'/>"
@@ -1298,3 +1348,121 @@ def scene_story(s, v, state):
 @keyframes dpop {{ 0% {{ opacity:0; transform:scale(0); }} 70% {{ transform:scale(1.25); }} }}
 </style>"""
     return css_ + tag + f"<div class='story'>{_beat(beats[i], v, go)}</div>"
+
+
+# ---------------------------------------------------------------- Studio additions: world maps and animated drawings
+_WORLD = None
+ALIASES = {"usa": "United States of America", "united states": "United States of America", "us": "United States of America",
+           "uk": "United Kingdom", "britain": "United Kingdom", "great britain": "United Kingdom", "england": "United Kingdom",
+           "russia": "Russia", "dr congo": "Dem. Rep. Congo", "democratic republic of the congo": "Dem. Rep. Congo",
+           "czech republic": "Czechia", "ivory coast": "Côte d'Ivoire", "burma": "Myanmar", "south korea": "South Korea",
+           "north korea": "North Korea", "bosnia": "Bosnia and Herz.", "central african republic": "Central African Rep.",
+           "dominican republic": "Dominican Rep.", "south sudan": "S. Sudan", "eswatini": "eSwatini", "swaziland": "eSwatini",
+           "east timor": "Timor-Leste", "uae": "United Arab Emirates", "holland": "Netherlands"}
+
+
+def _world():
+    global _WORLD
+    if _WORLD is None:
+        _WORLD = json.load(open(HERE / "data" / "world.geojson", encoding="utf-8"))
+        _WORLD["by"] = {f["properties"]["name"].lower(): f for f in _WORLD["features"]}
+    return _WORLD
+
+
+def world_country(name):
+    """Natural Earth feature for a country name (common names and a few aliases work), or None."""
+    w, n = _world(), (name or "").strip().lower()
+    return w["by"].get(n) or w["by"].get(ALIASES.get(n, "").lower())
+
+
+def world_svg(s, w, h):
+    """World map in an equirectangular projection. s: focus [lon0, lat0, lon1, lat1], highlight [{country, color}],
+    markers [{lon, lat, label}], route [{lon, lat}] (drawn as an animated line)."""
+    lon0, lat0, lon1, lat1 = s.get("focus") or (-168, -56, 190, 80)
+    k = math.cos(math.radians(max(min((lat0 + lat1) / 2, 70), -70)))
+    gw, gh = (lon1 - lon0) * k, (lat1 - lat0)
+    sc = max(w / gw, h / gh)  # cover the box, so the map fills the frame
+    ox, oy = (w - gw * sc) / 2, (h - gh * sc) / 2
+    P = lambda lon, lat: (ox + (lon - lon0) * k * sc, oy + (lat1 - lat) * sc)
+    col = lambda c: COLORS.get(c, c) if c else COLORS["gold"]
+    hl = {}
+    for x in s.get("highlight", []):
+        f = world_country(x.get("country"))
+        if f:
+            hl[f["properties"]["name"]] = col(x.get("color"))
+    out = [f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}' viewBox='0 0 {w} {h}'>"
+           f"<style>.wc{{stroke:{COLORS['bg']};stroke-width:1.2}} .wh{{animation:whl 1s .3s both}}"
+           f"@keyframes whl{{from{{fill:{COLORS['land']}}}}} .wm{{animation:wmp .5s cubic-bezier(.2,.9,.3,1.4) both}}"
+           f"@keyframes wmp{{from{{opacity:0;transform:scale(0)}}}} .wr{{fill:none;stroke:{COLORS['gold']};stroke-width:7;stroke-dasharray:14 12;"
+           f"stroke-linecap:round}} .wrd{{fill:none;stroke:{COLORS['text']};stroke-width:7;stroke-dasharray:6000;animation:wrd 2.4s .6s ease-in-out both}}"
+           f"@keyframes wrd{{from{{stroke-dashoffset:6000}}}} .wl{{font:800 34px Inter,sans-serif;fill:{COLORS['text']};paint-order:stroke;"
+           f"stroke:rgba({SHADE},.95);stroke-width:9px}}</style>"
+           f"<rect width='{w}' height='{h}' fill='{COLORS['bg']}'/>"]
+    labels = []
+    for f in _world()["features"]:
+        name = f["properties"]["name"]
+        d = []
+        best, area = None, 0
+        for poly in f["geometry"]["coordinates"]:
+            for ri, ring in enumerate(poly):
+                pts = [P(*c) for c in ring]
+                if len(pts) > 8:  # drop points closer than 1.5 px to the last kept one: a much smaller picture, same look
+                    kept = [pts[0]]
+                    for q in pts[1:]:
+                        if abs(q[0] - kept[-1][0]) + abs(q[1] - kept[-1][1]) > 1.5:
+                            kept.append(q)
+                    pts = kept if len(kept) >= 4 else pts
+                if max(x for x, _ in pts) < -50 or min(x for x, _ in pts) > w + 50 or max(y for _, y in pts) < -50 or min(y for _, y in pts) > h + 50:
+                    continue
+                d.append("M" + "L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + "Z")
+                if ri == 0:
+                    a = (max(x for x, _ in pts) - min(x for x, _ in pts)) * (max(y for _, y in pts) - min(y for _, y in pts))
+                    if a > area:
+                        best, area = pts, a
+        if not d:
+            continue
+        fill = hl.get(name, COLORS["land"])
+        out.append(f"<path class='wc{' wh' if name in hl else ''}' d='{''.join(d)}' fill='{fill}'/>")
+        if name in hl and best and s.get("labels", True):
+            xs, ys = [x for x, _ in best], [y for _, y in best]
+            labels.append(f"<text class='wl' x='{sum(xs) / len(xs):.0f}' y='{sum(ys) / len(ys):.0f}' text-anchor='middle'>{e(name)}</text>")
+    route = s.get("route") or []
+    if len(route) > 1:
+        d = "M" + "L".join("{:.1f},{:.1f}".format(*P(p["lon"], p["lat"])) for p in route)
+        out.append(f"<path class='wrd' d='{d}'/>")
+    for i, m in enumerate(s.get("markers", [])[:10]):
+        x, y = P(m["lon"], m["lat"])
+        out.append(f"<g class='wm' style='transform-origin:{x:.0f}px {y:.0f}px;animation-delay:{.5 + i * .35:.2f}s'>"
+                   f"<circle cx='{x:.0f}' cy='{y:.0f}' r='30' fill='{COLORS['gold']}' opacity='.25'/>"
+                   f"<circle cx='{x:.0f}' cy='{y:.0f}' r='13' fill='{COLORS['gold']}' stroke='{COLORS['bg']}' stroke-width='4'/>"
+                   + (f"<text class='wl' x='{x + 24:.0f}' y='{y - 18:.0f}'>{e(m.get('label', ''))}</text>" if m.get("label") else "") + "</g>")
+    out += labels
+    out.append("</svg>")
+    return "".join(out)
+
+
+def _capcard(s, v):
+    kick = f"<div class='kicker'>{e(s.get('kicker', ''))}</div>" if s.get("kicker") else ""
+    head = f"<h2 style='font-size:{54 if v else 52}px;margin-top:6px'>{e(s.get('heading', ''))}</h2>" if s.get("heading") else ""
+    if not (kick or head):
+        return ""
+    where = (f"left:60px;right:60px;top:200px;text-align:center" if v else "left:70px;top:70px;max-width:820px")
+    return (f"<div class='col' style='position:absolute;{where};padding:24px 34px 28px;background:rgba({SHADE},.78);"
+            f"border-left:6px solid {COLORS['gold']};border-radius:8px'>{kick}{head}</div>")
+
+
+def scene_worldmap(s, v, state):
+    """A map of any part of the world, with highlighted countries, labelled places and an animated route."""
+    if v:
+        return (f"<div style='position:absolute;left:0;right:0;top:420px;height:900px'>{world_svg(s, 1080, 900)}</div>{_capcard(s, v)}")
+    return f"<div style='position:absolute;inset:0'>{world_svg(s, 1920, 1080)}</div>{_capcard(s, v)}"
+
+
+def scene_drawing(s, v, state):
+    """A 2D animated illustration (SVG with its own CSS animation, written by the Studio). Fills the frame."""
+    svg = s.get("svg", "")
+    if v:
+        return (f"<div style='position:absolute;left:0;right:0;top:460px;height:608px;overflow:hidden'>"
+                f"<div style='width:1080px;height:608px'>{svg}</div></div>{_capcard(s, v)}"
+                f"<style>.drawing-svg svg{{width:100%;height:100%}}</style>")
+    return f"<div class='drawing-svg' style='position:absolute;inset:0'>{svg}</div>{_capcard(s, v)}<style>.drawing-svg svg{{width:100%;height:100%}}</style>"

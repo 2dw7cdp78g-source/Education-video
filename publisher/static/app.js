@@ -193,6 +193,8 @@ async function loadEpisodes() {
   episodes = await api("/api/episodes");
   const sel = $("#episode");
   sel.replaceChildren(...episodes.map(e => h("option", { value: e.id }, e.title + (e.draft ? " (DRAFT)" : ""))));
+  const want = new URLSearchParams(location.search).get("episode");  // "Send to publisher" from the Studio
+  if (want && episodes.some(e => e.id === want)) sel.value = want;
   $("#noeps").hidden = episodes.length > 0;
   sel.parentElement.hidden = episodes.length === 0;
   renderVideos();

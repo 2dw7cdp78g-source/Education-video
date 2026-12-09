@@ -73,9 +73,37 @@ Each platform needs a free developer app. You put its keys in `publisher/.env`, 
 2. `python3 -m publisher`, then open the page.
 3. Pick the episode and the video, adjust text if you like, then **Review & post → Confirm & post**.
 
+## 4. Studio: make a new RBS video from a prompt
+Open **Studio** (top of the Publisher page, or `http://localhost:8000/studio`).
+
+**One-time setup (Windows):**
+1. Sign in to Claude for the research and writing: run `ant auth login` (browser sign-in to a Claude Console account),
+   or put an API key from console.anthropic.com → API keys after `ANTHROPIC_API_KEY=` in `publisher\.env`.
+2. Double-click `setup-studio.bat` once. It installs Node.js, ffmpeg, the video renderer (Chromium) and the AI voice.
+   If it installs Node.js or ffmpeg, it asks you to run it a second time.
+
+**Each video:** write your prompt, the direction, the length (5–10 min) and, once, your exact RBS guides, then press
+**Research and make my video**. The Studio then:
+1. searches the web and opens books, academic pages, news and museum/official sources (Claude web search + fetch);
+2. writes a fact table with sources and confidence, myths to correct and open questions;
+3. writes the script with the 6-stage formula and plans every scene (photo + animated text, world map, timeline,
+   chart, table, animated 2D drawing), plus 3 shorts, titles, thumbnail text, description and tags;
+4. fact-checks the script against the sources and fixes what it can (the report is on the review page);
+5. translates every line into Burmese;
+6. draws the cartoon scenes (animated SVG);
+7. finds openly licensed photos on Wikimedia Commons and **skips every photo used in older videos and thumbnails**
+   (same file name, same file, or a look-alike copy);
+8. makes 1 long 16:9 video, 3 vertical shorts and a new thumbnail: English AI narration, English + Burmese pop subtitles.
+
+Then check everything on the review page: watch the videos, read the fact check and sources, edit any English or
+Burmese line and press **Save my changes and remake the video**. When you're happy, **Approve: open in Publisher**.
+Studio projects are kept in `publisher/data/studio`, and their videos in `publisher/data/studio-output`, so they survive
+updates (copy the whole `data` folder). Claude costs about $1–3 per video; the voice, animation and photos are free.
+
 ## Files
 - `platforms/youtube.py`, `meta.py` (Facebook + Instagram), `tiktok.py`: the uploaders.
 - `web.py`: the page, sign-ins, posting API. `jobs.py`: runs uploads in parallel.
 - `episodes.py`: turns `output/<id>/` into ready-made text for each platform.
 - Tests: `python3 -m pytest publisher/tests` (uses fake platform APIs, uploads nothing).
+- `studio/`: the Studio (`steps.py` production line, `ai.py` Claude calls, `prompts.py` what Claude is asked, `photos.py` Wikimedia Commons + never-reuse check, `routes.py` API). Page: `static/studio.html`.
 - `convert.py`: before Instagram uploads, videos are converted to H.264 + AAC, 30 fps, max 1080 px wide (uses ffmpeg, installed with the app via imageio-ffmpeg).

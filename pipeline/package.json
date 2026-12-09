@@ -1,0 +1,8 @@
+{
+  "name": "rbs-pipeline",
+  "private": true,
+  "description": "Renders the HTML scenes into video frames (used by build.py through render.js)",
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

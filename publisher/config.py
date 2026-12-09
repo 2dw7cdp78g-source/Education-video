@@ -3,7 +3,7 @@ import os
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-VERSION = "2026-12-09a"
+VERSION = "2026-12-09b"
 ROOT = HERE.parent
 
 
@@ -37,6 +37,15 @@ UPLOAD_DIR = DATA_DIR / "uploads"
 DB_PATH = DATA_DIR / "publisher.db"
 OUTPUT_DIR = Path(env("PIPELINE_OUTPUT_DIR", str(ROOT / "output")))
 EPISODES_DIR = ROOT / "episodes"
+PIPELINE_DIR = ROOT / "pipeline"
+# Studio projects live in data/ so they survive when you download a new version of the app
+STUDIO_DIR = DATA_DIR / "studio"
+STUDIO_OUTPUT_DIR = DATA_DIR / "studio-output"
+OUTPUT_DIRS = (OUTPUT_DIR, STUDIO_OUTPUT_DIR)
+
+# Studio (AI research and script writing). Sign in with `ant auth login`, or put an API key here.
+STUDIO_MODEL = env("STUDIO_MODEL", "claude-opus-5-5")
+STUDIO_EFFORT = env("STUDIO_EFFORT", "medium")
 
 GOOGLE_CLIENT_ID = env("GOOGLE_CLIENT_ID")
 GOOGLE_CLIENT_SECRET = env("GOOGLE_CLIENT_SECRET")

@@ -29,10 +29,30 @@ FPS = 25
 
 
 def run(cmd, **kw):
-    r = subprocess.run(cmd, capture_output=True, text=True, **kw)
+    r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace", **kw)
     if r.returncode:
         sys.exit(f"Command failed: {' '.join(map(str, cmd))[:300]}\n{r.stderr[-2000:]}")
     return r
+
+
+def ff_path(p):
+    """A path inside an ffmpeg filter argument (Windows drive letters need their colon escaped)."""
+    return Path(p).as_posix().replace("\\", "/").replace(":", "\\:").replace("'", "\\'")
+
+
+def local_urls(html_text):
+    """On Windows, turn file://C:\\folder\\a b.jpg into a proper file:///C:/folder/a%20b.jpg for the browser."""
+    if os.name != "nt":
+        return html_text
+    from urllib.parse import quote
+    return re.sub(r"file://([A-Za-z]):[\\/]([^'\"]*)",
+                  lambda m: "file:///" + m.group(1) + ":/" + quote(m.group(2).replace("\\", "/"), safe="/"), html_text)
+
+
+def ref_path(r):
+    from urllib.parse import unquote
+    r = unquote(r)
+    return r[1:] if re.match(r"^/[A-Za-z]:", r) else r
 
 
 # ---------------------------------------------------------------- audio & timing
@@ -306,9 +326,9 @@ def render_pngs(jobs, work):
 
 def assemble(seg_files, audio, ass, out, fast, audio_filter=None):
     lst = out.with_suffix(".txt")
-    lst.write_text("".join(f"file '{p}'\n" for p in seg_files))
+    lst.write_text("".join(f"file '{Path(p).as_posix()}'\n" for p in seg_files))
     cmd = ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio)]
-    vf = f"ass={ass}:fontsdir={HERE / 'fonts'}"
+    vf = f"ass='{ff_path(ass)}':fontsdir='{ff_path(HERE / 'fonts')}'"
     logo = CHANNEL.get("logo")
     if logo and (HERE / logo).exists():
         # channel logo, small, top-right corner, on every frame
@@ -383,12 +403,12 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
         frames = round(b * FPS) - round(a * FPS)
         key = f"{name}_{i:03d}"
         htmlp = work / f"{key}.html"
-        htmlp.write_text(S.render_scene(sc, tag, stt, hook=hook if si >= 0 else "", ctx=ctx, seed=si * 7 + 3),
+        htmlp.write_text(local_urls(S.render_scene(sc, tag, stt, hook=hook if si >= 0 else "", ctx=ctx, seed=si * 7 + 3)),
                          encoding="utf-8")
         mp4 = work / f"{key}.mp4"
         html_text = htmlp.read_text(encoding="utf-8")
         # include every referenced file's size and mtime, so a replaced photo is re-rendered
-        refs = sorted(set(re.findall(r"file://([^'\")]+)", html_text)))
+        refs = sorted({ref_path(r) for r in re.findall(r"file://([^'\"]+)", html_text)})
         stamp = "|".join(f"{r}:{os.path.getsize(r)}:{os.path.getmtime(r)}" for r in refs if os.path.exists(r))
         sig = hashlib.sha1(f"{html_text}|{stamp}|{frames}|{W}x{H}|{fast}".encode()).hexdigest()
         sigf = mp4.with_suffix(".sig")
@@ -527,6 +547,7 @@ def main():
     ap.add_argument("--only", choices=["long", "shorts", "thumb"])
     ap.add_argument("--fast", action="store_true", help="quicker, lower-quality encode for previews")
     ap.add_argument("--silent", action="store_true", help="skip AI voice; silent draft with estimated timing")
+    ap.add_argument("--out-root", help="folder that receives output/<id>/ (default: output/ in the project)")
     args = ap.parse_args()
 
     ep_dir = Path(args.episode).resolve()
@@ -553,7 +574,7 @@ def main():
             else:
                 print(f"  (photo missing, skipped: {sc['bg']['src']})")
                 del sc["bg"]
-    out_dir = ROOT / "output" / ep["id"]
+    out_dir = (Path(args.out_root).resolve() if args.out_root else ROOT / "output") / ep["id"]
     work = out_dir / "_work"
     work.mkdir(parents=True, exist_ok=True)
 
@@ -610,7 +631,7 @@ def main():
 
     if args.only in (None, "thumb") and ep.get("thumbnail"):
         th = work / "thumb.html"
-        th.write_text(S.thumbnail(ep["thumbnail"]), encoding="utf-8")
+        th.write_text(local_urls(S.thumbnail(ep["thumbnail"])), encoding="utf-8")
         render_pngs([{"html": str(th), "png": str(out_dir / "thumbnail.png"), "w": 1920, "h": 1080, "scale": 1}], work)
         run(["ffmpeg", "-y", "-i", str(out_dir / "thumbnail.png"), "-vf", "scale=1280:720", "-q:v", "2", str(out_dir / "thumbnail.jpg")])
         print("Thumbnail done")

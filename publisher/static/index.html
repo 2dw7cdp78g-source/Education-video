@@ -9,6 +9,7 @@
 <body>
 <header>
   <h1>One-Click Publisher <small id="version" class="muted"></small></h1>
+  <a class="navlink" href="/studio">Studio: make a new video</a>
   <span id="dryrun" class="badge warn" hidden>Dry run: nothing is uploaded</span>
   <form method="post" action="/logout" id="logout"><button class="link">Sign out</button></form>
 </header>
@@ -32,7 +33,7 @@
     <div id="tab-episodes">
       <label>Episode <select id="episode"></select></label>
       <div id="videos" class="videos"></div>
-      <p id="noeps" class="muted" hidden>No built episodes in <code>output/</code> yet. Run <code>python3 pipeline/build.py episodes/&lt;id&gt;</code>, or upload a file.</p>
+      <p id="noeps" class="muted" hidden>No videos yet. Make one in the <a href="/studio">Studio</a>, or upload a file.</p>
     </div>
     <div id="tab-file" hidden>
       <input type="file" id="file" accept="video/mp4,video/quicktime,.mp4,.mov,.m4v">
