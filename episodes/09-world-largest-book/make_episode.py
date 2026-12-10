@@ -322,7 +322,7 @@ ep = {
     # new thumbnail style: "page vs you", a stone page beside a human silhouette with a height marker
     "thumbnail": {"measure": True, "bg": bg("aerial", .1), "photo": "images/slab.jpg",
                   "headline": "729 pages|made of stone", "kicker": "The world's largest book?",
-                  "tag": "Page 1 of 729", "mark": "1.5 m", "you": "You"},
+                  "tag": "1 page of 729", "mark": "1.5 m", "you": "You"},
     "sources": [
         "Wiles, Clark, Ditrich & Allon, \"The Pāli Tipiṭaka Recension Carved on the Kuthodaw Pagoda Stelae and Its Relation to Other Burmese Versions\", Journal of the Pali Text Society 34 (2021), pp. 155–226. https://hasp.ub.uni-heidelberg.de/journals/jpts/article/view/27893",
         "M. Allon & T. Ditrich, Kuthodaw Pagoda Inscriptions (photographic dataset, University of Sydney; Open Context, 2017). https://opencontext.org/projects/b6de18c6-bba8-4b53-9d9e-3eea4b794268",

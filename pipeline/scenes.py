@@ -716,8 +716,8 @@ def thumbnail_measure(t):
 .tm-k {{ position:absolute; left:70px; top:190px; font-family:Fredoka,sans-serif; font-weight:700; font-size:44px; color:#111; background:#ffd23f;
   padding:8px 26px; border-radius:12px; text-transform:uppercase; letter-spacing:.04em; }}
 .tm-h {{ position:absolute; left:66px; top:290px; width:900px; font-family:Lilita,sans-serif; line-height:.95; text-shadow:0 8px 0 rgba(0,0,0,.4), 0 14px 50px rgba(0,0,0,.7); }}
-.tm-h b {{ display:block; font-weight:400; font-size:176px; color:#ffd23f; text-transform:uppercase; }}
-.tm-h i {{ display:block; font-style:normal; font-size:118px; color:#fff; text-transform:uppercase; margin-top:14px; }}
+.tm-h b {{ display:block; font-weight:400; font-size:160px; color:#ffd23f; text-transform:uppercase; }}
+.tm-h i {{ display:block; font-style:normal; font-size:104px; color:#fff; text-transform:uppercase; margin-top:14px; }}
 .tm-slab {{ position:absolute; left:1010px; top:170px; width:585px; height:780px; padding:18px; box-sizing:border-box; background:#fbf8f1;
   border-radius:300px 300px 14px 14px; box-shadow:0 30px 90px rgba(0,0,0,.7), inset 0 0 0 4px #e5dccb; }}
 .tm-slab div {{ width:100%; height:100%; border-radius:282px 282px 6px 6px; background:url("file://{src}") center 30%/cover no-repeat; filter:contrast(1.15) brightness(1.05); }}
