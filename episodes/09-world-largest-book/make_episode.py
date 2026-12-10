@@ -95,7 +95,7 @@ add("h1", chap("Why carve a book in *stone*?", L("Part one: why would a king car
 add("why", story([
     {"img": "images/mindon.jpg", "years": "AD 1853 – 1878", "title": "King *Mindon*", "ref": REF["mindon"]},
     {"big": "1852: the British take *Lower Burma*"},
-    {"img": "images/palmleaf.jpg", "title": "Palm leaves: *insects*, heat, copying errors"},
+    {"img": "images/palmleaf.jpg", "title": "Palm leaves *decay*"},
     {"value": "5,000", "label": "years: how long it was meant to last"},
 ], "rows_blue", [
     L("The king was Mindon, who ruled from 1853 to 1878. In 1857 he founded a new royal capital: Mandalay.",
@@ -130,7 +130,7 @@ add("marble", story([
 ], .55))
 
 add("carve", story([
-    {"img": "images/slab.jpg", "years": "1.53 m × 1.07 m × 13 cm", "title": "One page: *3 days* for a scribe"},
+    {"img": "images/slab.jpg", "years": "1.53 × 1.07 m", "title": "One page: *3\u00a0days* for a scribe"},
     {"value": "16", "label": "lines a day, at most, for one stonemason"},
     {"big": "Every letter filled with *gold*"},
 ], "rows_dusk", [
