@@ -1,0 +1,552 @@
+{
+ "id": "shorts-03-stone-book",
+ "title": "Shorts pack 03: the stone book",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "theme": "punch",
+ "subtitle_en_chunk": 30,
+ "subtitle_chunk": 22,
+ "subtitle_my_bold": true,
+ "subtitle_pop": true,
+ "author_intro": false,
+ "short_endcard_kicker": "Follow for more",
+ "standard_outro": false,
+ "music": {
+  "style": "pulse",
+  "level_lufs": -27
+ },
+ "subtitle_scale": 1.3,
+ "subtitle_my_scale": 3.0,
+ "subtitle_v_margins": [
+  670,
+  400
+ ],
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Can you walk *inside* a book?"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/corridor.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "007 Tipitaka Chedis, Kuthodaw (8918505783).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:007_Tipitaka_Chedis,_Kuthodaw_(8918505783).jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Can you walk inside a book?",
+     "my": "စာအုပ်တစ်အုပ်ထဲကို လမ်းလျှောက် ဝင်လို့ရမလား။"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "729 white *shrines*"
+    },
+    {
+     "big": "One *stone* in each"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/aerial.jpg",
+    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "At the foot of Mandalay Hill, 729 small white shrines stand in perfect rows.",
+     "my": "မန္တလေးတောင်ခြေမှာ ဖြူဖွေးတဲ့ ကျောက်စာဂူလေး ၇၂၉ ဆူ တန်းစီနေပါတယ်။",
+     "say": "At the foot of Man-da-lay Hill, seven hundred and twenty-nine small white shrines stand in perfect rows."
+    },
+    {
+     "en": "Inside each one stands a single slab of marble.",
+     "my": "ဂူတစ်ဆူစီထဲမှာ စကျင်ကျောက်ပြား တစ်ချပ်စီ ရှိပါတယ်။"
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "img": "../09-world-largest-book/images/slab.jpg",
+     "title": "One page: *1.5 m* tall"
+    },
+    {
+     "value": "8 years",
+     "label": "of carving, 1860 – 1868"
+    },
+    {
+     "big": "Every letter filled with *gold*"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/rows_blue.jpg",
+    "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Inscription Shrines.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Inscription_Shrines.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Each slab is one page of a book, one and a half metres tall and carved on both sides.",
+     "my": "ကျောက်ပြား တစ်ချပ်စီဟာ စာအုပ်ရဲ့ စာမျက်နှာ တစ်မျက်နှာပါ။ အမြင့် တစ်မီတာခွဲရှိပြီး နှစ်ဖက်လုံးမှာ ထွင်းထားပါတယ်။"
+    },
+    {
+     "en": "King Mindon's scribes and stonemasons worked for nearly eight years, from 1860 to 1868.",
+     "my": "မင်းတုန်းမင်းရဲ့ စာရေးတွေနဲ့ ကျောက်ဆစ်ဆရာတွေဟာ ၁၈၆၀ ကနေ ၁၈၆၈ အထိ ရှစ်နှစ်နီးပါး လုပ်ခဲ့ကြပါတယ်။",
+     "say": "King Min-done's scribes and stonemasons worked for nearly eight years, from eighteen sixty to eighteen sixty-eight."
+    },
+    {
+     "en": "And every letter was filled with gold ink.",
+     "my": "စာလုံးတိုင်းကိုလည်း ရွှေမင်နဲ့ ဖြည့်ခဲ့ပါတယ်။"
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "The whole *Tipitaka*"
+    },
+    {
+     "big": "UNESCO, *2013*",
+     "ref": "UNESCO Memory of the World: _Kuthodaw Inscription Shrines_ (2013)"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/stupa_gold.jpg",
+    "credit": "Htanaungg / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Phaya 1.jpg by Htanaungg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Phaya_1.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Together the stones hold the Tipitaka, the entire Pali canon of Theravada Buddhism.",
+     "my": "ကျောက်စာ အားလုံးပေါင်းလိုက်ရင် ထေရဝါဒ ဗုဒ္ဓဘာသာရဲ့ ပါဠိကျမ်း အပြည့်အစုံဖြစ်တဲ့ ပိဋကတ်သုံးပုံ ဖြစ်ပါတယ်။",
+     "say": "Together the stones hold the Tee-pee-ta-ka, the entire Pah-lee canon of Teh-ra-vah-da Buddhism."
+    },
+    {
+     "en": "In 2013, UNESCO added them to its Memory of the World register. People call it the world's largest book.",
+     "my": "၂၀၁၃ မှာ ယူနက်စကိုက ကမ္ဘာ့မှတ်ဉာဏ် မှတ်တမ်းမှာ ထည့်သွင်းခဲ့ပါတယ်။ လူတွေက ကမ္ဘာ့အကြီးဆုံး စာအုပ်လို့ ခေါ်ကြပါတယ်။",
+     "say": "In twenty thirteen, UNESCO added them to its Memory of the World register. People call it the world's largest book."
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Which book would *you* carve in stone?"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/aerial2.jpg",
+    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay-Hill-60-Kuthodaw-Pagode-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay-Hill-60-Kuthodaw-Pagode-gje.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "If you could carve just one book in stone, which would it be?",
+     "my": "စာအုပ်တစ်အုပ်တည်းကို ကျောက်ပေါ်မှာ ထွင်းခွင့်ရရင် ဘယ်စာအုပ်ကို ထွင်းမလဲ။"
+    }
+   ],
+   "part": "end"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Where did the *gold* go?"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/rows_dusk.jpg",
+    "credit": "Jacklee / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Inscription Shrines, Kuthodaw Pagoda, Mandalay, Myanmar - 20141206-01.JPG by Jacklee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Inscription_Shrines,_Kuthodaw_Pagoda,_Mandalay,_Myanmar_-_20141206-01.JPG",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "These letters were once filled with gold. So where did it go?",
+     "my": "ဒီစာလုံးတွေထဲမှာ တစ်ချိန်က ရွှေတွေ ပြည့်နေခဲ့တယ်။ ဒါဆို ရွှေတွေ ဘယ်ရောက်သွားလဲ။"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "729 pages of *gold* letters"
+    },
+    {
+     "big": "Today: *black* ink"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/corridor.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "007 Tipitaka Chedis, Kuthodaw (8918505783).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:007_Tipitaka_Chedis,_Kuthodaw_(8918505783).jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "In the 1860s, King Mindon had 729 marble slabs carved with Buddhist scripture, every letter filled with gold.",
+     "my": "၁၈၆၀ ပြည့်လွန်နှစ်တွေမှာ မင်းတုန်းမင်းက စကျင်ကျောက်ပြား ၇၂၉ ချပ်ပေါ်မှာ ပိဋကတ်ကို ထွင်းခဲ့ပြီး စာလုံးတိုင်းကို ရွှေနဲ့ ဖြည့်ခဲ့ပါတယ်။",
+     "say": "In the eighteen sixties, King Min-done had seven hundred and twenty-nine marble slabs carved with Buddhist scripture, every letter filled with gold."
+    },
+    {
+     "en": "But today, the letters are black.",
+     "my": "ဒါပေမဲ့ ဒီနေ့ စာလုံးတွေက အနက်ရောင် ဖြစ်နေပါတယ်။"
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1885: Mandalay *falls*"
+    },
+    {
+     "big": "A plea to *Queen Victoria*",
+     "ref": "Wikipedia: _Kuthodaw Pagoda_"
+    },
+    {
+     "big": "The *gold* was gone"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/mandalay_palace.jpg",
+    "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace 1.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_1.jpg",
+    "dim": 0.42
+   },
+   "lines": [
+    {
+     "en": "In 1885, the British took Mandalay. Troops were quartered in the pagodas around Mandalay Hill.",
+     "my": "၁၈၈၅ မှာ ဗြိတိသျှတွေ မန္တလေးကို သိမ်းယူခဲ့ပါတယ်။ မန္တလေးတောင်ပတ်ဝန်းကျင်က ဘုရားတွေမှာ စစ်သားတွေ စခန်းချခဲ့ပါတယ်။",
+     "say": "In eighteen eighty-five, the British took Mandalay. Troops were quartered in the pagodas around Man-da-lay Hill."
+    },
+    {
+     "en": "Local accounts say a Burmese surveyor appealed to Queen Victoria, and around 1890 the troops left.",
+     "my": "ဒေသခံ မှတ်တမ်းတွေအရ မြန်မာ မြေတိုင်းဝန်ထမ်း တစ်ယောက်က ဗစ်တိုးရီးယား ဘုရင်မကြီးဆီ လျှောက်ထားခဲ့ပြီး ၁၈၉၀ ဝန်းကျင်မှာ စစ်တပ်တွေ ထွက်သွားခဲ့ပါတယ်။",
+     "say": "Local accounts say a Burmese surveyor appealed to Queen Victoria, and around eighteen ninety the troops left."
+    },
+    {
+     "en": "When people returned, the gold ink had vanished from the letters, along with the bells and gems.",
+     "my": "လူတွေ ပြန်ရောက်လာတော့ စာလုံးတွေထဲက ရွှေမင်တွေ ပျောက်နေပြီ။ ဆည်းလည်းတွေနဲ့ ရတနာတွေလည်း မရှိတော့ပါဘူး။"
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1892: *restored*"
+    },
+    {
+     "big": "Soot, shellac, *straw ash*",
+     "ref": "Wikipedia: _Tripiṭaka tablets at Kuthodaw Pagoda_"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/rows_tree.jpg",
+    "credit": "Jacklee / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Inscription Shrines, Kuthodaw Pagoda, Mandalay, Myanmar - 20141206-03.JPG by Jacklee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Inscription_Shrines,_Kuthodaw_Pagoda,_Mandalay,_Myanmar_-_20141206-03.JPG",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "From 1892, monks, royal family members and former royal officers restored the pagoda.",
+     "my": "၁၈၉၂ ကစပြီး ဆရာတော်တွေ၊ မင်းမိသားစုဝင်တွေနဲ့ မင်းမှုထမ်းဟောင်းတွေက ဘုရားကို ပြန်လည် ပြုပြင်ခဲ့ကြပါတယ်။",
+     "say": "From eighteen ninety-two, monks, royal family members and former royal officers restored the pagoda."
+    },
+    {
+     "en": "They re-inked the letters in black: shellac, soot from oil lamps and straw ash. And black turned out easier to read.",
+     "my": "စာလုံးတွေကို ချိပ်၊ မီးခွက် မီးခိုးမှုန့်နဲ့ ကောက်ရိုးပြာ ရောတဲ့ မင်နက်နဲ့ ပြန်ဖြည့်ခဲ့ပါတယ်။ အနက်ရောင်က ဖတ်ရတာ ပိုလွယ်ပါတယ်။"
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Gold or *black*?"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/corridor.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "007 Tipitaka Chedis, Kuthodaw (8918505783).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:007_Tipitaka_Chedis,_Kuthodaw_(8918505783).jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Would you bring back the gold, or keep the letters black and easy to read?",
+     "my": "ရွှေရောင် ပြန်ထားမလား၊ ဖတ်ရလွယ်တဲ့ အနက်ရောင်ပဲ ထားမလား။"
+    }
+   ],
+   "part": "end"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "The world's largest book?"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/aerial.jpg",
+    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "They call this the world's largest book. But is it really?",
+     "my": "ဒါကို ကမ္ဘာ့အကြီးဆုံး စာအုပ်လို့ ခေါ်ကြတယ်။ ဒါပေမဲ့ တကယ် ဟုတ်ရဲ့လား။"
+    }
+   ],
+   "part": "q"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "729 *stone* pages"
+    },
+    {
+     "big": "No *Guinness* record",
+     "ref": "No Guinness World Records entry found: the title is a popular nickname"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/corridor.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "007 Tipitaka Chedis, Kuthodaw (8918505783).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:007_Tipitaka_Chedis,_Kuthodaw_(8918505783).jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Kuthodaw Pagoda in Mandalay holds 729 marble pages of Buddhist scripture.",
+     "my": "မန္တလေး ကုသိုလ်တော်ဘုရားမှာ ပိဋကတ် ကျမ်းစာ စကျင်ကျောက် စာမျက်နှာ ၇၂၉ ချပ် ရှိပါတယ်။",
+     "say": "Koo-tho-daw Pagoda in Mandalay holds seven hundred and twenty-nine marble pages of Buddhist scripture."
+    },
+    {
+     "en": "But there's no official record. 'World's largest book' is a nickname.",
+     "my": "ဒါပေမဲ့ တရားဝင် မှတ်တမ်း မရှိပါဘူး။ 'ကမ္ဘာ့အကြီးဆုံး စာအုပ်' ဆိုတာ ချစ်စနိုး အမည်တစ်ခုပါ။"
+    }
+   ],
+   "part": "mystery"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Next door: *Sandamuni*"
+    },
+    {
+     "big": "1913: the hermit *U Khandi*"
+    },
+    {
+     "value": "1,774",
+     "label": "stone slabs",
+     "ref": "Wikipedia: _U Khandi_; University of Sydney, _Pali texts_ project"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/sandamuni_rows.jpg",
+    "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Sandamuni Pagoda 02.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sandamuni_Pagoda_02.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "A short walk away stands the Sandamuni Pagoda.",
+     "my": "ခြေလျင် ခဏလေး လျှောက်ရုံနဲ့ စန္ဒာမုနိဘုရားကို ရောက်ပါတယ်။",
+     "say": "A short walk away stands the San-da-moo-nee Pagoda."
+    },
+    {
+     "en": "In 1913, a hermit named U Khandi led the carving of the commentaries on the scriptures there.",
+     "my": "၁၉၁၃ မှာ ဦးခန္တီ ဆိုတဲ့ ရသေ့ကြီးက အဲဒီမှာ အဋ္ဌကထာ ကျမ်းတွေကို ကျောက်စာ ထွင်းဖို့ ဦးဆောင်ခဲ့ပါတယ်။",
+     "say": "In nineteen thirteen, a hermit named Oo Kan-dee led the carving of the commentaries on the scriptures there."
+    },
+    {
+     "en": "About 1,774 slabs. More than twice as many stones.",
+     "my": "ကျောက်ပြား ၁,၇၇၄ ချပ်ခန့် ရှိပါတယ်။ နှစ်ဆကျော် များပါတယ်။",
+     "say": "About one thousand seven hundred and seventy-four slabs. More than twice as many stones."
+    }
+   ],
+   "part": "evidence"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Kuthodaw came *first*",
+     "ref": "Wiles, Clark, Ditrich & Allon, _Journal of the Pali Text Society_ 34 (2021)"
+    },
+    {
+     "big": "*45 years* earlier"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/stupa_gold.jpg",
+    "credit": "Htanaungg / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Phaya 1.jpg by Htanaungg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Phaya_1.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Researchers Wiles, Clark, Ditrich and Allon say Kuthodaw inspired later stone scriptures, in Myanmar and abroad.",
+     "my": "သုတေသီ Wiles, Clark, Ditrich နဲ့ Allon တို့က ကုသိုလ်တော်ဟာ နောက်ပိုင်း ပြည်တွင်းပြည်ပက ကျောက်စာ ကျမ်းတွေကို လှုံ့ဆော်ပေးခဲ့တယ်လို့ ဆိုပါတယ်။",
+     "say": "Researchers Wiles, Clark, Dit-rich and Al-lon say Koo-tho-daw inspired later stone scriptures, in Myanmar and abroad."
+    },
+    {
+     "en": "It was finished in 1868, forty-five years before Sandamuni's stones were begun.",
+     "my": "ကုသိုလ်တော်ကို ၁၈၆၈ မှာ ပြီးစီးခဲ့ပြီး စန္ဒာမုနိ ကျောက်စာတွေ မစခင် ၄၅ နှစ် စောပါတယ်။",
+     "say": "It was finished in eighteen sixty-eight, forty-five years before San-da-moo-nee's stones were begun."
+    }
+   ],
+   "part": "known"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Bigger, or *first*?"
+    }
+   ],
+   "bg": {
+    "src": "../09-world-largest-book/images/sandamuni_hill.jpg",
+    "credit": "Jakub Hałun / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "20160729 Nanmyaebonthar Sannandawya Sandamuni Pagoda 5914.jpg by Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20160729_Nanmyaebonthar_Sannandawya_Sandamuni_Pagoda_5914.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "So which deserves the title: the bigger book, or the first one?",
+     "my": "ဒါဆို ဘယ်ဟာက ခေါင်းစဉ်နဲ့ ထိုက်တန်လဲ။ ပိုကြီးတဲ့ စာအုပ်လား၊ အရင်ဆုံး စာအုပ်လား။"
+    }
+   ],
+   "part": "end"
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-01-walk-inside",
+   "hook": "A book you can *walk inside*",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "caption": "729 marble pages, each 1.5 m tall, carved for King Mindon from 1860 to 1868. The Kuthodaw Pagoda in Mandalay holds the whole Tipitaka in stone. Full video on the channel.",
+   "hashtags": [
+    "#Myanmar",
+    "#Mandalay",
+    "#History",
+    "#Buddhism",
+    "#DidYouKnow"
+   ],
+   "endcard_title": "The world's largest book"
+  },
+  {
+   "id": "short-02-gold",
+   "hook": "Where did the *gold* go?",
+   "scenes": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "caption": "Every letter of Mandalay's stone book was once filled with gold. After 1885 the gold vanished, and the letters were re-inked in black: shellac, lamp soot and straw ash. Full video on the channel.",
+   "hashtags": [
+    "#Myanmar",
+    "#Mandalay",
+    "#History",
+    "#Burma",
+    "#DidYouKnow"
+   ],
+   "endcard_title": "The world's largest book"
+  },
+  {
+   "id": "short-03-largest",
+   "hook": "Really the *largest*?",
+   "scenes": [
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "caption": "Kuthodaw has 729 stone pages. A short walk away, Sandamuni has about 1,774. So which is the world's largest book? Full video on the channel.",
+   "hashtags": [
+    "#Myanmar",
+    "#Mandalay",
+    "#History",
+    "#Buddhism",
+    "#DidYouKnow"
+   ],
+   "endcard_title": "The world's largest book"
+  }
+ ],
+ "sources": [
+  "See episodes/09-world-largest-book/RESEARCH.md for every claim and its source.",
+  "Photos: Wikimedia Commons (see episodes/09-world-largest-book/images/CREDITS.md)."
+ ],
+ "upload": {
+  "titles": [
+   "Shorts pack 03"
+  ],
+  "description": "Three standalone Shorts. See the Shorts section for each caption.",
+  "footer": "Narration: AI voice. Music: original. Visuals: openly licensed photos and original animations.",
+  "tags": [],
+  "hashtags": [
+   "#Myanmar"
+  ]
+ }
+}

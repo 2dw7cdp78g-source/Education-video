@@ -85,7 +85,7 @@ P1 = short("walk",
           "ဂူတစ်ဆူစီထဲမှာ စကျင်ကျောက်ပြား တစ်ချပ်စီ ရှိပါတယ်။"),
     ], .5),
     evidence=story([
-        {"img": IMG + "slab.jpg", "title": "One page: *1.5 m* tall"},
+        {"img": IMG + "slab.jpg", "title": "One page: *1.5\u00a0m* tall"},
         {"value": "8 years", "label": "of carving, 1860 – 1868"},
         {"big": "Every letter filled with *gold*"},
     ], "rows_blue", [
@@ -143,7 +143,7 @@ P2 = short("gold",
     ], .6),
     known=story([
         {"big": "1892: *restored*"},
-        {"big": "Shellac + soot + *straw ash*", "ref": REF["tablets"]},
+        {"big": "Soot, shellac, *straw ash*", "ref": REF["tablets"]},
     ], "rows_tree", [
         L("From 1892, monks, royal family members and former royal officers restored the pagoda.",
           "၁၈၉၂ ကစပြီး ဆရာတော်တွေ၊ မင်းမိသားစုဝင်တွေနဲ့ မင်းမှုထမ်းဟောင်းတွေက ဘုရားကို ပြန်လည် ပြုပြင်ခဲ့ကြပါတယ်။",
@@ -187,7 +187,7 @@ P3 = short("largest",
     ], .55),
     known=story([
         {"big": "Kuthodaw came *first*", "ref": REF["jpts"]},
-        {"big": "*45 years* earlier"},
+        {"big": "*45\u00a0years* earlier"},
     ], "stupa_gold", [
         L("Researchers Wiles, Clark, Ditrich and Allon say Kuthodaw inspired later stone scriptures, in Myanmar and abroad.",
           "သုတေသီ Wiles, Clark, Ditrich နဲ့ Allon တို့က ကုသိုလ်တော်ဟာ နောက်ပိုင်း ပြည်တွင်းပြည်ပက ကျောက်စာ ကျမ်းတွေကို လှုံ့ဆော်ပေးခဲ့တယ်လို့ ဆိုပါတယ်။"),

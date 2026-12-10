@@ -1,0 +1,801 @@
+{
+ "id": "09-world-largest-book",
+ "title": "The world's largest book is made of stone",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "short_endcard_title": "The world's largest book",
+ "theme": "punch",
+ "author_intro": false,
+ "music": {
+  "style": "pulse",
+  "level_lufs": -27
+ },
+ "burn_english_long": true,
+ "subtitle_pop": true,
+ "subtitle_my_bold": true,
+ "subtitle_chunk": 30,
+ "subtitle_en_chunk": 42,
+ "subtitle_scale": 1.25,
+ "subtitle_my_scale": 1.9,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "A book you can *walk inside*"
+    },
+    {
+     "value": "1.5 m",
+     "label": "the height of one page"
+    },
+    {
+     "value": "729",
+     "label": "pages, every one of them marble"
+    }
+   ],
+   "bg": {
+    "src": "images/corridor.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "007 Tipitaka Chedis, Kuthodaw (8918505783).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:007_Tipitaka_Chedis,_Kuthodaw_(8918505783).jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "What if a book was so big that you could walk inside it?",
+     "my": "စာအုပ်တစ်အုပ်က အရမ်းကြီးလို့ အထဲကို လမ်းလျှောက်ဝင်လို့ရရင် ဘယ်လိုနေမလဲ။"
+    },
+    {
+     "en": "Its pages are not paper. Each page is a slab of marble, one and a half metres tall.",
+     "my": "သူ့စာမျက်နှာတွေက စက္ကူ မဟုတ်ပါဘူး။ စာမျက်နှာ တစ်ခုစီဟာ အမြင့် တစ်မီတာခွဲရှိတဲ့ စကျင်ကျောက်ပြား တစ်ချပ်ပါ။"
+    },
+    {
+     "en": "And there are 729 of them. It stands in Mandalay, and people call it the world's largest book.",
+     "my": "အဲဒီလို ကျောက်ပြား ၇၂၉ ချပ် ရှိပါတယ်။ မန္တလေးမှာ ရှိပြီး လူတွေက ကမ္ဘာ့အကြီးဆုံး စာအုပ်လို့ ခေါ်ကြပါတယ်။",
+     "say": "And there are seven hundred and twenty-nine of them. It stands in Mandalay, and people call it the world's largest book."
+    }
+   ],
+   "brand": false,
+   "chapter_label": "A book you can walk inside"
+  },
+  {
+   "type": "hook",
+   "brand": false,
+   "plain": true,
+   "bg": {
+    "src": "images/aerial.jpg",
+    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg",
+    "dim": 0.42
+   },
+   "kicker": "Myanmar · History",
+   "big": "The world's largest book is made of *stone*",
+   "sub": "King Mindon's 729 marble pages, Mandalay",
+   "size": 104,
+   "size_v": 84,
+   "lines": [
+    {
+     "en": "Today: who carved it, how long it took, where its gold went, and why it might not even be the biggest.",
+     "my": "ဒီနေ့ - ဘယ်သူ ထွင်းခဲ့သလဲ၊ ဘယ်လောက် ကြာခဲ့သလဲ၊ ရွှေတွေ ဘယ်ရောက်သွားသလဲ၊ ပြီးတော့ ဒါဟာ အကြီးဆုံး ဟုတ်ချင်မှ ဟုတ်မယ်ဆိုတာ ကြည့်ကြမယ်။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Kuthodaw Pagoda, *Mandalay*"
+    },
+    {
+     "big": "729 white shrines, *one stone* in each"
+    },
+    {
+     "big": "The whole *Tipitaka*",
+     "ref": "Wikipedia: _Kuthodaw Pagoda_"
+    }
+   ],
+   "bg": {
+    "src": "images/aerial2.jpg",
+    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay-Hill-60-Kuthodaw-Pagode-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay-Hill-60-Kuthodaw-Pagode-gje.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "This is the Kuthodaw Pagoda, at the foot of Mandalay Hill.",
+     "my": "ဒါကတော့ မန္တလေးတောင်ခြေက ကုသိုလ်တော်ဘုရားပါ။",
+     "say": "This is the Koo-tho-daw Pagoda, at the foot of Man-da-lay Hill."
+    },
+    {
+     "en": "Around a golden stupa stand 729 small white shrines in neat rows. Inside each one is a single stone page.",
+     "my": "ရွှေစေတီတော်ကို ဝန်းရံပြီး ဖြူဖွေးတဲ့ ကျောက်စာဂူလေး ၇၂၉ ဆူ တန်းစီနေပါတယ်။ ဂူတစ်ဆူစီထဲမှာ ကျောက်စာမျက်နှာ တစ်ချပ်စီ ရှိပါတယ်။",
+     "say": "Around a golden stupa stand seven hundred and twenty-nine small white shrines in neat rows. Inside each one is a single stone page."
+    },
+    {
+     "en": "Together they hold the Tipitaka, the entire Pali canon of Theravada Buddhism.",
+     "my": "အားလုံးပေါင်းလိုက်ရင် ထေရဝါဒ ဗုဒ္ဓဘာသာရဲ့ ပါဠိကျမ်းဂန် အပြည့်အစုံဖြစ်တဲ့ ပိဋကတ်သုံးပုံ ဖြစ်ပါတယ်။",
+     "say": "Together they hold the Tee-pee-ta-ka, the entire Pah-lee canon of Teh-ra-vah-da Buddhism."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Why carve a book in *stone*?"
+    }
+   ],
+   "bg": {
+    "src": "images/stupa_gold.jpg",
+    "credit": "Htanaungg / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Phaya 1.jpg by Htanaungg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Phaya_1.jpg",
+    "dim": 0.42
+   },
+   "brand": false,
+   "lines": [
+    {
+     "en": "Part one: why would a king carve a book in stone?",
+     "my": "အပိုင်း ၁ - ဘုရင်တစ်ပါးက စာအုပ်ကို ဘာကြောင့် ကျောက်ပေါ်မှာ ထွင်းခဲ့တာလဲ။"
+    }
+   ],
+   "chapter_label": "Why carve a book in stone?"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "img": "images/mindon.jpg",
+     "years": "AD 1853 – 1878",
+     "title": "King *Mindon*",
+     "ref": "Wikipedia: _Mindon Min_"
+    },
+    {
+     "big": "1852: the British take *Lower Burma*"
+    },
+    {
+     "img": "images/palmleaf.jpg",
+     "title": "Palm leaves: *insects*, heat, copying errors"
+    },
+    {
+     "value": "5,000",
+     "label": "years: how long it was meant to last"
+    }
+   ],
+   "bg": {
+    "src": "images/rows_blue.jpg",
+    "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Inscription Shrines.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Inscription_Shrines.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "The king was Mindon, who ruled from 1853 to 1878. In 1857 he founded a new royal capital: Mandalay.",
+     "my": "အဲဒီဘုရင်ကတော့ ၁၈၅၃ ကနေ ၁၈၇၈ အထိ စိုးစံခဲ့တဲ့ မင်းတုန်းမင်းပါ။ ၁၈၅၇ မှာ မန္တလေးကို နေပြည်တော်သစ်အဖြစ် တည်ထောင်ခဲ့ပါတယ်။",
+     "say": "The king was Min-done, who ruled from eighteen fifty-three to eighteen seventy-eight. In eighteen fifty-seven he founded a new royal capital: Mandalay."
+    },
+    {
+     "en": "But the British had already taken Lower Burma in 1852, and Mindon feared for the Buddha's teachings.",
+     "my": "ဒါပေမဲ့ ၁၈၅၂ မှာ အောက်မြန်မာပြည်ကို ဗြိတိသျှတွေ သိမ်းယူပြီး ဖြစ်နေပါပြီ။ မင်းတုန်းမင်းဟာ ဗုဒ္ဓရဲ့ ဒေသနာတော်တွေအတွက် စိုးရိမ်ခဲ့ပါတယ်။",
+     "say": "But the British had already taken Lower Burma in eighteen fifty-two, and Min-done feared for the Buddha's teachings."
+    },
+    {
+     "en": "Books in Burma were written on palm leaves. Heat and insects slowly destroy them, and every hand copy can add small errors.",
+     "my": "အဲဒီခေတ်က မြန်မာစာအုပ်တွေကို ပေရွက်ပေါ်မှာ ရေးကြပါတယ်။ အပူနဲ့ ပိုးမွှားတွေက ပေရွက်ကို တဖြည်းဖြည်း ဖျက်ဆီးပြီး လက်နဲ့ ကူးရေးတိုင်း အမှားလေးတွေ ဝင်လာနိုင်ပါတယ်။"
+    },
+    {
+     "en": "So Mindon chose stone. His goal was a text that would last five thousand years after the Buddha.",
+     "my": "ဒါကြောင့် မင်းတုန်းမင်းက ကျောက်ကို ရွေးခဲ့ပါတယ်။ သူ့ရည်မှန်းချက်ကတော့ ဘုရားရှင် ပရိနိဗ္ဗာန်စံပြီး နှစ်ငါးထောင် တည်တံ့မယ့် ကျမ်းစာ ဖြစ်ပါတယ်။",
+     "say": "So Min-done chose stone. His goal was a text that would last five thousand years after the Buddha."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "How do you carve a *book*?"
+    }
+   ],
+   "bg": {
+    "src": "images/rows_tree.jpg",
+    "credit": "Jacklee / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Inscription Shrines, Kuthodaw Pagoda, Mandalay, Myanmar - 20141206-03.JPG by Jacklee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Inscription_Shrines,_Kuthodaw_Pagoda,_Mandalay,_Myanmar_-_20141206-03.JPG",
+    "dim": 0.42
+   },
+   "brand": false,
+   "lines": [
+    {
+     "en": "Part two: how do you carve a book?",
+     "my": "အပိုင်း ၂ - စာအုပ်တစ်အုပ်ကို ဘယ်လို ထွင်းကြသလဲ။"
+    }
+   ],
+   "chapter_label": "How do you carve a book?"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "value": "51 km",
+     "label": "marble from Sagyin Hill, carried by river"
+    },
+    {
+     "big": "14 October *1860*: carving begins"
+    },
+    {
+     "big": "Monks *checked* every line",
+     "ref": "Wikipedia: _Tripiṭaka tablets at Kuthodaw Pagoda_"
+    }
+   ],
+   "bg": {
+    "src": "images/rows_blue.jpg",
+    "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Inscription Shrines.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Inscription_Shrines.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "The marble came from Sagyin Hill, about 51 kilometres north of Mandalay, and travelled to the city by river.",
+     "my": "စကျင်ကျောက်တွေကို မန္တလေးရဲ့ မြောက်ဘက် ကီလိုမီတာ ၅၀ ကျော်အကွာက စကျင်တောင်ကနေ ယူပြီး မြစ်ကြောင်းကနေ သယ်လာခဲ့ပါတယ်။",
+     "say": "The marble came from Sa-jin Hill, about fifty-one kilometres north of Mandalay, and travelled to the city by river."
+    },
+    {
+     "en": "Work began on the fourteenth of October 1860, in a large shed near the palace.",
+     "my": "၁၈၆၀ ပြည့်နှစ် အောက်တိုဘာလ ၁၄ ရက်နေ့မှာ နန်းတော်အနီးက တဲကြီးတစ်ခုထဲမှာ စတင် လုပ်ကိုင်ခဲ့ပါတယ်။",
+     "say": "Work began on the fourteenth of October, eighteen sixty, in a large shed near the palace."
+    },
+    {
+     "en": "First, senior monks and royal officials checked the text against the palm-leaf copies in the royal libraries.",
+     "my": "ပထမဆုံး ဆရာတော်ကြီးတွေနဲ့ မင်းမှုထမ်းတွေက ကျမ်းစာကို တော်ဝင်စာကြည့်တိုက်က ပေစာမူတွေနဲ့ တိုက်ဆိုင် စစ်ဆေးခဲ့ကြပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "img": "images/slab.jpg",
+     "years": "1.53 m × 1.07 m × 13 cm",
+     "title": "One page: *3 days* for a scribe"
+    },
+    {
+     "value": "16",
+     "label": "lines a day, at most, for one stonemason"
+    },
+    {
+     "big": "Every letter filled with *gold*"
+    }
+   ],
+   "bg": {
+    "src": "images/rows_dusk.jpg",
+    "credit": "Jacklee / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Inscription Shrines, Kuthodaw Pagoda, Mandalay, Myanmar - 20141206-01.JPG by Jacklee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Inscription_Shrines,_Kuthodaw_Pagoda,_Mandalay,_Myanmar_-_20141206-01.JPG",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Then a scribe copied the text onto the stone. One slab, both sides, took a scribe about three days.",
+     "my": "ပြီးတော့ စာရေးဆရာက ကျမ်းစာကို ကျောက်ပေါ် ကူးရေးပါတယ်။ ကျောက်ပြား တစ်ချပ်ရဲ့ နှစ်ဖက်လုံးကို ကူးဖို့ သုံးရက်လောက် ကြာပါတယ်။"
+    },
+    {
+     "en": "A stonemason could carve at most sixteen lines a day, and each side holds eighty to a hundred lines.",
+     "my": "ကျောက်ဆစ်ဆရာ တစ်ယောက်က တစ်ရက်ကို အများဆုံး စာကြောင်း ၁၆ ကြောင်းပဲ ထွင်းနိုင်ပြီး တစ်ဖက်မှာ စာကြောင်း ၈၀ ကနေ ၁၀၀ အထိ ရှိပါတယ်။"
+    },
+    {
+     "en": "Finally, every letter was filled with gold ink.",
+     "my": "နောက်ဆုံးမှာ စာလုံးတိုင်းကို ရွှေမင်နဲ့ ဖြည့်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "4 May *1868*: the book opens"
+    },
+    {
+     "big": "42 + 168 + 519 = *729*"
+    },
+    {
+     "big": "Stone *730*: how it was made"
+    }
+   ],
+   "bg": {
+    "src": "images/aerial.jpg",
+    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "On the fourth of May 1868, nearly eight years later, all the stones were opened to the public.",
+     "my": "နှစ်ပေါင်း ရှစ်နှစ်နီးပါးကြာပြီး ၁၈၆၈ ခုနှစ် မေလ ၄ ရက်နေ့မှာ ကျောက်စာ အားလုံးကို လူထုအတွက် ဖွင့်လှစ်ခဲ့ပါတယ်။",
+     "say": "On the fourth of May, eighteen sixty-eight, nearly eight years later, all the stones were opened to the public."
+    },
+    {
+     "en": "They stand in three rings: 42, then 168, then 519. That makes 729.",
+     "my": "ကျောက်စာတွေကို အဝိုင်းသုံးထပ်နဲ့ စီထားပါတယ်။ ၄၂၊ ၁၆၈၊ ပြီးတော့ ၅၁၉။ စုစုပေါင်း ၇၂၉ ချပ် ဖြစ်ပါတယ်။",
+     "say": "They stand in three rings: forty-two, then a hundred and sixty-eight, then five hundred and nineteen. That makes seven hundred and twenty-nine."
+    },
+    {
+     "en": "And one more stone, number 730, records how the whole book was made.",
+     "my": "နောက်ထပ် ကျောက်စာ တစ်ချပ်ဖြစ်တဲ့ နံပါတ် ၇၃၀ ကတော့ ဒီစာအုပ်ကြီး ဘယ်လို ဖြစ်လာသလဲဆိုတာကို မှတ်တမ်းတင်ထားပါတယ်။",
+     "say": "And one more stone, number seven hundred and thirty, records how the whole book was made."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1871: the *Fifth* Buddhist Council"
+    },
+    {
+     "value": "2,400",
+     "label": "monks reciting together for five months",
+     "ref": "Wikipedia: _Fifth Buddhist council_"
+    }
+   ],
+   "bg": {
+    "src": "images/stupa_gold.jpg",
+    "credit": "Htanaungg / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Phaya 1.jpg by Htanaungg, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Phaya_1.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "Three years later, in 1871, Mindon called the Fifth Buddhist Council in Mandalay.",
+     "my": "သုံးနှစ်အကြာ ၁၈၇၁ ခုနှစ်မှာ မင်းတုန်းမင်းက မန္တလေးမှာ ပဉ္စမ သင်္ဂါယနာကို ကျင်းပခဲ့ပါတယ်။",
+     "say": "Three years later, in eighteen seventy-one, Min-done called the Fifth Buddhist Council in Mandalay."
+    },
+    {
+     "en": "About 2,400 monks recited the teachings together, and the recitation lasted five months.",
+     "my": "သံဃာတော် ၂,၄၀၀ ခန့်က ဒေသနာတော်တွေကို အတူတကွ ရွတ်ဆိုခဲ့ကြပြီး ငါးလကြာ ရွတ်ဆိုခဲ့ကြပါတယ်။",
+     "say": "About two thousand four hundred monks recited the teachings together, and the recitation lasted five months."
+    }
+   ],
+   "chapter_label": "The Fifth Buddhist Council, 1871"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Where did the *gold* go?"
+    }
+   ],
+   "bg": {
+    "src": "images/rows_dusk.jpg",
+    "credit": "Jacklee / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Inscription Shrines, Kuthodaw Pagoda, Mandalay, Myanmar - 20141206-01.JPG by Jacklee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Inscription_Shrines,_Kuthodaw_Pagoda,_Mandalay,_Myanmar_-_20141206-01.JPG",
+    "dim": 0.42
+   },
+   "brand": false,
+   "lines": [
+    {
+     "en": "Part three: where did the gold go?",
+     "my": "အပိုင်း ၃ - ရွှေတွေ ဘယ်ရောက်သွားသလဲ။"
+    }
+   ],
+   "chapter_label": "Where did the gold go?"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1885: Mandalay *falls*"
+    },
+    {
+     "big": "Pagodas turned into *barracks*"
+    },
+    {
+     "big": "A plea to *Queen Victoria*",
+     "ref": "Wikipedia: _Kuthodaw Pagoda_"
+    },
+    {
+     "big": "The *gold* was gone"
+    }
+   ],
+   "bg": {
+    "src": "images/mandalay_palace.jpg",
+    "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace 1.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_1.jpg",
+    "dim": 0.42
+   },
+   "lines": [
+    {
+     "en": "In 1885, the British took Mandalay, and the last king, Thibaw, was sent into exile.",
+     "my": "၁၈၈၅ မှာ ဗြိတိသျှတွေက မန္တလေးကို သိမ်းယူပြီး နောက်ဆုံးဘုရင် သီပေါမင်းကို ပြည်နှင်ဒဏ် ပေးခဲ့ပါတယ်။",
+     "say": "In eighteen eighty-five, the British took Mandalay, and the last king, Thee-baw, was sent into exile."
+    },
+    {
+     "en": "Troops were quartered in the monasteries and pagodas around Mandalay Hill, and Burmese people could no longer visit them.",
+     "my": "မန္တလေးတောင်ပတ်ဝန်းကျင်က ဘုန်းကြီးကျောင်းတွေ၊ ဘုရားတွေမှာ စစ်သားတွေ စခန်းချခဲ့ပြီး မြန်မာတွေ ဝင်ခွင့် မရတော့ပါဘူး။",
+     "say": "Troops were quartered in the monasteries and pagodas around Man-da-lay Hill, and Burmese people could no longer visit them."
+    },
+    {
+     "en": "According to local accounts, a surveyor named U Aung Ban appealed directly to Queen Victoria, and around 1890 the troops left the religious sites.",
+     "my": "ဒေသခံ မှတ်တမ်းတွေအရ ဦးအောင်ဗန်း ဆိုတဲ့ မြေတိုင်းဝန်ထမ်း တစ်ယောက်က ဗစ်တိုးရီးယား ဘုရင်မကြီးဆီ တိုက်ရိုက် လျှောက်ထားခဲ့ပြီး ၁၈၉၀ ဝန်းကျင်မှာ စစ်တပ်တွေ ဘာသာရေး နေရာတွေကနေ ထွက်ခွာသွားခဲ့ပါတယ်။",
+     "say": "According to local accounts, a surveyor named Oo Aung Ban appealed directly to Queen Victoria, and around eighteen ninety the troops left the religious sites."
+    },
+    {
+     "en": "But when people came back, the gold ink had vanished from the letters. So had the bells and most of the gems.",
+     "my": "ဒါပေမဲ့ လူတွေ ပြန်ရောက်လာတော့ စာလုံးတွေထဲက ရွှေမင်တွေ ပျောက်ကွယ်နေပါပြီ။ ဆည်းလည်းတွေနဲ့ ရတနာ အများစုလည်း မရှိတော့ပါဘူး။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1892: *restoration* begins"
+    },
+    {
+     "big": "Gold → *black* ink"
+    },
+    {
+     "big": "Star flower trees between the *rows*"
+    }
+   ],
+   "bg": {
+    "src": "images/rows_tree.jpg",
+    "credit": "Jacklee / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kuthodaw Inscription Shrines, Kuthodaw Pagoda, Mandalay, Myanmar - 20141206-03.JPG by Jacklee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kuthodaw_Inscription_Shrines,_Kuthodaw_Pagoda,_Mandalay,_Myanmar_-_20141206-03.JPG",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "In 1892, senior monks, members of the royal family and former royal officers began to restore the pagoda.",
+     "my": "၁၈၉၂ မှာ ဆရာတော်ကြီးတွေ၊ မင်းမိသားစုဝင်တွေနဲ့ မင်းမှုထမ်းဟောင်းတွေက ဘုရားကို ပြန်လည် ပြုပြင်ခဲ့ကြပါတယ်။",
+     "say": "In eighteen ninety-two, senior monks, members of the royal family and former royal officers began to restore the pagoda."
+    },
+    {
+     "en": "The letters were re-inked in black, a mix of shellac, soot from oil lamps and straw ash. And black was easier to read.",
+     "my": "စာလုံးတွေကို ချိပ်၊ ရေနံဆီမီးခွက်က မီးခိုးမှုန့်နဲ့ ကောက်ရိုးပြာ ရောထားတဲ့ မင်နက်နဲ့ ပြန်ဖြည့်ခဲ့ပါတယ်။ အနက်ရောင်က ဖတ်ရတာလည်း ပိုလွယ်ပါတယ်။"
+    },
+    {
+     "en": "They also planted star flower trees between the rows. Their scent still fills the pagoda today.",
+     "my": "ကျောက်စာဂူ အတန်းတွေကြားမှာ ခရေပင်တွေကိုလည်း စိုက်ခဲ့ကြပါတယ်။ ခရေပန်း ရနံ့က ဒီနေ့အထိ ဘုရားဝင်းထဲမှာ မွှေးနေဆဲပါ။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "From stone back to *paper*"
+    }
+   ],
+   "bg": {
+    "src": "images/palmleaf.jpg",
+    "credit": "Unknown / Public domain (Wikimedia Commons)",
+    "credit_full": "Manuscript of Vinaya Pitaka.jpg by Unknown, Public domain, https://commons.wikimedia.org/wiki/File:Manuscript_of_Vinaya_Pitaka.jpg",
+    "dim": 0.42
+   },
+   "brand": false,
+   "lines": [
+    {
+     "en": "Part four: the stone book becomes a paper book again.",
+     "my": "အပိုင်း ၄ - ကျောက်စာအုပ်ကြီး စက္ကူစာအုပ် ပြန်ဖြစ်လာခြင်း။"
+    }
+   ],
+   "chapter_label": "From stone back to paper"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "1900: *38* printed volumes"
+    },
+    {
+     "big": "The printer: Thibaw's *classmate*"
+    },
+    {
+     "big": "Proofs checked against the *stones*",
+     "ref": "P. H. Ripley, Hanthawaddy Press, Rangoon (1900), via Wikipedia"
+    }
+   ],
+   "bg": {
+    "src": "images/corridor.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "007 Tipitaka Chedis, Kuthodaw (8918505783).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:007_Tipitaka_Chedis,_Kuthodaw_(8918505783).jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "In 1900, Philip Ripley of the Hanthawaddy Press in Rangoon printed the stone text as 38 volumes, about 400 pages each.",
+     "my": "၁၉၀၀ ပြည့်နှစ်မှာ ရန်ကုန်က ဟံသာဝတီ ပုံနှိပ်တိုက်ရဲ့ ဖိလစ် ရစ်ပလေက ကျောက်စာတွေကို စာမျက်နှာ ၄၀၀ ခန့်စီပါတဲ့ စာအုပ် ၃၈ အုပ် အဖြစ် ပုံနှိပ်ခဲ့ပါတယ်။",
+     "say": "In nineteen hundred, Philip Ripley of the Hanthawaddy Press in Rangoon printed the stone text as thirty-eight volumes, about four hundred pages each."
+    },
+    {
+     "en": "Ripley had grown up at Mindon's court and went to school with the royal princes, including Thibaw, the last king.",
+     "my": "ရစ်ပလေဟာ မင်းတုန်းမင်းရဲ့ နန်းတွင်းမှာ ကြီးပြင်းခဲ့ပြီး နောက်ဆုံးဘုရင် သီပေါမင်း အပါအဝင် မင်းသားတွေနဲ့ အတူ ကျောင်းနေခဲ့ပါတယ်။",
+     "say": "Ripley had grown up at Min-done's court and went to school with the royal princes, including Thee-baw, the last king."
+    },
+    {
+     "en": "He had his proofs checked against the stones themselves.",
+     "my": "သူ့ရဲ့ ပုံနှိပ်မူကြမ်းတွေကို ကျောက်စာတွေနဲ့ တိုက်ရိုက် တိုက်စစ်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "img": "images/council6.jpg",
+     "years": "1954 – 1956",
+     "title": "The *Sixth* Council, Yangon"
+    },
+    {
+     "big": "Its starting point: the *stones*",
+     "ref": "Wiles, Clark, Ditrich & Allon, _Journal of the Pali Text Society_ 34 (2021)"
+    },
+    {
+     "big": "Still shaping the texts *today*"
+    }
+   ],
+   "bg": {
+    "src": "images/aerial2.jpg",
+    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay-Hill-60-Kuthodaw-Pagode-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay-Hill-60-Kuthodaw-Pagode-gje.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "In 1954, Burma hosted the Sixth Buddhist Council in Yangon, with monks from many countries.",
+     "my": "၁၉၅၄ မှာ မြန်မာနိုင်ငံက နိုင်ငံပေါင်းများစွာက သံဃာတော်တွေ တက်ရောက်တဲ့ ဆဋ္ဌ သင်္ဂါယနာကို ရန်ကုန်မှာ ကျင်းပခဲ့ပါတယ်။",
+     "say": "In nineteen fifty-four, Burma hosted the Sixth Buddhist Council in Yangon, with monks from many countries."
+    },
+    {
+     "en": "According to a 2021 study by Wiles, Clark, Ditrich and Allon, that council took the Kuthodaw text as its starting point.",
+     "my": "Wiles, Clark, Ditrich နဲ့ Allon တို့ရဲ့ ၂၀၂၁ လေ့လာချက်အရ အဲဒီ သင်္ဂါယနာက ကုသိုလ်တော် ကျောက်စာ ကျမ်းကို အခြေခံ စမှတ်အဖြစ် ယူခဲ့ပါတယ်။",
+     "say": "According to a twenty twenty-one study by Wiles, Clark, Dit-rich and Al-lon, that council took the Koo-tho-daw text as its starting point."
+    },
+    {
+     "en": "So a book carved in the 1860s still helps shape the Pali scriptures that many Buddhists use today.",
+     "my": "ဒါကြောင့် ၁၈၆၀ ပြည့်လွန်နှစ်တွေမှာ ထွင်းခဲ့တဲ့ စာအုပ်ကြီးဟာ ဒီနေ့ ဗုဒ္ဓဘာသာဝင် အများအပြား သုံးနေတဲ့ ပါဠိကျမ်းတွေကို ပုံဖော်ပေးနေဆဲ ဖြစ်ပါတယ်။",
+     "say": "So a book carved in the eighteen sixties still helps shape the Pah-lee scriptures that many Buddhists use today."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "2013: UNESCO *Memory of the World*",
+     "ref": "UNESCO Memory of the World: _Kuthodaw Inscription Shrines_ (2013)"
+    },
+    {
+     "big": "Every page *photographed*",
+     "ref": "M. Allon & T. Ditrich, _Kuthodaw Pagoda Inscriptions_, University of Sydney (Open Context, 2017)"
+    }
+   ],
+   "bg": {
+    "src": "images/unesco_plaque.jpg",
+    "credit": "Jacklee / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "UNESCO plaque, Kuthodaw Inscription Shrines, Kuthodaw Pagoda, Mandalay, Myanmar - 20141206.JPG by Jacklee, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:UNESCO_plaque,_Kuthodaw_Inscription_Shrines,_Kuthodaw_Pagoda,_Mandalay,_Myanmar_-_20141206.JPG",
+    "dim": 0.35,
+    "pos": "center 60%"
+   },
+   "lines": [
+    {
+     "en": "In 2013, UNESCO added the Kuthodaw inscriptions to its Memory of the World register.",
+     "my": "၂၀၁၃ မှာ ယူနက်စကိုက ကုသိုလ်တော် ကျောက်စာတွေကို ကမ္ဘာ့မှတ်ဉာဏ် မှတ်တမ်း စာရင်းမှာ ထည့်သွင်းခဲ့ပါတယ်။",
+     "say": "In twenty thirteen, UNESCO added the Koo-tho-daw inscriptions to its Memory of the World register."
+    },
+    {
+     "en": "And a University of Sydney team led by Mark Allon photographed every stone, so scholars anywhere can read them online.",
+     "my": "ပြီးတော့ Mark Allon ဦးဆောင်တဲ့ ဆစ်ဒနီ တက္ကသိုလ်အဖွဲ့က ကျောက်စာ တစ်ချပ်ချင်းစီကို ဓာတ်ပုံရိုက်ခဲ့လို့ ဘယ်နေရာက ပညာရှင်မဆို အွန်လိုင်းမှာ ဖတ်လို့ရပါပြီ။",
+     "say": "And a University of Sydney team led by Mark Al-lon photographed every stone, so scholars anywhere can read them online."
+    }
+   ],
+   "chapter_label": "UNESCO and the Sydney project"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "The *plot twist*"
+    }
+   ],
+   "bg": {
+    "src": "images/sandamuni_hill.jpg",
+    "credit": "Jakub Hałun / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "20160729 Nanmyaebonthar Sannandawya Sandamuni Pagoda 5914.jpg by Jakub Hałun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:20160729_Nanmyaebonthar_Sannandawya_Sandamuni_Pagoda_5914.jpg",
+    "dim": 0.42
+   },
+   "brand": false,
+   "lines": [
+    {
+     "en": "Part five: the plot twist.",
+     "my": "အပိုင်း ၅ - မထင်မှတ်ထားတဲ့ အလှည့်အပြောင်း။"
+    }
+   ],
+   "chapter_label": "The plot twist: Sandamuni"
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "A short walk away: *Sandamuni*"
+    },
+    {
+     "big": "1913: the hermit *U Khandi*"
+    },
+    {
+     "value": "1,774",
+     "label": "stone slabs: more than twice as many",
+     "ref": "Wikipedia: _U Khandi_; University of Sydney, _Pali texts_ project"
+    }
+   ],
+   "bg": {
+    "src": "images/sandamuni_rows.jpg",
+    "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Sandamuni Pagoda 02.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Sandamuni_Pagoda_02.jpg",
+    "dim": 0.39
+   },
+   "lines": [
+    {
+     "en": "Just a short walk away stands the Sandamuni Pagoda.",
+     "my": "ဒီကနေ ခြေလျင် ခဏလေး လျှောက်ရုံနဲ့ စန္ဒာမုနိဘုရားကို ရောက်ပါတယ်။",
+     "say": "Just a short walk away stands the San-da-moo-nee Pagoda."
+    },
+    {
+     "en": "In 1913, a hermit named U Khandi led a project to carve the commentaries on the Tipitaka in stone there.",
+     "my": "၁၉၁၃ မှာ ဦးခန္တီ ဆိုတဲ့ ရသေ့ကြီးက ပိဋကတ်ရဲ့ အဋ္ဌကထာ ကျမ်းတွေကို အဲဒီမှာ ကျောက်စာအဖြစ် ထွင်းဖို့ ဦးဆောင်ခဲ့ပါတယ်။",
+     "say": "In nineteen thirteen, a hermit named Oo Kan-dee led a project to carve the commentaries on the Tee-pee-ta-ka in stone there."
+    },
+    {
+     "en": "The result: about 1,774 slabs. More than twice as many stones as Kuthodaw.",
+     "my": "ရလဒ်ကတော့ ကျောက်ပြား ၁,၇၇၄ ချပ်ခန့်ပါ။ ကုသိုလ်တော်ထက် နှစ်ဆကျော် များပါတယ်။",
+     "say": "The result: about one thousand seven hundred and seventy-four slabs. More than twice as many stones as Koo-tho-daw."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "No *Guinness* record",
+     "ref": "No Guinness World Records entry found: the title is a popular nickname"
+    },
+    {
+     "big": "But Kuthodaw came *first*",
+     "ref": "Wiles, Clark, Ditrich & Allon, _Journal of the Pali Text Society_ 34 (2021)"
+    }
+   ],
+   "bg": {
+    "src": "images/corridor.jpg",
+    "credit": "Photo Dharma from Sadao, Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "007 Tipitaka Chedis, Kuthodaw (8918505783).jpg by Photo Dharma from Sadao, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:007_Tipitaka_Chedis,_Kuthodaw_(8918505783).jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "So is Kuthodaw really the world's largest book? There is no official record. 'World's largest book' is a popular nickname.",
+     "my": "ဒါဆို ကုသိုလ်တော်ဟာ တကယ်ပဲ ကမ္ဘာ့အကြီးဆုံး စာအုပ်လား။ တရားဝင် မှတ်တမ်း မရှိပါဘူး။ 'ကမ္ဘာ့အကြီးဆုံး စာအုပ်' ဆိုတာ လူကြိုက်များတဲ့ ချစ်စနိုး အမည်တစ်ခုပါ။",
+     "say": "So is Koo-tho-daw really the world's largest book? There is no official record. 'World's largest book' is a popular nickname."
+    },
+    {
+     "en": "But Kuthodaw came first. Researchers say it inspired later stone scriptures, in Myanmar and abroad.",
+     "my": "ဒါပေမဲ့ ကုသိုလ်တော်က အရင်ဆုံးပါ။ နောက်ပိုင်း မြန်မာပြည်တွင်းနဲ့ ပြည်ပက ကျောက်စာ ကျမ်းတွေကို ကုသိုလ်တော်က လှုံ့ဆော်ပေးခဲ့တယ်လို့ သုတေသီတွေက ဆိုပါတယ်။",
+     "say": "But Koo-tho-daw came first. Researchers say it inspired later stone scriptures, in Myanmar and abroad."
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "reveal": true,
+   "items": [
+    {
+     "big": "Built to last *5,000* years"
+    },
+    {
+     "big": "Which book would *you* carve in stone?"
+    }
+   ],
+   "bg": {
+    "src": "images/aerial.jpg",
+    "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg",
+    "dim": 0.35
+   },
+   "lines": [
+    {
+     "en": "A king wanted his book to last five thousand years. It has already survived war, looting and the end of his kingdom.",
+     "my": "ဘုရင်တစ်ပါးက သူ့စာအုပ်ကို နှစ်ငါးထောင် တည်တံ့စေချင်ခဲ့ပါတယ်။ စစ်ပွဲ၊ လုယက်မှုနဲ့ သူ့နိုင်ငံတော် ပြိုလဲမှုတွေကို ကျော်ဖြတ်ပြီး အခုထိ ရှိနေဆဲပါ။"
+    },
+    {
+     "en": "So here's my question. If you could save just one book for five thousand years, which would you carve in stone? Tell me in the comments.",
+     "my": "ဒါဆို ကျွန်တော့်မေးခွန်းက ဒါပါ။ စာအုပ်တစ်အုပ်တည်းကို နှစ်ငါးထောင် ထိန်းသိမ်းခွင့်ရရင် ဘယ်စာအုပ်ကို ကျောက်ပေါ်မှာ ထွင်းမလဲ။ comment မှာ ပြောပြပါ။"
+    }
+   ],
+   "chapter_label": "Your turn"
+  }
+ ],
+ "shorts": [],
+ "thumbnail": {
+  "measure": true,
+  "bg": {
+   "src": "images/aerial.jpg",
+   "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)",
+   "credit_full": "Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay-Hill-58-Kuthodaw-Pagode-gje.jpg",
+   "dim": 0.1
+  },
+  "photo": "images/slab.jpg",
+  "headline": "729 pages|made of stone",
+  "kicker": "The world's largest book?",
+  "tag": "Page 1 of 729",
+  "mark": "1.5 m",
+  "you": "You"
+ },
+ "sources": [
+  "Wiles, Clark, Ditrich & Allon, \"The Pāli Tipiṭaka Recension Carved on the Kuthodaw Pagoda Stelae and Its Relation to Other Burmese Versions\", Journal of the Pali Text Society 34 (2021), pp. 155–226. https://hasp.ub.uni-heidelberg.de/journals/jpts/article/view/27893",
+  "M. Allon & T. Ditrich, Kuthodaw Pagoda Inscriptions (photographic dataset, University of Sydney; Open Context, 2017). https://opencontext.org/projects/b6de18c6-bba8-4b53-9d9e-3eea4b794268",
+  "UNESCO Memory of the World: Maha Lawkamarazein or Kuthodaw Inscription Shrines (inscribed 2013). https://media.unesco.org/sites/default/files/webform/mow001/myanmar_kuthodaw.pdf",
+  "Wikipedia: \"Kuthodaw Pagoda\", \"Tripiṭaka tablets at Kuthodaw Pagoda\", \"Fifth Buddhist council\", \"Mindon Min\", \"U Khandi\" (with the sources listed there). https://en.wikipedia.org/wiki/Kuthodaw_Pagoda",
+  "Full claim-by-claim fact check: RESEARCH.md in the project files.",
+  "Photos: Wikimedia Commons (see images/CREDITS.md). Animations and music: original."
+ ],
+ "upload": {
+  "titles": [
+   "The World's Largest Book Is Made of Stone (729 Marble Pages in Mandalay)",
+   "A Book You Can Walk Inside: King Mindon's 729 Stone Pages",
+   "Where Did the Gold Go? The Stone Book of Mandalay"
+  ],
+  "description": "What if a book was so big you could walk inside it? In Mandalay, King Mindon had the entire Tipitaka carved on 729 marble slabs, each one and a half metres tall (1860–1868). We follow how it was made, the 1871 Fifth Buddhist Council, the gold ink that vanished after 1885, the 1900 printed edition, the Sixth Council (1954–56), and the twist next door at Sandamuni.\n\nYOUR TURN: if you could save one book for 5,000 years, which would you carve in stone? Tell us in the comments.\n\nEnglish narration · မြန်မာစာတန်းထိုး (Burmese subtitles)",
+  "footer": "Narration: AI voice. Music: original. Visuals: openly licensed photos (Wikimedia Commons) and original animations.",
+  "tags": [
+   "Kuthodaw Pagoda",
+   "world's largest book",
+   "Mandalay",
+   "King Mindon",
+   "Tipitaka",
+   "Pali canon",
+   "Fifth Buddhist Council",
+   "Sixth Buddhist Council",
+   "Sandamuni Pagoda",
+   "Myanmar history",
+   "Burma history",
+   "Buddhism",
+   "UNESCO Memory of the World",
+   "Burmese culture",
+   "stone inscriptions"
+  ],
+  "hashtags": [
+   "#Myanmar",
+   "#Mandalay",
+   "#History",
+   "#Buddhism",
+   "#DidYouKnow"
+  ]
+ }
+}

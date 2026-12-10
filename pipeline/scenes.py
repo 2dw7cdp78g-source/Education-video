@@ -1068,7 +1068,7 @@ def _swords(text, d0=0.0, step=0.07):
         if not chunk:
             continue
         hl = chunk.startswith("*")
-        for w in chunk.strip("*").split():
+        for w in [w for w in chunk.strip("*").split(" ") if w]:  # split on plain spaces only: a no-break space keeps "1.5 m" together
             d = d0 + i * step
             inner = f"<span class='mk' style='--d:{d + .25:.2f}s'>{e(w)}</span>" if hl else e(w)
             span = f"<span class='w' style='--d:{d:.2f}s'>{inner}</span>"
