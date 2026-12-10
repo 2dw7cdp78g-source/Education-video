@@ -529,6 +529,8 @@ def main():
             sc["src"] = str((ep_dir / sc["src"]).resolve())
     for f in (ep.get("thumbnail") or {}).get("faces", []):
         f["photo"] = str((ep_dir / f["photo"]).resolve())
+    if (ep.get("thumbnail") or {}).get("photo"):
+        ep["thumbnail"]["photo"] = str((ep_dir / ep["thumbnail"]["photo"]).resolve())
     for sc in ep["scenes"]:  # pictures inside story beats (maps etc.) are relative to the episode folder too
         for it in sc.get("items") or []:
             if isinstance(it, dict) and it.get("img") and not it["img"].startswith("/"):

@@ -704,9 +704,48 @@ def thumbnail_form(t):
     return page("h", body, brand=False, bg=None, shade="transparent")
 
 
+def thumbnail_measure(t):
+    """Ep09 style: "page vs you". A stone page in an arched shrine frame, a height marker, and a human silhouette for scale."""
+    src = t["photo"]
+    head = e(t.get("headline", "")).split("|")
+    you = ("<svg viewBox='0 0 100 330' width='262' height='864'><circle cx='50' cy='22' r='20' fill='#fff'/>"
+           "<path fill='#fff' d='M50 46 C30 46 18 56 16 76 L10 170 C9 178 20 180 22 172 L30 100 L32 180 L28 322 C28 330 46 330 46 322 "
+           "L50 200 L54 322 C54 330 72 330 72 322 L68 180 L70 100 L78 172 C80 180 91 178 90 170 L84 76 C82 56 70 46 50 46Z'/></svg>")
+    body = f"""<style>
+.tm-shade {{ position:absolute; inset:0; background:linear-gradient(90deg, rgba(8,10,14,.94) 0%, rgba(8,10,14,.82) 42%, rgba(8,10,14,.35) 100%); }}
+.tm-k {{ position:absolute; left:70px; top:190px; font-family:Fredoka,sans-serif; font-weight:700; font-size:44px; color:#111; background:#ffd23f;
+  padding:8px 26px; border-radius:12px; text-transform:uppercase; letter-spacing:.04em; }}
+.tm-h {{ position:absolute; left:66px; top:290px; width:900px; font-family:Lilita,sans-serif; line-height:.95; text-shadow:0 8px 0 rgba(0,0,0,.4), 0 14px 50px rgba(0,0,0,.7); }}
+.tm-h b {{ display:block; font-weight:400; font-size:176px; color:#ffd23f; text-transform:uppercase; }}
+.tm-h i {{ display:block; font-style:normal; font-size:118px; color:#fff; text-transform:uppercase; margin-top:14px; }}
+.tm-slab {{ position:absolute; left:1010px; top:170px; width:585px; height:780px; padding:18px; box-sizing:border-box; background:#fbf8f1;
+  border-radius:300px 300px 14px 14px; box-shadow:0 30px 90px rgba(0,0,0,.7), inset 0 0 0 4px #e5dccb; }}
+.tm-slab div {{ width:100%; height:100%; border-radius:282px 282px 6px 6px; background:url("file://{src}") center 30%/cover no-repeat; filter:contrast(1.15) brightness(1.05); }}
+.tm-tag {{ position:absolute; left:1110px; top:880px; width:385px; text-align:center; font-family:Lilita,sans-serif; font-size:52px; color:#111;
+  background:#ffd23f; border-radius:12px; padding:6px 0; transform:rotate(-2deg); box-shadow:0 10px 30px rgba(0,0,0,.5); }}
+.tm-mark {{ position:absolute; left:946px; top:170px; height:780px; width:6px; background:#ffd23f; border-radius:3px; }}
+.tm-mark::before, .tm-mark::after {{ content:''; position:absolute; left:-17px; width:40px; height:6px; background:#ffd23f; border-radius:3px; }}
+.tm-mark::before {{ top:0; }} .tm-mark::after {{ bottom:0; }}
+.tm-mark span {{ position:absolute; top:50%; left:50%; transform:translate(-50%,-50%) rotate(-90deg); white-space:nowrap; font-family:Lilita,sans-serif;
+  font-size:64px; color:#ffd23f; background:rgba(8,10,14,.92); padding:0 18px; }}
+.tm-you {{ position:absolute; left:1630px; top:86px; opacity:.92; filter:drop-shadow(0 16px 40px rgba(0,0,0,.7)); }}
+.tm-you span {{ position:absolute; left:0; right:0; top:330px; text-align:center; font-family:Lilita,sans-serif; font-size:58px; color:#111; }}
+</style>
+<div class='tm-shade'></div>
+<div class='tm-k'>{e(t.get('kicker', ''))}</div>
+<div class='tm-h'><b>{head[0]}</b><i>{head[1] if len(head) > 1 else ''}</i></div>
+<div class='tm-mark'><span>{e(t.get('mark', ''))}</span></div>
+<div class='tm-slab'><div></div></div>
+<div class='tm-tag'>{e(t.get('tag', ''))}</div>
+<div class='tm-you'>{you}<span>{e(t.get('you', 'You'))}</span></div>"""
+    return page("h", body, brand=False, bg=dict(t["bg"], dim=0.05), shade="transparent")
+
+
 def thumbnail(t):
     if t.get("form"):
         return thumbnail_form(t)
+    if t.get("measure"):
+        return thumbnail_measure(t)
     big = e(t["text"]).replace("|", "<br>")
     CTX.clear()
     if t.get("sagaing") or t.get("map"):
