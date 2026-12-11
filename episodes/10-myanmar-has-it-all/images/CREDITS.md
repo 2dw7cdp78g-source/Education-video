@@ -11,6 +11,7 @@ Used under each file's licence as listed. Filenames link to the Commons page.
 - `c_don.jpg`: [Kayin dance(don dance).jpg](https://commons.wikimedia.org/wiki/File:Kayin_dance(don_dance).jpg) by Soethuralwin, CC BY-SA 4.0
 - `c_goldenrock.jpg`: [Mount Kyaiktiyo (The Golden Rock) 18.jpg](https://commons.wikimedia.org/wiki/File:Mount_Kyaiktiyo_(The_Golden_Rock)_18.jpg) by Go-Myanmar, CC BY-SA 3.0
 - `c_goldenrock3.jpg`: [Kyaiktiyo Pagoda 12.jpg](https://commons.wikimedia.org/wiki/File:Kyaiktiyo_Pagoda_12.jpg) by Philip Nalangan, CC BY 4.0
+- `c_harr_falls.jpg`: [Harr Waterfall, Pin Laung.jpg](https://commons.wikimedia.org/wiki/File:Harr_Waterfall,_Pin_Laung.jpg) by Khun Kt, CC BY-SA 4.0
 - `c_hkakabo.jpg`: [Khakaborazi southview-m ft.jpg](https://commons.wikimedia.org/wiki/File:Khakaborazi_southview-m_ft.jpg) by Iexcell, CC0
 - `c_indawgyi.jpg`: [In Daw Gyi Pagoda.jpg](https://commons.wikimedia.org/wiki/File:In_Daw_Gyi_Pagoda.jpg) by Ppkyaw308, CC BY-SA 4.0
 - `c_inle_net.jpg`: [Leg Rowing Fisherman Inle Lake Myanmar.jpg](https://commons.wikimedia.org/wiki/File:Leg_Rowing_Fisherman_Inle_Lake_Myanmar.jpg) by Benh LIEU SONG (Flickr), CC BY-SA 4.0
@@ -35,14 +36,18 @@ Used under each file's licence as listed. Filenames link to the Commons page.
 - `c_pol_clock.jpg`: [Maymyo clock tower.JPG](https://commons.wikimedia.org/wiki/File:Maymyo_clock_tower.JPG) by Lionslayer, CC BY-SA 3.0
 - `c_saddan.jpg`: [Mahar Sadan Cave 5.jpg](https://commons.wikimedia.org/wiki/File:Mahar_Sadan_Cave_5.jpg) by kallerna, CC BY-SA 4.0
 - `c_secretariat.jpg`: [The Secretariat in Rangun, Myanmar.jpg](https://commons.wikimedia.org/wiki/File:The_Secretariat_in_Rangun,_Myanmar.jpg) by Myrmux, CC BY-SA 4.0
+- `c_shan_dancer.jpg`: [Shan Traditional Dancer Girl.jpg](https://commons.wikimedia.org/wiki/File:Shan_Traditional_Dancer_Girl.jpg) by Ye Htet Zaw 15993, CC BY-SA 4.0
 - `c_shan_noodle.jpg`: [Shan Noodle.jpg](https://commons.wikimedia.org/wiki/File:Shan_Noodle.jpg) by Myominkyaw93, CC BY-SA 4.0
+- `c_shittaung.jpg`: [Panorama of Shittaung Paya - Mrauk U (Myuhaung) - Arakan State - Myanmar (Burma) (12231793754).jpg](https://commons.wikimedia.org/wiki/File:Panorama_of_Shittaung_Paya_-_Mrauk_U_(Myuhaung)_-_Arakan_State_-_Myanmar_(Burma)_(12231793754).jpg) by Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0
 - `c_shwedagon_n.jpg`: [Shwedagon Pagoda Night 5.jpg](https://commons.wikimedia.org/wiki/File:Shwedagon_Pagoda_Night_5.jpg) by Philip Nalangan, CC BY 4.0
+- `c_streetfood.jpg`: [Street food vendor in Yangon.jpg](https://commons.wikimedia.org/wiki/File:Street_food_vendor_in_Yangon.jpg) by Z3144228, CC BY-SA 4.0
 - `c_taungkwe.jpg`: [Thiri Mingalar Taung Kwe Pagoda.jpg](https://commons.wikimedia.org/wiki/File:Thiri_Mingalar_Taung_Kwe_Pagoda.jpg) by Ninjastrikers, CC BY-SA 4.0
 - `c_ubein.jpg`: [U bein Bridge sunset (8869861313).jpg](https://commons.wikimedia.org/wiki/File:U_bein_Bridge_sunset_(8869861313).jpg) by madras91, CC BY 2.0
 - `c_umbrella_make.jpg`: [Making Umbrellas.jpg](https://commons.wikimedia.org/wiki/File:Making_Umbrellas.jpg) by Kyaw Zayar Lin Photographer, CC BY 4.0
 - `c_umbrella_ubein.jpg`: [Pathein Umbrella.jpg](https://commons.wikimedia.org/wiki/File:Pathein_Umbrella.jpg) by Sasint on Pixabay, CC0
 - `c_winsein.jpg`: [Win Sein Taw Ya - Reclining Buddha.jpg](https://commons.wikimedia.org/wiki/File:Win_Sein_Taw_Ya_-_Reclining_Buddha.jpg) by Renek78, CC BY-SA 4.0
 - `c_winsein_face.jpg`: [Win Sein Taw Ya-nX-8.jpg](https://commons.wikimedia.org/wiki/File:Win_Sein_Taw_Ya-nX-8.jpg) by PsamatheM, CC BY-SA 4.0
+- `c_yele.jpg`: [Kyaikkhami Yele Pagoda Tide Rising.jpg](https://commons.wikimedia.org/wiki/File:Kyaikkhami_Yele_Pagoda_Tide_Rising.jpg) by Paingpeace, CC BY-SA 4.0
 - `c_zwegabin.jpg`: [Mount Zwegabin 7.jpg](https://commons.wikimedia.org/wiki/File:Mount_Zwegabin_7.jpg) by kallerna, CC BY-SA 4.0
 
 ## Photos supplied by the channel owner

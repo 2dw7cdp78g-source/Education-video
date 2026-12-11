@@ -65,6 +65,7 @@ in the future. All photos used in this video are credited to their rightful owne
 | Mon | Golden Rock, legend of the Buddha's hair | [Wikipedia: Kyaiktiyo Pagoda](https://en.wikipedia.org/wiki/Kyaiktiyo_Pagoda) |
 | Mon | Win Sein Taw Ya 180 m, largest reclining Buddha; walk-in museum floors | [Wikipedia: Win Sein Tawya](https://en.wikipedia.org/wiki/Win_Sein_Tawya) |
 | Mon | 566 km of coastline | [Wikipedia: Mon State](https://en.wikipedia.org/wiki/Mon_State) |
+| Mon | Kyaikkhami Yele Pagoda is built out in the sea on reef rock, joined to the beach by a corridor | [Wikipedia: Kyaikkhami](https://en.wikipedia.org/wiki/Kyaikkhami) |
 | Mon | Thingyan rice: candle-scented water, fried dried fish | [Wikipedia: Thingyan rice](https://en.wikipedia.org/wiki/Thingyan_rice) |
 | Mon | Mawlamyine mohinga: thinner broth, peas, green beans | [Wikipedia: Mohinga](https://en.wikipedia.org/wiki/Mohinga) |
 

@@ -50,7 +50,7 @@ REF = {
     "kachinfood": W + "_Kachin cuisine_", "chinfood": W + "_Chin people_", "mohinga": W + "_Mohinga_", "lahpet": W + "_Lahpet_",
     "shwemawdaw": W + "_Shwemawdaw Pagoda_",
     "kachinpeople": W + "_Kachin peoples_", "rakhinestate": W + "_Rakhine State_", "umbrella": "The Irrawaddy: _Pathein parasols_",
-    "danu": W + "_Danu people_; _Pa'O people_; _Intha people_", "monstate": W + "_Mon State_", "mohingamon": W + "_Mohinga_",
+    "danu": W + "_Danu people_; _Pa'O people_; _Intha people_", "monstate": W + "_Mon State_", "kyaikkhami": W + "_Kyaikkhami_", "mohingamon": W + "_Mohinga_",
 }
 
 
@@ -425,10 +425,11 @@ STATES = [
          S("c_mon_girls", {"big": "Mon *dress*"},
            "Mon dress is worn with pride at every festival.",
            "မွန်ရိုးရာ ဝတ်စုံကို ပွဲတော်တိုင်းမှာ ဂုဏ်ယူစွာ ဝတ်ဆင်ကြပါတယ်။", pos="center 30%"),
-         S("c_goldenrock2", {"big": "*566\u00a0km* of coast"},
-           "Mon State also has 566 kilometres of coastline on the Andaman Sea.",
-           "မွန်ပြည်နယ်မှာ ကပ္ပလီပင်လယ် ကမ်းရိုးတန်း ကီလိုမီတာ ၅၆၆ ရှည်ပါတယ်။",
-           sp="Mon State also has five hundred and sixty-six kilometres of coastline on the Andaman Sea.", ref="monstate", only="long"),
+         S("c_yele", {"big": "A pagoda in the *sea*"},
+           "Mon State has 566 kilometres of Andaman coast. At Kyaikkhami, the Yele Pagoda stands out in the sea.",
+           "မွန်ပြည်နယ်မှာ ကပ္ပလီပင်လယ် ကမ်းရိုးတန်း ကီလိုမီတာ ၅၆၆ ရှည်ပါတယ်။ ကျိုက္ခမီမှာတော့ ရေလယ်ဘုရားဟာ ပင်လယ်ထဲမှာ တည်ရှိနေပါတယ်။",
+           sp="Mon State has five hundred and sixty-six kilometres of Andaman coast. At Chaik-kah-mee, the Yay-lay Pagoda stands out in the sea.",
+           ref="kyaikkhami", only="long"),
          S("c_goldenrock3", {"big": "*Thingyan* rice"},
            "At New Year, the Mon serve Thingyan rice: rice in candle-scented water, with fried dried fish.",
            "သင်္ကြန်မှာ မွန်လူမျိုးတွေက ဖယောင်းတိုင် ရနံ့သင်းတဲ့ ရေထဲမှာ စိမ်ထားတဲ့ ထမင်းကို ငါးခြောက်ကြော်နဲ့ တွဲပြီး ကျွေးကြပါတယ်။",
