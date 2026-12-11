@@ -376,7 +376,7 @@ def map_svg(scene, w, h, focus=None):
 
     hl = scene.get("highlight", {})
     out = [f"<svg xmlns='http://www.w3.org/2000/svg' width='{w}' height='{h}' viewBox='0 0 {w} {h}'>"]
-    for f in neighbours["features"]:
+    for f in (neighbours["features"] if scene.get("neighbours", True) else []):
         if f["properties"]["iso"] == "MMR":
             continue
         ch = scene.get("country_hl", {}).get(f["properties"]["name"])
@@ -741,7 +741,39 @@ def thumbnail_measure(t):
     return page("h", body, brand=False, bg=dict(t["bg"], dim=0.05), shade="transparent")
 
 
+def thumbnail_mosaic(t):
+    """Ep10 style: "has everything". Eight photo tiles, a gold Myanmar map in the middle, the headline on a dark band below."""
+    tiles = t["tiles"][:8]
+    head = e(t.get("headline", "")).split("|")
+    grid = "".join(f"<div style=\"background:url('file://{p}') center/cover\"></div>" for p in tiles)
+    regions = ["Kachin", "Sagaing", "Chin", "Shan", "Mandalay", "Magway", "Rakhine", "Kayah", "Bago", "Ayeyarwady", "Yangon",
+               "Kayin", "Mon", "Tanintharyi"]
+    mp = map_svg({"labels": False, "countries": False, "highlight": {r: COLORS["gold"] for r in regions}, "dim_others": False,
+                  "focus": (92.0, 9.4, 101.4, 28.6)}, 430, 860)
+    body = f"""<style>
+.mz-grid {{ position:absolute; inset:0; display:grid; grid-template-columns:repeat(4,1fr); grid-template-rows:repeat(2,1fr); gap:8px; background:#0b0e12; }}
+.mz-grid div {{ filter:saturate(1.25) contrast(1.08); }}
+.mz-glow {{ position:absolute; left:960px; top:420px; width:900px; height:900px; transform:translate(-50%,-50%);
+  background:radial-gradient(circle, rgba(8,10,14,.92) 0%, rgba(8,10,14,.7) 35%, rgba(8,10,14,0) 68%); }}
+.mz-map {{ position:absolute; left:745px; top:-10px; filter:drop-shadow(0 0 26px rgba(255,210,63,.8)) drop-shadow(0 20px 50px rgba(0,0,0,.9)); }}
+.mz-band {{ position:absolute; left:0; right:0; bottom:0; height:330px; background:linear-gradient(0deg, rgba(8,10,14,.97) 0%, rgba(8,10,14,.9) 62%, rgba(8,10,14,0) 100%); }}
+.mz-h {{ position:absolute; left:0; right:0; bottom:46px; text-align:center; font-family:Lilita,sans-serif; line-height:.9; text-transform:uppercase;
+  text-shadow:0 8px 0 rgba(0,0,0,.45), 0 14px 50px rgba(0,0,0,.8); }}
+.mz-h i {{ font-style:normal; font-size:120px; color:#fff; margin-right:26px; }}
+.mz-h b {{ font-weight:400; font-size:196px; color:#ffd23f; }}
+.mz-tag {{ position:absolute; left:50%; top:34px; transform:translateX(-50%) rotate(-2deg); font-family:Lilita,sans-serif; font-size:50px; color:#111;
+  background:#ffd23f; border-radius:12px; padding:4px 28px; box-shadow:0 10px 30px rgba(0,0,0,.6); white-space:nowrap; }}
+</style>
+<div class='mz-grid'>{grid}</div><div class='mz-glow'></div><div class='mz-map'>{mp}</div><div class='mz-band'></div>
+<div class='mz-h'><i>{head[0]}</i><b>{head[1] if len(head) > 1 else ''}</b></div>
+<div class='mz-tag'>{e(t.get('tag', ''))}</div>"""
+    CTX.clear()
+    return page("h", body, brand=False, bg=None, shade="transparent")
+
+
 def thumbnail(t):
+    if t.get("mosaic"):
+        return thumbnail_mosaic(t)
     if t.get("form"):
         return thumbnail_form(t)
     if t.get("measure"):
@@ -1169,6 +1201,17 @@ def _beat(b, v, go):
         body = (f"<div class='simg'><div class='simgf pp'><img src=\"file://{b['img']}\"></div>"
                 f"<div class='simgt'>{yrs}{ttl}@@REF@@</div></div>")
         t_end = .8
+    elif "state" in b:
+        # state title card: Myanmar map with the state(s) lit in gold, the name big beside it (below it in vertical)
+        names = b["state"] if isinstance(b["state"], list) else [b["state"]]
+        mw, mh = (520, 600) if v else (470, 720)
+        svg = map_svg({"highlight": {n: C["gold"] for n in names}, "labels": False, "countries": False, "dim_others": False,
+                       "neighbours": False, "focus": (92.0, 9.4, 101.4, 28.6)}, mw, mh)
+        words, _ = _swords(b["name"], .35, .09)
+        my = f"<div class='stmy fu' style='--d:.8s'>{e(b['my'])}</div>" if b.get("my") else ""
+        body = (f"<div class='stc'><div class='stmap pp'>{svg}</div>"
+                f"<div class='stt'><div class='stname' style='font-size:{b.get('size', 140 if v else 170)}px'>{words}</div>{my}</div></div>")
+        t_end = 1.0
     elif "tree" in b:
         # family tree: one card per generation, newest card pops in; "born" shows the birth name behind the famous one
         cards, lit = b["tree"], b.get("lit", len(b["tree"]))
@@ -1328,6 +1371,15 @@ def scene_story(s, v, state):
   font-size:{30 if v else 30}px; line-height:1.2; color:#eef1f4; max-width:{900 if v else 1200}px; box-shadow:0 8px 26px rgba(0,0,0,.4); text-align:left; }}
 .sref svg {{ flex:none; }}
 .sref i {{ color:{C['gold']}; }}
+.stc {{ display:flex; flex-direction:{'column' if v else 'row'}; align-items:center; gap:{0 if v else 70}px; margin-top:{110 if v else 0}px; }}
+.stmap svg {{ display:block; filter:drop-shadow(0 18px 50px rgba(0,0,0,.6)); }}
+.stmap path.hl {{ filter:drop-shadow(0 0 18px {C['gold']}); }}
+.stt {{ display:flex; flex-direction:column; align-items:{'center' if v else 'flex-start'}; margin-top:{10 if v else 0}px; }}
+.stname {{ font-family:Lilita,InterDisplay,Inter,MM,sans-serif; line-height:.95; color:#fff; text-transform:uppercase; letter-spacing:.01em;
+  text-shadow:0 8px 40px rgba(0,0,0,.8), 0 3px 0 rgba(0,0,0,.5); max-width:{1000 if v else 900}px; }}
+.stname .w {{ display:inline-block; }}
+.stmy {{ font-family:MM,sans-serif; font-weight:700; font-size:{64 if v else 60}px; line-height:1.7; color:{C['gold']}; margin-top:8px;
+  background:rgba({SHADE},.8); padding:0 26px; border-radius:14px; }}
 .tree.many .tcard {{ {'padding:8px 26px;' if v else 'width:232px;'} }}
 .tree.many .tarr {{ {'height:44px;' if v else 'width:56px;'} }}
 .tree.many .tn {{ font-size:{50 if v else 40}px; }}
