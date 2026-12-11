@@ -605,7 +605,9 @@
    ],
    "bg": {
     "src": "images/c_shan_dancer.jpg",
-    "dim": 0.26
+    "dim": 0.26,
+    "credit": "Ye Htet Zaw 15993 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Shan Traditional Dancer Girl.jpg by Ye Htet Zaw 15993, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shan_Traditional_Dancer_Girl.jpg"
    },
    "lines": [
     {
@@ -759,7 +761,9 @@
    ],
    "bg": {
     "src": "images/c_harr_falls.jpg",
-    "dim": 0.26
+    "dim": 0.26,
+    "credit": "Khun Kt / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Harr Waterfall, Pin Laung.jpg by Khun Kt, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Harr_Waterfall,_Pin_Laung.jpg"
    },
    "lines": [
     {
@@ -1216,7 +1220,9 @@
    ],
    "bg": {
     "src": "images/c_streetfood.jpg",
-    "dim": 0.26
+    "dim": 0.26,
+    "credit": "Z3144228 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Street food vendor in Yangon.jpg by Z3144228, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Street_food_vendor_in_Yangon.jpg"
    },
    "lines": [
     {
@@ -1463,7 +1469,9 @@
    ],
    "bg": {
     "src": "images/c_shittaung.jpg",
-    "dim": 0.26
+    "dim": 0.26,
+    "credit": "Adam Jones from Kelowna, BC, Canada / CC BY-SA 2.0 (Wikimedia Commons)",
+    "credit_full": "Panorama of Shittaung Paya - Mrauk U (Myuhaung) - Arakan State - Myanmar (Burma) (12231793754).jpg by Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Panorama_of_Shittaung_Paya_-_Mrauk_U_(Myuhaung)_-_Arakan_State_-_Myanmar_(Burma)_(12231793754).jpg"
    },
    "lines": [
     {
@@ -2013,19 +2021,21 @@
    "reveal": true,
    "items": [
     {
-     "big": "*566 km* of coast",
-     "ref": "Wikipedia: _Mon State_"
+     "big": "A pagoda in the *sea*",
+     "ref": "Wikipedia: _Kyaikkhami_"
     }
    ],
    "bg": {
-    "src": "images/c_goldenrock2.jpg",
-    "dim": 0.26
+    "src": "images/c_yele.jpg",
+    "dim": 0.26,
+    "credit": "Paingpeace / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kyaikkhami Yele Pagoda Tide Rising.jpg by Paingpeace, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kyaikkhami_Yele_Pagoda_Tide_Rising.jpg"
    },
    "lines": [
     {
-     "en": "Mon State also has 566 kilometres of coastline on the Andaman Sea.",
-     "my": "မွန်ပြည်နယ်မှာ ကပ္ပလီပင်လယ် ကမ်းရိုးတန်း ကီလိုမီတာ ၅၆၆ ရှည်ပါတယ်။",
-     "say": "Mon State also has five hundred and sixty-six kilometres of coastline on the Andaman Sea."
+     "en": "Mon State has 566 kilometres of Andaman coast. At Kyaikkhami, the Yele Pagoda stands out in the sea.",
+     "my": "မွန်ပြည်နယ်မှာ ကပ္ပလီပင်လယ် ကမ်းရိုးတန်း ကီလိုမီတာ ၅၆၆ ရှည်ပါတယ်။ ကျိုက္ခမီမှာတော့ ရေလယ်ဘုရားဟာ ပင်လယ်ထဲမှာ တည်ရှိနေပါတယ်။",
+     "say": "Mon State has five hundred and sixty-six kilometres of Andaman coast. At Chaik-kah-mee, the Yay-lay Pagoda stands out in the sea."
     }
    ]
   },
