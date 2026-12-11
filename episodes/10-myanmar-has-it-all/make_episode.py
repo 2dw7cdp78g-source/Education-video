@@ -87,7 +87,7 @@ ep = {
     "shorts": [],
     "thumbnail": {"mosaic": True, "headline": "Myanmar has|everything",
                   "tiles": ["images/c_hkakabo.jpg", "images/u_inle_rowers.jpg", "images/c_bagan.jpg", "images/u_rih_lake.jpg",
-                            "images/c_goldenrock.jpg", "images/u_kachin_outfit.jpg", "images/c_kyaukkalat.jpg", "images/u_islands.jpg"],
+                            "images/u_kachin_outfit.jpg", "images/c_kyaukkalat.jpg", "images/u_shwedagon.jpg", "images/u_islands.jpg"],
                   "tag": "8 states · 1 country"},
     "sources": [
         "Wikipedia articles on each place, dish and people named in the video (Hkakabo Razi, Indawgyi Lake, Rihli, Inle Lake, "

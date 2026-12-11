@@ -749,7 +749,7 @@ def thumbnail_mosaic(t):
     regions = ["Kachin", "Sagaing", "Chin", "Shan", "Mandalay", "Magway", "Rakhine", "Kayah", "Bago", "Ayeyarwady", "Yangon",
                "Kayin", "Mon", "Tanintharyi"]
     mp = map_svg({"labels": False, "countries": False, "highlight": {r: COLORS["gold"] for r in regions}, "dim_others": False,
-                  "focus": (92.0, 9.4, 101.4, 28.6)}, 430, 860)
+                  "neighbours": False, "focus": (92.0, 9.4, 101.4, 28.6)}, 430, 860)
     body = f"""<style>
 .mz-grid {{ position:absolute; inset:0; display:grid; grid-template-columns:repeat(4,1fr); grid-template-rows:repeat(2,1fr); gap:8px; background:#0b0e12; }}
 .mz-grid div {{ filter:saturate(1.25) contrast(1.08); }}
