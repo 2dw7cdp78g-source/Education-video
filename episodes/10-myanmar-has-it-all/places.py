@@ -173,7 +173,7 @@ STATES = [
            "Shan State is home to many peoples: the Shan, the Pa-O, the Intha of the lake, the Danu of Pindaya, and more.",
            "ရှမ်းပြည်နယ်မှာ လူမျိုးစု အများအပြား နေထိုင်ကြပါတယ် — ရှမ်း၊ ပအိုဝ်း၊ ကန်ပေါ်က အင်းသား၊ ပင်းတယက ဓနု နဲ့ တခြား လူမျိုးတွေ။",
            ref="danu", only="long"),
-         S("c_kakku", {"count": 2478, "label": "stupas at Kakku"},
+         S("c_kakku", {"value": "2,478", "label": "stupas at Kakku"},
            "At Kakku, 2,478 stupas stand together, cared for by the Pa-O people.",
            "ကက္ကူမှာ စေတီ ၂,၄၇၈ ဆူ စုစည်း တည်ရှိပြီး ပအိုဝ်း လူမျိုးတွေက စောင့်ရှောက်ထားကြပါတယ်။",
            sp="At Kakku, two thousand, four hundred and seventy-eight stupas stand together, cared for by the Pa-O people.",
@@ -239,7 +239,7 @@ STATES = [
            "ဦးပိန်တံတားဟာ ၁၈၅၀ ဝန်းကျင်က ကျွန်းသစ်နဲ့ ဆောက်ခဲ့တဲ့ ၁.၂ ကီလိုမီတာ ရှည်တဲ့ တံတားပါ။ ကမ္ဘာ့အရှည်ဆုံး ကျွန်းတံတားလို့ ယုံကြည်ကြပါတယ်။",
            sp="U Bein Bridge: one point two kilometres of teak, built around eighteen fifty, and believed to be the longest teak bridge in the world.",
            ref="ubein"),
-         S("c_bagan", {"count": 3595, "label": "monuments on the plain of Bagan"},
+         S("c_bagan", {"value": "3,595", "label": "monuments on the plain of Bagan"},
            "And Bagan: 3,595 monuments on one plain, a UNESCO World Heritage Site since 2019.",
            "ပုဂံ — လွင်ပြင်တစ်ခုတည်းပေါ်မှာ အဆောက်အအုံ ၃,၅၉၅ ခု ရှိပြီး ၂၀၁၉ ကစပြီး ယူနက်စကို ကမ္ဘာ့အမွေအနှစ် ဖြစ်ပါတယ်။",
            sp="And Bagan: three thousand, five hundred and ninety-five monuments on one plain, a UNESCO World Heritage Site since twenty nineteen.",
@@ -294,12 +294,12 @@ STATES = [
            "Imagine scuba diving here. Lampi Island is Myanmar's only marine national park.",
            "ဒီမှာ ရေငုပ်ဖို့ စိတ်ကူးကြည့်ပါ။ လန်ပိကျွန်းဟာ မြန်မာနိုင်ငံရဲ့ တစ်ခုတည်းသော ပင်လယ် အမျိုးသားဥယျာဉ် ဖြစ်ပါတယ်။",
            ref="lampi"),
-         S("c_myeik_beach", {"big": "Cape *Bayintnaung*: the very end"},
+         S("u_lagoon", {"big": "Cape *Bayintnaung*: the very end"},
            "And at Cape Bayintnaung, Myanmar ends at its southern tip.",
            "ဘုရင့်နောင်အငူမှာတော့ မြန်မာနိုင်ငံရဲ့ တောင်ဘက် အစွန်ဆုံးကို ရောက်ပါပြီ။"),
      ]},
     # ------------------------------------------------------------------ 5 Rakhine
-    {"id": "rakhine", "name": "*Rakhine* State", "my": "ရခိုင်ပြည်နယ်", "map": ["Rakhine"], "hook_k": "c_ngapali",
+    {"id": "rakhine", "name": "*Rakhine* State", "my": "ရခိုင်ပြည်နယ်", "map": ["Rakhine"], "hook_k": "c_ngapali2",
      "hook_en": "Myanmar has everything. Now, west, over the Rakhine mountains to the sea.",
      "hook_my": "မြန်မာနိုင်ငံမှာ အရာအားလုံး ရှိပါတယ်။ အခု ရခိုင်ရိုးမကို ကျော်ပြီး ပင်လယ်ဆီ သွားရအောင်။",
      "title_k": "c_mrauku_mist",
@@ -323,7 +323,7 @@ STATES = [
          S("c_shittaung", {"big": "Shittaung: *80,000* images"},
            "Its name, Shittaung, means eighty thousand, for the Buddha images said to be inside.",
            "ရှစ်သောင်း ဆိုတဲ့ နာမည်ဟာ အထဲမှာ ရှိတယ်ဆိုတဲ့ ဆင်းတုတော် ရှစ်သောင်းကို ရည်ညွှန်းပါတယ်။", only="long"),
-         S("c_ngapali", {"big": "Natural *gas* offshore"},
+         S("c_ngapali2", {"big": "Natural *gas* offshore"},
            "Off the coast lie fields of natural gas.",
            "ကမ်းလွန် ပင်လယ်ပြင်မှာ သဘာဝဓာတ်ငွေ့ သိုက်တွေ ရှိပါတယ်။"),
          S("c_ngapali2", {"big": "*Islands* off the coast"},
@@ -457,8 +457,10 @@ def make_scenes(st, mode, img, credits):
         if k.startswith("u_"):  # the owner's photo: a blurred copy behind its own framed card, no per-photo credit
             b = {"src": f"{img}{k}_blur.jpg", "dim": dim}
         else:
-            c = credits[k]
-            b = {"src": f"{img}{k}.jpg", "credit": c["short"] + " (Wikimedia Commons)", "credit_full": c["full"], "dim": dim}
+            c = credits.get(k)
+            b = {"src": f"{img}{k}.jpg", "dim": dim}
+            if c:
+                b.update(credit=c["short"] + " (Wikimedia Commons)", credit_full=c["full"])
         if pos:
             b["pos"] = pos
         return b
@@ -470,11 +472,11 @@ def make_scenes(st, mode, img, credits):
 
     out = []
     if mode == "short":
-        out.append(("hook", scene(st["hook_k"], {"big": "Myanmar has *everything*."}, _line(st["hook_en"], st["hook_my"]), .35)))
+        out.append(("hook", scene(st["hook_k"], {"big": "Myanmar has *everything*."}, _line(st["hook_en"], st["hook_my"]), .22)))
     title = {"state": st["map"], "name": st["name"], "my": st["my"]}
     if st.get("title_ref"):
         title["ref"] = REF[st["title_ref"]]
-    out.append(("title", scene(st["title_k"], title, _line(st["title_en"], st["title_my"]), .62,
+    out.append(("title", scene(st["title_k"], title, _line(st["title_en"], st["title_my"]), .5,
                                chapter_label=st["name"].replace("*", ""))))
     for i, sl in enumerate(st["slides"]):
         if sl.get("only") and sl["only"] != mode:
@@ -482,10 +484,10 @@ def make_scenes(st, mode, img, credits):
         b = dict(sl["b"])
         if "img" in b:
             b["img"] = f"{img}{b['img']}.jpg"
-        kw = {"img_h": sl["img_h"]} if sl.get("img_h") else {}
-        dim = .3 if sl["k"].startswith("u_") and "img" in b else .42
+        kw = {"img_h": sl.get("img_h") or 470} if "img" in b else {}
+        dim = .3 if sl["k"].startswith("u_") and "img" in b else .26
         out.append((f"s{i}", scene(sl["k"], b, _line(sl["en"], sl["my"], sl.get("sp")), dim, sl.get("pos"), **kw)))
     if mode == "short":
         last = st["slides"][-1]
-        out.append(("end", scene(last["k"], END["b"], _line(END["en"], END["my"]), .5, last.get("pos"))))
+        out.append(("end", scene(last["k"], END["b"], _line(END["en"], END["my"]), .35, last.get("pos"))))
     return out

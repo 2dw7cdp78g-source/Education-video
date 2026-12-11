@@ -22,8 +22,10 @@ ALL = ["Kachin", "Sagaing", "Chin", "Shan", "Mandalay", "Magway", "Rakhine", "Ka
 
 
 def bg(k, dim=.4, pos=None):
-    c = C[k]
-    b = {"src": f"images/{k}.jpg", "credit": c["short"] + " (Wikimedia Commons)", "credit_full": c["full"], "dim": dim}
+    c = C.get(k)
+    b = {"src": f"images/{k}.jpg", "dim": dim}
+    if c:
+        b.update(credit=c["short"] + " (Wikimedia Commons)", credit_full=c["full"])
     if pos:
         b["pos"] = pos
     return b
@@ -46,7 +48,7 @@ S = [
         _line("Myanmar has everything: snow-capped mountains, lakes, caves and beaches, and eight major ethnic groups, "
               "each with its own dress, dance and food.",
               "မြန်မာနိုင်ငံမှာ အရာအားလုံး ရှိပါတယ် — နှင်းဖုံး တောင်တန်းတွေ၊ ရေကန်တွေ၊ လိုဏ်ဂူတွေ၊ ကမ်းခြေတွေ နဲ့ "
-              "ကိုယ်ပိုင် ဝတ်စုံ၊ အက နဲ့ အစားအစာ ရှိကြတဲ့ တိုင်းရင်းသား အဓိက ရှစ်မျိုး။"), .35),
+              "ကိုယ်ပိုင် ဝတ်စုံ၊ အက နဲ့ အစားအစာ ရှိကြတဲ့ တိုင်းရင်းသား အဓိက ရှစ်မျိုး။"), .22),
     one({"state": ALL, "name": "*Myanmar*", "my": "မြန်မာ"}, "c_inle_net",
         _line("Let's travel from the far north to the far south.", "မြောက်ဘက်အစွန်ကနေ တောင်ဘက်အစွန်အထိ ခရီးထွက်ကြရအောင်။"), .62),
 ]
@@ -55,11 +57,11 @@ for st in STATES:
 S += [
     one({"big": "Myanmar has *everything*."}, "c_ubein",
         _line("Snow and sea, caves and kingdoms, dances and noodles. Myanmar has everything.",
-              "နှင်းနဲ့ ပင်လယ်၊ လိုဏ်ဂူနဲ့ ရှေးဘုရင့်နိုင်ငံတွေ၊ အကတွေနဲ့ ခေါက်ဆွဲတွေ။ မြန်မာနိုင်ငံမှာ အရာအားလုံး ရှိပါတယ်။"), .4,
+              "နှင်းနဲ့ ပင်လယ်၊ လိုဏ်ဂူနဲ့ ရှေးဘုရင့်နိုင်ငံတွေ၊ အကတွေနဲ့ ခေါက်ဆွဲတွေ။ မြန်မာနိုင်ငံမှာ အရာအားလုံး ရှိပါတယ်။"), .25,
         chapter_label="Your turn"),
     one({"big": "Which would *you* visit first?"}, "c_inle_net",
         _line("Which state would you visit first? Tell us in the comments.",
-              "ဘယ်ပြည်နယ်ကို အရင်ဆုံး သွားချင်လဲ။ ကွန်မန့်မှာ ပြောပြပေးပါ။"), .45),
+              "ဘယ်ပြည်နယ်ကို အရင်ဆုံး သွားချင်လဲ။ ကွန်မန့်မှာ ပြောပြပေးပါ။"), .3),
 ]
 
 ep = {
