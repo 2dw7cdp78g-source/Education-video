@@ -125,7 +125,7 @@
    ],
    "bg": {
     "src": "images/c_kachin_dress.jpg",
-    "dim": 0.5,
+    "dim": 0.3,
     "credit": "EricOng77 / CC0 (Wikimedia Commons)",
     "credit_full": "Kachin jingpo lady with traditional dress.jpg by EricOng77, CC0, https://commons.wikimedia.org/wiki/File:Kachin_jingpo_lady_with_traditional_dress.jpg"
    },
@@ -138,21 +138,15 @@
    "chapter_label": "Kachin State"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "value": "5,881 m",
-     "label": "Hkakabo Razi, the roof of Southeast Asia",
-     "ref": "Wikipedia: _Hkakabo Razi_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kachin State",
    "bg": {
     "src": "images/c_hkakabo.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 70%",
     "credit": "Iexcell / CC0 (Wikimedia Commons)",
-    "credit_full": "Khakaborazi southview-m ft.jpg by Iexcell, CC0, https://commons.wikimedia.org/wiki/File:Khakaborazi_southview-m_ft.jpg",
-    "pos": "center 70%"
+    "credit_full": "Khakaborazi southview-m ft.jpg by Iexcell, CC0, https://commons.wikimedia.org/wiki/File:Khakaborazi_southview-m_ft.jpg"
    },
    "lines": [
     {
@@ -160,23 +154,20 @@
      "my": "ခါကာဘိုရာဇီ တောင်ဟာ မီတာ ၅,၈၈၁ မြင့်ပြီး အရှေ့တောင်အာရှရဲ့ အမြင့်ဆုံး တောင်ပါ။",
      "say": "Kah-kah-bo Rah-zee rises five thousand, eight hundred and eighty-one metres: the highest mountain in Southeast Asia."
     }
-   ]
+   ],
+   "value": "5,881 m",
+   "title": "Hkakabo Razi, the roof of Southeast Asia"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Six *peoples*, one name",
-     "ref": "Wikipedia: _Kachin peoples_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kachin State",
    "bg": {
     "src": "images/c_kachin_dress.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 30%",
     "credit": "EricOng77 / CC0 (Wikimedia Commons)",
-    "credit_full": "Kachin jingpo lady with traditional dress.jpg by EricOng77, CC0, https://commons.wikimedia.org/wiki/File:Kachin_jingpo_lady_with_traditional_dress.jpg",
-    "pos": "center 30%"
+    "credit_full": "Kachin jingpo lady with traditional dress.jpg by EricOng77, CC0, https://commons.wikimedia.org/wiki/File:Kachin_jingpo_lady_with_traditional_dress.jpg"
    },
    "lines": [
     {
@@ -184,20 +175,16 @@
      "my": "ကချင်ဆိုတာ လူမျိုးစု မိသားစုတစ်ခုပါ — ဂျိန်းဖော့၊ ဇိုင်ဝါး၊ လချိတ်၊ လော်ဝေါ်၊ ရဝမ် နဲ့ လီဆူ။",
      "say": "Kachin is a family of peoples: Jing-paw, Zai-wa, La-chid, Lhao-vo, Ra-wang and Lee-soo."
     }
-   ]
+   ],
+   "title": "Six *peoples*, one name"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_snow_village.jpg",
-     "title": "Imagine *skiing* here"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kachin State",
    "bg": {
-    "src": "images/u_snow_village_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_snow_village.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -205,20 +192,15 @@
      "my": "ဟုတ်ပါတယ်၊ အရှေ့တောင်အာရှမှာ နှင်းကျပါတယ်။ ဒီမှာ တောင်တက်ဖို့၊ စကီးစီးဖို့တောင် စိတ်ကူးကြည့်ပါ။"
     }
    ],
-   "img_h": 470
+   "title": "Imagine *skiing* here"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Myanmar's *largest* lake",
-     "ref": "Wikipedia: _Indawgyi Lake_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kachin State",
    "bg": {
     "src": "images/c_indawgyi.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Ppkyaw308 / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "In Daw Gyi Pagoda.jpg by Ppkyaw308, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:In_Daw_Gyi_Pagoda.jpg"
    },
@@ -228,20 +210,16 @@
      "my": "အင်းတော်ကြီးဟာ မြန်မာနိုင်ငံတွင်းမှာ အကြီးဆုံး ရေကန်ဖြစ်ပြီး ရေလယ်မှာ ရွှေရောင် ဘုရားတစ်ဆူ ရှိပါတယ်။",
      "say": "In-daw-jee is the largest lake entirely within Myanmar, with a golden pagoda standing in the water."
     }
-   ]
+   ],
+   "title": "Myanmar's *largest* lake"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_indawgyi.jpg",
-     "title": "*Gulls* over the pagoda"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kachin State",
    "bg": {
-    "src": "images/u_indawgyi_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_indawgyi.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -249,23 +227,18 @@
      "my": "ဆောင်းရာသီမှာ ဇင်ယော်ငှက် အုပ်တွေ ကန်ပေါ်မှာ ဝဲပျံကြပါတယ်။"
     }
    ],
-   "img_h": 470
+   "title": "*Gulls* over the pagoda"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "*Jade*. Gold. Rare earth.",
-     "ref": "Wikipedia: _Hpakant_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kachin State",
    "bg": {
     "src": "images/c_hkakabo.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 20%",
     "credit": "Iexcell / CC0 (Wikimedia Commons)",
-    "credit_full": "Khakaborazi southview-m ft.jpg by Iexcell, CC0, https://commons.wikimedia.org/wiki/File:Khakaborazi_southview-m_ft.jpg",
-    "pos": "center 20%"
+    "credit_full": "Khakaborazi southview-m ft.jpg by Iexcell, CC0, https://commons.wikimedia.org/wiki/File:Khakaborazi_southview-m_ft.jpg"
    },
    "lines": [
     {
@@ -273,20 +246,17 @@
      "my": "ဒီတောင်တန်းတွေ အောက်မှာ ဖားကန့် ကျောက်စိမ်း၊ ရွှေ နဲ့ ရှားပါးမြေတွေလို ရတနာတွေ ရှိပါတယ်။",
      "say": "Beneath these hills lie treasures: jade from Pah-kant, gold, and rare earths."
     }
-   ]
+   ],
+   "title": "*Jade*. Gold. Rare earth."
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_kachin_outfit.jpg",
-     "title": "Red, black and *silver*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kachin State",
    "bg": {
-    "src": "images/u_kachin_outfit_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_kachin_outfit.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true
    },
    "lines": [
     {
@@ -295,20 +265,15 @@
      "say": "Jing-paw women wear red woven skirts and black jackets covered in silver discs."
     }
    ],
-   "img_h": 600
+   "title": "Red, black and *silver*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_kachin_manau.jpg",
-     "title": "The *Manau* dance"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kachin State",
    "bg": {
-    "src": "images/u_kachin_manau_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_kachin_manau.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -317,19 +282,15 @@
      "say": "At the Ma-now festival in Mitch-chee-nah, crowds dance together around tall painted poles."
     }
    ],
-   "img_h": 470
+   "title": "The *Manau* dance"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Every *January*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kachin State",
    "bg": {
     "src": "images/c_manau_post.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Lashi Nan Mai Pan / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Myikyina Manau Park's Manau Post.jpg by Lashi Nan Mai Pan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Myikyina_Manau_Park's_Manau_Post.jpg"
    },
@@ -338,23 +299,19 @@
      "en": "The festival is held at the start of January, and it draws visitors from far and wide.",
      "my": "ပွဲတော်ကို ဇန်နဝါရီလ အစမှာ ကျင်းပပြီး အဝေးကပါ ဧည့်သည်တွေ လာရောက်ကြပါတယ်။"
     }
-   ]
+   ],
+   "title": "Every *January*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Taste *Shat Jam*",
-     "ref": "Wikipedia: _Kachin cuisine_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kachin State",
    "bg": {
     "src": "images/c_indawgyi.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 60%",
     "credit": "Ppkyaw308 / CC BY-SA 4.0 (Wikimedia Commons)",
-    "credit_full": "In Daw Gyi Pagoda.jpg by Ppkyaw308, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:In_Daw_Gyi_Pagoda.jpg",
-    "pos": "center 60%"
+    "credit_full": "In Daw Gyi Pagoda.jpg by Ppkyaw308, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:In_Daw_Gyi_Pagoda.jpg"
    },
    "lines": [
     {
@@ -362,7 +319,8 @@
      "my": "ပြီးတော့ ပဲ၊ မှို နဲ့ ကြက်သွန်ကြော်တွေ ရောထားတဲ့ ကချင် ထမင်းဟင်းလျာ 'ရှပ်ဂျမ်' ကို မြည်းကြည့်ပါ။",
      "say": "And taste Shat Jum, a Kachin rice dish with beans, mushrooms and fried onions."
     }
-   ]
+   ],
+   "title": "Taste *Shat Jam*"
   },
   {
    "type": "story",
@@ -378,7 +336,7 @@
    ],
    "bg": {
     "src": "images/c_natmataung.jpg",
-    "dim": 0.5,
+    "dim": 0.3,
     "credit": "Lionslayer / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Nat Ma Taung Summit.JPG by Lionslayer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nat_Ma_Taung_Summit.JPG"
    },
@@ -391,18 +349,12 @@
    "chapter_label": "Chin State"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "value": "3,053 m",
-     "label": "Mount Victoria · Nat Ma Taung",
-     "ref": "Lonely Planet; Wikipedia: _Nat Ma Taung_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Chin State",
    "bg": {
     "src": "images/c_natmataung.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Lionslayer / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Nat Ma Taung Summit.JPG by Lionslayer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nat_Ma_Taung_Summit.JPG"
    },
@@ -412,20 +364,17 @@
      "my": "နတ်မတောင် (ဗစ်တိုးရီးယားတောင်) ဟာ မီတာ ၃,၀၅၃ မြင့်ပြီး ချင်းပြည်နယ်ရဲ့ အမြင့်ဆုံး တောင်ထိပ်ပါ။",
      "say": "Mount Victoria, Nut Ma Toung, rises three thousand and fifty-three metres, the highest peak in Chin State."
     }
-   ]
+   ],
+   "value": "3,053 m",
+   "title": "Mount Victoria · Nat Ma Taung"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_chin_mountains.jpg",
-     "title": "Above the *clouds*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Chin State",
    "bg": {
-    "src": "images/u_chin_mountains_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_chin_mountains.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -433,21 +382,15 @@
      "my": "ဒီမှာ မနက်ခင်းတွေဟာ တိမ်တွေအထက်မှာ စတင်ပါတယ်။"
     }
    ],
-   "img_h": 470
+   "title": "Above the *clouds*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_rih_lake.jpg",
-     "title": "A lake shaped like a *heart*",
-     "ref": "Wikipedia: _Rihli_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Chin State",
    "bg": {
-    "src": "images/u_rih_lake_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_rih_lake.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -456,20 +399,16 @@
      "say": "Ree Lake is naturally shaped like a heart. In Chin tradition, souls pass through it on their way to the afterlife."
     }
    ],
-   "img_h": 470
+   "title": "A lake shaped like a *heart*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_chin_couple.jpg",
-     "title": "Hand-*woven* pride"
-    }
-   ],
+   "type": "view",
+   "kicker": "Chin State",
    "bg": {
-    "src": "images/u_chin_couple_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_chin_couple.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true
    },
    "lines": [
     {
@@ -477,20 +416,15 @@
      "my": "ချင်းရိုးရာ ဝတ်စုံတွေဟာ လက်ယက် ဖြစ်ပြီး မျိုးနွယ်စု တစ်ခုချင်းစီမှာ ကိုယ်ပိုင် အရောင်နဲ့ ဒီဇိုင်း ရှိပါတယ်။"
     }
    ],
-   "img_h": 600
+   "title": "Hand-*woven* pride"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_chin_elder.jpg",
-     "title": "Living *heritage*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Chin State",
    "bg": {
-    "src": "images/u_chin_elder_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_chin_elder.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -499,42 +433,34 @@
      "say": "Around Min-dat, a few elder women still carry facial tattoos and play the nose flute, traditions that are fading."
     }
    ],
-   "img_h": 470
+   "title": "Living *heritage*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "The *bamboo* dance"
-    }
-   ],
+   "type": "view",
+   "kicker": "Chin State",
    "bg": {
     "src": "images/c_natmataung.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 40%",
     "credit": "Lionslayer / CC BY-SA 4.0 (Wikimedia Commons)",
-    "credit_full": "Nat Ma Taung Summit.JPG by Lionslayer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nat_Ma_Taung_Summit.JPG",
-    "pos": "center 40%"
+    "credit_full": "Nat Ma Taung Summit.JPG by Lionslayer, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Nat_Ma_Taung_Summit.JPG"
    },
    "lines": [
     {
      "en": "In the bamboo dance, men clap the poles and women dance between them. Miss a step, and the bamboo catches your ankle.",
      "my": "ဝါးကအကမှာ အမျိုးသားတွေက ဝါးလုံးတွေကို ခေါက်ပေးပြီး အမျိုးသမီးတွေက ဝါးလုံးကြားမှာ ကကြပါတယ်။ ခြေလှမ်းလွဲရင် ဝါးက ခြေကျင်းဝတ်ကို ညှပ်မိပါလိမ့်မယ်။"
     }
-   ]
+   ],
+   "title": "The *bamboo* dance"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Hot *sabuti*",
-     "ref": "Wikipedia: _Chin people_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Chin State",
    "bg": {
-    "src": "images/u_chin_mountains_blur.jpg",
-    "dim": 0.26
+    "src": "images/u_chin_mountains.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -542,7 +468,8 @@
      "my": "ချင်းအမျိုးသားနေ့မှာ ပြောင်းဆန်နဲ့ ချက်တဲ့ 'ဆာဗူးတီ' ဟင်းချိုကို ကျွေးမွေးကြပါတယ်။",
      "say": "And on Chin National Day, families serve sa-boo-tee, a hearty corn soup."
     }
-   ]
+   ],
+   "title": "Hot *sabuti*"
   },
   {
    "type": "story",
@@ -553,13 +480,12 @@
       "Shan"
      ],
      "name": "*Shan* State",
-     "my": "ရှမ်းပြည်နယ်",
-     "ref": "Wikipedia: _Shan State_"
+     "my": "ရှမ်းပြည်နယ်"
     }
    ],
    "bg": {
     "src": "images/c_kakku.jpg",
-    "dim": 0.5,
+    "dim": 0.3,
     "credit": "Thawng / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Stupas in Mwetaw Kakku.jpg by Thawng, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stupas_in_Mwetaw_Kakku.jpg"
    },
@@ -572,18 +498,12 @@
    "chapter_label": "Shan State"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_inle_rowers.jpg",
-     "title": "They row with their *legs*",
-     "ref": "Wikipedia: _Inle Lake_; _Intha people_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
-    "src": "images/u_inle_rowers_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_inle_rowers.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -592,20 +512,15 @@
      "say": "On In-lay Lake, In-tha fishermen stand on one leg and row with the other."
     }
    ],
-   "img_h": 470
+   "title": "They row with their *legs*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Many *peoples*",
-     "ref": "Wikipedia: _Danu people_; _Pa'O people_; _Intha people_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
     "src": "images/c_shan_dancer.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Ye Htet Zaw 15993 / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Shan Traditional Dancer Girl.jpg by Ye Htet Zaw 15993, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shan_Traditional_Dancer_Girl.jpg"
    },
@@ -615,21 +530,16 @@
      "my": "ရှမ်းပြည်နယ်မှာ လူမျိုးစု အများအပြား နေထိုင်ကြပါတယ် — ရှမ်း၊ ပအိုဝ်း၊ ကန်ပေါ်က အင်းသား၊ ပင်းတယက ဓနု နဲ့ တခြား လူမျိုးတွေ။",
      "say": "Shan State is home to many peoples: the Shan, the Pa-oh, the In-tha of the lake, the Danu of Pin-da-ya, and more."
     }
-   ]
+   ],
+   "title": "Many *peoples*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "value": "2,478",
-     "label": "stupas at Kakku",
-     "ref": "Wikipedia: _Kekku Pagodas_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
     "src": "images/c_kakku.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Thawng / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Stupas in Mwetaw Kakku.jpg by Thawng, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Stupas_in_Mwetaw_Kakku.jpg"
    },
@@ -639,20 +549,17 @@
      "my": "ကက္ကူမှာ စေတီ ၂,၄၇၈ ဆူ စုစည်း တည်ရှိပြီး ပအိုဝ်း လူမျိုးတွေက စောင့်ရှောက်ထားကြပါတယ်။",
      "say": "At Kak-koo, two thousand, four hundred and seventy-eight stupas stand together, cared for by the Pa-oh people."
     }
-   ]
+   ],
+   "value": "2,478",
+   "title": "stupas at Kakku"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_pao_women.jpg",
-     "title": "*Pa-O* style"
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
-    "src": "images/u_pao_women_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_pao_women.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -661,21 +568,15 @@
      "say": "Pa-oh women dress in dark indigo, crowned with bright turbans."
     }
    ],
-   "img_h": 470
+   "title": "*Pa-O* style"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_pindaya.jpg",
-     "title": "The *spider* cave",
-     "ref": "Wikipedia: _Pindaya Caves_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
-    "src": "images/u_pindaya_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_pindaya.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -684,19 +585,15 @@
      "say": "At Pin-da-ya, legend says a prince shot a giant spider to free seven princesses from this cave."
     }
    ],
-   "img_h": 470
+   "title": "The *spider* cave"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Thousands of *golden* Buddhas"
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
     "src": "images/c_pindaya_in.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Dan / Public domain (Wikimedia Commons)",
     "credit_full": "Pindaya Caves statues.jpg by Dan, Public domain, https://commons.wikimedia.org/wiki/File:Pindaya_Caves_statues.jpg"
    },
@@ -705,21 +602,17 @@
      "en": "Inside, thousands of golden Buddha images fill the cave.",
      "my": "ဂူထဲမှာတော့ ရွှေရောင် ဆင်းတုတော် ထောင်ပေါင်းများစွာ ရှိပါတယ်။"
     }
-   ]
+   ],
+   "title": "Thousands of *golden* Buddhas"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_taunggyi_balloon.jpg",
-     "title": "*Fire* balloons",
-     "ref": "Wikipedia: _Taunggyi Hot Air Balloon Festival_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
-    "src": "images/u_taunggyi_balloon_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_taunggyi_balloon.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true
    },
    "lines": [
     {
@@ -728,19 +621,15 @@
      "say": "Every Ta-zoung-dine full moon, Toung-jee launches fire balloons into the night sky."
     }
    ],
-   "img_h": 600
+   "title": "*Fire* balloons"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "*Cherry* blossoms"
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
     "src": "images/c_cherry.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Chenzeyan29 / CC0 (Wikimedia Commons)",
     "credit_full": "Old cherry blossom tree near Shan State Buddhist University, Taunggyi.jpg by Chenzeyan29, CC0, https://commons.wikimedia.org/wiki/File:Old_cherry_blossom_tree_near_Shan_State_Buddhist_University,_Taunggyi.jpg"
    },
@@ -749,19 +638,16 @@
      "en": "In the cool season, cherry trees bloom pink across the hills.",
      "my": "ဆောင်းရာသီမှာ ချယ်ရီပန်းတွေ တောင်တန်းတစ်လျှောက် ပန်းရောင် ပွင့်ကြပါတယ်။"
     }
-   ]
+   ],
+   "title": "*Cherry* blossoms"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Hidden *waterfalls*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
     "src": "images/c_harr_falls.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Khun Kt / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Harr Waterfall, Pin Laung.jpg by Khun Kt, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Harr_Waterfall,_Pin_Laung.jpg"
    },
@@ -770,19 +656,16 @@
      "en": "Waterfalls hide in the forests, like this one near Pinlaung.",
      "my": "ပင်လောင်း အနီးကလို ရေတံခွန်တွေ တောအုပ်ထဲမှာ ပုန်းနေပါတယ်။"
     }
-   ]
+   ],
+   "title": "Hidden *waterfalls*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Tea. *Coffee*. Wine."
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
     "src": "images/c_lahpet.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "mydaydream / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Pickled Tea & Ginger Salad.JPG by mydaydream, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pickled_Tea_&_Ginger_Salad.JPG"
    },
@@ -792,19 +675,16 @@
      "my": "ရှမ်းတောင်တန်းတွေမှာ လက်ဖက်၊ ကော်ဖီ နဲ့ အင်းလေးအနီးက စပျစ်ခြံတွေက ဝိုင်အထိ ထွက်ပါတယ်။",
      "say": "The Shan Hills grow tea, coffee, and even wine, from vineyards near In-lay."
     }
-   ]
+   ],
+   "title": "Tea. *Coffee*. Wine."
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "*Shan* noodles"
-    }
-   ],
+   "type": "view",
+   "kicker": "Shan State",
    "bg": {
     "src": "images/c_shan_noodle.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Myominkyaw93 / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Shan Noodle.jpg by Myominkyaw93, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Shan_Noodle.jpg"
    },
@@ -813,7 +693,8 @@
      "en": "And of course, Shan noodles.",
      "my": "ပြီးတော့ ရှမ်းခေါက်ဆွဲကိုလည်း မမေ့ပါနဲ့။"
     }
-   ]
+   ],
+   "title": "*Shan* noodles"
   },
   {
    "type": "story",
@@ -835,7 +716,7 @@
    ],
    "bg": {
     "src": "images/c_ubein.jpg",
-    "dim": 0.5,
+    "dim": 0.3,
     "credit": "madras91 / CC BY 2.0 (Wikimedia Commons)",
     "credit_full": "U bein Bridge sunset (8869861313).jpg by madras91, CC BY 2.0, https://commons.wikimedia.org/wiki/File:U_bein_Bridge_sunset_(8869861313).jpg"
    },
@@ -849,17 +730,13 @@
    "chapter_label": "The Bamar Regions"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_bamar_dress.jpg",
-     "title": "Silk and *gold*"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_bamar_dress_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_bamar_dress.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true
    },
    "lines": [
     {
@@ -868,21 +745,15 @@
      "say": "Bamar women wear the h-ta-main, a wrapped skirt; men wear the long-yee and a goung-boung headwrap."
     }
    ],
-   "img_h": 600
+   "title": "Silk and *gold*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_kaunghmudaw.jpg",
-     "title": "Sagaing: a *dome* of white",
-     "ref": "Wikipedia: _Kaunghmudaw Pagoda_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_kaunghmudaw_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_kaunghmudaw.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -891,21 +762,15 @@
      "say": "In Sa-gaing, the Koung-moo-daw Pagoda rises like a giant white dome."
     }
    ],
-   "img_h": 470
+   "title": "Sagaing: a *dome* of white"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_mandalay_moat.jpg",
-     "title": "Mandalay: the last *royal* palace",
-     "ref": "Wikipedia: _Mandalay Palace_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_mandalay_moat_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_mandalay_moat.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -914,20 +779,15 @@
      "say": "Mandalay Palace, built from eighteen fifty-seven to eighteen fifty-nine, was the last royal palace of the Burmese kings."
     }
    ],
-   "img_h": 470
+   "title": "Mandalay: the last *royal* palace"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "*240 m* of pagodas",
-     "ref": "Wikipedia: _Mandalay Hill_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
     "src": "images/c_mdy_hill.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Myrmux / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Mandalay Hill Ansicht.jpg by Myrmux, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Hill_Ansicht.jpg"
    },
@@ -936,21 +796,16 @@
      "en": "Mandalay Hill, 240 metres high, is covered in pagodas, with a view over the whole city.",
      "my": "အမြင့် မီတာ ၂၄၀ ရှိတဲ့ မန္တလေးတောင်ပေါ်မှာ ဘုရားတွေ ပြည့်နေပြီး မြို့တစ်မြို့လုံးကို မြင်ရပါတယ်။"
     }
-   ]
+   ],
+   "title": "*240 m* of pagodas"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_mahamuni.jpg",
-     "title": "The *Mahamuni* Buddha",
-     "ref": "Wikipedia: _Mahamuni Buddha Temple_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_mahamuni_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_mahamuni.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -959,21 +814,15 @@
      "say": "The Ma-ha-moo-nee Buddha, brought from Ra-kine, is one of the most revered images in Myanmar."
     }
    ],
-   "img_h": 470
+   "title": "The *Mahamuni* Buddha"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "value": "1.2 km",
-     "label": "of teak · U Bein Bridge, about 1850",
-     "ref": "Wikipedia: _U Bein Bridge_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
     "src": "images/c_ubein.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "madras91 / CC BY 2.0 (Wikimedia Commons)",
     "credit_full": "U bein Bridge sunset (8869861313).jpg by madras91, CC BY 2.0, https://commons.wikimedia.org/wiki/File:U_bein_Bridge_sunset_(8869861313).jpg"
    },
@@ -983,21 +832,17 @@
      "my": "ဦးပိန်တံတားဟာ ၁၈၅၀ ဝန်းကျင်က ကျွန်းသစ်နဲ့ ဆောက်ခဲ့တဲ့ ၁.၂ ကီလိုမီတာ ရှည်တဲ့ တံတားပါ။ ကမ္ဘာ့အရှည်ဆုံး ကျွန်းတံတားလို့ ယုံကြည်ကြပါတယ်။",
      "say": "Oo Bane Bridge: one point two kilometres of teak, built around eighteen fifty, and believed to be the longest teak bridge in the world."
     }
-   ]
+   ],
+   "value": "1.2 km",
+   "title": "of teak · U Bein Bridge, about 1850"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "value": "3,595",
-     "label": "monuments on the plain of Bagan",
-     "ref": "UNESCO World Heritage: _Bagan_ (2019)"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
     "src": "images/c_bagan.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Christopher Michel / CC BY 2.0 (Wikimedia Commons)",
     "credit_full": "Balloons over Bagan (15628506247).jpg by Christopher Michel, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Balloons_over_Bagan_(15628506247).jpg"
    },
@@ -1007,21 +852,17 @@
      "my": "ပုဂံ — လွင်ပြင်တစ်ခုတည်းပေါ်မှာ အဆောက်အအုံ ၃,၅၉၅ ခု ရှိပြီး ၂၀၁၉ ကစပြီး ယူနက်စကို ကမ္ဘာ့အမွေအနှစ် ဖြစ်ပါတယ်။",
      "say": "And Ba-gan: three thousand, five hundred and ninety-five monuments on one plain, a UNESCO World Heritage Site since twenty nineteen."
     }
-   ]
+   ],
+   "value": "3,595",
+   "title": "monuments on the plain of Bagan"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_pol_carriage.jpg",
-     "title": "Pyin Oo Lwin: *City of Flowers*",
-     "ref": "Wikipedia: _Pyin Oo Lwin_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_pol_carriage_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_pol_carriage.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1029,19 +870,15 @@
      "my": "အင်္ဂလိပ်ခေတ် တောင်ပေါ်စခန်းမြို့ဟောင်း ပြင်ဦးလွင်မှာ ကိုလိုနီခေတ် အိမ်တွေ၊ မြင်းလှည်းတွေ နဲ့ ပန်းဥယျာဉ်တွေ ရှိနေဆဲပါ။"
     }
    ],
-   "img_h": 470
+   "title": "Pyin Oo Lwin: *City of Flowers*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "A British *clock tower*"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
     "src": "images/c_pol_clock.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Lionslayer / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Maymyo clock tower.JPG by Lionslayer, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Maymyo_clock_tower.JPG"
    },
@@ -1050,21 +887,16 @@
      "en": "Its clock tower still stands at the centre of town.",
      "my": "မြို့လယ်မှာ နာရီစင်က အခုထိ ရပ်တည်နေဆဲပါ။"
     }
-   ]
+   ],
+   "title": "A British *clock tower*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_shwemawdaw.jpg",
-     "title": "Bago: *Shwemawdaw*",
-     "ref": "Wikipedia: _Shwemawdaw Pagoda_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_shwemawdaw_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_shwemawdaw.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1073,21 +905,15 @@
      "say": "In Ba-go, the Shway-maw-daw Pagoda stands even taller than the Shway-da-gon."
     }
    ],
-   "img_h": 470
+   "title": "Bago: *Shwemawdaw*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_kanbawzathadi.jpg",
-     "title": "King Bayinnaung's *palace*",
-     "ref": "Wikipedia: _Kanbawzathadi Palace_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_kanbawzathadi_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_kanbawzathadi.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1096,21 +922,15 @@
      "say": "Nearby, King Ba-yin-noung's golden palace, first built in fifteen fifty-six, was rebuilt to its old design in the nineteen nineties."
     }
    ],
-   "img_h": 470
+   "title": "King Bayinnaung's *palace*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_shwedagon.jpg",
-     "title": "Yangon: *112 m* of gold",
-     "ref": "Wikipedia: _Shwedagon Pagoda_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_shwedagon_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_shwedagon.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1119,20 +939,15 @@
      "say": "In Yangon, the Shway-da-gon Pagoda: a hundred and twelve metres of gold, and the most sacred pagoda in Myanmar."
     }
    ],
-   "img_h": 470
+   "title": "Yangon: *112 m* of gold"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_sule.jpg",
-     "title": "*Sule*, the heart of downtown"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_sule_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_sule.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1141,20 +956,15 @@
      "say": "Downtown grows around the Soo-lay Pagoda, which legend says is even older than the Shway-da-gon."
     }
    ],
-   "img_h": 470
+   "title": "*Sule*, the heart of downtown"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Southeast Asia's most *colonial* city",
-     "ref": "Wikipedia: _Yangon_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
     "src": "images/c_secretariat.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Myrmux / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "The Secretariat in Rangun, Myanmar.jpg by Myrmux, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:The_Secretariat_in_Rangun,_Myanmar.jpg"
    },
@@ -1163,20 +973,16 @@
      "en": "Yangon has more colonial-era buildings than any other city in Southeast Asia.",
      "my": "ရန်ကုန်မှာ ကိုလိုနီခေတ် အဆောက်အအုံတွေ အရှေ့တောင်အာရှမှာ အများဆုံး ရှိပါတယ်။"
     }
-   ]
+   ],
+   "title": "Southeast Asia's most *colonial* city"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_karaweik.jpg",
-     "title": "*Karaweik* at sunset"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_karaweik_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_karaweik.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1185,20 +991,15 @@
      "say": "On Kan-daw-jee Lake, Ka-ra-wake Hall glows at sunset, shaped like a royal barge."
     }
    ],
-   "img_h": 470
+   "title": "*Karaweik* at sunset"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "*Mohinga* for breakfast",
-     "ref": "Wikipedia: _Mohinga_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
     "src": "images/c_mohinga.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "SarKaLay စာကလေး / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Mohinga (83848).jpg by SarKaLay စာကလေး, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mohinga_(83848).jpg"
    },
@@ -1208,19 +1009,16 @@
      "my": "မနက်ခင်းကို ငါးဟင်းရည်နဲ့ မုန့်ဖတ်ပါတဲ့ မြန်မာ့ အမျိုးသား အစားအစာ မုန့်ဟင်းခါးနဲ့ စလိုက်ပါ။",
      "say": "Start the day with mo-hing-ga: fish soup with rice noodles, Myanmar's national dish."
     }
-   ]
+   ],
+   "title": "*Mohinga* for breakfast"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "A city of *street food*"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
     "src": "images/c_streetfood.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Z3144228 / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Street food vendor in Yangon.jpg by Z3144228, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Street_food_vendor_in_Yangon.jpg"
    },
@@ -1229,20 +1027,16 @@
      "en": "And Yangon's streets are one long food market, from tea shops to noodle stalls.",
      "my": "ရန်ကုန်လမ်းတွေကတော့ လက်ဖက်ရည်ဆိုင်ကနေ ခေါက်ဆွဲဆိုင်အထိ အစားအသောက် ဈေးတန်းရှည်ကြီး တစ်ခုပါပဲ။"
     }
-   ]
+   ],
+   "title": "A city of *street food*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_pathein_umbrellas.jpg",
-     "title": "Pathein *umbrellas*"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_pathein_umbrellas_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_pathein_umbrellas.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1251,20 +1045,15 @@
      "say": "In the Ay-yar-wa-dee delta, Pa-thane is famous for hand-painted umbrellas, and for its sweet ha-la-wa."
     }
    ],
-   "img_h": 470
+   "title": "Pathein *umbrellas*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Made by *hand*",
-     "ref": "The Irrawaddy: _Pathein parasols_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
     "src": "images/c_umbrella_make.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Kyaw Zayar Lin Photographer / CC BY 4.0 (Wikimedia Commons)",
     "credit_full": "Making Umbrellas.jpg by Kyaw Zayar Lin Photographer, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Making_Umbrellas.jpg"
    },
@@ -1273,21 +1062,16 @@
      "en": "Each one is made by hand, on a bamboo frame, a craft passed down for more than a hundred years.",
      "my": "ထီးတစ်လက်ချင်းစီကို ဝါးဘောင်ပေါ်မှာ လက်နဲ့ ပြုလုပ်ကြပြီး နှစ်တစ်ရာကျော် လက်ဆင့်ကမ်းလာတဲ့ လက်မှုပညာပါ။"
     }
-   ]
+   ],
+   "title": "Made by *hand*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_islands.jpg",
-     "title": "About *800* islands",
-     "ref": "Wikipedia: _Mergui Archipelago_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_islands_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_islands.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1296,21 +1080,15 @@
      "say": "Far south, the Mate Archipelago: about 800 islands in the Andaman Sea."
     }
    ],
-   "img_h": 470
+   "title": "About *800* islands"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_cuttlefish.jpg",
-     "title": "Imagine *scuba diving*",
-     "ref": "Lonely Planet: _Lampi Marine National Park_"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_cuttlefish_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_cuttlefish.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1319,19 +1097,15 @@
      "say": "Imagine scuba diving here. Lam-pee Island is Myanmar's only marine national park."
     }
    ],
-   "img_h": 470
+   "title": "Imagine *scuba diving*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Cape *Bayintnaung*: the very end"
-    }
-   ],
+   "type": "view",
+   "kicker": "The Bamar Regions",
    "bg": {
-    "src": "images/u_lagoon_blur.jpg",
-    "dim": 0.26
+    "src": "images/u_lagoon.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1339,7 +1113,8 @@
      "my": "ဘုရင့်နောင်အငူမှာတော့ မြန်မာနိုင်ငံရဲ့ တောင်ဘက် အစွန်ဆုံးကို ရောက်ပါပြီ။",
      "say": "And at Cape Ba-yin-noung, Myanmar ends at its southern tip."
     }
-   ]
+   ],
+   "title": "Cape *Bayintnaung*: the very end"
   },
   {
    "type": "story",
@@ -1355,7 +1130,7 @@
    ],
    "bg": {
     "src": "images/c_mrauku_mist.jpg",
-    "dim": 0.5,
+    "dim": 0.3,
     "credit": "Arezarni / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Zina MarnAung Zedi of Mrauk-U.jpg by Arezarni, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Zina_MarnAung_Zedi_of_Mrauk-U.jpg"
    },
@@ -1369,16 +1144,12 @@
    "chapter_label": "Rakhine State"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "*Ngapali* Beach"
-    }
-   ],
+   "type": "view",
+   "kicker": "Rakhine State",
    "bg": {
     "src": "images/c_ngapali2.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "ReflectedSerendipity from United Kingdom / CC BY-SA 2.0 (Wikimedia Commons)",
     "credit_full": "Ngapali Beach, Myanmar (11007417563).jpg by ReflectedSerendipity from United Kingdom, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Ngapali_Beach,_Myanmar_(11007417563).jpg"
    },
@@ -1388,21 +1159,16 @@
      "my": "မြန်မာနိုင်ငံရဲ့ အကျော်ကြားဆုံး ကမ်းခြေ ငပလီ — ဘင်္ဂလားပင်လယ်အော် ကမ်းစပ်မှာ သဲဖြူဖြူ ကီလိုမီတာ ချီ ရှည်ပါတယ်။",
      "say": "Nga-pa-lee, Myanmar's best-known beach: kilometres of white sand on the Bay of Bengal."
     }
-   ]
+   ],
+   "title": "*Ngapali* Beach"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "value": "1430–1785",
-     "label": "Mrauk U, the royal capital",
-     "ref": "Wikipedia: _Mrauk U_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Rakhine State",
    "bg": {
     "src": "images/c_mrauku.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Gerd Eichmann / CC BY 4.0 (Wikimedia Commons)",
     "credit_full": "Ratanabon-Mrauk U-20-2010-gje.jpg by Gerd Eichmann, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Ratanabon-Mrauk_U-20-2010-gje.jpg"
    },
@@ -1412,23 +1178,20 @@
      "my": "မြောက်ဦးဟာ ၁၄၃၀ ကနေ ၁၇၈၅ အထိ ရခိုင်ဘုရင့်နိုင်ငံရဲ့ မြို့တော် ဖြစ်ခဲ့ပါတယ်။",
      "say": "Mrouk Oo was the capital of the Ra-kine kingdom from fourteen thirty to seventeen eighty-five."
     }
-   ]
+   ],
+   "value": "1430–1785",
+   "title": "Mrauk U, the royal capital"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "The *greatest* Rakhine kingdom",
-     "ref": "Wikipedia: _Mrauk U_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Rakhine State",
    "bg": {
     "src": "images/c_mrauku.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 30%",
     "credit": "Gerd Eichmann / CC BY 4.0 (Wikimedia Commons)",
-    "credit_full": "Ratanabon-Mrauk U-20-2010-gje.jpg by Gerd Eichmann, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Ratanabon-Mrauk_U-20-2010-gje.jpg",
-    "pos": "center 30%"
+    "credit_full": "Ratanabon-Mrauk U-20-2010-gje.jpg by Gerd Eichmann, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Ratanabon-Mrauk_U-20-2010-gje.jpg"
    },
    "lines": [
     {
@@ -1436,19 +1199,16 @@
      "my": "အထွတ်အထိပ် ရောက်ချိန်မှာ သမိုင်းတစ်လျှောက် အကြီးဆုံးနဲ့ အင်အားအကြီးဆုံး ရခိုင်ဘုရင့်နိုင်ငံ ဖြစ်ခဲ့ပါတယ်။",
      "say": "At its height, it was the largest and most powerful Ra-kine kingdom in history."
     }
-   ]
+   ],
+   "title": "The *greatest* Rakhine kingdom"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Stone temples in the *mist*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Rakhine State",
    "bg": {
     "src": "images/c_mrauku_mist.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Arezarni / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Zina MarnAung Zedi of Mrauk-U.jpg by Arezarni, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Zina_MarnAung_Zedi_of_Mrauk-U.jpg"
    },
@@ -1457,19 +1217,16 @@
      "en": "Its stone temples still rise from the morning mist.",
      "my": "ကျောက်ဘုရားတွေဟာ မနက်ခင်း မြူခိုးတွေကြားမှာ အခုထိ ထီးထီးမားမား ရှိနေဆဲပါ။"
     }
-   ]
+   ],
+   "title": "Stone temples in the *mist*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Shittaung: *80,000* images"
-    }
-   ],
+   "type": "view",
+   "kicker": "Rakhine State",
    "bg": {
     "src": "images/c_shittaung.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Adam Jones from Kelowna, BC, Canada / CC BY-SA 2.0 (Wikimedia Commons)",
     "credit_full": "Panorama of Shittaung Paya - Mrauk U (Myuhaung) - Arakan State - Myanmar (Burma) (12231793754).jpg by Adam Jones from Kelowna, BC, Canada, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Panorama_of_Shittaung_Paya_-_Mrauk_U_(Myuhaung)_-_Arakan_State_-_Myanmar_(Burma)_(12231793754).jpg"
    },
@@ -1478,19 +1235,16 @@
      "en": "Its name, Shittaung, means eighty thousand, for the Buddha images said to be inside.",
      "my": "ရှစ်သောင်း ဆိုတဲ့ နာမည်ဟာ အထဲမှာ ရှိတယ်ဆိုတဲ့ ဆင်းတုတော် ရှစ်သောင်းကို ရည်ညွှန်းပါတယ်။"
     }
-   ]
+   ],
+   "title": "Shittaung: *80,000* images"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Natural *gas* offshore"
-    }
-   ],
+   "type": "view",
+   "kicker": "Rakhine State",
    "bg": {
     "src": "images/c_ngapali2.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "ReflectedSerendipity from United Kingdom / CC BY-SA 2.0 (Wikimedia Commons)",
     "credit_full": "Ngapali Beach, Myanmar (11007417563).jpg by ReflectedSerendipity from United Kingdom, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Ngapali_Beach,_Myanmar_(11007417563).jpg"
    },
@@ -1499,23 +1253,19 @@
      "en": "Off the coast lie fields of natural gas.",
      "my": "ကမ်းလွန် ပင်လယ်ပြင်မှာ သဘာဝဓာတ်ငွေ့ သိုက်တွေ ရှိပါတယ်။"
     }
-   ]
+   ],
+   "title": "Natural *gas* offshore"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "*Islands* off the coast",
-     "ref": "Wikipedia: _Rakhine State_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Rakhine State",
    "bg": {
     "src": "images/c_ngapali2.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 80%",
     "credit": "ReflectedSerendipity from United Kingdom / CC BY-SA 2.0 (Wikimedia Commons)",
-    "credit_full": "Ngapali Beach, Myanmar (11007417563).jpg by ReflectedSerendipity from United Kingdom, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Ngapali_Beach,_Myanmar_(11007417563).jpg",
-    "pos": "center 80%"
+    "credit_full": "Ngapali Beach, Myanmar (11007417563).jpg by ReflectedSerendipity from United Kingdom, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Ngapali_Beach,_Myanmar_(11007417563).jpg"
    },
    "lines": [
     {
@@ -1523,20 +1273,16 @@
      "my": "ကမ်းလွန်မှာ ရမ်းဗြဲ၊ မာန်အောင် လို ကျွန်းကြီးတွေလည်း ရှိပါတယ်။",
      "say": "Off the coast lie large islands too, like Ram-ree and Che-du-ba."
     }
-   ]
+   ],
+   "title": "*Islands* off the coast"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Rakhine *mont di*",
-     "ref": "Wikipedia: _Mont di_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Rakhine State",
    "bg": {
     "src": "images/c_montdi.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Uthantofburma / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Rakhinemontdi.JPG by Uthantofburma, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rakhinemontdi.JPG"
    },
@@ -1546,7 +1292,8 @@
      "my": "ပြီးတော့ စပ်ရှိန်းရှိန်း ငါးဟင်းရည်နဲ့ ရခိုင်မုန့်တီ — မြန်မာနိုင်ငံမှာ လူကြိုက်အများဆုံး မုန့်တီ ဖြစ်ပါတယ်။",
      "say": "And Ra-kine mont dee: rice noodles in a fiery fish broth, the most popular mont dee in Myanmar."
     }
-   ]
+   ],
+   "title": "Rakhine *mont di*"
   },
   {
    "type": "story",
@@ -1557,13 +1304,12 @@
       "Kayah"
      ],
      "name": "*Kayah* State",
-     "my": "ကယားပြည်နယ်",
-     "ref": "Wikipedia: _Kayah State_"
+     "my": "ကယားပြည်နယ်"
     }
    ],
    "bg": {
     "src": "images/c_loikaw.jpg",
-    "dim": 0.5,
+    "dim": 0.3,
     "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "View of Loikaw.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:View_of_Loikaw.jpg"
    },
@@ -1577,17 +1323,12 @@
    "chapter_label": "Kayah State"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "The *broken* mountain",
-     "ref": "Wikipedia: _Taung Kwe Pagoda_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayah State",
    "bg": {
     "src": "images/c_taungkwe.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Thiri Mingalar Taung Kwe Pagoda.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thiri_Mingalar_Taung_Kwe_Pagoda.jpg"
    },
@@ -1597,20 +1338,16 @@
      "my": "လွိုင်ကော်မှာ 'တောင်ကွဲ' လို့ အဓိပ္ပာယ်ရတဲ့ တောင်ကွဲစေတီ — ကျောက်တောင်ထိပ် ကိုးခုပေါ်မှာ စေတီ ဆယ့်နှစ်ဆူ ရှိပါတယ်။",
      "say": "In Loy-kaw, Toung Kway means broken mountain: twelve pagodas on nine rocky peaks."
     }
-   ]
+   ],
+   "title": "The *broken* mountain"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_kayan_women.jpg",
-     "title": "Rings of *brass*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayah State",
    "bg": {
-    "src": "images/u_kayan_women_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_kayan_women.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1619,20 +1356,15 @@
      "say": "Ka-yan La-hwee women are known for their brass neck coils."
     }
    ],
-   "img_h": 470
+   "title": "Rings of *brass*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "img": "images/u_kayan_women.jpg",
-     "title": "*Kayan* heritage"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayah State",
    "bg": {
-    "src": "images/u_kayan_women_blur.jpg",
-    "dim": 0.3
+    "src": "images/u_kayan_women.jpg",
+    "dim": 0,
+    "clean": true
    },
    "lines": [
     {
@@ -1641,19 +1373,15 @@
      "say": "The Kayan are a subgroup of the Ka-ren-nee, and their villages keep their own songs, crafts and dress."
     }
    ],
-   "img_h": 470
+   "title": "*Kayan* heritage"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Kayah *red*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayah State",
    "bg": {
     "src": "images/c_loikaw.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "View of Loikaw.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:View_of_Loikaw.jpg"
    },
@@ -1663,23 +1391,19 @@
      "my": "ကယားရိုးရာ ဝတ်စုံကတော့ အနီရောင် တောက်တောက်ပါ — အနီရောင် ဝတ်ရုံ၊ ပုဝါဖြူ နဲ့ ငွေထည် လက်ဝတ်ရတနာတွေ။",
      "say": "And Ka-yah dress is bright red: red cloaks, white shawls and silver jewellery."
     }
-   ]
+   ],
+   "title": "Kayah *red*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "*Kay Htoe Boe*",
-     "ref": "Wikipedia: _Kay Htoe Boe_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayah State",
    "bg": {
     "src": "images/c_taungkwe.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 30%",
     "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
-    "credit_full": "Thiri Mingalar Taung Kwe Pagoda.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thiri_Mingalar_Taung_Kwe_Pagoda.jpg",
-    "pos": "center 30%"
+    "credit_full": "Thiri Mingalar Taung Kwe Pagoda.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thiri_Mingalar_Taung_Kwe_Pagoda.jpg"
    },
    "lines": [
     {
@@ -1687,22 +1411,19 @@
      "my": "နွေဦးတိုင်း ကေ့ထျိုးဘိုး ပွဲတော်မှာ ကောက်ပဲသီးနှံ ဖြစ်ထွန်းဖို့၊ ရာသီဥတု မျှတဖို့ နဲ့ ငြိမ်းချမ်းဖို့ ဆုတောင်းပြီး တံခွန်တိုင်ကို စိုက်ထူကြပါတယ်။",
      "say": "Each spring, the Kay Toe Bo festival raises a sacred pole, praying for a good harvest, good weather and peace."
     }
-   ]
+   ],
+   "title": "*Kay Htoe Boe*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Kayah *sausage*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayah State",
    "bg": {
     "src": "images/c_taungkwe.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 70%",
     "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
-    "credit_full": "Thiri Mingalar Taung Kwe Pagoda.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thiri_Mingalar_Taung_Kwe_Pagoda.jpg",
-    "pos": "center 70%"
+    "credit_full": "Thiri Mingalar Taung Kwe Pagoda.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Thiri_Mingalar_Taung_Kwe_Pagoda.jpg"
    },
    "lines": [
     {
@@ -1710,7 +1431,8 @@
      "my": "ပြီးတော့ မက်ခါ (ဆီချွမ် ငရုတ်ကောင်း) နဲ့ အရသာ ဖော်ထားတဲ့ ကယားဝက်အူချောင်းကို မြည်းကြည့်ပါ။",
      "say": "And taste Ka-yah sausage, spiced with Sichuan pepper."
     }
-   ]
+   ],
+   "title": "Kayah *sausage*"
   },
   {
    "type": "story",
@@ -1726,7 +1448,7 @@
    ],
    "bg": {
     "src": "images/c_zwegabin.jpg",
-    "dim": 0.5,
+    "dim": 0.3,
     "credit": "kallerna / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Mount Zwegabin 7.jpg by kallerna, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mount_Zwegabin_7.jpg"
    },
@@ -1740,16 +1462,12 @@
    "chapter_label": "Kayin State"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "A pagoda on a *rock*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayin State",
    "bg": {
     "src": "images/c_kyaukkalat.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Andrea Pepoli from Rimini, Italia / CC BY 2.0 (Wikimedia Commons)",
     "credit_full": "Hpa An - Kyauk Ka Lat Pagoda (24043102209).jpg by Andrea Pepoli from Rimini, Italia, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Hpa_An_-_Kyauk_Ka_Lat_Pagoda_(24043102209).jpg"
    },
@@ -1759,21 +1477,16 @@
      "my": "ကျောက်ကလပ် — ရေကန်အလယ်က ကျောက်တိုင်ထိပ်မှာ တည်ထားတဲ့ ဘုရား။",
      "say": "Chouk Ka-lat: a pagoda perched on a pillar of rock, in the middle of a lake."
     }
-   ]
+   ],
+   "title": "A pagoda on a *rock*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "value": "722 m",
-     "label": "Mount Zwegabin",
-     "ref": "Wikipedia: _Mount Zwegabin_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayin State",
    "bg": {
     "src": "images/c_zwegabin.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "kallerna / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Mount Zwegabin 7.jpg by kallerna, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mount_Zwegabin_7.jpg"
    },
@@ -1783,20 +1496,17 @@
      "my": "ဇွဲကပင်တောင်ဟာ ဘားအံမြို့အထက် မီတာ ၇၂၂ မြင့်ပါတယ်။",
      "say": "Mount Zway-ga-bin rises seven hundred and twenty-two metres above Pa-an."
     }
-   ]
+   ],
+   "value": "722 m",
+   "title": "Mount Zwegabin"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Saddan *Cave*",
-     "ref": "Wikipedia: _Saddan Cave_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayin State",
    "bg": {
     "src": "images/c_saddan.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "kallerna / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Mahar Sadan Cave 5.jpg by kallerna, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mahar_Sadan_Cave_5.jpg"
    },
@@ -1806,23 +1516,19 @@
      "my": "ဆဒ္ဒန်ဂူဟာ တောင်ကို ဖြတ်ပြီး မီတာ ၁၀၇ ရှည်ပါတယ်။ ဂူထဲမှာ ဆင်းတုတော်တွေ ရှိပြီး ထွက်ပေါက်မှာ ရေကန်တစ်ခု ရှိပါတယ်။",
      "say": "Sad-dan Cave runs a hundred and seven metres through the mountain, full of Buddha images, and opens onto a hidden lake."
     }
-   ]
+   ],
+   "title": "Saddan *Cave*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "The *elephant* king",
-     "ref": "Wikipedia: _Saddan Cave_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayin State",
    "bg": {
     "src": "images/c_saddan.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 70%",
     "credit": "kallerna / CC BY-SA 4.0 (Wikimedia Commons)",
-    "credit_full": "Mahar Sadan Cave 5.jpg by kallerna, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mahar_Sadan_Cave_5.jpg",
-    "pos": "center 70%"
+    "credit_full": "Mahar Sadan Cave 5.jpg by kallerna, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mahar_Sadan_Cave_5.jpg"
    },
    "lines": [
     {
@@ -1830,20 +1536,16 @@
      "my": "ဒဏ္ဍာရီအရ အနီးမှာ နေထိုင်ခဲ့တဲ့ ဆင်မင်း ဆဒ္ဒန် ရဲ့ အမည်ကို မှည့်ထားတာပါ။",
      "say": "It is named after Sad-dan, the king of elephants, who legend says lived nearby."
     }
-   ]
+   ],
+   "title": "The *elephant* king"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "White for the *unmarried*",
-     "ref": "Wikipedia: _Karen New Year_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayin State",
    "bg": {
     "src": "images/c_karen_white.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Palukiwa / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Talaku Karen girls in traditional dress in Laytongku.jpg by Palukiwa, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Talaku_Karen_girls_in_traditional_dress_in_Laytongku.jpg"
    },
@@ -1852,20 +1554,16 @@
      "en": "Unmarried Karen women wear long white dresses; men often wear red shirts.",
      "my": "အိမ်ထောင်မပြုရသေးတဲ့ ကရင်အမျိုးသမီးတွေက ဝတ်ရုံရှည် အဖြူ ဝတ်ကြပြီး အမျိုးသားတွေက အနီရောင် အင်္ကျီ ဝတ်လေ့ ရှိပါတယ်။"
     }
-   ]
+   ],
+   "title": "White for the *unmarried*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "The *Don* dance",
-     "ref": "The Star (2024); Karen New Year sources"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayin State",
    "bg": {
     "src": "images/c_don.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Soethuralwin / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Kayin dance(don dance).jpg by Soethuralwin, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kayin_dance(don_dance).jpg"
    },
@@ -1874,20 +1572,16 @@
      "en": "The Don dance means agreement: dancers move as one, and a UNESCO listing is being sought for it.",
      "my": "'ဒုံး' ဆိုတာ သဘောတူညီမှု လို့ အဓိပ္ပာယ်ရပါတယ်။ ကချေသည်တွေ တစ်သားတည်း ကကြပြီး ယူနက်စကို အမွေအနှစ် စာရင်းဝင်ဖို့ ကြိုးစားနေပါတယ်။"
     }
-   ]
+   ],
+   "title": "The *Don* dance"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Karen *New Year*",
-     "ref": "Wikipedia: _Karen New Year_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Kayin State",
    "bg": {
     "src": "images/c_karen_kids_dance.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Karen kids dancing traditional dance.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Karen_kids_dancing_traditional_dance.jpg"
    },
@@ -1897,7 +1591,8 @@
      "my": "ကရင်နှစ်သစ်ကူးဟာ ပြာသိုလဆန်း ၁ ရက်နေ့ ဖြစ်ပြီး စပါးရိတ်သိမ်းချိန် ပြီးဆုံးတာကို ကျင်းပကြပါတယ်။",
      "say": "Karen New Year falls on the first day of Pya-tho, when the rice harvest ends."
     }
-   ]
+   ],
+   "title": "Karen *New Year*"
   },
   {
    "type": "story",
@@ -1908,13 +1603,12 @@
       "Mon"
      ],
      "name": "*Mon* State",
-     "my": "မွန်ပြည်နယ်",
-     "ref": "Wikipedia: _Mon people_; _Mon State_"
+     "my": "မွန်ပြည်နယ်"
     }
    ],
    "bg": {
     "src": "images/c_winsein.jpg",
-    "dim": 0.5,
+    "dim": 0.3,
     "credit": "Renek78 / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Win Sein Taw Ya - Reclining Buddha.jpg by Renek78, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Win_Sein_Taw_Ya_-_Reclining_Buddha.jpg"
    },
@@ -1927,17 +1621,12 @@
    "chapter_label": "Mon State"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "The rock that *never falls*",
-     "ref": "Wikipedia: _Kyaiktiyo Pagoda_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Mon State",
    "bg": {
     "src": "images/c_goldenrock.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
     "credit_full": "Mount Kyaiktiyo (The Golden Rock) 18.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mount_Kyaiktiyo_(The_Golden_Rock)_18.jpg"
    },
@@ -1946,21 +1635,16 @@
      "en": "The Golden Rock looks ready to roll off the cliff. Legend says a single hair of the Buddha holds it in place.",
      "my": "ကျိုက်ထီးရိုး ကျောက်တုံးကြီးဟာ ချောက်ကမ်းပါးက လိမ့်ကျတော့မလိုပါ။ ဒဏ္ဍာရီအရ ဗုဒ္ဓရဲ့ ဆံတော်တစ်ချောင်းက ထိန်းထားတယ်လို့ ဆိုပါတယ်။"
     }
-   ]
+   ],
+   "title": "The rock that *never falls*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "value": "180 m",
-     "label": "the world's largest reclining Buddha",
-     "ref": "Wikipedia: _Win Sein Tawya_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Mon State",
    "bg": {
     "src": "images/c_winsein.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Renek78 / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Win Sein Taw Ya - Reclining Buddha.jpg by Renek78, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Win_Sein_Taw_Ya_-_Reclining_Buddha.jpg"
    },
@@ -1970,20 +1654,17 @@
      "my": "မုဒုံအနီးက ဝင်းစိန်တောရမှာ အရှည် မီတာ ၁၈၀ ရှိတဲ့ ကမ္ဘာ့အကြီးဆုံး လျောင်းတော်မူ ဆင်းတုတော် ရှိပါတယ်။",
      "say": "Near Moo-don, Win Sane Taw Ya: a reclining Buddha a hundred and eighty metres long, the largest in the world."
     }
-   ]
+   ],
+   "value": "180 m",
+   "title": "the world's largest reclining Buddha"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "You can walk *inside*",
-     "ref": "Wikipedia: _Win Sein Tawya_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Mon State",
    "bg": {
     "src": "images/c_winsein_face.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "PsamatheM / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Win Sein Taw Ya-nX-8.jpg by PsamatheM, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Win_Sein_Taw_Ya-nX-8.jpg"
    },
@@ -1992,42 +1673,35 @@
      "en": "And you can walk inside: its floors hold scenes from the life of the Buddha.",
      "my": "အထဲကိုလည်း ဝင်လို့ရပါတယ် — အထပ်တွေမှာ ဗုဒ္ဓဝင် ပုံတွေ ရှိပါတယ်။"
     }
-   ]
+   ],
+   "title": "You can walk *inside*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Mon *dress*"
-    }
-   ],
+   "type": "view",
+   "kicker": "Mon State",
    "bg": {
     "src": "images/c_mon_girls.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "fit": true,
     "credit": "Rockrangoon at English Wikipedia / CC BY-SA 3.0 (Wikimedia Commons)",
-    "credit_full": "Mon people girls in traditional dress.jpg by Rockrangoon at English Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mon_people_girls_in_traditional_dress.jpg",
-    "pos": "center 30%"
+    "credit_full": "Mon people girls in traditional dress.jpg by Rockrangoon at English Wikipedia, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Mon_people_girls_in_traditional_dress.jpg"
    },
    "lines": [
     {
      "en": "Mon dress is worn with pride at every festival.",
      "my": "မွန်ရိုးရာ ဝတ်စုံကို ပွဲတော်တိုင်းမှာ ဂုဏ်ယူစွာ ဝတ်ဆင်ကြပါတယ်။"
     }
-   ]
+   ],
+   "title": "Mon *dress*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "A pagoda in the *sea*",
-     "ref": "Wikipedia: _Kyaikkhami_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Mon State",
    "bg": {
     "src": "images/c_yele.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
     "credit": "Paingpeace / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Kyaikkhami Yele Pagoda Tide Rising.jpg by Paingpeace, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kyaikkhami_Yele_Pagoda_Tide_Rising.jpg"
    },
@@ -2037,23 +1711,19 @@
      "my": "မွန်ပြည်နယ်မှာ ကပ္ပလီပင်လယ် ကမ်းရိုးတန်း ကီလိုမီတာ ၅၆၆ ရှည်ပါတယ်။ ကျိုက္ခမီမှာတော့ ရေလယ်ဘုရားဟာ ပင်လယ်ထဲမှာ တည်ရှိနေပါတယ်။",
      "say": "Mon State has five hundred and sixty-six kilometres of Andaman coast. At Chaik-kah-mee, the Yay-lay Pagoda stands out in the sea."
     }
-   ]
+   ],
+   "title": "A pagoda in the *sea*"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "*Thingyan* rice",
-     "ref": "Wikipedia: _Thingyan rice_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Mon State",
    "bg": {
     "src": "images/c_goldenrock3.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 70%",
     "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
-    "credit_full": "Kyaiktiyo Pagoda 12.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Kyaiktiyo_Pagoda_12.jpg",
-    "pos": "center 70%"
+    "credit_full": "Kyaiktiyo Pagoda 12.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Kyaiktiyo_Pagoda_12.jpg"
    },
    "lines": [
     {
@@ -2061,23 +1731,19 @@
      "my": "သင်္ကြန်မှာ မွန်လူမျိုးတွေက ဖယောင်းတိုင် ရနံ့သင်းတဲ့ ရေထဲမှာ စိမ်ထားတဲ့ ထမင်းကို ငါးခြောက်ကြော်နဲ့ တွဲပြီး ကျွေးကြပါတယ်။",
      "say": "At New Year, the Mon serve Thin-jan rice: rice in candle-scented water, with fried dried fish."
     }
-   ]
+   ],
+   "title": "*Thingyan* rice"
   },
   {
-   "type": "story",
-   "reveal": true,
-   "items": [
-    {
-     "big": "Mohinga, the *Mon* way",
-     "ref": "Wikipedia: _Mohinga_"
-    }
-   ],
+   "type": "view",
+   "kicker": "Mon State",
    "bg": {
     "src": "images/c_goldenrock3.jpg",
-    "dim": 0.26,
+    "dim": 0,
+    "clean": true,
+    "pos": "center 30%",
     "credit": "Philip Nalangan / CC BY 4.0 (Wikimedia Commons)",
-    "credit_full": "Kyaiktiyo Pagoda 12.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Kyaiktiyo_Pagoda_12.jpg",
-    "pos": "center 30%"
+    "credit_full": "Kyaiktiyo Pagoda 12.jpg by Philip Nalangan, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Kyaiktiyo_Pagoda_12.jpg"
    },
    "lines": [
     {
@@ -2085,7 +1751,8 @@
      "my": "မော်လမြိုင်မှာတော့ ပဲစေ့၊ ပဲတောင့်ရှည်တွေ ပါတဲ့ အရည်ကျဲကျဲ မွန်စတိုင် မုန့်ဟင်းခါး ရှိပါတယ်။",
      "say": "And in Maw-la-myine, mo-hing-ga comes the Mon way, with a thinner broth, peas and green beans."
     }
-   ]
+   ],
+   "title": "Mohinga, the *Mon* way"
   },
   {
    "type": "story",

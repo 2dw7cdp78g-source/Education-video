@@ -187,6 +187,11 @@ body {{ background: {COLORS['bg']}; color: {COLORS['text']}; font-family: Inter,
 .bgimg {{ position: absolute; inset: 0; background-size: cover; filter: saturate(.92) contrast(1.08) brightness(.95);
   animation-name: kb; {scene_long} }}
 @keyframes kb {{ from {{ transform: scale(1.16) translate(var(--kx), var(--ky)); }} to {{ transform: scale(1.02) translate(0, 0); }} }}
+.bgclean, .bgfit, .bgpan {{ filter: saturate(1.15) contrast(1.06) brightness(1.03); }}
+.bgfit {{ background-size: contain; background-repeat: no-repeat; background-position: center; filter: saturate(1.15) contrast(1.06) drop-shadow(0 0 40px rgba(0,0,0,.6)); }}
+.bgfill {{ position: absolute; inset: -60px; background-size: cover; background-position: center; filter: blur(38px) brightness(.62) saturate(1.2); }}
+.bgpan {{ background-size: auto 100%; background-repeat: no-repeat; animation-name: pan; {scene_long} }}
+@keyframes pan {{ from {{ background-position: var(--pa) 50%; }} to {{ background-position: var(--pb) 50%; }} }}
 .shade {{ position: absolute; inset: 0; }}
 .vignette {{ position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 50%, rgba(0,0,0,.55) 100%); }}
 .grain {{ position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.03) 1px, transparent 1px);
@@ -293,17 +298,29 @@ def page(orient, body, source="", hook="", brand=True, bg=None, seed=0, shade=No
     if bg:
         rnd = random.Random(seed)
         kx, ky = rnd.choice([-1, 1]) * rnd.uniform(1.5, 3.5), rnd.choice([-1, 1]) * rnd.uniform(1, 2.5)
-        parts.append(f"<div class='bgimg' style=\"background-image:url('file://{bg['src']}');background-position:{bg.get('pos', 'center')};--kx:{kx:.1f}%;--ky:{ky:.1f}%\"></div>")
+        src = bg['src']
+        if bg.get("fit"):  # photo shape far from the frame: show all of it, with a blurred copy filling the sides
+            parts.append(f"<div class='bgfill' style=\"background-image:url('file://{src}')\"></div>"
+                         f"<div class='bgimg bgfit' style=\"background-image:url('file://{src}');--kx:{kx / 3:.1f}%;--ky:{ky / 3:.1f}%\"></div>")
+        elif bg.get("pan"):  # wide photo in a tall frame: pan across the whole view
+            a, b = (0, 100) if rnd.random() < .5 else (100, 0)
+            parts.append(f"<div class='bgimg bgpan' style=\"background-image:url('file://{src}');--pa:{a}%;--pb:{b}%\"></div>")
+        else:
+            parts.append(f"<div class='bgimg{' bgclean' if bg.get('clean') else ''}' style=\"background-image:url('file://{src}');background-position:{bg.get('pos', 'center')};--kx:{kx:.1f}%;--ky:{ky:.1f}%\"></div>")
         dark = bg.get("dim", 0.5)
         if THEME[0] == "cinema":
             dark = min(0.9, dark + 0.14)
-        if v:
+        if bg.get("clean"):  # keep the view bright: only soft edges for the top labels and the subtitles
+            grad = ("linear-gradient(180deg, rgba(0,0,0,.5) 0%, rgba(0,0,0,0) 22%), "
+                    + ("linear-gradient(0deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.25) 22%, rgba(0,0,0,0) 40%)" if v else
+                       "linear-gradient(0deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 34%)"))
+        elif v:
             grad = (f"linear-gradient(180deg, rgba({SHADE},{min(1, dark + .25)}) 0%, rgba({SHADE},{dark - .2}) 22%, "
                     f"rgba({SHADE},{dark - .15}) 45%, rgba({SHADE},{min(1, dark + .3)}) 70%, rgba({SHADE},.95) 100%)")
         else:
             grad = (shade or f"linear-gradient(90deg, rgba({SHADE},{min(1, dark + .3)}) 0%, rgba({SHADE},{dark}) 50%, rgba({SHADE},{max(0, dark - .25)}) 100%)")
             grad += f", linear-gradient(0deg, rgba({SHADE},.85) 0%, rgba({SHADE},0) 30%)"
-        parts.append(f"<div class='shade' style='background:{grad}'></div><div class='vignette'></div>")
+        parts.append(f"<div class='shade' style='background:{grad}'></div>" + ("" if bg.get("clean") else "<div class='vignette'></div>"))
     else:
         parts.append("<div class='amb'></div><div class='vignette'></div>")
     parts.append("<div class='grain'></div>")
@@ -589,6 +606,29 @@ def scene_text(s, v, state):
       <h2 style='margin-top:18px;font-size:{70 if v else 86}px;max-width:1400px'>{e(s.get('heading', ''))}</h2>
       <div class='line' style='width:160px;height:6px;background:{COLORS['gold']};margin-top:30px'></div>
       <div style='font-size:{40 if v else 42}px;line-height:1.45;margin-top:30px;max-width:1350px;color:#dfe6ec;text-shadow:0 3px 18px rgba(0,0,0,.6)'>{e(s.get('body', ''))}</div></div>"""
+
+
+def scene_view(s, v, state):
+    """Ep10 style: the photo is the scene. Only a small place label sits in the top corner; subtitles go on the photo."""
+    C = COLORS
+    go = bool(CTX.get("new") or CTX.get("enter"))
+    title = "".join(f"<b>{e(w)}</b>" if i % 2 else e(w) for i, w in enumerate(s.get("title", "").split("*")))
+    kick = f"<div class='vk'>{e(s['kicker'])}</div>" if s.get("kicker") else ""
+    val = f"<div class='vv'>{e(s['value'])}</div>" if s.get("value") else ""
+    pos = "top:205px;left:0;right:0;align-items:center;text-align:center" if v else "top:92px;left:64px;align-items:flex-start"
+    return f"""<style>
+.vl {{ position:absolute; {pos}; display:flex; flex-direction:column; z-index:3; }}
+.vk {{ font-family:Fredoka,Inter,MM,sans-serif; font-weight:700; font-size:{30 if v else 26}px; letter-spacing:.16em; text-transform:uppercase;
+  color:{C['gold']}; text-shadow:0 2px 10px rgba(0,0,0,.9); }}
+.vt {{ font-family:Lilita,InterDisplay,Inter,MM,sans-serif; font-size:{s.get('size', 74 if v else 64)}px; line-height:1.02; color:#fff;
+  max-width:{960 if v else 1000}px; text-shadow:0 4px 22px rgba(0,0,0,.85), 0 2px 4px rgba(0,0,0,.6); margin-top:4px; }}
+.vt b {{ font-weight:400; color:{C['gold']}; }}
+.vv {{ font-family:Lilita,InterDisplay,Inter,sans-serif; font-size:{120 if v else 110}px; line-height:.95; color:{C['gold']};
+  text-shadow:0 6px 30px rgba(0,0,0,.8), 0 3px 0 rgba(0,0,0,.4); }}
+.go .vl > * {{ animation:vin .7s cubic-bezier(.2,.8,.2,1) both; }}
+.go .vl > *:nth-child(2) {{ animation-delay:.12s; }} .go .vl > *:nth-child(3) {{ animation-delay:.24s; }}
+@keyframes vin {{ from {{ opacity:0; transform:translate{'Y' if v else 'X'}(-30px); }} }}
+</style><div class='vl{' go' if go else ''}'>{kick}{val}<div class='vt'>{title}</div></div>"""
 
 
 def scene_image(s, v, state):

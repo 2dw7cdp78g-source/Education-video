@@ -87,7 +87,7 @@ STATES = [
            "Hkakabo Razi rises 5,881 metres: the highest mountain in Southeast Asia.",
            "ခါကာဘိုရာဇီ တောင်ဟာ မီတာ ၅,၈၈၁ မြင့်ပြီး အရှေ့တောင်အာရှရဲ့ အမြင့်ဆုံး တောင်ပါ။",
            sp="Hkakabo Razi rises five thousand, eight hundred and eighty-one metres: the highest mountain in Southeast Asia.",
-           ref="hkakabo", pos="center 70%"),
+           ref="hkakabo", pos="center 22%"),
          S("c_kachin_dress", {"big": "Six *peoples*, one name"},
            "Kachin is a family of peoples: Jinghpaw, Zaiwa, Lachid, Lhaovo, Rawang and Lisu.",
            "ကချင်ဆိုတာ လူမျိုးစု မိသားစုတစ်ခုပါ — ဂျိန်းဖော့၊ ဇိုင်ဝါး၊ လချိတ်၊ လော်ဝေါ်၊ ရဝမ် နဲ့ လီဆူ။",
@@ -451,12 +451,25 @@ def _line(en, my, sp=None):
     return d
 
 
+_SIZES = {}
+
+
+def _size(k):
+    """Pixel size of a photo in this episode's images folder."""
+    if k not in _SIZES:
+        from PIL import Image
+        from pathlib import Path
+        with Image.open(Path(__file__).resolve().parent / "images" / f"{k}.jpg") as im:
+            _SIZES[k] = im.size
+    return _SIZES[k]
+
+
 def make_scenes(st, mode, img, credits):
     """Scenes for one state. mode "short" or "long". img = path prefix of the images folder, relative to the episode."""
 
     def bg(k, dim, pos=None):
         if k.startswith("u_"):  # the owner's photo: a blurred copy behind its own framed card, no per-photo credit
-            b = {"src": f"{img}{k}_blur.jpg", "dim": dim}
+            b = {"src": f"{img}{k}.jpg", "dim": dim}
         else:
             c = credits.get(k)
             b = {"src": f"{img}{k}.jpg", "dim": dim}
@@ -471,24 +484,41 @@ def make_scenes(st, mode, img, credits):
         d.update(kw)
         return d
 
+    def view(sl, kicker):
+        """A slide is the photo itself, full screen and bright, with a small place label. Subtitles sit on the photo."""
+        k, b = sl["k"], sl["b"]
+        src = f"{img}{k}.jpg"
+        w, h = _size(k)
+        a = w / h
+        b2 = {"src": src, "dim": 0, "clean": True}
+        if mode == "long" and a < 0.95:
+            b2["fit"] = True          # portrait photo in a wide frame: show all of it
+        elif mode == "short" and a > 0.95:
+            b2["pan"] = True          # wide view in a tall frame: pan across it
+        elif sl.get("pos"):
+            b2["pos"] = sl["pos"]
+        c = credits.get(k)
+        if c and k.startswith("c_"):
+            b2.update(credit=c["short"] + " (Wikimedia Commons)", credit_full=c["full"])
+        d = {"type": "view", "kicker": kicker, "bg": b2, "lines": [_line(sl["en"], sl["my"], sl.get("sp"))]}
+        if "value" in b:
+            d.update(value=b["value"], title=b.get("label", ""))
+        else:
+            d["title"] = b.get("big") or b.get("title", "")
+        return d
+
     out = []
     if mode == "short":
-        out.append(("hook", scene(st["hook_k"], {"big": "Myanmar has *everything*."}, _line(st["hook_en"], st["hook_my"]), .22)))
+        out.append(("hook", scene(st["hook_k"], {"big": "Myanmar has *everything*."}, _line(st["hook_en"], st["hook_my"]), .18)))
     title = {"state": st["map"], "name": st["name"], "my": st["my"]}
-    if st.get("title_ref"):
-        title["ref"] = REF[st["title_ref"]]
-    out.append(("title", scene(st["title_k"], title, _line(st["title_en"], st["title_my"]), .5,
+    out.append(("title", scene(st["title_k"], title, _line(st["title_en"], st["title_my"]), .3,
                                chapter_label=st["name"].replace("*", ""))))
+    kicker = st["name"].replace("*", "")
     for i, sl in enumerate(st["slides"]):
         if sl.get("only") and sl["only"] != mode:
             continue
-        b = dict(sl["b"])
-        if "img" in b:
-            b["img"] = f"{img}{b['img']}.jpg"
-        kw = {"img_h": sl.get("img_h") or 470} if "img" in b else {}
-        dim = .3 if sl["k"].startswith("u_") and "img" in b else .26
-        out.append((f"s{i}", scene(sl["k"], b, _line(sl["en"], sl["my"], sl.get("sp")), dim, sl.get("pos"), **kw)))
+        out.append((f"s{i}", view(sl, kicker)))
     if mode == "short":
         last = st["slides"][-1]
-        out.append(("end", scene(last["k"], END["b"], _line(END["en"], END["my"]), .35, last.get("pos"))))
+        out.append(("end", scene(last["k"], END["b"], _line(END["en"], END["my"]), .28, last.get("pos"))))
     return out
