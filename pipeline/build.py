@@ -173,15 +173,50 @@ def _my_chunks(text, limit):
         parts.append(cur.strip())
     out = []
 
+    digits = set("0123456789၀၁၂၃၄၅၆၇၈၉")
+    units = ("ခုနှစ်", "ရက်", "နှစ်", "လ", "ကြိမ်", "ယောက်", "ဦး")
+
+    def bad(t, i):
+        """Splitting at space i would separate words that belong together (a number from its unit, a possessive from its noun)."""
+        left, right = t[:i].split()[-1], t[i + 1:].split()[0]
+        if left[-1] in digits:                        # ၁၉၀၉ | ခုနှစ်, ၃ | ရက်မှာ, နိုဝင်ဘာ ၃ ...
+            return True
+        if left in ("ဇန်နဝါရီ", "ဖေဖော်ဝါရီ", "မတ်", "ဧပြီ", "မေ", "ဇွန်", "ဇူလိုင်", "ဩဂုတ်", "စက်တင်ဘာ",
+                    "အောက်တိုဘာ", "နိုဝင်ဘာ", "ဒီဇင်ဘာ") and right[0] in digits:   # ဇန်နဝါရီ | ၂၂
+            return True
+        if right.startswith(units) and left[-1] in digits:
+            return True
+        if left.endswith("့") and not left.endswith("တဲ့") and len(left) <= 8:   # ကမ္ဘာ့ | ငြိမ်းချမ်းရေး
+            return True
+        return False
+
     def cut(t):
         if len(t) <= limit or " " not in t:
             out.append(t); return
         mid = len(t) / 2
-        sp = min((i for i, c in enumerate(t) if c == " "), key=lambda i: abs(i - mid))
+        sp = min((i for i, c in enumerate(t) if c == " "), key=lambda i: abs(i - mid) + (1000 if bad(t, i) else 0))
+        if bad(t, sp):          # no good place to break: keep the phrase whole rather than split a date or name
+            out.append(t); return
         cut(t[:sp].strip()); cut(t[sp + 1:].strip())
     for pt in parts:
         cut(pt)
     return [o for o in out if o]
+
+
+_MONTHS = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"}
+
+
+def _en_bad(ws, k):
+    """Splitting before word k would separate a date ("3 | November", "January | 1909") or a name ("General | Assembly")."""
+    a, b = ws[k - 1], ws[k]
+    num = lambda w: w.strip(",.:;").isdigit()
+    if num(a) and (b.strip(",.:;") in _MONTHS or num(b)):
+        return True
+    if a in _MONTHS and num(b):
+        return True
+    if a[:1].isupper() and b[:1].isupper() and a[-1] not in ",.:;?!" and k > 1:
+        return True
+    return False
 
 
 def _en_chunks(text, limit):
@@ -193,7 +228,9 @@ def _en_chunks(text, limit):
         ws = t.split()
         if len(t) <= limit or len(ws) < 2:
             out.append(t); return
-        best = min(range(1, len(ws)), key=lambda k: abs(len(" ".join(ws[:k])) - len(t) / 2))
+        best = min(range(1, len(ws)), key=lambda k: abs(len(" ".join(ws[:k])) - len(t) / 2) + (1000 if _en_bad(ws, k) else 0))
+        if _en_bad(ws, best) and len(t) <= limit * 1.4:   # slightly long line beats a split date or name
+            out.append(t); return
         cut(" ".join(ws[:best])); cut(" ".join(ws[best:]))
     for pt in re.split(r"(?<=[.?!])\s+", text.strip()):
         if pt:
