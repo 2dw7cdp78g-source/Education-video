@@ -72,7 +72,7 @@ CHAPTERS = [
           my="သူဟာ ၁၉၀၉ ခုနှစ် ဇန်နဝါရီ ၂၂ ရက်နေ့မှာ ဧရာဝတီ မြစ်ဝကျွန်းပေါ်က မြို့ငယ်လေး ပန်းတနော်မှာ မွေးဖွားခဲ့ပါတယ်။", sh="1"),
         P("pantanaw", "Pantanaw", "\"The *Philosopher*\"",
           "His father, Po Hnit, filled the house with English books. Thant read so much that his school friends called him The Philosopher.",
-          "ဖခင် ဦးဖိုးနှစ်က အိမ်မှာ အင်္ဂလိပ်စာအုပ်တွေ အပြည့် စုထားခဲ့ပါတယ်။ သန့်ဟာ စာအရမ်းဖတ်လို့ ကျောင်းနေဖက်တွေက \"ဒဿနပညာရှင်\" လို့ နာမည်ပြောင် ပေးခဲ့ကြပါတယ်။"),
+          "ဖခင် ဦးဖိုးနှစ်က အိမ်မှာ အင်္ဂလိပ်စာအုပ်တွေ အပြည့် စုထားခဲ့ပါတယ်။ မောင်သန့်ဟာ စာအရမ်းဖတ်လို့ ကျောင်းနေဖက်တွေက \"ဒဿနပညာရှင်\" လို့ နာမည်ပြောင် ပေးခဲ့ကြပါတယ်။"),
         P("rangoon_college", "Age 11", "A *rebel* at eleven",
           "At eleven he joined student strikes against the University Act of 1920, and he dreamed of becoming a journalist.",
           "အသက် ၁၁ နှစ်မှာ ၁၉၂၀ တက္ကသိုလ် အက်ဥပဒေကို ဆန့်ကျင်တဲ့ ကျောင်းသား သပိတ်တွေမှာ ပါဝင်ခဲ့ပြီး သတင်းစာဆရာ ဖြစ်ဖို့ အိပ်မက်ခဲ့ပါတယ်။",
@@ -83,7 +83,7 @@ CHAPTERS = [
         P("rangoon_college", "Rangoon University", "A friend for *life*",
           "At Rangoon University he met a lifelong friend: Nu, who would become Burma's first prime minister.",
           "ရန်ကုန်တက္ကသိုလ်မှာ တစ်သက်တာ မိတ်ဆွေ ဖြစ်လာမယ့် ဦးနု — နောင်မှာ မြန်မာ့ ပထမဆုံး ဝန်ကြီးချုပ် — နဲ့ တွေ့ခဲ့ပါတယ်။", only="long"),
-        P("y1927", "1931", "Headmaster at *25*",
+        P("y1927", "1930s", "Headmaster at *25*",
           "Back home he taught at Pantanaw's National High School. In 1931 he came first in the All Burma Teachership Examination, and at twenty-five he became headmaster.",
           "ပန်းတနော် အမျိုးသား အထက်တန်းကျောင်းမှာ ပြန်လည် စာသင်ခဲ့ပါတယ်။ ၁၉၃၁ မှာ တစ်ပြည်လုံး ဆရာဖြစ် စာမေးပွဲမှာ ပထမ ရခဲ့ပြီး အသက် ၂၅ နှစ်မှာ ကျောင်းအုပ်ကြီး ဖြစ်လာပါတယ်။", sh="1"),
         P("p1948", "Pen name", "Writing as *Thilawa*",
@@ -98,7 +98,7 @@ CHAPTERS = [
     ("Serving a new nation", [
         P("unu", "1948", "At the side of *U Nu*",
           "After independence in 1948, U Nu became prime minister and called Thant to Rangoon: first to run national broadcasting, then as his secretary, writing his speeches.",
-          "၁၉၄၈ လွတ်လပ်ရေး ရပြီးနောက် ဝန်ကြီးချုပ် ဖြစ်လာတဲ့ ဦးနုက သန့်ကို ရန်ကုန်ကို ခေါ်ခဲ့ပါတယ် — အရင်ဆုံး အသံလွှင့်ဌာန ညွှန်ကြားရေးမှူး၊ ပြီးတော့ မိန့်ခွန်းတွေ ရေးပေးတဲ့ အတွင်းရေးမှူး အဖြစ်ပါ။", sh="1"),
+          "၁၉၄၈ လွတ်လပ်ရေး ရပြီးနောက် ဝန်ကြီးချုပ် ဖြစ်လာတဲ့ ဦးနုက ဦးသန့်ကို ရန်ကုန်ကို ခေါ်ခဲ့ပါတယ် — အရင်ဆုံး အသံလွှင့်ဌာန ညွှန်ကြားရေးမှူး၊ ပြီးတော့ မိန့်ခွန်းတွေ ရေးပေးတဲ့ အတွင်းရေးမှူး အဖြစ်ပါ။", sh="1"),
         P("family57", "1949", "Peace at a *price*",
           "When civil war broke out, he risked his life to visit Karen camps and negotiate peace. The talks failed, and in 1949 his hometown, and his own house, were burned.",
           "ပြည်တွင်းစစ် ဖြစ်တော့ ငြိမ်းချမ်းရေး ညှိနှိုင်းဖို့ အသက်စွန့်ပြီး ကရင်စခန်းတွေဆီ သွားခဲ့ပါတယ်။ ဆွေးနွေးပွဲ မအောင်မြင်ခဲ့ဘဲ ၁၉၄၉ မှာ သူ့ဇာတိမြို့နဲ့ သူ့အိမ်ပါ မီးလောင်ခဲ့ပါတယ်။",
@@ -268,7 +268,7 @@ OUTRO = [
 # Shorts: hooks and endings that only the Shorts use
 SHORTS = [
     {"id": "short-01-u-thant-life", "sh": "1", "hook": "From *Pantanaw* to the UN",
-     "intro": P("y1927", "U Thant · 1909–1974", "From *Pantanaw* to the UN",
+     "intro": P("y1927", "U Thant · 1909–1974", "From teacher to *UN chief*",
                 "How did a schoolteacher from a small Burmese town become the leader of the United Nations?",
                 "မြန်မာပြည် မြို့ငယ်လေးက ကျောင်းဆရာ တစ်ယောက်ဟာ ကုလသမဂ္ဂ ခေါင်းဆောင် ဘယ်လို ဖြစ်လာခဲ့သလဲ။"),
      "end": P("tomb", "U Thant · 1909–1974", "Remember *U Thant*",
