@@ -52,7 +52,7 @@ ep = {
     "people": {},
     "scenes": S,
     "shorts": [],
-    "thumbnail": {"faces": [{"photo": "images/c_t1963.jpg", "pos": "center 20%"}], "kicker": "U Thant · 1909–1974",
+    "thumbnail": {"faces": [{"photo": "images/c_t1963.jpg", "pos": "center 20%"}], "bg": {"src": "images/c_u2.jpg", "pos": "center 40%"}, "kicker": "U Thant · 1909–1974",
                   "text": "He helped stop|a nuclear war", "size": 112},
     "sources": [
         "Wikipedia: U Thant; U Thant funeral crisis; Cuban Missile Crisis; Bandung Conference; UNCTAD; UNDP; UNITAR; "

@@ -941,7 +941,8 @@ def thumbnail(t):
     else:
         art = f"<div style='position:absolute;right:-40px;top:-30px;width:720px;height:1140px'>{map_svg({'labels': False, 'countries': False, 'highlight': t.get('highlight', {}), 'dim_others': False}, 720, 1140)}</div>"
     grad = ("linear-gradient(90deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 60%)" if t.get("sagaing") or t.get("map") else
-            f"linear-gradient(90deg,rgba({SHADE},1) 0%,rgba({SHADE},.96) 40%,rgba({SHADE},0) 47%)" if t.get("faces")
+            f"linear-gradient(90deg,rgba({SHADE},.72) 0%,rgba({SHADE},.45) 40%,rgba({SHADE},0) 47%)" if t.get("faces") and t.get("bg")
+            else f"linear-gradient(90deg,rgba({SHADE},1) 0%,rgba({SHADE},.96) 40%,rgba({SHADE},0) 47%)" if t.get("faces")
             else f"linear-gradient(90deg,rgba({SHADE},.95) 0%,rgba({SHADE},.75) 45%,rgba({SHADE},0) 80%)")
     body = f"""{art}
       <div style='position:absolute;inset:0;background:{grad}'></div>
