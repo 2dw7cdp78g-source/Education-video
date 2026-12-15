@@ -141,7 +141,10 @@
    "bg": {
     "src": "images/c_mom.jpg",
     "dim": 0,
-    "clean": true
+    "clean": true,
+    "fit": true,
+    "credit": "Unknown authorUnknown author / Public domain (Wikimedia Commons)",
+    "credit_full": "U Thant and his mom.jpg by Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:U_Thant_and_his_mom.jpg"
    },
    "lines": [
     {
@@ -174,7 +177,10 @@
    "bg": {
     "src": "images/c_y1927.jpg",
     "dim": 0,
-    "clean": true
+    "clean": true,
+    "fit": true,
+    "credit": "Unknown authorUnknown author / Public domain (Wikimedia Commons)",
+    "credit_full": "U Thant in 1927.PNG by Unknown authorUnknown author, Public domain, https://commons.wikimedia.org/wiki/File:U_Thant_in_1927.PNG"
    },
    "lines": [
     {
@@ -230,9 +236,9 @@
    },
    "lines": [
     {
-     "en": "After independence in 1948, U Nu became prime minister and called Thant to Rangoon: first to run national broadcasting, then as his closest adviser.",
-     "my": "၁၉၄၈ လွတ်လပ်ရေး ရပြီးနောက် ဝန်ကြီးချုပ် ဖြစ်လာတဲ့ ဦးနုက သန့်ကို ရန်ကုန်ကို ခေါ်ခဲ့ပါတယ် — အရင်ဆုံး အသံလွှင့်ဌာန ညွှန်ကြားရေးမှူး၊ ပြီးတော့ အနီးကပ်ဆုံး အကြံပေး အဖြစ်ပါ။",
-     "say": "After independence in 1948, Oo Noo became prime minister and called Thant to Ran-goon: first to run national broadcasting, then as his closest adviser."
+     "en": "After independence in 1948, U Nu became prime minister and called Thant to Rangoon: first to run national broadcasting, then as his secretary, writing his speeches.",
+     "my": "၁၉၄၈ လွတ်လပ်ရေး ရပြီးနောက် ဝန်ကြီးချုပ် ဖြစ်လာတဲ့ ဦးနုက သန့်ကို ရန်ကုန်ကို ခေါ်ခဲ့ပါတယ် — အရင်ဆုံး အသံလွှင့်ဌာန ညွှန်ကြားရေးမှူး၊ ပြီးတော့ မိန့်ခွန်းတွေ ရေးပေးတဲ့ အတွင်းရေးမှူး အဖြစ်ပါ။",
+     "say": "After independence in 1948, Oo Noo became prime minister and called Thant to Ran-goon: first to run national broadcasting, then as his secretary, writing his speeches."
     }
    ],
    "chapter_label": "Serving a new nation"
@@ -379,18 +385,18 @@
    "kicker": "October 1962",
    "title": "Missiles in *Cuba*",
    "focus": [
-    -130,
+    -132,
     5,
-    60,
+    78,
     68
    ],
    "focus_v": [
-    -100,
-    10,
-    45,
+    -116,
+    4,
+    52,
     64
    ],
-   "zoom": 1.1,
+   "zoom": 1.04,
    "highlight": {
     "United States of America": "blue",
     "Russia": "red",
@@ -406,7 +412,8 @@
     {
      "lon": 37.62,
      "lat": 55.75,
-     "label": "Moscow"
+     "label": "Moscow",
+     "dx": -18
     },
     {
      "lon": -82.38,
@@ -609,10 +616,10 @@
     50
    ],
    "focus_v": [
-    -20,
+    -66,
     -38,
-    75,
-    42
+    78,
+    40
    ],
    "highlight": {
     "United Republic of Tanzania": "gold",
@@ -771,11 +778,12 @@
     60
    ],
    "focus_v": [
-    8,
-    2,
-    96,
+    4,
+    0,
+    106,
     60
    ],
+   "zoom": 1.04,
    "highlight": {
     "Israel": "gold",
     "Czechia": "red",
@@ -797,6 +805,7 @@
      "lon": 90.4,
      "lat": 23.8,
      "label": "Bangladesh",
+     "dx": -18,
      "dy": 46
     }
    ]
