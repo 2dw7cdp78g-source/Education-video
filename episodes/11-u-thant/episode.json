@@ -1,0 +1,1115 @@
+{
+ "id": "11-u-thant",
+ "title": "U Thant: the peacemaker from Pantanaw",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "short_endcard_title": "U Thant: the peacemaker from Pantanaw",
+ "theme": "punch",
+ "author_intro": false,
+ "music": {
+  "style": "pulse",
+  "level_lufs": -27
+ },
+ "burn_english_long": true,
+ "subtitle_pop": true,
+ "subtitle_my_bold": true,
+ "subtitle_chunk": 30,
+ "subtitle_en_chunk": 42,
+ "subtitle_scale": 1.25,
+ "subtitle_my_scale": 1.9,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "view",
+   "kicker": "1962",
+   "title": "The quiet man between *two superpowers*",
+   "bg": {
+    "src": "images/c_t1963.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In October 1962, the world came closer to nuclear war than ever before. Between Washington and Moscow stood a quiet former schoolteacher from Burma.",
+     "my": "၁၉၆၂ အောက်တိုဘာလမှာ ကမ္ဘာကြီးဟာ နျူကလီးယားစစ်ပွဲနဲ့ အနီးကပ်ဆုံး ရောက်ခဲ့ပါတယ်။ ဝါရှင်တန်နဲ့ မော်စကိုကြားမှာ မြန်မာပြည်က ကျောင်းဆရာဟောင်း တစ်ယောက် ရပ်တည်နေခဲ့ပါတယ်။"
+    }
+   ],
+   "chapter_label": "Intro"
+  },
+  {
+   "type": "view",
+   "kicker": "1961–1971",
+   "title": "The first Asian to lead the *UN*",
+   "bg": {
+    "src": "images/c_swearing.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "His name was U Thant: the first Asian to lead the United Nations, and for ten years, the world's chief peacemaker.",
+     "my": "သူ့နာမည်က ဦးသန့် ဖြစ်ပါတယ် — ကုလသမဂ္ဂကို ဦးဆောင်ခဲ့တဲ့ ပထမဆုံး အာရှသား၊ ဆယ်နှစ်တာ ကမ္ဘာ့ ငြိမ်းချမ်းရေး ဖန်တီးသူ။",
+     "say": "His name was Oo Thant: the first Asian to lead the United Nations, and for ten years, the world's chief peacemaker."
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "He was born on 22 January 1909 in Pantanaw, a small town in the Irrawaddy Delta.",
+     "my": "သူဟာ ၁၉၀၉ ခုနှစ် ဇန်နဝါရီ ၂၂ ရက်နေ့မှာ ဧရာဝတီ မြစ်ဝကျွန်းပေါ်က မြို့ငယ်လေး ပန်းတနော်မှာ မွေးဖွားခဲ့ပါတယ်။",
+     "say": "He was born on 22 January 1909 in Pan-ta-naw, a small town in the Irra-wa-dee Delta."
+    }
+   ],
+   "kicker": "22 January 1909",
+   "title": "Born in *Pantanaw*",
+   "focus": [
+    88,
+    8,
+    104,
+    26
+   ],
+   "focus_v": [
+    91,
+    4,
+    101,
+    28
+   ],
+   "zoom": 1.12,
+   "highlight": {
+    "Myanmar": "gold"
+   },
+   "markers": [
+    {
+     "lon": 95.47,
+     "lat": 16.98,
+     "label": "Pantanaw",
+     "dx": -20
+    }
+   ],
+   "chapter_label": "The Philosopher of Pantanaw"
+  },
+  {
+   "type": "view",
+   "kicker": "Pantanaw",
+   "title": "\"The *Philosopher*\"",
+   "bg": {
+    "src": "images/c_pantanaw.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "His father, Po Hnit, filled the house with English books. Thant read so much that his school friends called him The Philosopher.",
+     "my": "ဖခင် ဦးဖိုးနှစ်က အိမ်မှာ အင်္ဂလိပ်စာအုပ်တွေ အပြည့် စုထားခဲ့ပါတယ်။ သန့်ဟာ စာအရမ်းဖတ်လို့ ကျောင်းနေဖက်တွေက \"ဒဿနပညာရှင်\" လို့ နာမည်ပြောင် ပေးခဲ့ကြပါတယ်။",
+     "say": "His father, Po Nit, filled the house with English books. Thant read so much that his school friends called him The Philosopher."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Age 11",
+   "title": "A *rebel* at eleven",
+   "bg": {
+    "src": "images/c_rangoon_college.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "At eleven he joined student strikes against the University Act of 1920, and he dreamed of becoming a journalist.",
+     "my": "အသက် ၁၁ နှစ်မှာ ၁၉၂၀ တက္ကသိုလ် အက်ဥပဒေကို ဆန့်ကျင်တဲ့ ကျောင်းသား သပိတ်တွေမှာ ပါဝင်ခဲ့ပြီး သတင်းစာဆရာ ဖြစ်ဖို့ အိပ်မက်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Age 14",
+   "title": "The *eldest son*",
+   "bg": {
+    "src": "images/c_mom.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "When he was fourteen, his father died and the family fell on hard times. As the eldest son, he chose a short teaching course to support his mother.",
+     "my": "အသက် ၁၄ နှစ်မှာ ဖခင် ကွယ်လွန်ပြီး မိသားစု အခက်အခဲ ကြုံခဲ့ပါတယ်။ သားအကြီးဆုံး ဖြစ်တဲ့အတွက် မိခင်ကို ထောက်ပံ့နိုင်ဖို့ ကာလတိုတဲ့ ဆရာဖြစ်သင်တန်းကို ရွေးခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Rangoon University",
+   "title": "A friend for *life*",
+   "bg": {
+    "src": "images/c_rangoon_college.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "At Rangoon University he met a lifelong friend: Nu, who would become Burma's first prime minister.",
+     "my": "ရန်ကုန်တက္ကသိုလ်မှာ တစ်သက်တာ မိတ်ဆွေ ဖြစ်လာမယ့် ဦးနု — နောင်မှာ မြန်မာ့ ပထမဆုံး ဝန်ကြီးချုပ် — နဲ့ တွေ့ခဲ့ပါတယ်။",
+     "say": "At Ran-goon University he met a lifelong friend: Nu, who would become Burma's first prime minister."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1931",
+   "title": "Headmaster at *25*",
+   "bg": {
+    "src": "images/c_y1927.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Back home he taught at Pantanaw's National High School. In 1931 he came first in the All Burma Teachership Examination, and at twenty-five he became headmaster.",
+     "my": "ပန်းတနော် အမျိုးသား အထက်တန်းကျောင်းမှာ ပြန်လည် စာသင်ခဲ့ပါတယ်။ ၁၉၃၁ မှာ တစ်ပြည်လုံး ဆရာဖြစ် စာမေးပွဲမှာ ပထမ ရခဲ့ပြီး အသက် ၂၅ နှစ်မှာ ကျောင်းအုပ်ကြီး ဖြစ်လာပါတယ်။",
+     "say": "Back home he taught at Pan-ta-naw's National High School. In 1931 he came first in the All Burma Teachership Examination, and at twenty-five he became headmaster."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Pen name",
+   "title": "Writing as *Thilawa*",
+   "bg": {
+    "src": "images/c_p1948.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "He wrote for newspapers under the pen name Thilawa, and translated books, including one on the League of Nations. Among his heroes were Gandhi and Sun Yat-sen.",
+     "my": "\"သီလဝ\" ဆိုတဲ့ ကလောင်အမည်နဲ့ သတင်းစာတွေမှာ ရေးသားခဲ့ပြီး နိုင်ငံပေါင်းချုပ်အဖွဲ့ (League of Nations) အကြောင်း စာအုပ် အပါအဝင် စာအုပ်တွေကို ဘာသာပြန်ခဲ့ပါတယ်။ သူ လေးစားတဲ့သူတွေထဲမှာ ဂန္ဒီနဲ့ ဆွန်ယက်ဆင် ပါပါတယ်။",
+     "say": "He wrote for newspapers under the pen name Thi-la-wa, and translated books, including one on the League of Nations. Among his heroes were Gandhi and Sun Yat-sen."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1942–1945",
+   "title": "He said *no*",
+   "bg": {
+    "src": "images/c_p1948.jpg",
+    "dim": 0,
+    "clean": true,
+    "pos": "center 20%"
+   },
+   "lines": [
+    {
+     "en": "During the Japanese occupation, he defied orders to make Japanese compulsory in Pantanaw's schools.",
+     "my": "ဂျပန်ခေတ်မှာ ပန်းတနော်ကျောင်းတွေမှာ ဂျပန်စာကို မဖြစ်မနေ သင်ရမယ်ဆိုတဲ့ အမိန့်ကို သူ ဆန့်ကျင်ခဲ့ပါတယ်။",
+     "say": "During the Japanese occupation, he defied orders to make Japanese compulsory in Pan-ta-naw's schools."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1948",
+   "title": "At the side of *U Nu*",
+   "bg": {
+    "src": "images/c_unu.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "After independence in 1948, U Nu became prime minister and called Thant to Rangoon: first to run national broadcasting, then as his closest adviser.",
+     "my": "၁၉၄၈ လွတ်လပ်ရေး ရပြီးနောက် ဝန်ကြီးချုပ် ဖြစ်လာတဲ့ ဦးနုက သန့်ကို ရန်ကုန်ကို ခေါ်ခဲ့ပါတယ် — အရင်ဆုံး အသံလွှင့်ဌာန ညွှန်ကြားရေးမှူး၊ ပြီးတော့ အနီးကပ်ဆုံး အကြံပေး အဖြစ်ပါ။",
+     "say": "After independence in 1948, Oo Noo became prime minister and called Thant to Ran-goon: first to run national broadcasting, then as his closest adviser."
+    }
+   ],
+   "chapter_label": "Serving a new nation"
+  },
+  {
+   "type": "view",
+   "kicker": "1949",
+   "title": "Peace at a *price*",
+   "bg": {
+    "src": "images/c_family57.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "When civil war broke out, he risked his life to visit Karen camps and negotiate peace. The talks failed, and in 1949 his hometown, and his own house, were burned.",
+     "my": "ပြည်တွင်းစစ် ဖြစ်တော့ ငြိမ်းချမ်းရေး ညှိနှိုင်းဖို့ အသက်စွန့်ပြီး ကရင်စခန်းတွေဆီ သွားခဲ့ပါတယ်။ ဆွေးနွေးပွဲ မအောင်မြင်ခဲ့ဘဲ ၁၉၄၉ မှာ သူ့ဇာတိမြို့နဲ့ သူ့အိမ်ပါ မီးလောင်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1955",
+   "title": "The *Bandung* Conference",
+   "bg": {
+    "src": "images/c_bandung.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In 1955 he was secretary of the Bandung Conference in Indonesia, where Asian and African nations met. It gave birth to the Non-Aligned Movement.",
+     "my": "၁၉၅၅ မှာ အာရှနဲ့ အာဖရိက နိုင်ငံတွေ တွေ့ဆုံခဲ့တဲ့ အင်ဒိုနီးရှားက ဘန်ဒုန်းညီလာခံရဲ့ အတွင်းရေးမှူး ဖြစ်ခဲ့ပါတယ်။ ဒီညီလာခံကနေ ဘက်မလိုက် လှုပ်ရှားမှု ပေါ်ပေါက်လာခဲ့ပါတယ်။",
+     "say": "In 1955 he was secretary of the Ban-doong Conference in Indonesia, where Asian and African nations met. It gave birth to the Non-Aligned Movement."
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "In 1957 he flew to New York as Burma's ambassador to the United Nations.",
+     "my": "၁၉၅၇ မှာ ကုလသမဂ္ဂဆိုင်ရာ မြန်မာ့ အမြဲတမ်း ကိုယ်စားလှယ် အဖြစ် နယူးယောက်ကို ထွက်ခွာခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "1957",
+   "title": "From Rangoon to *New York*",
+   "focus": [
+    -95,
+    -5,
+    125,
+    62
+   ],
+   "focus_v": [
+    -90,
+    -15,
+    112,
+    66
+   ],
+   "markers": [
+    {
+     "lon": 96.16,
+     "lat": 16.8,
+     "label": "Rangoon",
+     "dx": -18
+    },
+    {
+     "lon": -74.0,
+     "lat": 40.71,
+     "label": "New York"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      96.16,
+      16.8
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "September 1961",
+   "title": "A sudden *vacancy*",
+   "bg": {
+    "src": "images/c_hammarskjold.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In September 1961, UN Secretary-General Dag Hammarskjöld was killed in a plane crash on his way to the Congo.",
+     "my": "၁၉၆၁ စက်တင်ဘာမှာ ကုလ အတွင်းရေးမှူးချုပ် ဒက်ဂ် ဟမ်မာရှိုးဟာ ကွန်ဂိုကို သွားရင်း လေယာဉ်ပျက်ကျပြီး ကွယ်လွန်ခဲ့ပါတယ်။",
+     "say": "In September 1961, UN Secretary-General Dag Hammar-shuld was killed in a plane crash on his way to the Congo."
+    }
+   ],
+   "chapter_label": "Secretary-General"
+  },
+  {
+   "type": "view",
+   "kicker": "3 November 1961",
+   "title": "Chosen by *both sides*",
+   "bg": {
+    "src": "images/c_swearing.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "The Americans and the Soviets agreed on almost nothing, but they agreed on Thant. On 3 November 1961, the General Assembly appointed him, unanimously.",
+     "my": "အမေရိကန်နဲ့ ဆိုဗီယက်ဟာ ဘာကိုမှ သဘောတူလေ့ မရှိပေမဲ့ ဦးသန့်ကိုတော့ သဘောတူခဲ့ကြပါတယ်။ ၁၉၆၁ နိုဝင်ဘာ ၃ ရက်မှာ အထွေထွေညီလာခံက တညီတညွတ်တည်း ခန့်အပ်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Record",
+   "title": "10 years and *1 month*",
+   "bg": {
+    "src": "images/c_gahall.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "He would serve for ten years and one month, a record for the job.",
+     "my": "ဒီရာထူးမှာ ဆယ်နှစ်နဲ့ တစ်လ — စံချိန်တင် ကာလ — တာဝန်ထမ်းဆောင်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "In October 1962, the United States found Soviet nuclear missiles in Cuba, right on its doorstep.",
+     "my": "၁၉၆၂ အောက်တိုဘာမှာ အမေရိကန်ဟာ သူ့အိမ်တံခါးဝ အနီးက ကျူးဘားကျွန်းမှာ ဆိုဗီယက် နျူကလီးယား ဒုံးကျည်တွေကို တွေ့ရှိခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "October 1962",
+   "title": "Missiles in *Cuba*",
+   "focus": [
+    -130,
+    5,
+    60,
+    68
+   ],
+   "focus_v": [
+    -100,
+    10,
+    45,
+    64
+   ],
+   "zoom": 1.1,
+   "highlight": {
+    "United States of America": "blue",
+    "Russia": "red",
+    "Cuba": "gold"
+   },
+   "markers": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "label": "Washington",
+     "dx": -18
+    },
+    {
+     "lon": 37.62,
+     "lat": 55.75,
+     "label": "Moscow"
+    },
+    {
+     "lon": -82.38,
+     "lat": 23.13,
+     "label": "Havana",
+     "dy": 40
+    }
+   ],
+   "chapter_label": "October 1962"
+  },
+  {
+   "type": "view",
+   "kicker": "20 October 1962",
+   "title": "The *spy-plane* photos",
+   "bg": {
+    "src": "images/c_u2.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "On the twentieth, two days before the world knew, President Kennedy showed Thant the spy-plane photographs.",
+     "my": "အောက်တိုဘာ ၂၀ ရက် — ကမ္ဘာက မသိခင် နှစ်ရက်အလိုမှာ — သမ္မတ ကနေဒီက ဦးသန့်ကို ကင်းထောက်လေယာဉ် ဓာတ်ပုံတွေ ပြခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "The blockade",
+   "title": "One wrong move",
+   "bg": {
+    "src": "images/c_stevenson.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Kennedy ordered a naval blockade, and Soviet ships sailed toward it. One wrong move could start a nuclear war.",
+     "my": "ကနေဒီက ရေကြောင်း ပိတ်ဆို့မှု အမိန့်ပေးခဲ့ပြီး ဆိုဗီယက် သင်္ဘောတွေက အဲဒီဘက်ကို ဦးတည် ရွက်လာခဲ့ကြပါတယ်။ အမှားတစ်ခုက နျူကလီးယားစစ်ကို စတင်စေနိုင်ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Letters to both leaders",
+   "title": "The U Thant *formula*",
+   "bg": {
+    "src": "images/c_letter.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Thant wrote to both leaders. His idea: the Soviets take the missiles out, and the Americans promise never to invade Cuba. Khrushchev welcomed it.",
+     "my": "ဦးသန့်က ခေါင်းဆောင် နှစ်ဦးစလုံးဆီ စာရေးခဲ့ပါတယ်။ သူ့အကြံက — ဆိုဗီယက်က ဒုံးကျည်တွေ ပြန်ရုပ်၊ အမေရိကန်က ကျူးဘားကို ဘယ်တော့မှ မကျူးကျော်ဖို့ ကတိပေး။ ခရူးရှော့ဗ်က လက်ခံကြိုဆိုခဲ့ပါတယ်။",
+     "say": "Thant wrote to both leaders. His idea: the Soviets take the missiles out, and the Americans promise never to invade Cuba. Kroosh-choff welcomed it."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Kennedy",
+   "title": "\"We have *U Thant*\"",
+   "bg": {
+    "src": "images/c_jfk.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "When his generals pushed for an attack, Kennedy told them he did not want to sink a ship while U Thant was arranging for the Russians to stay out.",
+     "my": "စစ်ဗိုလ်ချုပ်တွေက တိုက်ခိုက်ဖို့ ဖိအားပေးတဲ့အခါ ဦးသန့်က ရုရှားတွေကို ဝေးဝေးနေအောင် စီစဉ်နေချိန်မှာ သင်္ဘောကို မနှစ်မြှုပ်ချင်ဘူးလို့ ကနေဒီက ပြောခဲ့ပါတယ်။",
+     "say": "When his generals pushed for an attack, Kennedy told them he did not want to sink a ship while Oo Thant was arranging for the Russians to stay out."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "28 October 1962",
+   "title": "The world *steps back*",
+   "bg": {
+    "src": "images/c_t1962.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "The deal held. The missiles were removed, Cuba was not invaded, and a war between the superpowers was avoided.",
+     "my": "သဘောတူညီချက် အောင်မြင်ခဲ့ပါတယ်။ ဒုံးကျည်တွေ ဖယ်ရှားခဲ့ပြီး ကျူးဘားကို မကျူးကျော်ခဲ့ဘဲ အင်အားကြီး နိုင်ငံတွေကြား စစ်ပွဲကို ရှောင်လွှဲနိုင်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "He then flew to Havana to meet Fidel Castro. Castro refused UN inspectors, but agreed to return the body of an American pilot shot down over Cuba.",
+     "my": "ပြီးတော့ ဟာဗားနားကို ပျံသန်းပြီး ဖီဒယ် ကက်စထရိုနဲ့ တွေ့ဆုံခဲ့ပါတယ်။ ကက်စထရိုက ကုလ စစ်ဆေးရေးမှူးတွေကို ငြင်းပယ်ခဲ့ပေမဲ့ ကျူးဘားပေါ်မှာ ပစ်ချခံရတဲ့ အမေရိကန် လေယာဉ်မှူးရဲ့ ရုပ်အလောင်းကိုတော့ ပြန်ပေးဖို့ သဘောတူခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "Havana",
+   "title": "Face to face with *Castro*",
+   "focus": [
+    -95,
+    8,
+    -62,
+    32
+   ],
+   "focus_v": [
+    -90,
+    6,
+    -70,
+    34
+   ],
+   "zoom": 1.1,
+   "highlight": {
+    "Cuba": "gold"
+   },
+   "markers": [
+    {
+     "lon": -82.38,
+     "lat": 23.13,
+     "label": "Havana",
+     "dy": -30
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "In the Congo, a breakaway province kept attacking UN peacekeepers. Thant, a devout Buddhist, ordered a decisive operation, and by January 1963 the secession was over.",
+     "my": "ကွန်ဂိုမှာ ခွဲထွက်ရေး ပြည်နယ်တစ်ခုက ကုလ ငြိမ်းချမ်းရေး တပ်တွေကို ထပ်ခါထပ်ခါ တိုက်ခိုက်ခဲ့ပါတယ်။ ကိုင်းရှိုင်းတဲ့ ဗုဒ္ဓဘာသာဝင် ဦးသန့်က ပြတ်သားတဲ့ စစ်ဆင်ရေး အမိန့်ပေးခဲ့ပြီး ၁၉၆၃ ဇန်နဝါရီမှာ ခွဲထွက်ရေး အဆုံးသတ်သွားပါတယ်။"
+    }
+   ],
+   "kicker": "December 1962",
+   "title": "Ending the *Katanga* secession",
+   "focus": [
+    -5,
+    -20,
+    50,
+    12
+   ],
+   "focus_v": [
+    5,
+    -22,
+    40,
+    12
+   ],
+   "zoom": 1.1,
+   "highlight": {
+    "Democratic Republic of the Congo": "teal"
+   },
+   "markers": [
+    {
+     "lon": 15.31,
+     "lat": -4.32,
+     "label": "Léopoldville",
+     "dx": -18
+    },
+    {
+     "lon": 27.48,
+     "lat": -11.66,
+     "label": "Katanga"
+    }
+   ],
+   "chapter_label": "A voice for the new world"
+  },
+  {
+   "type": "view",
+   "kicker": "1966",
+   "title": "Not a *glorified clerk*",
+   "bg": {
+    "src": "images/c_t1962.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In 1966 he said he would not serve again, but agreed to a second term once the Security Council assured him he would not be a glorified clerk. He was re-appointed unanimously.",
+     "my": "၁၉၆၆ မှာ ထပ်မံ တာဝန်မယူတော့ဘူးလို့ ပြောခဲ့ပေမဲ့ လုံခြုံရေးကောင်စီက သူ့ကို \"ဂုဏ်ထူးဆောင် စာရေး\" သက်သက် မဖြစ်စေရဘူးလို့ အာမခံတဲ့အခါ ဒုတိယ သက်တမ်းကို လက်ခံခဲ့ပါတယ်။ တညီတညွတ်တည်း ပြန်လည် ခန့်အပ်ခံခဲ့ရပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "During his decade, thirty nations joined the UN, most of them newly independent, from Africa, Asia and the Caribbean. Thant welcomed them, and firmly opposed apartheid.",
+     "my": "သူ့ ဆယ်စုနှစ်အတွင်း နိုင်ငံ ၃၀ ကုလသမဂ္ဂကို ဝင်ရောက်ခဲ့ပါတယ် — အများစုဟာ အာဖရိက၊ အာရှ နဲ့ ကာရစ်ဘီယံက လွတ်လပ်ရေး ရခါစ နိုင်ငံတွေ ဖြစ်ပါတယ်။ ဦးသန့်က သူတို့ကို ကြိုဆိုခဲ့ပြီး လူမျိုးခွဲခြားရေးဝါဒကို ပြတ်ပြတ်သားသား ဆန့်ကျင်ခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "1961–1971",
+   "value": "30",
+   "title": "nations joined the *UN*",
+   "focus": [
+    -100,
+    -40,
+    150,
+    50
+   ],
+   "focus_v": [
+    -20,
+    -38,
+    75,
+    42
+   ],
+   "highlight": {
+    "United Republic of Tanzania": "gold",
+    "Burundi": "gold",
+    "Jamaica": "gold",
+    "Rwanda": "gold",
+    "Trinidad and Tobago": "gold",
+    "Algeria": "gold",
+    "Uganda": "gold",
+    "Kuwait": "gold",
+    "Kenya": "gold",
+    "Malawi": "gold",
+    "Zambia": "gold",
+    "Gambia": "gold",
+    "Guyana": "gold",
+    "Botswana": "gold",
+    "Lesotho": "gold",
+    "eSwatini": "gold",
+    "Equatorial Guinea": "gold",
+    "Fiji": "gold",
+    "Qatar": "gold",
+    "Oman": "gold",
+    "United Arab Emirates": "gold",
+    "Bhutan": "gold",
+    "Yemen": "gold"
+   },
+   "mstagger": 0.08,
+   "markers": [
+    {
+     "lon": 73.5,
+     "lat": 4.2,
+     "r": 8
+    },
+    {
+     "lon": 103.82,
+     "lat": 1.35,
+     "r": 8
+    },
+    {
+     "lon": 14.51,
+     "lat": 35.9,
+     "r": 8
+    },
+    {
+     "lon": -59.6,
+     "lat": 13.1,
+     "r": 8
+    },
+    {
+     "lon": 57.55,
+     "lat": -20.2,
+     "r": 8
+    },
+    {
+     "lon": 50.58,
+     "lat": 26.07,
+     "r": 8
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1967",
+   "title": "Singapore at the *UN*",
+   "bg": {
+    "src": "images/c_lky.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Singapore was one of them. Here its leaders, including Lee Kuan Yew, meet Thant at the UN in 1967.",
+     "my": "စင်္ကာပူလည်း အဲဒီထဲမှာ ပါပါတယ်။ ဒီပုံမှာ လီကွမ်ယု အပါအဝင် စင်္ကာပူ ခေါင်းဆောင်တွေ ၁၉၆၇ မှာ ကုလသမဂ္ဂမှာ ဦးသန့်နဲ့ တွေ့ဆုံနေပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1964–1965",
+   "title": "Help for *poorer nations*",
+   "bg": {
+    "src": "images/c_gahall.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "He built up the UN's work for poorer nations: the trade conference UNCTAD in 1964, the UN Development Programme in 1965, and the training institute UNITAR.",
+     "my": "ဆင်းရဲတဲ့ နိုင်ငံတွေအတွက် ကုလရဲ့ လုပ်ငန်းတွေကို တည်ဆောက်ခဲ့ပါတယ် — ၁၉၆၄ မှာ ကုန်သွယ်ရေးညီလာခံ UNCTAD၊ ၁၉၆၅ မှာ ကုလ ဖွံ့ဖြိုးရေး အစီအစဉ် UNDP နဲ့ လေ့ကျင့်ရေး အင်စတီကျု UNITAR။",
+     "say": "He built up the UN's work for poorer nations: the trade conference unk-tad in 1964, the UN Development Programme in 1965, and the training institute you-nee-tar."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1969–1971",
+   "title": "Our *Spaceship Earth*",
+   "bg": {
+    "src": "images/c_marble.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "He proposed a United Nations University, and in 1971 signed an Earth Day proclamation, wishing peaceful and cheerful Earth Days for our beautiful Spaceship Earth.",
+     "my": "ကုလသမဂ္ဂ တက္ကသိုလ် တည်ထောင်ဖို့ အဆိုပြုခဲ့ပြီး ၁၉၇၁ မှာ ကမ္ဘာမြေနေ့ ကြေညာစာကို လက်မှတ်ထိုးခဲ့ပါတယ် — \"လှပတဲ့ ကမ္ဘာမြေ အာကာသယာဉ်ကြီး\" အတွက် ငြိမ်းချမ်း ပျော်ရွှင်တဲ့ ကမ္ဘာမြေနေ့တွေ ဆုတောင်းခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Every March",
+   "title": "The *Peace Bell*",
+   "bg": {
+    "src": "images/c_bell.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Every March, the UN still marks Earth Day by ringing its Japanese Peace Bell.",
+     "my": "ယနေ့ထိ မတ်လတိုင်းမှာ ကုလသမဂ္ဂက ဂျပန် ငြိမ်းချမ်းရေး ခေါင်းလောင်းကို တီးပြီး ကမ္ဘာမြေနေ့ကို ကျင်းပဆဲ ဖြစ်ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Vietnam",
+   "title": "Speaking *truth to power*",
+   "bg": {
+    "src": "images/c_press.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "He publicly criticised America's conduct of the Vietnam War, and secretly tried to start peace talks between Washington and Hanoi. The Johnson administration turned them down.",
+     "my": "ဗီယက်နမ်စစ်ပွဲမှာ အမေရိကန်ရဲ့ လုပ်ရပ်တွေကို လူသိရှင်ကြား ဝေဖန်ခဲ့ပြီး ဝါရှင်တန်နဲ့ ဟနွိုင်းကြား ငြိမ်းချမ်းရေး ဆွေးနွေးပွဲတွေကို လျှို့ဝှက်စွာ စီစဉ်ဖို့ ကြိုးစားခဲ့ပါတယ်။ ဂျွန်ဆင် အစိုးရက ငြင်းပယ်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "His second term also saw the Six-Day War, the Soviet invasion of Czechoslovakia, and the 1971 war that gave birth to Bangladesh.",
+     "my": "သူ့ ဒုတိယ သက်တမ်းမှာ ခြောက်ရက်စစ်ပွဲ၊ ချက်ကိုစလိုဗားကီးယားကို ဆိုဗီယက် ကျူးကျော်မှု နဲ့ ဘင်္ဂလားဒေ့ရှ် နိုင်ငံ ပေါ်ပေါက်စေခဲ့တဲ့ ၁၉၇၁ စစ်ပွဲတို့ ဖြစ်ပွားခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "1967–1971",
+   "title": "A *stormy* decade",
+   "focus": [
+    0,
+    5,
+    100,
+    60
+   ],
+   "focus_v": [
+    8,
+    2,
+    96,
+    60
+   ],
+   "highlight": {
+    "Israel": "gold",
+    "Czechia": "red",
+    "Bangladesh": "teal"
+   },
+   "markers": [
+    {
+     "lon": 35.2,
+     "lat": 31.6,
+     "label": "Six-Day War",
+     "dy": 46
+    },
+    {
+     "lon": 14.4,
+     "lat": 50.1,
+     "label": "Prague"
+    },
+    {
+     "lon": 90.4,
+     "lat": 23.8,
+     "label": "Bangladesh",
+     "dy": 46
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1967",
+   "title": "Not every call was *praised*",
+   "bg": {
+    "src": "images/c_flags.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Not every decision won praise. In 1967 he withdrew UN peacekeepers from Sinai at Egypt's request, and was criticised in the United States and Israel.",
+     "my": "ဆုံးဖြတ်ချက်တိုင်း ချီးကျူးခံရတာ မဟုတ်ပါဘူး။ ၁၉၆၇ မှာ အီဂျစ်ရဲ့ တောင်းဆိုချက်အရ ဆိုင်းနိုင်းက ကုလ ငြိမ်းချမ်းရေးတပ်တွေကို ရုပ်သိမ်းခဲ့လို့ အမေရိကန်နဲ့ အစ္စရေးမှာ ဝေဖန်ခံခဲ့ရပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1965",
+   "title": "The *Nobel* that never came",
+   "bg": {
+    "src": "images/c_t1963.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "For Cuba and his peace work, the Nobel committee was set to give him the 1965 Peace Prize. But its chairman blocked it, and the prize went to UNICEF.",
+     "my": "ကျူးဘားနဲ့ ငြိမ်းချမ်းရေး လုပ်ငန်းတွေအတွက် ၁၉၆၅ နိုဘယ် ငြိမ်းချမ်းရေးဆုကို ပေးဖို့ ပြင်ဆင်ထားခဲ့ပါတယ်။ ဒါပေမဲ့ ကော်မတီ ဥက္ကဋ္ဌက ပိတ်ပင်ခဲ့လို့ ဆုက ယူနီဆက်ဆီ ရောက်သွားပါတယ်။",
+     "say": "For Cuba and his peace work, the Nobel committee was set to give him the 1965 Peace Prize. But its chairman blocked it, and the prize went to you-nee-sef."
+    }
+   ],
+   "chapter_label": "The Nobel he never got"
+  },
+  {
+   "type": "view",
+   "kicker": "His answer",
+   "title": "\"Merely doing his *job*\"",
+   "bg": {
+    "src": "images/c_thant2.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Thant's reply: Is not the Secretary-General merely doing his job when he works for peace?",
+     "my": "ဦးသန့်ရဲ့ အဖြေက — \"အတွင်းရေးမှူးချုပ်က ငြိမ်းချမ်းရေးအတွက် လုပ်တာဟာ သူ့တာဝန်ကို ထမ်းဆောင်ရုံ မဟုတ်ဘူးလား\""
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1961",
+   "title": "No time for *medals*",
+   "bg": {
+    "src": "images/c_unu.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "He never chased honours. In 1961 he had even declined one of Burma's highest awards, offered by U Nu's government.",
+     "my": "သူဟာ ဂုဏ်ထူးတွေကို ဘယ်တော့မှ မလိုက်စားခဲ့ပါဘူး။ ၁၉၆၁ မှာ ဦးနု အစိုးရက ချီးမြှင့်တဲ့ မြန်မာ့ အမြင့်ဆုံး ဘွဲ့ထူးတွေထဲက တစ်ခုကိုတောင် ငြင်းပယ်ခဲ့ပါတယ်။",
+     "say": "He never chased honours. In 1961 he had even declined one of Burma's highest awards, offered by Oo Noo's government."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1971",
+   "title": "Leaving on *good terms*",
+   "bg": {
+    "src": "images/c_unhq.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In 1971 he refused a third term. He left on speaking terms with all the great powers, something neither of his predecessors managed.",
+     "my": "၁၉၇၁ မှာ တတိယ သက်တမ်းကို ငြင်းဆိုခဲ့ပါတယ်။ အင်အားကြီး နိုင်ငံ အားလုံးနဲ့ ဆက်ဆံရေး ကောင်းကောင်းနဲ့ ထွက်ခွာခဲ့တာဟာ သူ့ရှေ့က အတွင်းရေးမှူးချုပ် နှစ်ဦးလုံး မလုပ်နိုင်ခဲ့တဲ့ အရာ ဖြစ်ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "25 November 1974",
+   "title": "*No honours*",
+   "bg": {
+    "src": "images/c_family64.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "U Thant died of lung cancer in New York on 25 November 1974. By then Burma was under military rule, and General Ne Win's government refused him any honours.",
+     "my": "ဦးသန့်ဟာ ၁၉၇၄ နိုဝင်ဘာ ၂၅ ရက်မှာ နယူးယောက်မှာ အဆုတ်ကင်ဆာနဲ့ ကွယ်လွန်ခဲ့ပါတယ်။ အဲဒီအချိန် မြန်မာပြည်ဟာ စစ်အုပ်ချုပ်ရေးအောက် ရောက်နေပြီး ဗိုလ်ချုပ်နေဝင်းရဲ့ အစိုးရက ဘာဂုဏ်ပြုမှုမှ မပေးခဲ့ပါဘူး။",
+     "say": "Oo Thant died of lung cancer in New York on 25 November 1974. By then Burma was under military rule, and General Nay Win's government refused him any honours."
+    }
+   ],
+   "chapter_label": "Coming home"
+  },
+  {
+   "type": "view",
+   "kicker": "1 December 1974",
+   "title": "A quiet *homecoming*",
+   "bg": {
+    "src": "images/c_convocation.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "When his coffin landed in Rangoon, no honour guard and no ministers were waiting. Only a deputy education minister came, and he was later dismissed.",
+     "my": "ရုပ်ကလာပ် ရန်ကုန်ကို ရောက်လာတဲ့အခါ ဂုဏ်ပြုတပ်ဖွဲ့လည်း မရှိ၊ ဝန်ကြီးတွေလည်း မရှိခဲ့ပါဘူး။ ပညာရေး ဒုဝန်ကြီး တစ်ဦးသာ လာခဲ့ပြီး နောက်ပိုင်း ရာထူးက ဖယ်ရှားခံခဲ့ရပါတယ်။",
+     "say": "When his coffin landed in Ran-goon, no honour guard and no ministers were waiting. Only a deputy education minister came, and he was later dismissed."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "5 December 1974",
+   "title": "*50,000* came to say goodbye",
+   "bg": {
+    "src": "images/c_rangoon_college.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "About fifty thousand people gathered at Kyaikkasan grounds for his funeral. The government had planned a plain grave in an ordinary cemetery.",
+     "my": "ကျိုက္ကဆံ ကွင်းမှာ လူ ငါးသောင်းခန့် စုရုံး ဂါရဝပြုခဲ့ကြပါတယ်။ အစိုးရကတော့ သာမန် သင်္ချိုင်းမှာ ရိုးရိုး မြှုပ်နှံဖို့ စီစဉ်ထားခဲ့ပါတယ်။",
+     "say": "About fifty thousand people gathered at Chaik-ka-san grounds for his funeral. The government had planned a plain grave in an ordinary cemetery."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "The students",
+   "title": "\"A burial fit for him\"",
+   "bg": {
+    "src": "images/c_convocation.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Students took his coffin to Rangoon University and demanded a burial and a mausoleum worthy of him.",
+     "my": "ကျောင်းသားတွေက ရုပ်ကလာပ်ကို ရန်ကုန်တက္ကသိုလ်ကို ယူဆောင်သွားပြီး သူ့ဂုဏ်နဲ့ ထိုက်တန်တဲ့ ဈာပနနဲ့ ဗိမာန် တောင်းဆိုခဲ့ကြပါတယ်။",
+     "say": "Students took his coffin to Ran-goon University and demanded a burial and a mausoleum worthy of him."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Students' Union site",
+   "title": "Where the *Union* once stood",
+   "bg": {
+    "src": "images/c_rusu.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "They buried him on the site of the Rangoon University Students' Union building, which the military government had blown up in 1962.",
+     "my": "၁၉၆၂ မှာ စစ်အစိုးရက ဖောက်ခွဲ ဖြိုဖျက်ခဲ့တဲ့ ရန်ကုန်တက္ကသိုလ် ကျောင်းသားသမဂ္ဂ အဆောက်အဦး နေရာမှာ သူ့ကို မြှုပ်နှံခဲ့ကြပါတယ်။",
+     "say": "They buried him on the site of the Ran-goon University Students' Union building, which the military government had blown up in 1962."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "December 1974",
+   "title": "The *U Thant crisis*",
+   "bg": {
+    "src": "images/c_kandawmin.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Days later, troops stormed the campus, took the coffin, and buried him at Kandawmin near the Shwedagon. Riots followed and martial law was declared. Officially at least eighteen people died; unofficial counts are much higher, and thousands were arrested.",
+     "my": "ရက်ပိုင်းအကြာမှာ စစ်တပ်က တက္ကသိုလ်ကို ဝင်စီးပြီး ရုပ်ကလာပ်ကို ယူဆောင်ကာ ရွှေတိဂုံ အနီး ကန္ဒော်မင်းမှာ မြှုပ်နှံခဲ့ပါတယ်။ အဓိကရုဏ်းတွေ ဖြစ်ပွားပြီး စစ်အုပ်ချုပ်ရေး ကြေညာခဲ့ပါတယ်။ တရားဝင် စာရင်းအရ အနည်းဆုံး ၁၈ ဦး သေဆုံးခဲ့ပြီး တရားဝင်မဟုတ်တဲ့ ကိန်းဂဏန်းတွေက အများကြီး ပိုများပါတယ်။ ထောင်နဲ့ချီ ဖမ်းဆီးခံခဲ့ရပါတယ်။",
+     "say": "Days later, troops stormed the campus, took the coffin, and buried him at Kan-daw-min near the Shway-da-gon. Riots followed and martial law was declared. Officially at least eighteen people died; unofficial counts are much higher, and thousands were arrested."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Yangon",
+   "title": "Resting by the *Shwedagon*",
+   "bg": {
+    "src": "images/c_tomb.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Today he rests in a mausoleum beside the Shwedagon Pagoda. In 2012, UN Secretary-General Ban Ki-moon came to pay his respects.",
+     "my": "ယနေ့ သူဟာ ရွှေတိဂုံဘုရား ဘေးက ဗိမာန်မှာ အနားယူလျက် ရှိပါတယ်။ ၂၀၁၂ မှာ ကုလ အတွင်းရေးမှူးချုပ် ဘန်ကီမွန်က လာရောက် ဂါရဝပြုခဲ့ပါတယ်။",
+     "say": "Today he rests in a mausoleum beside the Shway-da-gon Pagoda. In 2012, UN Secretary-General Ban Kee-moon came to pay his respects."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "His name lives on",
+   "title": "*U Thant* Island",
+   "bg": {
+    "src": "images/c_unhq.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "His name lives on: U Thant Island in New York's East River, facing UN headquarters, and U Thant Road in Kuala Lumpur.",
+     "my": "သူ့နာမည်ဟာ ယနေ့ထိ ရှင်သန်နေဆဲပါ — ကုလ ဌာနချုပ်နဲ့ မျက်နှာချင်းဆိုင် နယူးယောက် အရှေ့မြစ်ထဲက ဦးသန့်ကျွန်း၊ ကွာလာလမ်ပူက ဦးသန့်လမ်း။",
+     "say": "His name lives on: Oo Thant Island in New York's East River, facing UN headquarters, and Oo Thant Road in Kuala Lumpur."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Yangon",
+   "title": "His home, a *museum*",
+   "bg": {
+    "src": "images/c_house.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In 2013 his family began turning his Yangon home into a museum, and in 2025 his grandson, the historian Thant Myint-U, published a new biography: Peacemaker.",
+     "my": "၂၀၁၃ မှာ သူ့မိသားစုက ရန်ကုန်က သူ့နေအိမ်ကို ပြတိုက်အဖြစ် ပြောင်းလဲဖို့ စတင်ခဲ့ပြီး ၂၀၂၅ မှာ မြေး ဖြစ်သူ သမိုင်းပညာရှင် သန့်မြင့်ဦးက \"Peacemaker\" အမည်ရှိ အတ္ထုပ္ပတ္တိ စာအုပ်သစ်ကို ထုတ်ဝေခဲ့ပါတယ်။",
+     "say": "In 2013 his family began turning his Yan-gon home into a museum, and in 2025 his grandson, the historian Thant Myint Oo, published a new biography: Peacemaker."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "U Thant · 1909–1974",
+   "title": "A teacher who *kept the peace*",
+   "bg": {
+    "src": "images/c_swearing.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "A teacher from a small delta town helped keep the peace for the whole world. Remember U Thant.",
+     "my": "မြစ်ဝကျွန်းပေါ် မြို့ငယ်လေးက ကျောင်းဆရာ တစ်ယောက်ဟာ ကမ္ဘာတစ်ခုလုံးရဲ့ ငြိမ်းချမ်းရေးကို ထိန်းသိမ်းပေးခဲ့ပါတယ်။ ဦးသန့်ကို အမြဲ သတိရကြပါစို့။",
+     "say": "A teacher from a small delta town helped keep the peace for the whole world. Remember Oo Thant."
+    }
+   ],
+   "chapter_label": "Remember"
+  }
+ ],
+ "shorts": [],
+ "thumbnail": {
+  "faces": [
+   {
+    "photo": "images/c_t1963.jpg",
+    "pos": "center 20%"
+   }
+  ],
+  "kicker": "U Thant · 1909–1974",
+  "text": "He helped stop|a nuclear war",
+  "size": 112
+ },
+ "sources": [
+  "Wikipedia: U Thant; U Thant funeral crisis; Cuban Missile Crisis; Bandung Conference; UNCTAD; UNDP; UNITAR; United Nations University; Earth Day; Japanese Peace Bell; Member states of the United Nations (admission dates).",
+  "United Nations: Former Secretaries-General, U Thant. https://www.un.org/sg/en/content/u-thant",
+  "Thant Myint-U, The River of Lost Footsteps (2006), on the 1974 funeral crisis.",
+  "Full claim-by-claim fact check with links: RESEARCH.md in the project files.",
+  "Photos: Wikimedia Commons, each with its author and licence (images/CREDITS.md)."
+ ],
+ "upload": {
+  "titles": [
+   "U Thant: The Burmese Teacher Who Helped Stop a Nuclear War",
+   "From Pantanaw to the UN: The Life of U Thant (1909–1974)",
+   "U Thant: The First Asian UN Secretary-General and His Gift to the World"
+  ],
+  "description": "A schoolteacher from a small town in the Irrawaddy Delta became the first Asian Secretary-General of the United Nations. In October 1962 he stood between Kennedy and Khrushchev. He welcomed thirty new nations to the UN, helped create UNCTAD, UNDP and UNITAR, proposed the UN University and proclaimed Earth Day. He never won the Nobel Prize, and when he died in 1974 his own government refused him a state funeral, which led to the U Thant crisis.\n\nYOUR TURN: what do you know about U Thant? Tell us in the comments.\n\nEnglish narration · မြန်မာစာတန်းထိုး (Burmese subtitles)",
+  "footer": "Narration: AI voice. Music: original. Photos: Wikimedia Commons, each with its author and licence.",
+  "tags": [
+   "U Thant",
+   "Myanmar",
+   "Burma",
+   "United Nations",
+   "UN Secretary-General",
+   "Cuban Missile Crisis",
+   "Pantanaw",
+   "U Nu",
+   "Bandung Conference",
+   "Dag Hammarskjold",
+   "Earth Day",
+   "U Thant crisis",
+   "1974 Burma",
+   "Myanmar history",
+   "Burmese history",
+   "peacemaker",
+   "Kennedy Khrushchev",
+   "decolonisation"
+  ],
+  "hashtags": [
+   "#UThant",
+   "#Myanmar",
+   "#UnitedNations",
+   "#History",
+   "#Burma"
+  ]
+ }
+}

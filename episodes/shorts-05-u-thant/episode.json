@@ -1,0 +1,562 @@
+{
+ "id": "shorts-05-u-thant",
+ "title": "Shorts pack 05: U Thant",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "theme": "punch",
+ "subtitle_en_chunk": 30,
+ "subtitle_chunk": 22,
+ "subtitle_my_bold": true,
+ "subtitle_pop": true,
+ "author_intro": false,
+ "short_endcard_kicker": "Follow for more",
+ "standard_outro": false,
+ "music": {
+  "style": "pulse",
+  "level_lufs": -27
+ },
+ "subtitle_scale": 1.3,
+ "subtitle_my_scale": 3.0,
+ "subtitle_v_margins": [
+  670,
+  400
+ ],
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "view",
+   "kicker": "U Thant · 1909–1974",
+   "title": "From *Pantanaw* to the UN",
+   "bg": {
+    "src": "../11-u-thant/images/c_y1927.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "How did a schoolteacher from a small Burmese town become the leader of the United Nations?",
+     "my": "မြန်မာပြည် မြို့ငယ်လေးက ကျောင်းဆရာ တစ်ယောက်ဟာ ကုလသမဂ္ဂ ခေါင်းဆောင် ဘယ်လို ဖြစ်လာခဲ့သလဲ။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "He was born on 22 January 1909 in Pantanaw, a small town in the Irrawaddy Delta.",
+     "my": "သူဟာ ၁၉၀၉ ခုနှစ် ဇန်နဝါရီ ၂၂ ရက်နေ့မှာ ဧရာဝတီ မြစ်ဝကျွန်းပေါ်က မြို့ငယ်လေး ပန်းတနော်မှာ မွေးဖွားခဲ့ပါတယ်။",
+     "say": "He was born on 22 January 1909 in Pan-ta-naw, a small town in the Irra-wa-dee Delta."
+    }
+   ],
+   "kicker": "22 January 1909",
+   "title": "Born in *Pantanaw*",
+   "focus": [
+    88,
+    8,
+    104,
+    26
+   ],
+   "focus_v": [
+    91,
+    4,
+    101,
+    28
+   ],
+   "zoom": 1.12,
+   "highlight": {
+    "Myanmar": "gold"
+   },
+   "markers": [
+    {
+     "lon": 95.47,
+     "lat": 16.98,
+     "label": "Pantanaw",
+     "dx": -20
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Age 14",
+   "title": "The *eldest son*",
+   "bg": {
+    "src": "../11-u-thant/images/c_mom.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "When he was fourteen, his father died and the family fell on hard times. As the eldest son, he chose a short teaching course to support his mother.",
+     "my": "အသက် ၁၄ နှစ်မှာ ဖခင် ကွယ်လွန်ပြီး မိသားစု အခက်အခဲ ကြုံခဲ့ပါတယ်။ သားအကြီးဆုံး ဖြစ်တဲ့အတွက် မိခင်ကို ထောက်ပံ့နိုင်ဖို့ ကာလတိုတဲ့ ဆရာဖြစ်သင်တန်းကို ရွေးခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1931",
+   "title": "Headmaster at *25*",
+   "bg": {
+    "src": "../11-u-thant/images/c_y1927.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "Back home he taught at Pantanaw's National High School. In 1931 he came first in the All Burma Teachership Examination, and at twenty-five he became headmaster.",
+     "my": "ပန်းတနော် အမျိုးသား အထက်တန်းကျောင်းမှာ ပြန်လည် စာသင်ခဲ့ပါတယ်။ ၁၉၃၁ မှာ တစ်ပြည်လုံး ဆရာဖြစ် စာမေးပွဲမှာ ပထမ ရခဲ့ပြီး အသက် ၂၅ နှစ်မှာ ကျောင်းအုပ်ကြီး ဖြစ်လာပါတယ်။",
+     "say": "Back home he taught at Pan-ta-naw's National High School. In 1931 he came first in the All Burma Teachership Examination, and at twenty-five he became headmaster."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1948",
+   "title": "At the side of *U Nu*",
+   "bg": {
+    "src": "../11-u-thant/images/c_unu.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "After independence in 1948, U Nu became prime minister and called Thant to Rangoon: first to run national broadcasting, then as his closest adviser.",
+     "my": "၁၉၄၈ လွတ်လပ်ရေး ရပြီးနောက် ဝန်ကြီးချုပ် ဖြစ်လာတဲ့ ဦးနုက သန့်ကို ရန်ကုန်ကို ခေါ်ခဲ့ပါတယ် — အရင်ဆုံး အသံလွှင့်ဌာန ညွှန်ကြားရေးမှူး၊ ပြီးတော့ အနီးကပ်ဆုံး အကြံပေး အဖြစ်ပါ။",
+     "say": "After independence in 1948, Oo Noo became prime minister and called Thant to Ran-goon: first to run national broadcasting, then as his closest adviser."
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "In 1957 he flew to New York as Burma's ambassador to the United Nations.",
+     "my": "၁၉၅၇ မှာ ကုလသမဂ္ဂဆိုင်ရာ မြန်မာ့ အမြဲတမ်း ကိုယ်စားလှယ် အဖြစ် နယူးယောက်ကို ထွက်ခွာခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "1957",
+   "title": "From Rangoon to *New York*",
+   "focus": [
+    -95,
+    -5,
+    125,
+    62
+   ],
+   "focus_v": [
+    -90,
+    -15,
+    112,
+    66
+   ],
+   "markers": [
+    {
+     "lon": 96.16,
+     "lat": 16.8,
+     "label": "Rangoon",
+     "dx": -18
+    },
+    {
+     "lon": -74.0,
+     "lat": 40.71,
+     "label": "New York"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      96.16,
+      16.8
+     ],
+     "to": [
+      -74.0,
+      40.71
+     ]
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "3 November 1961",
+   "title": "Chosen by *both sides*",
+   "bg": {
+    "src": "../11-u-thant/images/c_swearing.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "The Americans and the Soviets agreed on almost nothing, but they agreed on Thant. On 3 November 1961, the General Assembly appointed him, unanimously.",
+     "my": "အမေရိကန်နဲ့ ဆိုဗီယက်ဟာ ဘာကိုမှ သဘောတူလေ့ မရှိပေမဲ့ ဦးသန့်ကိုတော့ သဘောတူခဲ့ကြပါတယ်။ ၁၉၆၁ နိုဝင်ဘာ ၃ ရက်မှာ အထွေထွေညီလာခံက တညီတညွတ်တည်း ခန့်အပ်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "December 1974",
+   "title": "The *U Thant crisis*",
+   "bg": {
+    "src": "../11-u-thant/images/c_convocation.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "He died in 1974. Burma's military government refused him a state funeral, so students seized his coffin. Troops took it back, and riots and martial law followed.",
+     "my": "၁၉၇၄ မှာ ကွယ်လွန်ခဲ့ပါတယ်။ မြန်မာ့ စစ်အစိုးရက နိုင်ငံတော် ဈာပန မပေးခဲ့လို့ ကျောင်းသားတွေက ရုပ်ကလာပ်ကို ယူဆောင်သွားခဲ့ကြပါတယ်။ စစ်တပ်က ပြန်သိမ်းယူခဲ့ပြီး အဓိကရုဏ်းတွေနဲ့ စစ်အုပ်ချုပ်ရေး ဖြစ်ပေါ်လာခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "U Thant · 1909–1974",
+   "title": "Remember *U Thant*",
+   "bg": {
+    "src": "../11-u-thant/images/c_tomb.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "A teacher from Pantanaw who led the world's peacekeepers. Remember U Thant.",
+     "my": "ကမ္ဘာ့ ငြိမ်းချမ်းရေးကို ဦးဆောင်ခဲ့တဲ့ ပန်းတနော်က ကျောင်းဆရာ။ ဦးသန့်ကို အမြဲ သတိရကြပါစို့။",
+     "say": "A teacher from Pan-ta-naw who led the world's peacekeepers. Remember Oo Thant."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "October 1962",
+   "title": "He helped *stop a nuclear war*",
+   "bg": {
+    "src": "../11-u-thant/images/c_t1963.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "In 1962 the world stood at the edge of nuclear war. A Burmese diplomat helped pull it back.",
+     "my": "၁၉၆၂ မှာ ကမ္ဘာကြီးဟာ နျူကလီးယားစစ်ရဲ့ အစွန်းမှာ ရပ်နေခဲ့ပါတယ်။ မြန်မာ သံတမန် တစ်ဦးက ပြန်ဆွဲခေါ်ပေးခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "In October 1962, the United States found Soviet nuclear missiles in Cuba, right on its doorstep.",
+     "my": "၁၉၆၂ အောက်တိုဘာမှာ အမေရိကန်ဟာ သူ့အိမ်တံခါးဝ အနီးက ကျူးဘားကျွန်းမှာ ဆိုဗီယက် နျူကလီးယား ဒုံးကျည်တွေကို တွေ့ရှိခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "October 1962",
+   "title": "Missiles in *Cuba*",
+   "focus": [
+    -130,
+    5,
+    60,
+    68
+   ],
+   "focus_v": [
+    -100,
+    10,
+    45,
+    64
+   ],
+   "zoom": 1.1,
+   "highlight": {
+    "United States of America": "blue",
+    "Russia": "red",
+    "Cuba": "gold"
+   },
+   "markers": [
+    {
+     "lon": -77.04,
+     "lat": 38.9,
+     "label": "Washington",
+     "dx": -18
+    },
+    {
+     "lon": 37.62,
+     "lat": 55.75,
+     "label": "Moscow"
+    },
+    {
+     "lon": -82.38,
+     "lat": 23.13,
+     "label": "Havana",
+     "dy": 40
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Letters to both leaders",
+   "title": "The U Thant *formula*",
+   "bg": {
+    "src": "../11-u-thant/images/c_letter.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "Thant wrote to both leaders. His idea: the Soviets take the missiles out, and the Americans promise never to invade Cuba. Khrushchev welcomed it.",
+     "my": "ဦးသန့်က ခေါင်းဆောင် နှစ်ဦးစလုံးဆီ စာရေးခဲ့ပါတယ်။ သူ့အကြံက — ဆိုဗီယက်က ဒုံးကျည်တွေ ပြန်ရုပ်၊ အမေရိကန်က ကျူးဘားကို ဘယ်တော့မှ မကျူးကျော်ဖို့ ကတိပေး။ ခရူးရှော့ဗ်က လက်ခံကြိုဆိုခဲ့ပါတယ်။",
+     "say": "Thant wrote to both leaders. His idea: the Soviets take the missiles out, and the Americans promise never to invade Cuba. Kroosh-choff welcomed it."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Kennedy",
+   "title": "\"We have *U Thant*\"",
+   "bg": {
+    "src": "../11-u-thant/images/c_jfk.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "When his generals pushed for an attack, Kennedy told them he did not want to sink a ship while U Thant was arranging for the Russians to stay out.",
+     "my": "စစ်ဗိုလ်ချုပ်တွေက တိုက်ခိုက်ဖို့ ဖိအားပေးတဲ့အခါ ဦးသန့်က ရုရှားတွေကို ဝေးဝေးနေအောင် စီစဉ်နေချိန်မှာ သင်္ဘောကို မနှစ်မြှုပ်ချင်ဘူးလို့ ကနေဒီက ပြောခဲ့ပါတယ်။",
+     "say": "When his generals pushed for an attack, Kennedy told them he did not want to sink a ship while Oo Thant was arranging for the Russians to stay out."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "28 October 1962",
+   "title": "The world *steps back*",
+   "bg": {
+    "src": "../11-u-thant/images/c_t1962.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "The deal held. The missiles were removed, Cuba was not invaded, and a war between the superpowers was avoided.",
+     "my": "သဘောတူညီချက် အောင်မြင်ခဲ့ပါတယ်။ ဒုံးကျည်တွေ ဖယ်ရှားခဲ့ပြီး ကျူးဘားကို မကျူးကျော်ခဲ့ဘဲ အင်အားကြီး နိုင်ငံတွေကြား စစ်ပွဲကို ရှောင်လွှဲနိုင်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "During his decade, thirty nations joined the UN, most of them newly independent, from Africa, Asia and the Caribbean. Thant welcomed them, and firmly opposed apartheid.",
+     "my": "သူ့ ဆယ်စုနှစ်အတွင်း နိုင်ငံ ၃၀ ကုလသမဂ္ဂကို ဝင်ရောက်ခဲ့ပါတယ် — အများစုဟာ အာဖရိက၊ အာရှ နဲ့ ကာရစ်ဘီယံက လွတ်လပ်ရေး ရခါစ နိုင်ငံတွေ ဖြစ်ပါတယ်။ ဦးသန့်က သူတို့ကို ကြိုဆိုခဲ့ပြီး လူမျိုးခွဲခြားရေးဝါဒကို ပြတ်ပြတ်သားသား ဆန့်ကျင်ခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "1961–1971",
+   "value": "30",
+   "title": "nations joined the *UN*",
+   "focus": [
+    -100,
+    -40,
+    150,
+    50
+   ],
+   "focus_v": [
+    -20,
+    -38,
+    75,
+    42
+   ],
+   "highlight": {
+    "United Republic of Tanzania": "gold",
+    "Burundi": "gold",
+    "Jamaica": "gold",
+    "Rwanda": "gold",
+    "Trinidad and Tobago": "gold",
+    "Algeria": "gold",
+    "Uganda": "gold",
+    "Kuwait": "gold",
+    "Kenya": "gold",
+    "Malawi": "gold",
+    "Zambia": "gold",
+    "Gambia": "gold",
+    "Guyana": "gold",
+    "Botswana": "gold",
+    "Lesotho": "gold",
+    "eSwatini": "gold",
+    "Equatorial Guinea": "gold",
+    "Fiji": "gold",
+    "Qatar": "gold",
+    "Oman": "gold",
+    "United Arab Emirates": "gold",
+    "Bhutan": "gold",
+    "Yemen": "gold"
+   },
+   "mstagger": 0.08,
+   "markers": [
+    {
+     "lon": 73.5,
+     "lat": 4.2,
+     "r": 8
+    },
+    {
+     "lon": 103.82,
+     "lat": 1.35,
+     "r": 8
+    },
+    {
+     "lon": 14.51,
+     "lat": 35.9,
+     "r": 8
+    },
+    {
+     "lon": -59.6,
+     "lat": 13.1,
+     "r": 8
+    },
+    {
+     "lon": 57.55,
+     "lat": -20.2,
+     "r": 8
+    },
+    {
+     "lon": 50.58,
+     "lat": 26.07,
+     "r": 8
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1965",
+   "title": "The *Nobel* that never came",
+   "bg": {
+    "src": "../11-u-thant/images/c_t1963.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "For Cuba and his peace work, the Nobel committee was set to give him the 1965 Peace Prize. But its chairman blocked it, and the prize went to UNICEF.",
+     "my": "ကျူးဘားနဲ့ ငြိမ်းချမ်းရေး လုပ်ငန်းတွေအတွက် ၁၉၆၅ နိုဘယ် ငြိမ်းချမ်းရေးဆုကို ပေးဖို့ ပြင်ဆင်ထားခဲ့ပါတယ်။ ဒါပေမဲ့ ကော်မတီ ဥက္ကဋ္ဌက ပိတ်ပင်ခဲ့လို့ ဆုက ယူနီဆက်ဆီ ရောက်သွားပါတယ်။",
+     "say": "For Cuba and his peace work, the Nobel committee was set to give him the 1965 Peace Prize. But its chairman blocked it, and the prize went to you-nee-sef."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "His answer",
+   "title": "\"Merely doing his *job*\"",
+   "bg": {
+    "src": "../11-u-thant/images/c_thant2.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "Thant's reply: Is not the Secretary-General merely doing his job when he works for peace?",
+     "my": "ဦးသန့်ရဲ့ အဖြေက — \"အတွင်းရေးမှူးချုပ်က ငြိမ်းချမ်းရေးအတွက် လုပ်တာဟာ သူ့တာဝန်ကို ထမ်းဆောင်ရုံ မဟုတ်ဘူးလား\""
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "U Thant · 1909–1974",
+   "title": "Remember *U Thant*",
+   "bg": {
+    "src": "../11-u-thant/images/c_swearing.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true
+   },
+   "lines": [
+    {
+     "en": "A Burmese teacher who helped keep the world at peace. Remember U Thant.",
+     "my": "ကမ္ဘာကြီး ငြိမ်းချမ်းအောင် ကူညီထိန်းသိမ်းပေးခဲ့တဲ့ မြန်မာ ကျောင်းဆရာ။ ဦးသန့်ကို အမြဲ သတိရကြပါစို့။",
+     "say": "A Burmese teacher who helped keep the world at peace. Remember Oo Thant."
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-01-u-thant-life",
+   "hook": "From *Pantanaw* to the UN",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "caption": "A schoolteacher from Pantanaw became the first Asian Secretary-General of the United Nations. U Thant's life, 1909–1974.",
+   "hashtags": [
+    "#UThant",
+    "#Myanmar",
+    "#Burma",
+    "#UnitedNations",
+    "#History"
+   ],
+   "endcard_title": "U Thant: from Pantanaw to the UN"
+  },
+  {
+   "id": "short-02-u-thant-world",
+   "hook": "The man who helped *stop a nuclear war*",
+   "scenes": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "caption": "The Cuban Missile Crisis, 30 new nations at the UN, and the Nobel Peace Prize he never got. U Thant's gift to the world.",
+   "hashtags": [
+    "#UThant",
+    "#Myanmar",
+    "#UnitedNations",
+    "#CubanMissileCrisis",
+    "#Peace"
+   ],
+   "endcard_title": "U Thant: his gift to the world"
+  }
+ ],
+ "sources": [
+  "See episodes/11-u-thant/RESEARCH.md for every claim and its source.",
+  "Photos: Wikimedia Commons, each with its author and licence (episodes/11-u-thant/images/CREDITS.md)."
+ ],
+ "upload": {
+  "titles": [
+   "Shorts pack 05: U Thant"
+  ],
+  "description": "Two standalone Shorts. See the Shorts section for each caption.",
+  "footer": "Narration: AI voice. Music: original. Photos: Wikimedia Commons, each with its author and licence.",
+  "tags": [],
+  "hashtags": [
+   "#UThant"
+  ]
+ }
+}

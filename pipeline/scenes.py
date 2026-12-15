@@ -608,6 +608,104 @@ def scene_text(s, v, state):
       <div style='font-size:{40 if v else 42}px;line-height:1.45;margin-top:30px;max-width:1350px;color:#dfe6ec;text-shadow:0 3px 18px rgba(0,0,0,.6)'>{e(s.get('body', ''))}</div></div>"""
 
 
+_WORLD = None
+
+
+def _world():
+    global _WORLD
+    if _WORLD is None:
+        _WORLD = json.load(open(HERE / "data" / "world.geojson"))
+    return _WORLD
+
+
+def _merc(lon, lat):
+    lat = max(-80.0, min(80.0, lat))
+    return lon, math.degrees(math.log(math.tan(math.pi / 4 + math.radians(lat) / 2)))
+
+
+def world_svg(s, W, H):
+    """A full-frame world map (Mercator, cropped to s['focus'] = lon0, lat0, lon1, lat1 and scaled to cover the frame).
+    highlight: {country: colour name}; markers: [{lon, lat, label, color}]; arcs: [{from: [lon, lat], to: [lon, lat]}]."""
+    C = COLORS
+    pal = {"gold": C["gold"], "red": "#ef4b4b", "teal": "#3ad1c1", "blue": "#58a6ff", "white": "#ffffff"}
+    lon0, lat0, lon1, lat1 = s.get("focus") or (-170, -56, 190, 76)
+    x0, y0 = _merc(lon0, lat0)
+    x1, y1 = _merc(lon1, lat1)
+    k = min(W / (x1 - x0), H / (y1 - y0))  # the whole focus area is in frame; the rest of the world fills around it
+    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
+
+    def P(lon, lat):
+        x, y = _merc(lon, lat)
+        return W / 2 + (x - cx) * k, H / 2 - (y - cy) * k
+
+    hl = s.get("highlight", {})
+    order = {n: i for i, n in enumerate(hl)}
+    base, top = [], []
+    for f in _world()["features"]:
+        g = f["geometry"]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        d = "".join("M" + "L".join("%.1f,%.1f" % P(*c) for c in ring) + "Z" for poly in polys for ring in poly)
+        n = f["properties"]["name"]
+        if n in hl:
+            col = pal.get(hl[n], hl[n])
+            top.append(f"<path class='whl' style='--d:{.25 + order[n] * s.get('stagger', .06):.2f}s;--c:{col}' d='{d}' fill='{col}' "
+                       f"stroke='#0b1520' stroke-width='1.2'/>")
+        else:
+            base.append(f"<path d='{d}' fill='#3a4d66' stroke='#5a6f8a' stroke-width='1'/>")
+    arcs = []
+    for i, a in enumerate(s.get("arcs", [])):
+        (ax, ay), (bx, by) = P(*a["from"]), P(*a["to"])
+        mx, my = (ax + bx) / 2, (ay + by) / 2 - abs(bx - ax) * .28 - 40
+        col = pal.get(a.get("color", "gold"), C["gold"])
+        arcs.append(f"<path class='warc' style='--d:{.6 + i * .5:.2f}s' d='M{ax:.1f},{ay:.1f} Q{mx:.1f},{my:.1f} {bx:.1f},{by:.1f}' "
+                    f"fill='none' stroke='{col}' stroke-width='6' stroke-linecap='round' pathLength='1'/>")
+    marks = []
+    fs = 40 if W < H else 34
+    for i, m in enumerate(s.get("markers", [])):
+        x, y = P(m["lon"], m["lat"])
+        col = pal.get(m.get("color", "gold"), C["gold"])
+        r = m.get("r", 11)
+        dx = m.get("dx", 18)
+        anchor = "end" if dx < 0 else "start"
+        lab = (f"<text x='{x + dx:.1f}' y='{y + m.get('dy', 12):.1f}' text-anchor='{anchor}' class='wlab'>{e(m['label'])}</text>"
+               if m.get("label") else "")
+        marks.append(f"<g class='wmk' style='--d:{.4 + i * s.get('mstagger', .25):.2f}s'><circle class='wpulse' cx='{x:.1f}' cy='{y:.1f}' r='{r}' "
+                     f"fill='none' stroke='{col}' stroke-width='3'/><circle cx='{x:.1f}' cy='{y:.1f}' r='{r}' fill='{col}' "
+                     f"stroke='#0b1520' stroke-width='3'/>{lab}</g>")
+    return (f"<svg viewBox='0 0 {W} {H}' width='{W}' height='{H}' xmlns='http://www.w3.org/2000/svg'>"
+            f"<style>.wlab{{font-family:Lilita,InterDisplay,Inter,sans-serif;font-size:{fs}px;fill:#fff;paint-order:stroke;"
+            f"stroke:#0b1520;stroke-width:9px;stroke-linejoin:round}}</style>"
+            f"<defs><radialGradient id='wsea' cx='50%' cy='45%' r='75%'><stop offset='0' stop-color='#1c3a5c'/><stop offset='1' stop-color='#0c1c30'/></radialGradient></defs><rect width='{W}' height='{H}' fill='url(#wsea)'/>{''.join(base)}{''.join(top)}{''.join(arcs)}{''.join(marks)}</svg>")
+
+
+def scene_world(s, v, state):
+    """A full-screen world map with highlighted countries, glowing markers and flight arcs, plus the small view label."""
+    W, H = (1080, 1920) if v else (1920, 1080)
+    sc = dict(s)
+    if v and s.get("focus_v"):
+        sc["focus"] = s["focus_v"]
+    go = bool(CTX.get("new") or CTX.get("enter"))
+    css_ = f"""<style>
+.world {{ position:absolute; inset:0; overflow:hidden; }}
+.world svg {{ display:block; transform-origin:{s.get('zoom_origin', '50% 50%')};
+  animation: wz calc(var(--sd) * 1s) linear both; animation-delay: calc(var(--t0) * -1s); }}
+@keyframes wz {{ from {{ transform: scale(1.0); }} to {{ transform: scale({s.get('zoom', 1.08)}); }} }}
+.whl {{ filter: drop-shadow(0 0 10px var(--c)); }}
+.go .whl {{ animation: whl .9s cubic-bezier(.2,.8,.2,1) both; animation-delay: var(--d); }}
+@keyframes whl {{ from {{ fill-opacity:0; filter:none; }} }}
+.warc {{ stroke-dasharray: 1; stroke-dashoffset: 0; filter: drop-shadow(0 0 8px rgba(255,210,63,.8)); }}
+.go .warc {{ animation: wdraw 1.6s cubic-bezier(.5,0,.3,1) both; animation-delay: var(--d); }}
+@keyframes wdraw {{ from {{ stroke-dashoffset: 1; }} }}
+.go .wmk {{ animation: wmk .6s cubic-bezier(.2,.9,.3,1.4) both; animation-delay: var(--d); transform-box: fill-box; transform-origin: center; }}
+@keyframes wmk {{ from {{ opacity:0; transform: scale(.2); }} }}
+.wpulse {{ transform-box: fill-box; transform-origin: center; animation: wpl 1.8s ease-out infinite; }}
+@keyframes wpl {{ from {{ transform: scale(1); opacity:.9; }} to {{ transform: scale(3.2); opacity:0; }} }}
+.wshade {{ position:absolute; inset:0; background: linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,0) 24%),
+  linear-gradient(0deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 32%); }}
+</style>"""
+    return css_ + f"<div class='world{' go' if go else ''}'>{world_svg(sc, W, H)}</div><div class='wshade'></div>" + scene_view(s, v, state)
+
+
 def scene_view(s, v, state):
     """Ep10 style: the photo is the scene. Only a small place label sits in the top corner; subtitles go on the photo."""
     C = COLORS
