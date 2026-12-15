@@ -201,7 +201,7 @@
     "src": "../11-u-thant/images/c_swearing.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true,
+    "pos": "40% 55%",
     "credit": "Universal Studios / CC0 (Wikimedia Commons)",
     "credit_full": "U Thant swearing in.jpg by Universal Studios, CC0, https://commons.wikimedia.org/wiki/File:U_Thant_swearing_in.jpg"
    },
@@ -499,12 +499,11 @@
    "kicker": "U Thant · 1909–1974",
    "title": "Remember *U Thant*",
    "bg": {
-    "src": "../11-u-thant/images/c_swearing.jpg",
+    "src": "../11-u-thant/images/c_press.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true,
-    "credit": "Universal Studios / CC0 (Wikimedia Commons)",
-    "credit_full": "U Thant swearing in.jpg by Universal Studios, CC0, https://commons.wikimedia.org/wiki/File:U_Thant_swearing_in.jpg"
+    "credit": "Unknown author / Public domain (Wikimedia Commons)",
+    "credit_full": "U Thant at UN press conference.PNG by Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:U_Thant_at_UN_press_conference.PNG"
    },
    "lines": [
     {
@@ -542,7 +541,7 @@
   },
   {
    "id": "short-02-u-thant-world",
-   "hook": "The man who helped *stop a nuclear war*",
+   "hook": "Burma's *peacemaker*",
    "scenes": [
     9,
     10,

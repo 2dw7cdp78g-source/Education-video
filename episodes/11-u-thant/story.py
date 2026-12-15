@@ -47,10 +47,10 @@ def W(**kw):
     return d
 
 
-def P(k, kicker, title, en, my, sp=None, sh="", only=None, pos=None, value=None):
+def P(k, kicker, title, en, my, sp=None, sh="", only=None, pos=None, value=None, pos_v=None):
     """A full-screen photo slide."""
     d = {"k": k, "kicker": kicker, "title": title, "en": en, "my": my, "sh": sh}
-    for a, b in (("sp", sp), ("only", only), ("pos", pos), ("value", value)):
+    for a, b in (("sp", sp), ("only", only), ("pos", pos), ("value", value), ("pos_v", pos_v)):
         if b:
             d[a] = b
     return d
@@ -118,7 +118,7 @@ CHAPTERS = [
           "၁၉၆၁ စက်တင်ဘာမှာ ကုလ အတွင်းရေးမှူးချုပ် ဒက်ဂ် ဟမ်မာရှိုးဟာ ကွန်ဂိုကို သွားရင်း လေယာဉ်ပျက်ကျပြီး ကွယ်လွန်ခဲ့ပါတယ်။", only="long"),
         P("swearing", "3 November 1961", "Chosen by *both sides*",
           "The Americans and the Soviets agreed on almost nothing, but they agreed on Thant. On 3 November 1961, the General Assembly appointed him, unanimously.",
-          "အမေရိကန်နဲ့ ဆိုဗီယက်ဟာ ဘာကိုမှ သဘောတူလေ့ မရှိပေမဲ့ ဦးသန့်ကိုတော့ သဘောတူခဲ့ကြပါတယ်။ ၁၉၆၁ နိုဝင်ဘာ ၃ ရက်မှာ အထွေထွေညီလာခံက တညီတညွတ်တည်း ခန့်အပ်ခဲ့ပါတယ်။", sh="1"),
+          "အမေရိကန်နဲ့ ဆိုဗီယက်ဟာ ဘာကိုမှ သဘောတူလေ့ မရှိပေမဲ့ ဦးသန့်ကိုတော့ သဘောတူခဲ့ကြပါတယ်။ ၁၉၆၁ နိုဝင်ဘာ ၃ ရက်မှာ အထွေထွေညီလာခံက တညီတညွတ်တည်း ခန့်အပ်ခဲ့ပါတယ်။", sh="1", pos_v="40% 55%"),
         P("gahall", "Record", "10 years and *1 month*",
           "He would serve for ten years and one month, a record for the job.",
           "ဒီရာထူးမှာ ဆယ်နှစ်နဲ့ တစ်လ — စံချိန်တင် ကာလ — တာဝန်ထမ်းဆောင်ခဲ့ပါတယ်။"),
@@ -277,11 +277,11 @@ SHORTS = [
      "endcard_title": "U Thant: from Pantanaw to the UN",
      "caption": "A schoolteacher from Pantanaw became the first Asian Secretary-General of the United Nations. U Thant's life, 1909–1974.",
      "hashtags": ["#UThant", "#Myanmar", "#Burma", "#UnitedNations", "#History"]},
-    {"id": "short-02-u-thant-world", "sh": "2", "hook": "The man who helped *stop a nuclear war*",
+    {"id": "short-02-u-thant-world", "sh": "2", "hook": "Burma's *peacemaker*",
      "intro": P("t1963", "October 1962", "He helped *stop a nuclear war*",
                 "In 1962 the world stood at the edge of nuclear war. A Burmese diplomat helped pull it back.",
                 "၁၉၆၂ မှာ ကမ္ဘာကြီးဟာ နျူကလီးယားစစ်ရဲ့ အစွန်းမှာ ရပ်နေခဲ့ပါတယ်။ မြန်မာ သံတမန် တစ်ဦးက ပြန်ဆွဲခေါ်ပေးခဲ့ပါတယ်။"),
-     "end": P("swearing", "U Thant · 1909–1974", "Remember *U Thant*",
+     "end": P("press", "U Thant · 1909–1974", "Remember *U Thant*",
               "A Burmese teacher who helped keep the world at peace. Remember U Thant.",
               "ကမ္ဘာကြီး ငြိမ်းချမ်းအောင် ကူညီထိန်းသိမ်းပေးခဲ့တဲ့ မြန်မာ ကျောင်းဆရာ။ ဦးသန့်ကို အမြဲ သတိရကြပါစို့။"),
      "endcard_title": "U Thant: his gift to the world",
@@ -331,6 +331,8 @@ def scene(sl, mode, img, credits):
     bg = {"src": f"{img}c_{k}.jpg", "dim": 0, "clean": True}
     if mode == "long" and a < 1.15:
         bg["fit"] = True          # portraits and old square photos: show all of it, blurred copy at the sides
+    elif mode == "short" and sl.get("pos_v"):
+        bg["pos"] = sl["pos_v"]   # wide photo, but hold on one spot instead of panning
     elif mode == "short" and a > 0.95:
         bg["pan"] = True          # wide photos in a tall frame: pan across
     elif sl.get("pos"):
