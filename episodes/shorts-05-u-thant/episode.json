@@ -108,7 +108,7 @@
   },
   {
    "type": "view",
-   "kicker": "1930s",
+   "kicker": "1931–1934",
    "title": "Headmaster at *25*",
    "bg": {
     "src": "../11-u-thant/images/c_y1927.jpg",
@@ -209,6 +209,25 @@
     {
      "en": "The Americans and the Soviets agreed on almost nothing, but they agreed on Thant. On 3 November 1961, the General Assembly appointed him, unanimously.",
      "my": "အမေရိကန်နဲ့ ဆိုဗီယက်ဟာ ဘာကိုမှ သဘောတူလေ့ မရှိပေမဲ့ ဦးသန့်ကိုတော့ သဘောတူခဲ့ကြပါတယ်။ ၁၉၆၁ နိုဝင်ဘာ ၃ ရက်မှာ အထွေထွေညီလာခံက တညီတညွတ်တည်း ခန့်အပ်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "1961–1971",
+   "title": "*Two terms*, ten years",
+   "bg": {
+    "src": "../11-u-thant/images/c_gahall.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true,
+    "credit": "Basil D Soufi / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "United Nations General Assembly Hall (3).jpg by Basil D Soufi, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg"
+   },
+   "lines": [
+    {
+     "en": "In 1966 he was re-appointed, unanimously, and served until the end of 1971: the first Secretary-General to complete a second term.",
+     "my": "၁၉၆၆ မှာ တညီတညွတ်တည်း ထပ်မံ ခန့်အပ်ခံရပြီး ၁၉၇၁ နှစ်ကုန်အထိ တာဝန်ထမ်းဆောင်ခဲ့ပါတယ်။ ဒုတိယ သက်တမ်းကို အဆုံးထိ ထမ်းဆောင်ခဲ့တဲ့ ပထမဆုံး အတွင်းရေးမှူးချုပ်ပါ။"
     }
    ]
   },
@@ -527,7 +546,8 @@
     5,
     6,
     7,
-    8
+    8,
+    9
    ],
    "caption": "A schoolteacher from Pantanaw became the first Asian Secretary-General of the United Nations. U Thant's life, 1909–1974.",
    "hashtags": [
@@ -543,7 +563,6 @@
    "id": "short-02-u-thant-world",
    "hook": "Burma's *peacemaker*",
    "scenes": [
-    9,
     10,
     11,
     12,
@@ -551,7 +570,8 @@
     14,
     15,
     16,
-    17
+    17,
+    18
    ],
    "caption": "The Cuban Missile Crisis, 30 new nations at the UN, and the Nobel Peace Prize he never got. U Thant's gift to the world.",
    "hashtags": [

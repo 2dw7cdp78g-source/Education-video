@@ -72,3 +72,10 @@ The UN University was only *proposed* by him (1969); it was founded later. UNITA
 ## Sensitive content
 The funeral crisis is told factually, with official and unofficial casualty figures. No images of violence are used:
 the photos are the Convocation Hall, the Students' Union building, the Kandawmin mausolea and his tomb.
+
+## Added: second term (user request)
+
+| Claim | Source | Note |
+|---|---|---|
+| Re-appointed unanimously on 2 December 1966 for a term ending 31 December 1971 | Wikipedia, U Thant | Already verified above |
+| First Secretary-General to complete a second term | Derived | Hammarskjöld was unanimously re-appointed in September 1957 (UN Dag Hammarskjöld Library timeline, https://www.un.org/Depts/dhl/dag/time1957.htm) but died in September 1961 during that term; Trygve Lie's term was extended in 1950 and he resigned in November 1952. So Thant was not the first to *receive* a second term, but he was the first to *complete* one. |
