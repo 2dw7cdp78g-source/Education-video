@@ -42,7 +42,9 @@
     "src": "../12-tin-and-ai/images/c_dc.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "SimonWaldherr / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "CERN Computer Center 03.jpg by SimonWaldherr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_03.jpg"
    },
    "lines": [
     {
@@ -59,7 +61,9 @@
     "src": "../12-tin-and-ai/images/c_solder.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Tlapicka / CC BY-SA (https://creativecommons.org/licenses/by / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Soldering-PCB-square.jpg by Tlapicka, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Soldering-PCB-square.jpg"
    },
    "lines": [
     {
@@ -77,7 +81,9 @@
     "src": "../12-tin-and-ai/images/c_gpu.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Ecole polytechnique Université Paris-Saclay / CC BY-SA 2.0 (Wikimedia Commons)",
+    "credit_full": "Datacenter informatique de l'Ecole Polytechnique (32544959853).jpg by Ecole polytechnique Université Paris-Saclay, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Datacenter_informatique_de_l'Ecole_Polytechnique_(32544959853).jpg"
    },
    "lines": [
     {
@@ -118,7 +124,7 @@
    "markers": [
     {
      "lon": 104,
-     "lat": 33,
+     "lat": 30,
      "label": "China"
     },
     {
@@ -137,13 +143,15 @@
   },
   {
    "type": "view",
-   "kicker": "Man Maw",
-   "title": "The *mega mine*",
+   "kicker": "Wa hills",
+   "title": "One *mega mine*",
    "bg": {
     "src": "../12-tin-and-ai/images/c_wa.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "瑞丽江的河水 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "炉房山 - 航拍 - 2024-10-16 02.jpg by 瑞丽江的河水, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:炉房山_-_航拍_-_2024-10-16_02.jpg"
    },
    "lines": [
     {
@@ -190,7 +198,8 @@
      "to": [
       103.15,
       23.36
-     ]
+     ],
+     "color": "white"
     },
     {
      "from": [
@@ -200,7 +209,8 @@
      "to": [
       120.97,
       24.8
-     ]
+     ],
+     "color": "white"
     }
    ],
    "markers": [
@@ -208,7 +218,7 @@
      "lon": 99.17,
      "lat": 22.17,
      "label": "Wa State",
-     "dx": -18,
+     "dy": 46,
      "color": "red"
     },
     {
@@ -234,7 +244,9 @@
     "src": "../12-tin-and-ai/images/c_wa.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "瑞丽江的河水 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "炉房山 - 航拍 - 2024-10-16 02.jpg by 瑞丽江的河水, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:炉房山_-_航拍_-_2024-10-16_02.jpg"
    },
    "lines": [
     {
@@ -252,7 +264,9 @@
     "src": "../12-tin-and-ai/images/c_dc2.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "SimonWaldherr / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "CERN Computer Center 02.jpg by SimonWaldherr, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:CERN_Computer_Center_02.jpg"
    },
    "lines": [
     {
@@ -270,7 +284,9 @@
     "src": "../12-tin-and-ai/images/c_pcb.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Florian Hirzinger – www.fh-ap.com / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "CERN Server.jpg by Florian Hirzinger – www.fh-ap.com, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:CERN_Server.jpg"
    },
    "lines": [
     {
@@ -287,7 +303,9 @@
     "src": "../12-tin-and-ai/images/c_forest.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Mozhar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Myanmar (Burma) - panoramio (1).jpg by Mozhar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Myanmar_(Burma)_-_panoramio_(1).jpg"
    },
    "lines": [
     {
@@ -349,7 +367,9 @@
     "src": "../12-tin-and-ai/images/c_tani.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kaleinaung.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kaleinaung.jpg"
    },
    "lines": [
     {
@@ -368,7 +388,9 @@
     "src": "../12-tin-and-ai/images/c_forest.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Mozhar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Myanmar (Burma) - panoramio (1).jpg by Mozhar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Myanmar_(Burma)_-_panoramio_(1).jpg"
    },
    "lines": [
     {
@@ -387,7 +409,9 @@
     "src": "../12-tin-and-ai/images/c_tanip.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Andy Hay / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "A Malayan tapir.jpg by Andy Hay, CC BY 2.0, https://commons.wikimedia.org/wiki/File:A_Malayan_tapir.jpg"
    },
    "lines": [
     {
@@ -405,7 +429,9 @@
     "src": "../12-tin-and-ai/images/c_river.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Bobomyeik / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Fisherman life in Myeik.jpg by Bobomyeik, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fisherman_life_in_Myeik.jpg"
    },
    "lines": [
     {
@@ -423,7 +449,9 @@
     "src": "../12-tin-and-ai/images/c_ranong.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Tonbi ko / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Border sea port to Myanmar at Ranong Thailand.JPG by Tonbi ko, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Border_sea_port_to_Myanmar_at_Ranong_Thailand.JPG"
    },
    "lines": [
     {
@@ -441,7 +469,9 @@
     "src": "../12-tin-and-ai/images/c_pcb2.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Profpcde / CC0 (Wikimedia Commons)",
+    "credit_full": "Macro photograph of the RP2350 microcontroller on a Raspberry Pi Pico 2 board.jpg by Profpcde, CC0, https://commons.wikimedia.org/wiki/File:Macro_photograph_of_the_RP2350_microcontroller_on_a_Raspberry_Pi_Pico_2_board.jpg"
    },
    "lines": [
     {
@@ -458,7 +488,9 @@
     "src": "../12-tin-and-ai/images/c_tani.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true
+    "pan": true,
+    "credit": "Ninjastrikers / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Kaleinaung.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kaleinaung.jpg"
    },
    "lines": [
     {

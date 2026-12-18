@@ -32,7 +32,7 @@ for name, slides in CHAPTERS + [("Remember", OUTRO)]:
             first = False
         S.append(sc)
 
-THUMB = {"bg": {"src": "images/c_tani.jpg", "pos": "center"}, "kicker": "Myanmar · AI",
+THUMB = {"bg": {"src": "images/c_cass.jpg", "pos": "center"}, "kicker": "Myanmar · AI",
          "text": "The secret mineral|behind AI", "size": 112}
 
 ep = {

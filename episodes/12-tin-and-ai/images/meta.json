@@ -1,0 +1,146 @@
+{
+ "dc2": {
+  "page": "",
+  "file": "CERN Computer Center 02.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Guided Tour trough the CERN Computer Center {{!}} Le Centre de calcul du CERN {{!}} CERN Rechenzentrum}}\n|date=2019-09-15 13:00:36\n|source={{own}}\n|author=[[User:SimonWaldherr|SimonWaldherr]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:CERN Open days 2019]]\n[[Category:CERN Data Centre]]\n[[Category:Server rooms]]",
+  "w": 5346
+ },
+ "rack": {
+  "page": "",
+  "file": "CERN Computer Center 04.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Guided Tour trough the CERN Computer Center {{!}} Le Centre de calcul du CERN {{!}} CERN Rechenzentrum}}\n|date=2019-09-15 13:01:53\n|source={{own}}\n|author=[[User:SimonWaldherr|SimonWaldherr]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:CERN Open days 2019]]\n[[Category:CERN Data Centre]]\n[[Category:Server rooms]]",
+  "w": 3300
+ },
+ "pcb": {
+  "page": "",
+  "file": "CERN Server.jpg",
+  "raw": "== {{int:filedesc}} ==\n{{Information\n|Description=\n{{de|1=Serverraum im CERN (Schweiz)}}\n{{en|1=Server room in CERN (Switzerland)}}\n|Source={{own}} (Florian Hirzinger)\n|Author=Florian Hirzinger – [http://www.fh-ap.com www.fh-ap.com]\n|Date=2009-02-25\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{self|cc-by-sa-3.0|GFDL}}\n\n[[Category:CERN Data Centre]]\n[[Category:Server rooms]]\n[[Category:CERN in 2009]]\n[[Category:Taken with Sony DSLR-A900]]",
+  "w": 3984
+ },
+ "pcb2": {
+  "page": "",
+  "file": "Macro photograph of the RP2350 microcontroller on a Raspberry Pi Pico 2 board.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=A macro photograph focusing on the black, square RP2350 microcontroller chip soldered onto the green circuit board of a Raspberry Pi Pico 2. The chip is engraved with the Raspberry Pi logo and the identification text \"RP2350A0A2 19 P6B826.00 24\". The image also shows surrounding surface-mount components and the fine copper traces of the PCB.}}\n|date=2025-07-12 19:54:14\n|source={{own}}\n|author=[[User:Profpcde|Profpcde]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-zero}}\n\n[[Category:Microcontrollers]]\n[[Category:RP2350]]\n[[Category:Integrated circuits]]",
+  "w": 4032
+ },
+ "gpu": {
+  "page": "",
+  "file": "Datacenter informatique de l'Ecole Polytechnique (32544959853).jpg",
+  "raw": "== {{int:filedesc}} ==\n{{Information\n| Description = Salle serveur du datacenter de l'Ecole polytechnique\nCrédit photographique : © École polytechnique - J.Barande\n| Source      = [https://www.flickr.com/photos/117994717@N06/32544959853/ Datacenter informatique de l'Ecole Polytechnique]\n| Date        = 2017-03-10 11:49\n| Author      = [https://www.flickr.com/people/117994717@N06 Ecole polytechnique Université Paris-Saclay]\n| Permission  = \n| other_versions=\n}}\n\n=={{int:license-header}}==\n{{cc-by-sa-2.0}}\n{{User:FlickreviewR/reviewed-pass|Ecole polytechnique / Paris / France|https://flickr.com/photos/117994717@N06/32544959853|2017-10-27 01:45:26|cc-by-sa-2.0|}}\n[[Category:Université Paris-Saclay]]\n[[Category:Files from École polytechnique Flickr stream]]\n[[Category:Server rooms]]\n[[Category:Server hardware]]",
+  "w": 5653
+ },
+ "chip": {
+  "page": "",
+  "file": "Micro-chips wafer.jpg",
+  "raw": "== {{int:filedesc}} ==\n{{Information\n|description=\n|source={{own}}\n|author=[[User:Syced|Syced]]\n|date={{According to Exif data|2026-07-25}}\n}}\n{{Location|35.69135833333333|139.753325}}\n\n== {{int:license-header}} ==\n{{self|cc-zero}}\n\n{{Uploaded from Mobile|platform=Android|version=6.7.0-debug-whym-categorydeleted~4d9662312}}\n\n[[Category:Wafers]]\n[[Category:Integrated circuits]]",
+  "w": 4000
+ },
+ "solder": {
+  "page": "",
+  "file": "Soldering-PCB-square.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Soldering-PCB-square}}\n|date=2008-05-15 16:36:01\n|source=[[:File:Soldering-PCB-b.jpg]]\n|author=Tlapicka / CC BY-SA (https://creativecommons.org/licenses/by-sa/3.0)\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{cc-by-sa-3.0}}\n\n[[Category:Soldering]]",
+  "w": 1080
+ },
+ "solderwire": {
+  "page": "",
+  "file": "Rosin core electrical solder with labels.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=A spool of solder. The cut end shows a core (dark spot) of rosin flux. Both components are labelled.}}\n|date=2022-06-15 16:42:06\n|source=https://commons.wikimedia.org/wiki/File:Rosin_core_electrical_solder.JPG\n|author=Kevin Hadley\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{cc-by-sa-3.0}}\n\n[[Category:Soldering]]",
+  "w": 1920
+ },
+ "bronze": {
+  "page": "",
+  "file": "Jinshu Xi.JPG",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{zh-hans|1=100g纯度为99.9%的锡箔（0.1*100mm）}}{{en|1=Tin foil with purity of 99.9%, weighing 100g. (0.1*100mm)}}\n|date=2014-07-28 10:29:22\n|source={{own}}\n|author=[[User:Leiem|Leiem]]\n|permission=\n|other_versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:Tin]]\n[[Category:Photographs of chemicals by Leiem]]\n[[Category:Taken with Casio Exilim EX-Z790]]",
+  "w": 5152
+ },
+ "cass": {
+  "page": "",
+  "file": "Cassiterite - Mt Bischoff mine, Waratah, Tasmania, Australia.jpg",
+  "raw": "== {{int:filedesc}} ==\n{{Information\n|Description=\n{{de|1=[[:de:Kassiterit|Kassiterit]]-Kristalle und [[:en:Quarz|Quarz]] (Größe: 80mm) \n::Fundort: Mt. Bischoff Mine, Bezirk Waratah, Tasmanien, Australien - Ausgestellt im \"Tasmanian Museum\", Probe X6066\n}}\n{{en|1=[[:en:Cassiterite|Cassiterite]], 80mm plate of cassiterite and [[:en:quartz|quartz]] crystals\n::Locality: Mt Bischoff mine, Waratah, Waratah district, Tasmania, Australia - Exposed in the Tasmanian Museum, specimen X6066\n}}\n|Source=http://www.mindat.org/photo-229273.html\n|Author=[http://www.mindat.org/user-10.html#0 Ralph Bottrill]\n|Date=2009-05-10\n|Permission=\n|other_versions=\n}}\n\n== {{int:license-header}} ==\n{{cc-by-3.0}}\n\n[[Category:Cassiterite]]\n[[Category:Cassiterite and quartz]]\n[[Category:Files by Ralph Bottrill from mindat]]\n[[Category:Waratah, Tasmania]]",
+  "w": 1024
+ },
+ "ingot": {
+  "page": "",
+  "file": "Re-melted tin affected with tin pest is poured into ingot molds at Rock Island Arsenal Joint Manufacturing and Technology Center, DVIDS3878892.jpg",
+  "raw": "== {{int:filedesc}} ==\n{{milim\n| wayback = {{Wayback|url=https%3A//www.dvidshub.net/image/3878892/re-melted-tin|date=20190429152109}}\n| description = {{en|1=Re-melted tin affected with tin pest is poured into ingot molds at Rock Island Arsenal Joint Manufacturing and Technology Center, Rock Island, Illinois.}}\n| date = 2017-10-18\n| author = Kimberly A. Conrad \n| source = https://www.dvidshub.net/image/3878892\n| dvids = 3878892\n| location = Rock Island Arsenal-Joint Manufacturing and Technology Center\n}}\n\n== {{int:license-header}} ==\n{{PD-USGov-Military}}\n\n[[Category:October 2017 in Illinois]]\n[[Category:Military in Illinois]]\n[[Category:Rock Island Arsenal]]\n[[Category:Manufacturing technology]]\n[[Category:Tin pest]]\n[[Category:Tin ingots]]\n[[Category:Ingot moulds]]\n[[Category:Metal castings in the United States]]\n[[Category:Wheelbarrows in the United States]]\n[[Category:Heat protection clothing]]\n[[Category:Silver clothing]]",
+  "w": 2000
+ },
+ "wa": {
+  "page": "",
+  "file": "炉房山 - 航拍 - 2024-10-16 02.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{zh-hans|1=佤邦炉房山航拍，摄于中国班老}}\n|date=2024-10-16 11:14:48\n|source={{own}}\n|author=[[User:瑞丽江的河水|瑞丽江的河水]]\n|permission=\n|other versions=\n}}\n{{Location|23.225424|98.915196}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:Wa State]]\n[[Category:Aerial photographs of Myanmar]]\n[[Category:Yunnan photographs taken on 2024-10-16]]\n[[Category:Photographs by 瑞丽江的河水/Yunnan]]\n[[Category:Photographs by 瑞丽江的河水/2024-10-16]]",
+  "w": 4032
+ },
+ "wa2": {
+  "page": "",
+  "file": "南邓天际线 - 航拍 - 2024-10-16.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{zh-hans|1=佤邦南邓天际线航拍，航拍摄于中国孟定清水河}}\n|date=2024-10-16 15:15:30\n|source={{own}}\n|author=[[User:瑞丽江的河水|瑞丽江的河水]]\n|permission=\n|other versions=\n}}\n{{Location|23.483745|98.842454}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:Wa State]]\n[[Category:Aerial photographs of Myanmar]]\n[[Category:Yunnan photographs taken on 2024-10-16]]\n[[Category:Photographs by 瑞丽江的河水/Yunnan]]\n[[Category:Photographs by 瑞丽江的河水/2024-10-16]]",
+  "w": 4032
+ },
+ "mekong": {
+  "page": "",
+  "file": "Chiang Saen, Mekong River, Thailand.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Golden Triangle of Southeast Asia, area where the borders of Thailand, Laos, and Myanmar meet at the confluence of the Ruak and Mekong rivers. Chiang Saen, Chiang Rai, Northern Thailand.}}\n{{ru|1=Золотой треугольник, граница Таиланда, Мьянмы и Лаоса. Чианг Саен, Чианг Рай, северный Таиланд.}}\n|date=2007-02-08 08:10:39\n|source={{own}}\n|author=[[User:Argenberg|Vyacheslav Argenberg]]\n|permission=\n|other versions=\n}}\n{{Location|20.278428|100.088589}}\n\n{{User:Argenberg/Notes}}\n\n=={{int:license-header}}==\n{{User:Argenberg/License}}\n\n[[Category:Photos by Vyacheslav Argenberg]]\n[[Category:Photos by Vyacheslav Argenberg in Thailand]]\n[[Category:Photos by Vyacheslav Argenberg in 2007]]\n[[Category:2007 in Thailand]]\n[[Category:Chiang Saen District]]\n[[Category:Mekong in Chiang Saen]]\n[[Category:Mekong Golden Triangle]]\n\n{{Wiki Loves Earth 2022|th}}\n[[Category:Protected areas of Thailand]]\n[[Category:Uploaded via Campaign:wle-th]]",
+  "w": 3072
+ },
+ "tani": {
+  "page": "",
+  "file": "Kaleinaung.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Kaleinaung is a town of Dawei District in the Taninthayi Division of Myanmar.}}\n|date=2019-07-17 18:02:18\n|source={{own}}\n|author=[[User:Ninjastrikers|Ninjastrikers]]\n|permission=\n|other versions=\n}}\n{{Location|14.609992|98.131588}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:Tanintharyi Region]]\n[[Category:Towns in Myanmar]]\n[[Category:Taken with Xiaomi Redmi 7]]",
+  "w": 4000
+ },
+ "forest": {
+  "page": "",
+  "file": "Myanmar (Burma) - panoramio (1).jpg",
+  "raw": "== {{int:filedesc}} ==\n{{Information\n|description=Myanmar (Burma)\n|date={{Taken on|2009-08-23|location=Myanmar}}\n|source=https://web.archive.org/web/20161015095714/http://www.panoramio.com/photo/37002600\n|author=[https://web.archive.org/web/20161015095716/http://www.panoramio.com/user/4631368?with_photo_id=37002600 Mozhar]\n|permission={{cc-by-sa-3.0|Mozhar}}\n{{Panoramioreview|Panoramio upload bot|2016-12-14}}\n|other_versions=\n|other_fields={{Information field|Name=Tags<br />(from Panoramio photo page)|Value=<code>Myanmar (Burma)</code>, <code>UJMstate</code>}}\n}}\n{{Location|11.53175|98.281889|source:Panoramio}}\n\n\n[[Category:Panoramio files uploaded by Panoramio upload bot]]\n[[Category:Tanintharyi Region]]\n[[Category:Photos from Panoramio ID 4631368]]",
+  "w": 4384
+ },
+ "forest2": {
+  "page": "",
+  "file": "Dawei 01.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Dawei, Tennasserim Division}}\n|date=2013-04-17 08:27:11\n|source={{own}}\n|author=[[User:Go-Myanmar|Go-Myanmar]]\n|permission=\n|other_versions=\n|other_fields=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-3.0}}\n\n[[Category:Dawei]]",
+  "w": 1632
+ },
+ "river": {
+  "page": "",
+  "file": "Fisherman life in Myeik.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=This is time to back home for a fisherman.}}\n|date={{taken on|2018-01-02 05:01:46|location=Myanmar}}\n|source={{own photo}}\n|author=[[User:Bobomyeik|Bobomyeik]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:Myeik]]\n[[Category:Myeik Archipelago]]\n[[Category:Boats in Myanmar]]\n[[Category:Fishing in Myanmar]]",
+  "w": 4246
+ },
+ "river2": {
+  "page": "",
+  "file": "Countryside of Dawe.jpg",
+  "raw": "== {{int:filedesc}} ==\n{{Information\n|description=Living style of countryside remote view\n|source={{own}}\n|author=[[User:Mrsoethuaung|Mrsoethuaung]]\n|date={{According to EXIF data|2017-12-16}}\n}}\n{{mmgeo|tni}}\n\n== {{int:license-header}} ==\n{{self|cc-by-4.0}}\n\n{{Uploaded from Mobile|platform=Android|version=2.8.2}}\n\n[[Category:Dawei]]\n[[Category:Countryside in Myanmar]]\n[[Category:Arecaceae in Myanmar]]\n[[Category:Unidentified Arecaceae]]\n[[Category:Thatch walls]]\n[[Category:Uploaded with Mobile/Android (Nov 2017-Aug 2019)]]",
+  "w": 5184
+ },
+ "ranong": {
+  "page": "",
+  "file": "Border sea port to Myanmar at Ranong Thailand.JPG",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{ja|1=タイ、ラノーン。ミャンマーゆきの国境船着場}}\n|date=2013-08-04 12:33:47\n|source={{own}}\n|author=[[User:Tonbi ko|Tonbi ko]]\n|permission=\n|other_versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-3.0}}\n\n[[Category:Ranong]]\n[[Category:Myanmar-Thailand border crossings]]",
+  "w": 1000
+ },
+ "ranong2": {
+  "page": "",
+  "file": "Kawthoung, Myanmar (Burma) - panoramio.jpg",
+  "raw": "== {{int:filedesc}} ==\n{{Information\n|description=Kawthoung, Myanmar (Burma)\n|date={{Taken on|2008-12-04|location=Myanmar}}\n|source=https://web.archive.org/web/20161015052628/http://www.panoramio.com/photo/37169805\n|author=[https://web.archive.org/web/20161015052551/http://www.panoramio.com/user/4631368?with_photo_id=37169805 Mozhar]\n|permission={{cc-by-sa-3.0|Mozhar}}\n{{Panoramioreview|Panoramio upload bot|2016-12-15}}\n|other_versions=\n|other_fields={{Information field|Name=Tags<br />(from Panoramio photo page)|Value=<code>Kawthoung</code>, <code>Kawtong</code>}}\n}}\n{{Location|9.979423|98.553849|source:Panoramio}}\n\n\n[[Category:Panoramio files uploaded by Panoramio upload bot]]\n[[Category:Kawthaung]]\n[[Category:Photos from Panoramio ID 4631368]]",
+  "w": 1024
+ },
+ "smelter": {
+  "page": "",
+  "file": "Mekong (Lancang Jiang) Yunnan.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Mekong River}}\n|date=2017-02-13 20:02:42\n|source=https://www.flickr.com/photos/10816453@N00/33048352765/\n|author=Michael Woodhead\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{cc-by-sa-2.0}}{{FlickreviewR|status=passed|author=jiulong|sourceurl=https://flickr.com/photos/10816453@N00/33048352765|archive=https://web.archive.org/web/20200528125738/https://www.flickr.com/photos/10816453@N00/33048352765|reviewdate=2020-02-18 07:08:53|reviewlicense=cc-by-sa-2.0|reviewer=FlickreviewR 2}}\n\n[[Category:Mekong]]",
+  "w": 5016
+ },
+ "dc": {
+  "page": "",
+  "file": "CERN Computer Center 03.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=Guided Tour trough the CERN Computer Center {{!}} Le Centre de calcul du CERN {{!}} CERN Rechenzentrum}}\n|date=2019-09-15 13:01:49\n|source={{own}}\n|author=[[User:SimonWaldherr|SimonWaldherr]]\n|permission=\n|other versions=\n}}\n\n=={{int:license-header}}==\n{{self|cc-by-sa-4.0}}\n\n[[Category:CERN Open days 2019]]\n[[Category:CERN Data Centre]]\n[[Category:Server rooms]]",
+  "w": 5579
+ },
+ "tanip": {
+  "page": "",
+  "file": "A Malayan tapir.jpg",
+  "raw": "=={{int:filedesc}}==\n{{Information\n|description={{en|1=A Malayan tapir}}\n|date=2014-12-14\n|source=https://www.flickr.com/photos/andyhay/15418250403/in/photolist-pusyFv-DrUqSa-bgf8DX-4ECVtg-4ECVu2-5ShwGE-4ECVs8-GGQjL-ec59hk-GGMHh-ec59Qp-fsmNMw-7A1oz2-2m9K4vs-GGS1B-bBJoro-tUP65c-tCdrW1-ZAzuwe-wAja3Q-a9FAg9-ZAzuAn-kKkR5a-CTq5iB-ZcKXQj-ZAzuT6-ZcKYdJ-ZcKY1u-eXTVKZ-ZAzuER-2nnUbFr-5vxj7-4JyiCB-7Mr7zK-kKo41E-CK6Ggi-zjHKv9-kKo351-eCsENR-DWG7nm-d88Q2b-a4NqGK-3kTZ6X-JF2j2M-G3gqBg-74J4o3-dDrm15-vgD3ks-veRLyh-9Wsvsf\n|author=Andy Hay\n|permission=\n|other versions=\n}}{{location|55.944845|-3.272625|source:exif}}\n=={{int:license-header}}==\n{{FlickreviewR|status=passed|author=Andy Hay|sourceurl=https://flickr.com/photos/29172291@N00/15418250403|archive=|reviewdate=2022-11-08 18:30:29|reviewlicense=cc-by-2.0|reviewer=FlickreviewR 2}}{{cc-by-2.0}}\n\n[[Category:Tapirus indicus]]\n[[Category:Files from Andy Hay Flickr stream]]",
+  "w": 2000
+ }
+}
