@@ -88,7 +88,7 @@
    "lines": [
     {
      "en": "AI servers pack more chips onto denser boards. Analysts at Fastmarkets expect AI to use about one in ten tonnes of solder tin by 2030, up from about one in twenty in 2026.",
-     "my": "AI ဆာဗာတွေဟာ ပိုသိပ်သည်းတဲ့ ဘုတ်တွေပေါ်မှာ ချစ်ပ်တွေ ပိုများများ တပ်ဆင်ထားပါတယ်။ Fastmarkets က ၂၀၂၆ မှာ ဂဟေသုံး သံဖြူ ၂၀ တန်မှာ ၁ တန်လောက်ကနေ ၂၀၃၀ မှာ ၁၀ တန်မှာ ၁ တန်လောက်အထိ AI က သုံးလာမယ်လို့ ခန့်မှန်းပါတယ်။",
+     "my": "AI ဆာဗာတွေဟာ ပိုသိပ်သည်းတဲ့ ဘုတ်တွေပေါ်မှာ ချစ်ပ်တွေ ပိုများများ တပ်ဆင်ထားပါတယ်။ ဖတ်စ်မားကတ် က ၂၀၂၆ မှာ ဂဟေသုံး သံဖြူ ၂၀ တန်မှာ ၁ တန်လောက်ကနေ ၂၀၃၀ မှာ ၁၀ တန်မှာ ၁ တန်လောက်အထိ AI က သုံးလာမယ်လို့ ခန့်မှန်းပါတယ်။",
      "say": "AI servers pack more chips onto denser boards. Analysts at Fast markets expect AI to use about one in ten tonnes of solder tin by 2030, up from about one in twenty in 2026."
     }
    ]
@@ -333,9 +333,9 @@
    ],
    "focus_v": [
     94,
-    7,
+    2.5,
     103,
-    21
+    17.5
    ],
    "zoom": 1.06,
    "highlight": {
@@ -355,7 +355,7 @@
      "lon": 98.64,
      "lat": 9.96,
      "label": "Ranong (Thailand)",
-     "dx": -18
+     "dx": 18
     }
    ]
   },
@@ -374,7 +374,7 @@
    "lines": [
     {
      "en": "Using satellite images and local reporting, Dawei Watch and Lighthouse Reports found nearly seventy tin mines there. Almost none of them has a licence or registration.",
-     "my": "ဂြိုဟ်တုဓာတ်ပုံတွေနဲ့ ဒေသခံ သတင်းယူမှုတွေ သုံးပြီး ထားဝယ်ဝေါ့ချ် နဲ့ Lighthouse Reports က အဲဒီမှာ သံဖြူတွင်း ၇၀ နီးပါးကို တွေ့ရှိခဲ့ပါတယ်။ အားလုံးနီးပါးမှာ လိုင်စင်ရော မှတ်ပုံတင်ပါ မရှိပါဘူး။",
+     "my": "ဂြိုဟ်တုဓာတ်ပုံတွေနဲ့ ဒေသခံ သတင်းယူမှုတွေ သုံးပြီး ထားဝယ်ဝေါ့ချ် နဲ့ လိုက်ဟောက်စ် ရီပို့တ်စ် က အဲဒီမှာ သံဖြူတွင်း ၇၀ နီးပါးကို တွေ့ရှိခဲ့ပါတယ်။ အားလုံးနီးပါးမှာ လိုင်စင်ရော မှတ်ပုံတင်ပါ မရှိပါဘူး။",
      "say": "Using satellite images and local reporting, Da-way Watch and Lighthouse Reports found nearly seventy tin mines there. Almost none of them has a licence or registration."
     }
    ],
