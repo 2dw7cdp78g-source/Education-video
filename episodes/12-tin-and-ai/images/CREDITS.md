@@ -23,7 +23,6 @@ The Wa State aerial photos were taken from the Chinese side of the border and sh
 - `images/c_river2.jpg`: Countryside of Dawe.jpg by Mrsoethuaung, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Countryside_of_Dawe.jpg
 - `images/c_smelter.jpg`: Mekong (Lancang Jiang) Yunnan.jpg by Michael Woodhead, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Mekong_(Lancang_Jiang)_Yunnan.jpg
 - `images/c_solder.jpg`: Soldering-PCB-square.jpg by Tlapicka, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Soldering-PCB-square.jpg
-- `images/c_solderwire.jpg`: Rosin core electrical solder with labels.jpg by Kevin Hadley, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rosin_core_electrical_solder_with_labels.jpg
 - `images/c_tani.jpg`: Kaleinaung.jpg by Ninjastrikers, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Kaleinaung.jpg
 - `images/c_tanip.jpg`: A Malayan tapir.jpg by Andy Hay, CC BY 2.0, https://commons.wikimedia.org/wiki/File:A_Malayan_tapir.jpg
 - `images/c_wa.jpg`: 炉房山 - 航拍 - 2024-10-16 02.jpg by 瑞丽江的河水, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:炉房山_-_航拍_-_2024-10-16_02.jpg

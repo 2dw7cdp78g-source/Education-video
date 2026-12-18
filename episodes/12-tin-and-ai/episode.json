@@ -63,7 +63,7 @@
    "lines": [
     {
      "en": "Every question you ask an AI is answered by servers in a data centre. And every server is held together by a metal few people think about: tin.",
-     "my": "AI ကို မေးတဲ့ မေးခွန်းတိုင်းကို ဒေတာစင်တာထဲက ဆာဗာတွေက ဖြေပေးပါတယ်။ ဆာဗာတိုင်းကို လူအများ သတိမထားမိတဲ့ သတ္တုတစ်မျိုးက ဆက်ကပ်ထားပါတယ် — အဲဒါကတော့ သံဖြူ ဖြစ်ပါတယ်။"
+     "my": "AI ကို မေးတဲ့ မေးခွန်းတိုင်းကို ဒေတာစင်တာထဲက ဆာဗာတွေက ဖြေပေးပါတယ်။ ဆာဗာတိုင်းကို လူအများ သတိမထားမိတဲ့ သတ္တုတစ်မျိုးက ဆက်ကပ်ထားပါတယ်၊ အဲဒါကတော့ သံဖြူ ဖြစ်ပါတယ်။"
     }
    ]
   },
@@ -138,7 +138,7 @@
    "lines": [
     {
      "en": "In 2024, data centres used about 415 terawatt-hours of electricity, around one and a half per cent of the world's total. Most of the growth is in the United States and China.",
-     "my": "၂၀၂၄ မှာ ဒေတာစင်တာတွေဟာ လျှပ်စစ် တီရာဝပ်နာရီ ၄၁၅ လောက် — ကမ္ဘာ့ စုစုပေါင်းရဲ့ ၁.၅ ရာခိုင်နှုန်းလောက် — သုံးခဲ့ပါတယ်။ တိုးလာမှု အများစုက အမေရိကန်နဲ့ တရုတ်မှာ ဖြစ်ပါတယ်။",
+     "my": "၂၀၂၄ မှာ ဒေတာစင်တာတွေဟာ လျှပ်စစ် တီရာဝပ်နာရီ ၄၁၅ လောက်၊ ကမ္ဘာ့ စုစုပေါင်းရဲ့ ၁.၅ ရာခိုင်နှုန်းလောက်၊ သုံးခဲ့ပါတယ်။ တိုးလာမှု အများစုက အမေရိကန်နဲ့ တရုတ်မှာ ဖြစ်ပါတယ်။",
      "say": "In 2024, data centres used about four hundred and fifteen terawatt-hours of electricity, around one and a half per cent of the world's total. Most of the growth is in the United States and China."
     }
    ],
@@ -177,7 +177,7 @@
    "lines": [
     {
      "en": "All that tin starts as rock: a dark, heavy ore called cassiterite, mined mostly in a handful of countries.",
-     "my": "အဲဒီ သံဖြူအားလုံးဟာ ကျောက်တုံးကနေ စတင်ပါတယ် — ကက်ဆီတရိုက်လို့ ခေါ်တဲ့ အရောင်ရင့်ပြီး လေးလံတဲ့ သတ္တုရိုင်းပါ။ အဓိကအားဖြင့် နိုင်ငံ အနည်းငယ်မှာ တူးဖော်ပါတယ်။",
+     "my": "အဲဒီ သံဖြူအားလုံးဟာ ကျောက်တုံးကနေ စတင်ပါတယ်၊ ကက်ဆီတရိုက်လို့ ခေါ်တဲ့ အရောင်ရင့်ပြီး လေးလံတဲ့ သတ္တုရိုင်းပါ။ အဓိကအားဖြင့် နိုင်ငံ အနည်းငယ်မှာ တူးဖော်ပါတယ်။",
      "say": "All that tin starts as rock: a dark, heavy ore called ka-sitter-ite, mined mostly in a handful of countries."
     }
    ]
@@ -398,7 +398,7 @@
    "lines": [
     {
      "en": "In 2016, Yunnan Tin, the world's largest tin producer, estimated that about a third of the tin it used came from the Wa mine: at least sixteen thousand five hundred tonnes a year.",
-     "my": "၂၀၁၆ မှာ ကမ္ဘာ့ အကြီးဆုံး သံဖြူထုတ်လုပ်သူ Yunnan Tin က သူတို့သုံးတဲ့ သံဖြူရဲ့ သုံးပုံတစ်ပုံလောက် — တစ်နှစ်ကို အနည်းဆုံး တန်ချိန် ၁၆,၅၀၀ — ဟာ ဝ သတ္တုတွင်းကနေ လာတယ်လို့ ခန့်မှန်းခဲ့ပါတယ်။",
+     "my": "၂၀၁၆ မှာ ကမ္ဘာ့ အကြီးဆုံး သံဖြူထုတ်လုပ်သူ Yunnan Tin က သူတို့သုံးတဲ့ သံဖြူရဲ့ သုံးပုံတစ်ပုံလောက်၊ တစ်နှစ်ကို အနည်းဆုံး တန်ချိန် ၁၆,၅၀၀၊ ဟာ ဝ သတ္တုတွင်းကနေ လာတယ်လို့ ခန့်မှန်းခဲ့ပါတယ်။",
      "say": "In 2016, Yoon-nan Tin, the world's largest tin producer, estimated that about a third of the tin it used came from the Wah mine: at least sixteen thousand five hundred tonnes a year."
     }
    ]
@@ -427,16 +427,16 @@
    "kicker": "2016",
    "title": "More than *500 companies*",
    "bg": {
-    "src": "images/c_solderwire.jpg",
+    "src": "images/c_gpu.jpg",
     "dim": 0,
     "clean": true,
-    "credit": "Kevin Hadley / CC BY-SA 3.0 (Wikimedia Commons)",
-    "credit_full": "Rosin core electrical solder with labels.jpg by Kevin Hadley, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Rosin_core_electrical_solder_with_labels.jpg"
+    "credit": "Ecole polytechnique Université Paris-Saclay / CC BY-SA 2.0 (Wikimedia Commons)",
+    "credit_full": "Datacenter informatique de l'Ecole Polytechnique (32544959853).jpg by Ecole polytechnique Université Paris-Saclay, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Datacenter_informatique_de_l'Ecole_Polytechnique_(32544959853).jpg"
    },
    "lines": [
     {
      "en": "Reuters found more than five hundred US-listed companies whose suppliers were linked to the mine, including suppliers listed by Apple. Apple said suppliers that break its rules are removed.",
-     "my": "ရိုက်တာက အဲဒီ သတ္တုတွင်းနဲ့ ချိတ်ဆက်နေတဲ့ ပေးသွင်းသူတွေ ရှိတဲ့ အမေရိကန် စတော့ဈေးကွက်ဝင် ကုမ္ပဏီ ၅၀၀ ကျော်ကို တွေ့ခဲ့ပါတယ် — Apple စာရင်းထဲက ပေးသွင်းသူတွေလည်း ပါပါတယ်။ စည်းမျဉ်း ချိုးဖောက်တဲ့ ပေးသွင်းသူတွေကို ဖယ်ရှားတယ်လို့ Apple က ပြောပါတယ်။"
+     "my": "ရိုက်တာက အဲဒီ သတ္တုတွင်းနဲ့ ချိတ်ဆက်နေတဲ့ ပေးသွင်းသူတွေ ရှိတဲ့ အမေရိကန် စတော့ဈေးကွက်ဝင် ကုမ္ပဏီ ၅၀၀ ကျော်ကို တွေ့ခဲ့ပါတယ်၊ Apple စာရင်းထဲက ပေးသွင်းသူတွေလည်း ပါပါတယ်။ စည်းမျဉ်း ချိုးဖောက်တဲ့ ပေးသွင်းသူတွေကို ဖယ်ရှားတယ်လို့ Apple က ပြောပါတယ်။"
     }
    ],
    "value": "500+"
@@ -599,7 +599,7 @@
    "lines": [
     {
      "en": "Far to the south, in Tanintharyi, a tin boom took hold after the 2021 military coup.",
-     "my": "တောင်ဘက် အစွန်က တနင်္သာရီ ဒေသမှာတော့ ၂၀၂၁ စစ်အာဏာသိမ်းပြီးနောက် သံဖြူ တူးဖော်မှု အရှိန်အဟုန်နဲ့ တိုးလာခဲ့ပါတယ်။",
+     "my": "တောင်ဘက် အစွန်က တနင်္သာရီ ဒေသမှာတော့ ၂၀၂၁ အာဏာသိမ်းပြီးနောက် သံဖြူ တူးဖော်မှု အရှိန်အဟုန်နဲ့ တိုးလာခဲ့ပါတယ်။",
      "say": "Far to the south, in Ta-nin-tha-ree, a tin boom took hold after the 2021 military coup."
     }
    ],
@@ -635,7 +635,7 @@
      "lon": 98.64,
      "lat": 9.96,
      "label": "Ranong (Thailand)",
-     "dx": 18
+     "dx": -18
     }
    ]
   },
@@ -653,7 +653,7 @@
    "lines": [
     {
      "en": "Using satellite images and local reporting, Dawei Watch and Lighthouse Reports found nearly seventy tin mines there. Almost none of them has a licence or registration.",
-     "my": "ဂြိုဟ်တုဓာတ်ပုံတွေနဲ့ ဒေသခံ သတင်းယူမှုတွေ သုံးပြီး ထားဝယ်ဝေါ့ချ် (Dawei Watch) နဲ့ Lighthouse Reports က အဲဒီမှာ သံဖြူတွင်း ၇၀ နီးပါးကို တွေ့ရှိခဲ့ပါတယ်။ အားလုံးနီးပါးမှာ လိုင်စင်ရော မှတ်ပုံတင်ပါ မရှိပါဘူး။",
+     "my": "ဂြိုဟ်တုဓာတ်ပုံတွေနဲ့ ဒေသခံ သတင်းယူမှုတွေ သုံးပြီး ထားဝယ်ဝေါ့ချ် နဲ့ Lighthouse Reports က အဲဒီမှာ သံဖြူတွင်း ၇၀ နီးပါးကို တွေ့ရှိခဲ့ပါတယ်။ အားလုံးနီးပါးမှာ လိုင်စင်ရော မှတ်ပုံတင်ပါ မရှိပါဘူး။",
      "say": "Using satellite images and local reporting, Da-way Watch and Lighthouse Reports found nearly seventy tin mines there. Almost none of them has a licence or registration."
     }
    ],
@@ -673,7 +673,7 @@
    "lines": [
     {
      "en": "Inside the mapped mine areas, 4,566 hectares of forest were lost between 2011 and 2025: more than six thousand football pitches. Nearly half of it went after 2021.",
-     "my": "မြေပုံဆွဲထားတဲ့ သတ္တုတွင်း နယ်မြေတွေထဲမှာ ၂၀၁၁ ကနေ ၂၀၂၅ အတွင်း သစ်တော ဟက်တာ ၄,၅၆၆ ပျောက်ဆုံးခဲ့ပါတယ် — ဘောလုံးကွင်း ၆,၀၀၀ ကျော်စာ ဖြစ်ပါတယ်။ အဲဒီထဲက တစ်ဝက်နီးပါးဟာ ၂၀၂၁ နောက်ပိုင်းမှာ ပျောက်ဆုံးခဲ့တာပါ။",
+     "my": "မြေပုံဆွဲထားတဲ့ သတ္တုတွင်း နယ်မြေတွေထဲမှာ ၂၀၁၁ ကနေ ၂၀၂၅ အတွင်း သစ်တော ဟက်တာ ၄,၅၆၆ ပျောက်ဆုံးခဲ့ပါတယ်၊ ဘောလုံးကွင်း ၆,၀၀၀ ကျော်စာ ဖြစ်ပါတယ်။ အဲဒီထဲက တစ်ဝက်နီးပါးဟာ ၂၀၂၁ နောက်ပိုင်းမှာ ပျောက်ဆုံးခဲ့တာပါ။",
      "say": "Inside the mapped mine areas, four thousand five hundred and sixty-six hectares of forest were lost between 2011 and 2025: more than six thousand football pitches. Nearly half of it went after 2021."
     }
    ],
@@ -693,7 +693,7 @@
    "lines": [
     {
      "en": "Reporters found tin mines even inside protected forests, including the proposed Tanintharyi National Park, home to Asian elephants, Malayan tapirs and leopards.",
-     "my": "အာရှဆင်၊ မလေး တာပီယာ (Malayan tapir) နဲ့ ကျားသစ်တွေ နေထိုင်ရာ အဆိုပြုထားတဲ့ တနင်္သာရီ အမျိုးသား ဥယျာဉ် အပါအဝင် ကာကွယ်ထားတဲ့ သစ်တောတွေထဲမှာတောင် သံဖြူတွင်းတွေကို သတင်းထောက်တွေ တွေ့ခဲ့ပါတယ်။",
+     "my": "အာရှဆင်၊ မလေး တာပီယာ နဲ့ ကျားသစ်တွေ နေထိုင်ရာ အဆိုပြုထားတဲ့ တနင်္သာရီ အမျိုးသား ဥယျာဉ် အပါအဝင် ကာကွယ်ထားတဲ့ သစ်တောတွေထဲမှာတောင် သံဖြူတွင်းတွေကို သတင်းထောက်တွေ တွေ့ခဲ့ပါတယ်။",
      "say": "Reporters found tin mines even inside protected forests, including the proposed Ta-nin-tha-ree National Park, home to Asian elephants, Malayan tapirs and leopards."
     }
    ]
@@ -897,7 +897,7 @@
    "lines": [
     {
      "en": "Next time you ask an AI a question, remember the path: a data centre, a circuit board, a drop of solder, and perhaps a hillside in Myanmar.",
-     "my": "နောက်တစ်ခါ AI ကို မေးခွန်း မေးတဲ့အခါ ဒီလမ်းကြောင်းကို သတိရပါ — ဒေတာစင်တာ၊ ဆားကစ်ဘုတ်၊ ဂဟေ တစ်စက်နဲ့ မြန်မာပြည်က တောင်စောင်း တစ်ခု ဖြစ်နိုင်ပါတယ်။"
+     "my": "နောက်တစ်ခါ AI ကို မေးခွန်း မေးတဲ့အခါ ဒီလမ်းကြောင်းကို သတိရပါ၊ ဒေတာစင်တာ၊ ဆားကစ်ဘုတ်၊ ဂဟေ တစ်စက်နဲ့ မြန်မာပြည်က တောင်စောင်း တစ်ခု ဖြစ်နိုင်ပါတယ်။"
     }
    ],
    "chapter_label": "Remember"

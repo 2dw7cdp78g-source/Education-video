@@ -309,8 +309,8 @@
    },
    "lines": [
     {
-     "en": "These forests in southern Myanmar are being dug up for tin: the metal that holds every AI server together.",
-     "my": "မြန်မာနိုင်ငံ တောင်ပိုင်းက ဒီသစ်တောတွေကို AI ဆာဗာတိုင်းကို ဆက်ကပ်ထားတဲ့ သတ္တု — သံဖြူ — အတွက် တူးဖော်နေကြပါတယ်။"
+     "en": "Forests in southern Myanmar are being dug up for tin: the metal that holds every AI server together.",
+     "my": "မြန်မာနိုင်ငံ တောင်ပိုင်းက သစ်တောတွေကို AI ဆာဗာတိုင်းကို ဆက်ကပ်ထားတဲ့ သတ္တုဖြစ်တဲ့ သံဖြူအတွက် တူးဖော်နေကြပါတယ်။"
     }
    ]
   },
@@ -319,7 +319,7 @@
    "lines": [
     {
      "en": "Far to the south, in Tanintharyi, a tin boom took hold after the 2021 military coup.",
-     "my": "တောင်ဘက် အစွန်က တနင်္သာရီ ဒေသမှာတော့ ၂၀၂၁ စစ်အာဏာသိမ်းပြီးနောက် သံဖြူ တူးဖော်မှု အရှိန်အဟုန်နဲ့ တိုးလာခဲ့ပါတယ်။",
+     "my": "တောင်ဘက် အစွန်က တနင်္သာရီ ဒေသမှာတော့ ၂၀၂၁ အာဏာသိမ်းပြီးနောက် သံဖြူ တူးဖော်မှု အရှိန်အဟုန်နဲ့ တိုးလာခဲ့ပါတယ်။",
      "say": "Far to the south, in Ta-nin-tha-ree, a tin boom took hold after the 2021 military coup."
     }
    ],
@@ -355,7 +355,7 @@
      "lon": 98.64,
      "lat": 9.96,
      "label": "Ranong (Thailand)",
-     "dx": 18
+     "dx": -18
     }
    ]
   },
@@ -374,7 +374,7 @@
    "lines": [
     {
      "en": "Using satellite images and local reporting, Dawei Watch and Lighthouse Reports found nearly seventy tin mines there. Almost none of them has a licence or registration.",
-     "my": "ဂြိုဟ်တုဓာတ်ပုံတွေနဲ့ ဒေသခံ သတင်းယူမှုတွေ သုံးပြီး ထားဝယ်ဝေါ့ချ် (Dawei Watch) နဲ့ Lighthouse Reports က အဲဒီမှာ သံဖြူတွင်း ၇၀ နီးပါးကို တွေ့ရှိခဲ့ပါတယ်။ အားလုံးနီးပါးမှာ လိုင်စင်ရော မှတ်ပုံတင်ပါ မရှိပါဘူး။",
+     "my": "ဂြိုဟ်တုဓာတ်ပုံတွေနဲ့ ဒေသခံ သတင်းယူမှုတွေ သုံးပြီး ထားဝယ်ဝေါ့ချ် နဲ့ Lighthouse Reports က အဲဒီမှာ သံဖြူတွင်း ၇၀ နီးပါးကို တွေ့ရှိခဲ့ပါတယ်။ အားလုံးနီးပါးမှာ လိုင်စင်ရော မှတ်ပုံတင်ပါ မရှိပါဘူး။",
      "say": "Using satellite images and local reporting, Da-way Watch and Lighthouse Reports found nearly seventy tin mines there. Almost none of them has a licence or registration."
     }
    ],
@@ -395,7 +395,7 @@
    "lines": [
     {
      "en": "Inside the mapped mine areas, 4,566 hectares of forest were lost between 2011 and 2025: more than six thousand football pitches. Nearly half of it went after 2021.",
-     "my": "မြေပုံဆွဲထားတဲ့ သတ္တုတွင်း နယ်မြေတွေထဲမှာ ၂၀၁၁ ကနေ ၂၀၂၅ အတွင်း သစ်တော ဟက်တာ ၄,၅၆၆ ပျောက်ဆုံးခဲ့ပါတယ် — ဘောလုံးကွင်း ၆,၀၀၀ ကျော်စာ ဖြစ်ပါတယ်။ အဲဒီထဲက တစ်ဝက်နီးပါးဟာ ၂၀၂၁ နောက်ပိုင်းမှာ ပျောက်ဆုံးခဲ့တာပါ။",
+     "my": "မြေပုံဆွဲထားတဲ့ သတ္တုတွင်း နယ်မြေတွေထဲမှာ ၂၀၁၁ ကနေ ၂၀၂၅ အတွင်း သစ်တော ဟက်တာ ၄,၅၆၆ ပျောက်ဆုံးခဲ့ပါတယ်၊ ဘောလုံးကွင်း ၆,၀၀၀ ကျော်စာ ဖြစ်ပါတယ်။ အဲဒီထဲက တစ်ဝက်နီးပါးဟာ ၂၀၂၁ နောက်ပိုင်းမှာ ပျောက်ဆုံးခဲ့တာပါ။",
      "say": "Inside the mapped mine areas, four thousand five hundred and sixty-six hectares of forest were lost between 2011 and 2025: more than six thousand football pitches. Nearly half of it went after 2021."
     }
    ],
@@ -416,7 +416,7 @@
    "lines": [
     {
      "en": "Reporters found tin mines even inside protected forests, including the proposed Tanintharyi National Park, home to Asian elephants, Malayan tapirs and leopards.",
-     "my": "အာရှဆင်၊ မလေး တာပီယာ (Malayan tapir) နဲ့ ကျားသစ်တွေ နေထိုင်ရာ အဆိုပြုထားတဲ့ တနင်္သာရီ အမျိုးသား ဥယျာဉ် အပါအဝင် ကာကွယ်ထားတဲ့ သစ်တောတွေထဲမှာတောင် သံဖြူတွင်းတွေကို သတင်းထောက်တွေ တွေ့ခဲ့ပါတယ်။",
+     "my": "အာရှဆင်၊ မလေး တာပီယာ နဲ့ ကျားသစ်တွေ နေထိုင်ရာ အဆိုပြုထားတဲ့ တနင်္သာရီ အမျိုးသား ဥယျာဉ် အပါအဝင် ကာကွယ်ထားတဲ့ သစ်တောတွေထဲမှာတောင် သံဖြူတွင်းတွေကို သတင်းထောက်တွေ တွေ့ခဲ့ပါတယ်။",
      "say": "Reporters found tin mines even inside protected forests, including the proposed Ta-nin-tha-ree National Park, home to Asian elephants, Malayan tapirs and leopards."
     }
    ]

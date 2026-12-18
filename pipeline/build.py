@@ -186,7 +186,7 @@ def _my_chunks(text, limit):
             return True
         if right.startswith(units) and left[-1] in digits:
             return True
-        if left.endswith("့") and not left.endswith("တဲ့") and len(left) <= 8:   # ကမ္ဘာ့ | ငြိမ်းချမ်းရေး
+        if left.endswith("့") and not left.endswith(("တဲ့", "နဲ့", "လို့")) and len(left) <= 8:   # ကမ္ဘာ့ | ငြိမ်းချမ်းရေး (not "and"/"that"/"so")
             return True
         return False
 
