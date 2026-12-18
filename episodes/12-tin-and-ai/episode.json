@@ -1,0 +1,895 @@
+{
+ "id": "12-tin-and-ai",
+ "title": "The secret mineral behind the AI revolution",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "short_endcard_title": "The secret mineral behind AI",
+ "theme": "punch",
+ "author_intro": false,
+ "music": {
+  "style": "pulse",
+  "level_lufs": -27
+ },
+ "burn_english_long": true,
+ "subtitle_pop": true,
+ "subtitle_my_bold": true,
+ "subtitle_chunk": 30,
+ "subtitle_en_chunk": 42,
+ "subtitle_scale": 1.25,
+ "subtitle_my_scale": 1.9,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "view",
+   "kicker": "Myanmar · AI",
+   "title": "The *secret mineral* behind AI",
+   "bg": {
+    "src": "images/c_dc.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "The technology powering your AI might have a hidden environmental cost in Myanmar.",
+     "my": "သင်သုံးနေတဲ့ AI နောက်ကွယ်က နည်းပညာမှာ မြန်မာပြည်ရဲ့ မမြင်ရတဲ့ သဘာဝပတ်ဝန်းကျင် ကုန်ကျစရိတ် ရှိနေနိုင်ပါတယ်။"
+    }
+   ],
+   "chapter_label": "Intro"
+  },
+  {
+   "type": "view",
+   "kicker": "Inside every server",
+   "title": "A metal you never *see*",
+   "bg": {
+    "src": "images/c_pcb.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Every question you ask an AI is answered by servers in a data centre. And every server is held together by a metal few people think about: tin.",
+     "my": "AI ကို မေးတဲ့ မေးခွန်းတိုင်းကို ဒေတာစင်တာထဲက ဆာဗာတွေက ဖြေပေးပါတယ်။ ဆာဗာတိုင်းကို လူအများ သတိမထားမိတဲ့ သတ္တုတစ်မျိုးက ဆက်ကပ်ထားပါတယ် — အဲဒါကတော့ သံဖြူ ဖြစ်ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "3000 BC",
+   "title": "An *ancient* metal",
+   "bg": {
+    "src": "images/c_bronze.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "People have used tin for five thousand years. Mixed with copper, it made bronze. Today its most important job is inside electronics.",
+     "my": "လူတွေဟာ သံဖြူကို နှစ်ပေါင်း ငါးထောင်လောက် သုံးခဲ့ကြပါပြီ။ ကြေးနီနဲ့ ရောပြီး ကြေးဝါ (bronze) ကို ပြုလုပ်ခဲ့ကြပါတယ်။ ဒီနေ့မှာတော့ သံဖြူရဲ့ အရေးအကြီးဆုံး အလုပ်က အီလက်ထရောနစ် ပစ္စည်းတွေထဲမှာ ဖြစ်ပါတယ်။"
+    }
+   ],
+   "chapter_label": "Tin and AI"
+  },
+  {
+   "type": "view",
+   "kicker": "Solder",
+   "title": "The *glue* of electronics",
+   "bg": {
+    "src": "images/c_solder.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Tin melts at just 232 degrees Celsius. Mixed into solder, it joins chips and parts to circuit boards. About half of all the tin produced goes into solder.",
+     "my": "သံဖြူဟာ ၂၃၂ ဒီဂရီ စင်တီဂရိတ်မှာတင် အရည်ပျော်ပါတယ်။ ဂဟေအဖြစ် ရောစပ်ပြီး ချစ်ပ်တွေနဲ့ အစိတ်အပိုင်းတွေကို ဆားကစ်ဘုတ်ပေါ် ဆက်ပေးပါတယ်။ ထုတ်လုပ်သမျှ သံဖြူရဲ့ တစ်ဝက်လောက်ကို ဂဟေအတွက် သုံးပါတယ်။",
+     "say": "Tin melts at just two hundred and thirty-two degrees Celsius. Mixed into solder, it joins chips and parts to circuit boards. About half of all the tin produced goes into solder."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Data centres",
+   "title": "AI's growing *appetite*",
+   "bg": {
+    "src": "images/c_rack.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "AI runs in data centres, and they are growing fast. The International Energy Agency expects their electricity use to roughly double between 2024 and 2030, driven mostly by AI.",
+     "my": "AI ဟာ ဒေတာစင်တာတွေထဲမှာ အလုပ်လုပ်ပြီး ဒေတာစင်တာတွေဟာ မြန်မြန်ဆန်ဆန် ကြီးထွားနေပါတယ်။ နိုင်ငံတကာ စွမ်းအင်အေဂျင်စီ (IEA) က ၂၀၂၄ ကနေ ၂၀၃၀ ကြား သူတို့ရဲ့ လျှပ်စစ်သုံးစွဲမှုဟာ နှစ်ဆလောက် တိုးလာမယ်လို့ ခန့်မှန်းပါတယ်၊ အဓိက AI ကြောင့်ပါ။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "2024",
+   "title": "A *country-sized* demand",
+   "bg": {
+    "src": "images/c_dc2.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In 2024, data centres used about 415 terawatt-hours of electricity, around one and a half per cent of the world's total. Most of the growth is in the United States and China.",
+     "my": "၂၀၂၄ မှာ ဒေတာစင်တာတွေဟာ လျှပ်စစ် တီရာဝပ်နာရီ ၄၁၅ လောက် — ကမ္ဘာ့ စုစုပေါင်းရဲ့ ၁.၅ ရာခိုင်နှုန်းလောက် — သုံးခဲ့ပါတယ်။ တိုးလာမှု အများစုက အမေရိကန်နဲ့ တရုတ်မှာ ဖြစ်ပါတယ်။",
+     "say": "In 2024, data centres used about four hundred and fifteen terawatt-hours of electricity, around one and a half per cent of the world's total. Most of the growth is in the United States and China."
+    }
+   ],
+   "value": "415 TWh"
+  },
+  {
+   "type": "view",
+   "kicker": "AI servers",
+   "title": "More *tin* per machine",
+   "bg": {
+    "src": "images/c_gpu.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "AI servers pack more chips onto denser boards. Analysts at Fastmarkets expect AI to use about one in ten tonnes of solder tin by 2030, up from about one in twenty in 2026.",
+     "my": "AI ဆာဗာတွေဟာ ပိုသိပ်သည်းတဲ့ ဘုတ်တွေပေါ်မှာ ချစ်ပ်တွေ ပိုများများ တပ်ဆင်ထားပါတယ်။ Fastmarkets က ၂၀၂၆ မှာ ဂဟေသုံး သံဖြူ ၂၀ တန်မှာ ၁ တန်လောက်ကနေ ၂၀၃၀ မှာ ၁၀ တန်မှာ ၁ တန်လောက်အထိ AI က သုံးလာမယ်လို့ ခန့်မှန်းပါတယ်။",
+     "say": "AI servers pack more chips onto denser boards. Analysts at Fast markets expect AI to use about one in ten tonnes of solder tin by 2030, up from about one in twenty in 2026."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Cassiterite",
+   "title": "Where tin *begins*",
+   "bg": {
+    "src": "images/c_cass.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "All that tin starts as rock: a dark, heavy ore called cassiterite, mined mostly in a handful of countries.",
+     "my": "အဲဒီ သံဖြူအားလုံးဟာ ကျောက်တုံးကနေ စတင်ပါတယ် — ကက်ဆီတရိုက်လို့ ခေါ်တဲ့ အရောင်ရင့်ပြီး လေးလံတဲ့ သတ္တုရိုင်းပါ။ အဓိကအားဖြင့် နိုင်ငံ အနည်းငယ်မှာ တူးဖော်ပါတယ်။",
+     "say": "All that tin starts as rock: a dark, heavy ore called ka-sitter-ite, mined mostly in a handful of countries."
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "At its peak, Myanmar was the world's third-largest tin producer, after only China and Indonesia.",
+     "my": "အထွတ်အထိပ် ကာလမှာ မြန်မာဟာ တရုတ်နဲ့ အင်ဒိုနီးရှားပြီးရင် ကမ္ဘာ့ တတိယ အကြီးဆုံး သံဖြူထုတ်လုပ်သူ ဖြစ်ခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "Tin producers",
+   "title": "One of the *biggest*",
+   "focus": [
+    70,
+    -12,
+    130,
+    42
+   ],
+   "focus_v": [
+    88,
+    -12,
+    122,
+    40
+   ],
+   "zoom": 1.05,
+   "highlight": {
+    "China": "gold",
+    "Indonesia": "gold",
+    "Myanmar": "red"
+   },
+   "markers": [
+    {
+     "lon": 104,
+     "lat": 30,
+     "label": "China"
+    },
+    {
+     "lon": 113,
+     "lat": -1.5,
+     "label": "Indonesia"
+    },
+    {
+     "lon": 96.5,
+     "lat": 20.5,
+     "label": "Myanmar",
+     "dx": -20,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "Most of Myanmar's tin comes from the Wa hills, on the Chinese border, a region run by the United Wa State Army, an armed group with its own government.",
+     "my": "မြန်မာ့ သံဖြူ အများစုဟာ တရုတ်နယ်စပ်က ဝ တောင်တန်းတွေကနေ လာပါတယ်။ အဲဒီဒေသကို ကိုယ်ပိုင် အုပ်ချုပ်ရေး ရှိတဲ့ လက်နက်ကိုင်အဖွဲ့ ဝ ပြည်သွေးစည်းညီညွတ်ရေးတပ်မတော် (UWSA) က အုပ်ချုပ်ပါတယ်။",
+     "say": "Most of Myanmar's tin comes from the Wah hills, on the Chinese border, a region run by the United Wah State Army, an armed group with its own government."
+    }
+   ],
+   "kicker": "Wa State",
+   "title": "On the *Chinese border*",
+   "focus": [
+    91,
+    9,
+    106,
+    29
+   ],
+   "focus_v": [
+    92,
+    8,
+    104,
+    29
+   ],
+   "zoom": 1.06,
+   "highlight": {
+    "China": "gold"
+   },
+   "regions": {},
+   "markers": [
+    {
+     "lon": 99.17,
+     "lat": 22.17,
+     "label": "Wa State",
+     "dx": -18,
+     "color": "red",
+     "r": 16
+    }
+   ],
+   "chapter_label": "One mine in the Wa hills"
+  },
+  {
+   "type": "view",
+   "kicker": "Man Maw",
+   "title": "The *mega mine*",
+   "bg": {
+    "src": "images/c_wa.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Nearly all of it came from a single mine: Man Maw. In 2016, Reuters reported that the mine belonged to the Wa authorities and was worked by companies linked to the armed group's leaders.",
+     "my": "အဲဒီ သံဖြူ အားလုံးနီးပါးဟာ မန်မော် ဆိုတဲ့ သတ္တုတွင်း တစ်ခုတည်းကနေ ထွက်ခဲ့ပါတယ်။ ၂၀၁၆ မှာ ရိုက်တာ သတင်းဌာနက အဲဒီ သတ္တုတွင်းဟာ ဝ အာဏာပိုင်တွေ ပိုင်ဆိုင်ပြီး လက်နက်ကိုင်အဖွဲ့ ခေါင်းဆောင်တွေနဲ့ ဆက်စပ်တဲ့ ကုမ္ပဏီတွေက လုပ်ကိုင်တယ်လို့ ဖော်ပြခဲ့ပါတယ်။",
+     "say": "Nearly all of it came from a single mine: Mahn Maw. In 2016, Reuters reported that the mine belonged to the Wah authorities and was worked by companies linked to the armed group's leaders."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Sanctions",
+   "title": "A *sanctioned* supplier",
+   "bg": {
+    "src": "images/c_wa2.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In 2003, the United States sanctioned the United Wa State Army over alleged drug trafficking. Wa leaders dismissed the Reuters report as political slander.",
+     "my": "၂၀၀၃ မှာ အမေရိကန်က မူးယစ်ဆေးဝါး ရောင်းဝယ်မှု စွပ်စွဲချက်နဲ့ UWSA ကို ပိတ်ဆို့အရေးယူခဲ့ပါတယ်။ ဝ ခေါင်းဆောင်တွေကတော့ ရိုက်တာ သတင်းကို နိုင်ငံရေး အသရေဖျက်မှုလို့ ပယ်ချခဲ့ပါတယ်။",
+     "say": "In 2003, the United States sanctioned the United Wah State Army over alleged drug trafficking. Wah leaders dismissed the Reuters report as political slander."
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "The ore crosses into China's Yunnan province, where smelters buy most of it. In its peak years, Myanmar supplied more than ninety per cent of China's tin ore imports.",
+     "my": "သတ္တုရိုင်းတွေဟာ တရုတ်ပြည် ယူနန်ပြည်နယ်ထဲ ဖြတ်ကျော် ရောက်ရှိပြီး အများစုကို ကျိုချက်စက်ရုံတွေက ဝယ်ယူပါတယ်။ အထွတ်အထိပ် နှစ်တွေမှာ တရုတ်ရဲ့ သံဖြူသတ္တုရိုင်း တင်သွင်းမှု ၉၀ ရာခိုင်နှုန်းကျော်ကို မြန်မာက ပေးသွင်းခဲ့ပါတယ်။",
+     "say": "The ore crosses into China's Yoon-nan province, where smelters buy most of it. In its peak years, Myanmar supplied more than ninety per cent of China's tin ore imports."
+    }
+   ],
+   "kicker": "The supply chain",
+   "title": "Into *China*",
+   "focus": [
+    92,
+    12,
+    126,
+    32
+   ],
+   "focus_v": [
+    94,
+    6,
+    124,
+    36
+   ],
+   "zoom": 1.05,
+   "highlight": {
+    "Myanmar": "red",
+    "China": "gold"
+   },
+   "arcs": [
+    {
+     "from": [
+      99.17,
+      22.17
+     ],
+     "to": [
+      103.15,
+      23.36
+     ],
+     "color": "white"
+    },
+    {
+     "from": [
+      103.15,
+      23.36
+     ],
+     "to": [
+      120.97,
+      24.8
+     ],
+     "color": "white"
+    }
+   ],
+   "markers": [
+    {
+     "lon": 99.17,
+     "lat": 22.17,
+     "label": "Wa State",
+     "dx": -18,
+     "color": "red"
+    },
+    {
+     "lon": 103.15,
+     "lat": 23.36,
+     "label": "Yunnan smelters",
+     "dy": 46
+    },
+    {
+     "lon": 120.97,
+     "lat": 24.8,
+     "label": "Solder makers",
+     "dx": -18,
+     "dy": 50
+    }
+   ],
+   "chapter_label": "From the Wa hills to your phone"
+  },
+  {
+   "type": "view",
+   "kicker": "Yunnan Tin",
+   "title": "The world's biggest *producer*",
+   "bg": {
+    "src": "images/c_smelter.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In 2016, Yunnan Tin, the world's largest tin producer, estimated that about a third of the tin it used came from the Wa mine: at least sixteen thousand five hundred tonnes a year.",
+     "my": "၂၀၁၆ မှာ ကမ္ဘာ့ အကြီးဆုံး သံဖြူထုတ်လုပ်သူ Yunnan Tin က သူတို့သုံးတဲ့ သံဖြူရဲ့ သုံးပုံတစ်ပုံလောက် — တစ်နှစ်ကို အနည်းဆုံး တန်ချိန် ၁၆,၅၀၀ — ဟာ ဝ သတ္တုတွင်းကနေ လာတယ်လို့ ခန့်မှန်းခဲ့ပါတယ်။",
+     "say": "In 2016, Yoon-nan Tin, the world's largest tin producer, estimated that about a third of the tin it used came from the Wah mine: at least sixteen thousand five hundred tonnes a year."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Mixed and melted",
+   "title": "Impossible to *trace*",
+   "bg": {
+    "src": "images/c_ingot.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "There, Wa tin is mixed with metal from other mines and cast into ingots. After that, no one can say which shipment came from Myanmar.",
+     "my": "အဲဒီမှာ ဝ သံဖြူကို တခြား သတ္တုတွင်းတွေက သတ္တုနဲ့ ရောပြီး အချောင်းတွေ သွန်းလုပ်ပါတယ်။ အဲဒီနောက်မှာတော့ ဘယ်ကုန်တင်ပို့မှုက မြန်မာက လာသလဲဆိုတာ ဘယ်သူမှ မပြောနိုင်တော့ပါဘူး။",
+     "say": "There, Wah tin is mixed with metal from other mines and cast into ingots. After that, no one can say which shipment came from Myanmar."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "2016",
+   "title": "More than *500 companies*",
+   "bg": {
+    "src": "images/c_solderwire.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Reuters found more than five hundred US-listed companies whose suppliers were linked to the mine, including suppliers listed by Apple. Apple said suppliers that break its rules are removed.",
+     "my": "ရိုက်တာက အဲဒီ သတ္တုတွင်းနဲ့ ချိတ်ဆက်နေတဲ့ ပေးသွင်းသူတွေ ရှိတဲ့ အမေရိကန် စတော့ဈေးကွက်ဝင် ကုမ္ပဏီ ၅၀၀ ကျော်ကို တွေ့ခဲ့ပါတယ် — Apple စာရင်းထဲက ပေးသွင်းသူတွေလည်း ပါပါတယ်။ စည်းမျဉ်း ချိုးဖောက်တဲ့ ပေးသွင်းသူတွေကို ဖယ်ရှားတယ်လို့ Apple က ပြောပါတယ်။"
+    }
+   ],
+   "value": "500+"
+  },
+  {
+   "type": "view",
+   "kicker": "Today",
+   "title": "Inside the *AI boom*",
+   "bg": {
+    "src": "images/c_chip.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "No one can say how much Myanmar tin is inside any one AI server. But the chain runs from these hills, through smelters and solder makers, to the factories that build the world's electronics.",
+     "my": "AI ဆာဗာ တစ်လုံးထဲမှာ မြန်မာ သံဖြူ ဘယ်လောက် ပါလဲဆိုတာ ဘယ်သူမှ မပြောနိုင်ပါဘူး။ ဒါပေမဲ့ ကွင်းဆက်ဟာ ဒီတောင်တန်းတွေကနေ ကျိုချက်စက်ရုံ၊ ဂဟေထုတ်လုပ်သူတွေကို ဖြတ်ပြီး ကမ္ဘာ့ အီလက်ထရောနစ် စက်ရုံတွေအထိ ရောက်ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "April 2023",
+   "title": "A price *jump*",
+   "bg": {
+    "src": "images/c_ingot.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In April 2023, the Wa authorities announced they would stop all mining from August. On the news, the price of tin jumped by as much as eleven per cent.",
+     "my": "၂၀၂၃ ဧပြီလမှာ ဩဂုတ်လကစပြီး သတ္တုတူးဖော်ရေး အားလုံး ရပ်မယ်လို့ ဝ အာဏာပိုင်တွေ ကြေညာခဲ့ပါတယ်။ ဒီသတင်းကြောင့် သံဖြူဈေးဟာ ၁၁ ရာခိုင်နှုန်းအထိ ခုန်တက်သွားခဲ့ပါတယ်။",
+     "say": "In April 2023, the Wah authorities announced they would stop all mining from August. On the news, the price of tin jumped by as much as eleven per cent."
+    }
+   ],
+   "value": "+11%",
+   "chapter_label": "One mine moved the world"
+  },
+  {
+   "type": "view",
+   "kicker": "1 August 2023",
+   "title": "The mine *stops*",
+   "bg": {
+    "src": "images/c_wa.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "In August 2023, the Wa authorities halted all mining. They said years of wasteful mining had to end, to protect what was left and the environment.",
+     "my": "၂၀၂၃ ဩဂုတ်လမှာ ဝ အာဏာပိုင်တွေက သတ္တုတူးဖော်ရေး အားလုံးကို ရပ်ဆိုင်းခဲ့ပါတယ်။ နှစ်ပေါင်းများစွာ ဖြုန်းတီးခဲ့တဲ့ တူးဖော်မှုကို အဆုံးသတ်ပြီး ကျန်ရှိတဲ့ သယံဇာတနဲ့ သဘာဝပတ်ဝန်းကျင်ကို ကာကွယ်ဖို့ လို့ ဆိုပါတယ်။",
+     "say": "In August 2023, the Wah authorities halted all mining. They said years of wasteful mining had to end, to protect what was left and the environment."
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "The International Tin Association estimated the halt took about a tenth of the world's tin ore supply off the market. Myanmar's shipments to China fell by about three quarters.",
+     "my": "ဒီရပ်ဆိုင်းမှုကြောင့် ကမ္ဘာ့ သံဖြူသတ္တုရိုင်း ထောက်ပံ့မှုရဲ့ ဆယ်ပုံတစ်ပုံလောက် ဈေးကွက်ထဲက ပျောက်သွားတယ်လို့ နိုင်ငံတကာ သံဖြူအသင်းက ခန့်မှန်းပါတယ်။ မြန်မာက တရုတ်ကို တင်ပို့မှုဟာ လေးပုံသုံးပုံလောက် ကျဆင်းသွားပါတယ်။"
+    }
+   ],
+   "kicker": "Global shock",
+   "title": "A tenth of world *supply*",
+   "focus": [
+    -170,
+    -50,
+    190,
+    72
+   ],
+   "focus_v": [
+    60,
+    -40,
+    150,
+    55
+   ],
+   "zoom": 1.04,
+   "highlight": {
+    "Myanmar": "red"
+   },
+   "markers": [
+    {
+     "lon": 97.5,
+     "lat": 22.0,
+     "label": "-10%",
+     "dx": 20,
+     "color": "red",
+     "r": 16
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "January 2026",
+   "title": "A *record* price",
+   "bg": {
+    "src": "images/c_dc2.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "As AI data centres kept growing, tin hit a record of more than fifty-three thousand dollars a tonne in January 2026.",
+     "my": "AI ဒေတာစင်တာတွေ ဆက်ကြီးထွားလာတာနဲ့အမျှ ၂၀၂၆ ဇန်နဝါရီမှာ သံဖြူဈေးဟာ တစ်တန်ကို ဒေါ်လာ ၅၃,၀၀၀ ကျော်နဲ့ စံချိန်တင်ခဲ့ပါတယ်။"
+    }
+   ],
+   "value": "$53,000"
+  },
+  {
+   "type": "view",
+   "kicker": "2025–2026",
+   "title": "A slow *restart*",
+   "bg": {
+    "src": "images/c_wa.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Man Maw is slowly restarting. But Crisis Group reports that its deepest, richest seams have been flooded since 2023, and output is still well below what it was.",
+     "my": "မန်မော် သတ္တုတွင်း ဖြည်းဖြည်းချင်း ပြန်လည် စတင်နေပါပြီ။ ဒါပေမဲ့ အနက်ဆုံး၊ အကောင်းဆုံး သတ္တုကြောတွေဟာ ၂၀၂၃ ကတည်းက ရေလွှမ်းနေပြီး ထွက်ရှိမှုဟာ အရင်ကထက် အများကြီး နည်းနေသေးတယ်လို့ Crisis Group က ဖော်ပြပါတယ်။",
+     "say": "Mahn Maw is slowly restarting. But Crisis Group reports that its deepest, richest seams have been flooded since 2023, and output is still well below what it was."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Downstream",
+   "title": "Into the *Mekong*",
+   "bg": {
+    "src": "images/c_mekong.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Crisis Group reports that leaching at Man Maw has affected streams that feed the Mekong river system, raising alarm downstream in Thailand.",
+     "my": "မန်မော်က သတ္တုစစ်ထုတ်မှုတွေဟာ မဲခေါင်မြစ်ကို စီးဝင်တဲ့ ချောင်းတွေကို ထိခိုက်စေပြီး မြစ်အောက်ပိုင်း ထိုင်းနိုင်ငံမှာ စိုးရိမ်မှုတွေ ဖြစ်စေတယ်လို့ Crisis Group က ဖော်ပြပါတယ်။",
+     "say": "Crisis Group reports that leaching at Mahn Maw has affected streams that feed the Mekong river system, raising alarm downstream in Thailand."
+    }
+   ],
+   "chapter_label": "The hidden cost"
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "Far to the south, in Tanintharyi, a tin boom took hold after the 2021 military coup.",
+     "my": "တောင်ဘက် အစွန်က တနင်္သာရီ ဒေသမှာတော့ ၂၀၂၁ စစ်အာဏာသိမ်းပြီးနောက် သံဖြူ တူးဖော်မှု အရှိန်အဟုန်နဲ့ တိုးလာခဲ့ပါတယ်။",
+     "say": "Far to the south, in Ta-nin-tha-ree, a tin boom took hold after the 2021 military coup."
+    }
+   ],
+   "kicker": "Tanintharyi",
+   "title": "A tin *rush* in the south",
+   "focus": [
+    91,
+    8,
+    106,
+    29
+   ],
+   "focus_v": [
+    94,
+    7,
+    103,
+    21
+   ],
+   "zoom": 1.06,
+   "highlight": {
+    "Myanmar": "#3a4d66"
+   },
+   "regions": {
+    "Tanintharyi": "red"
+   },
+   "markers": [
+    {
+     "lon": 98.2,
+     "lat": 14.08,
+     "label": "Dawei",
+     "dx": -18
+    },
+    {
+     "lon": 98.64,
+     "lat": 9.96,
+     "label": "Ranong (Thailand)",
+     "dx": 18
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Nearly 70 mines",
+   "title": "Almost none *licensed*",
+   "bg": {
+    "src": "images/c_tani.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Using satellite images and local reporting, Dawei Watch and Lighthouse Reports found nearly seventy tin mines there. Almost none of them has a licence or registration.",
+     "my": "ဂြိုဟ်တုဓာတ်ပုံတွေနဲ့ ဒေသခံ သတင်းယူမှုတွေ သုံးပြီး ထားဝယ်ဝေါ့ချ် (Dawei Watch) နဲ့ Lighthouse Reports က အဲဒီမှာ သံဖြူတွင်း ၇၀ နီးပါးကို တွေ့ရှိခဲ့ပါတယ်။ အားလုံးနီးပါးမှာ လိုင်စင်ရော မှတ်ပုံတင်ပါ မရှိပါဘူး။",
+     "say": "Using satellite images and local reporting, Da-way Watch and Lighthouse Reports found nearly seventy tin mines there. Almost none of them has a licence or registration."
+    }
+   ],
+   "value": "≈70"
+  },
+  {
+   "type": "view",
+   "kicker": "Satellite analysis",
+   "title": "Forests *gone*",
+   "bg": {
+    "src": "images/c_forest.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Inside the mapped mine areas, 4,566 hectares of forest were lost between 2011 and 2025: more than six thousand football pitches. Nearly half of it went after 2021.",
+     "my": "မြေပုံဆွဲထားတဲ့ သတ္တုတွင်း နယ်မြေတွေထဲမှာ ၂၀၁၁ ကနေ ၂၀၂၅ အတွင်း သစ်တော ဟက်တာ ၄,၅၆၆ ပျောက်ဆုံးခဲ့ပါတယ် — ဘောလုံးကွင်း ၆,၀၀၀ ကျော်စာ ဖြစ်ပါတယ်။ အဲဒီထဲက တစ်ဝက်နီးပါးဟာ ၂၀၂၁ နောက်ပိုင်းမှာ ပျောက်ဆုံးခဲ့တာပါ။",
+     "say": "Inside the mapped mine areas, four thousand five hundred and sixty-six hectares of forest were lost between 2011 and 2025: more than six thousand football pitches. Nearly half of it went after 2021."
+    }
+   ],
+   "value": "4,566 ha"
+  },
+  {
+   "type": "view",
+   "kicker": "Protected forests",
+   "title": "Even where it is *protected*",
+   "bg": {
+    "src": "images/c_tanip.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Reporters found tin mines even inside protected forests, including the proposed Tanintharyi National Park, home to Asian elephants, Malayan tapirs and leopards.",
+     "my": "အာရှဆင်၊ မလေး တာပီယာ (Malayan tapir) နဲ့ ကျားသစ်တွေ နေထိုင်ရာ အဆိုပြုထားတဲ့ တနင်္သာရီ အမျိုးသား ဥယျာဉ် အပါအဝင် ကာကွယ်ထားတဲ့ သစ်တောတွေထဲမှာတောင် သံဖြူတွင်းတွေကို သတင်းထောက်တွေ တွေ့ခဲ့ပါတယ်။",
+     "say": "Reporters found tin mines even inside protected forests, including the proposed Ta-nin-tha-ree National Park, home to Asian elephants, Malayan tapirs and leopards."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Rivers",
+   "title": "Fewer *fish*",
+   "bg": {
+    "src": "images/c_river.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Fishers and farmers told Dawei Watch that fish catches, soil quality and wildlife have all fallen as the mines spread, and the rivers carry the damage on into Thailand.",
+     "my": "သတ္တုတွင်းတွေ ပြန့်ပွားလာတာနဲ့အမျှ ငါးဖမ်းရမှု၊ မြေဆီလွှာ အရည်အသွေးနဲ့ တောရိုင်းတိရစ္ဆာန်တွေ လျော့နည်းလာတယ်လို့ တံငါသည်တွေ၊ လယ်သမားတွေက ထားဝယ်ဝေါ့ချ်ကို ပြောပါတယ်။ ထိခိုက်မှုတွေကို မြစ်တွေက ထိုင်းနိုင်ငံအထိ သယ်ဆောင်သွားပါတယ်။",
+     "say": "Fishers and farmers told Da-way Watch that fish catches, soil quality and wildlife have all fallen as the mines spread, and the rivers carry the damage on into Thailand."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Local people",
+   "title": "Not just a *market*",
+   "bg": {
+    "src": "images/c_river.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "For the people who live here, tin is not a price on a screen. It is the river they fish in and the land they farm.",
+     "my": "ဒီမှာ နေထိုင်တဲ့ လူတွေအတွက် သံဖြူဆိုတာ ဖန်သားပြင်ပေါ်က ဈေးနှုန်း တစ်ခု မဟုတ်ပါဘူး။ သူတို့ ငါးဖမ်းတဲ့ မြစ်၊ သူတို့ စိုက်ပျိုးတဲ့ မြေ ဖြစ်ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Heinda mine, 2017",
+   "title": "No *clean water*",
+   "bg": {
+    "src": "images/c_river2.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "It is not new. In 2017, a Thai human rights panel visiting the Heinda tin mine found more than five hundred villagers without clean, safe water, which they blamed on waste from the mine.",
+     "my": "ဒါဟာ အသစ်မဟုတ်ပါဘူး။ ၂၀၁၇ မှာ ဟိန္ဒါ သံဖြူတွင်းကို သွားရောက်ခဲ့တဲ့ ထိုင်း လူ့အခွင့်အရေး ကော်မရှင် အဖွဲ့က ရွာသား ၅၀၀ ကျော် သန့်ရှင်းဘေးကင်းတဲ့ ရေ မရနိုင်တာကို တွေ့ခဲ့ပါတယ်။ ရွာသားတွေက သတ္တုတွင်းက စွန့်ပစ်ပစ္စည်းတွေကို အပြစ်တင်ကြပါတယ်။",
+     "say": "It is not new. In 2017, a Thai human rights panel visiting the Hayn-da tin mine found more than five hundred villagers without clean, safe water, which they blamed on waste from the mine."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Ranong",
+   "title": "Through *Thailand*",
+   "bg": {
+    "src": "images/c_ranong.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "The ore leaves through Thailand. Thai companies bring it in through private ports in Ranong and help arrange the paperwork, before it is shipped on to China.",
+     "my": "သတ္တုရိုင်းတွေဟာ ထိုင်းနိုင်ငံကို ဖြတ်ပြီး ထွက်သွားပါတယ်။ ထိုင်း ကုမ္ပဏီတွေက ရနောင်းက ပုဂ္ဂလိက ဆိပ်ကမ်းတွေကနေ တင်သွင်းပြီး စာရွက်စာတမ်းတွေ စီစဉ်ပေးကာ တရုတ်ကို ဆက်ပို့ပါတယ်။",
+     "say": "The ore leaves through Thailand. Thai companies bring it in through private ports in Ra-nong and help arrange the paperwork, before it is shipped on to China."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "2026",
+   "title": "Speeding *up*",
+   "bg": {
+    "src": "images/c_ranong2.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "And the trade is speeding up. In the first nine months of 2026 alone, the ore crossing three checkpoints next to Tanintharyi made up almost a third of all the tin ore Thailand has imported from southern Myanmar since the coup.",
+     "my": "ဒီကုန်သွယ်မှုဟာ ပိုမြန်လာနေပါတယ်။ ၂၀၂၆ ပထမ ကိုးလတည်းမှာပဲ တနင်္သာရီနဲ့ ကပ်လျက် ဂိတ် သုံးခုကို ဖြတ်ခဲ့တဲ့ သတ္တုရိုင်းဟာ အာဏာသိမ်းပြီးကတည်းက ထိုင်းက မြန်မာ တောင်ပိုင်းကနေ တင်သွင်းခဲ့သမျှ သံဖြူသတ္တုရိုင်းရဲ့ သုံးပုံတစ်ပုံနီးပါး ရှိခဲ့ပါတယ်။",
+     "say": "And the trade is speeding up. In the first nine months of 2026 alone, the ore crossing three checkpoints next to Ta-nin-tha-ree made up almost a third of all the tin ore Thailand has imported from southern Myanmar since the coup."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "A war economy",
+   "title": "Who *profits*",
+   "bg": {
+    "src": "images/c_forest2.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "The mines sit in areas held by different armed groups, and each of them seeks to profit by taxing the mines and the trucks that carry the ore.",
+     "my": "သတ္တုတွင်းတွေဟာ လက်နက်ကိုင်အဖွဲ့ အမျိုးမျိုး ထိန်းချုပ်တဲ့ နယ်မြေတွေထဲမှာ ရှိပြီး အဖွဲ့တိုင်းက သတ္တုတွင်းတွေနဲ့ သတ္တုရိုင်း သယ်တဲ့ ကားတွေဆီက အခွန်ကောက်ပြီး အကျိုးအမြတ် ရှာကြပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Not only tin",
+   "title": "Minerals and *war*",
+   "bg": {
+    "src": "images/c_wa.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Tin is only one piece. Crisis Group says gold, jade and rare earths also give Myanmar's military and armed groups money and power, tying the civil war to global supply chains.",
+     "my": "သံဖြူဟာ တစ်စိတ်တစ်ပိုင်းသာ ဖြစ်ပါတယ်။ ရွှေ၊ ကျောက်စိမ်းနဲ့ ရှားပါးမြေသတ္တုတွေကလည်း မြန်မာ့ စစ်တပ်နဲ့ လက်နက်ကိုင်အဖွဲ့တွေကို ငွေနဲ့ အာဏာ ပေးပြီး ပြည်တွင်းစစ်ကို ကမ္ဘာ့ ထောက်ပံ့ရေး ကွင်းဆက်တွေနဲ့ ချိတ်ဆက်ပေးနေတယ်လို့ Crisis Group က ဆိုပါတယ်။"
+    }
+   ],
+   "chapter_label": "Who is responsible?"
+  },
+  {
+   "type": "view",
+   "kicker": "The rules",
+   "title": "Gaps in the *rules*",
+   "bg": {
+    "src": "images/c_pcb2.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Europe's conflict-minerals rules cover raw metal, not finished goods like phones or servers. China's guidelines are voluntary. Thailand has proposed an origin rule from January 2027.",
+     "my": "ဥရောပရဲ့ ပဋိပက္ခ သတ္တု စည်းမျဉ်းတွေဟာ သတ္တုကုန်ကြမ်းကိုပဲ ထိန်းချုပ်ပြီး ဖုန်း၊ ဆာဗာလို ကုန်ချောတွေကို မထိန်းချုပ်ပါဘူး။ တရုတ်ရဲ့ လမ်းညွှန်ချက်တွေက မဖြစ်မနေ လိုက်နာရတာ မဟုတ်ပါဘူး။ ထိုင်းက ၂၀၂၇ ဇန်နဝါရီကစပြီး မူလအရင်းအမြစ် စည်းမျဉ်း တစ်ခု အဆိုပြုထားပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "A small step",
+   "title": "Asking *questions*",
+   "bg": {
+    "src": "images/c_smelter.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Some Chinese smelters have started asking for papers showing where ore comes from and how it was mined.",
+     "my": "တရုတ် ကျိုချက်စက်ရုံ တချို့က သတ္တုရိုင်း ဘယ်ကလာလဲ၊ ဘယ်လို တူးဖော်ခဲ့လဲဆိုတဲ့ စာရွက်စာတမ်းတွေ တောင်းဆိုလာကြပါပြီ။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Your turn",
+   "title": "The cost of a *question*",
+   "bg": {
+    "src": "images/c_dc.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "AI can do a lot of good. But it is built from real materials, dug from real places, and the people who live there pay part of the price.",
+     "my": "AI ဟာ ကောင်းကျိုး အများကြီး ပေးနိုင်ပါတယ်။ ဒါပေမဲ့ အဲဒါကို တကယ့် နေရာတွေကနေ တူးဖော်ထားတဲ့ တကယ့် ပစ္စည်းတွေနဲ့ တည်ဆောက်ထားပြီး အဲဒီမှာ နေထိုင်တဲ့ လူတွေက ကုန်ကျစရိတ်ရဲ့ တစ်စိတ်တစ်ပိုင်းကို ပေးဆပ်နေရပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Myanmar · AI",
+   "title": "Remember where it *comes from*",
+   "bg": {
+    "src": "images/c_pcb.jpg",
+    "dim": 0,
+    "clean": true
+   },
+   "lines": [
+    {
+     "en": "Next time you ask an AI a question, remember the path: a data centre, a circuit board, a drop of solder, and perhaps a hillside in Myanmar.",
+     "my": "နောက်တစ်ခါ AI ကို မေးခွန်း မေးတဲ့အခါ ဒီလမ်းကြောင်းကို သတိရပါ — ဒေတာစင်တာ၊ ဆားကစ်ဘုတ်၊ ဂဟေ တစ်စက်နဲ့ မြန်မာပြည်က တောင်စောင်း တစ်ခု ဖြစ်နိုင်ပါတယ်။"
+    }
+   ],
+   "chapter_label": "Remember"
+  }
+ ],
+ "shorts": [],
+ "thumbnail": {
+  "bg": {
+   "src": "images/c_tani.jpg",
+   "pos": "center"
+  },
+  "kicker": "Myanmar · AI",
+  "text": "The secret mineral|behind AI",
+  "size": 112
+ },
+ "sources": [
+  "International Crisis Group, How Critical Minerals Link Myanmar's Civil War to the World (visual investigation, 10 September 2026), tin chapter: https://www.crisisgroup.org/visual-explainers/critical-minerals-myanmar/tin/",
+  "Reuters, For Apple and others, tin supply chain has ties to rebel-held Myanmar mine (29 November 2016).",
+  "Mongabay, Lighthouse Reports and Dawei Watch, Thai companies help funnel Myanmar's conflict tin to China despite mounting environmental costs (December 2026): https://news.mongabay.com/2026/12/thai-companies-help-funnel-myanmars-conflict-tin-to-china-despite-mounting-environmental-costs/",
+  "Lighthouse Reports, Forest Fraud: The Conflict Tin Corridor: https://www.lighthousereports.com/investigation/forest-fraud-the-conflict-tin-corridor/",
+  "International Energy Agency, Energy and AI (April 2025): https://www.iea.org/reports/energy-and-ai",
+  "Fastmarkets, AI hardware demand increases tin's exposure to supply disruption: https://www.fastmarkets.com/insights/ai-hardware-demand-increases-tins-exposure-to-supply-disruption/",
+  "International Tin Association and Mining.com on the 2023 Wa State mining halt; The Nation (Thailand, 2017) on the Heinda mine.",
+  "Wikipedia: Tin; Wa State; Tanintharyi National Park.",
+  "Full claim-by-claim fact check with links: RESEARCH.md in the project files.",
+  "Photos: Wikimedia Commons, each with its author and licence (images/CREDITS.md)."
+ ],
+ "upload": {
+  "titles": [
+   "The Secret Mineral Behind the AI Revolution (and Its Hidden Cost in Myanmar)",
+   "Your AI Runs on Tin. Here's Where It Comes From",
+   "How One Mine in Myanmar Moved the World Tin Price, and What It Costs"
+  ],
+  "description": "Every AI server is held together by solder, and solder is mostly tin. At its peak, Myanmar was the world's third-largest tin producer, almost all of it from one mine in Wa State run by an armed group. We follow the tin from the Wa hills to smelters in Yunnan and into the world's electronics, see how one mine's halt moved world prices, and visit Tanintharyi, where an unlicensed tin rush since the 2021 coup is cutting forests and fouling rivers.\n\nYOUR TURN: did you know your AI depends on tin? Tell us in the comments.\n\nEnglish narration · မြန်မာစာတန်းထိုး (Burmese subtitles)",
+  "footer": "Narration: AI voice. Music: original. Photos: Wikimedia Commons, each with its author and licence.",
+  "tags": [
+   "tin",
+   "Myanmar",
+   "AI",
+   "data centres",
+   "data centers",
+   "solder",
+   "supply chain",
+   "Wa State",
+   "Man Maw",
+   "Tanintharyi",
+   "conflict minerals",
+   "critical minerals",
+   "environment",
+   "Yunnan Tin",
+   "Ranong",
+   "mining"
+  ],
+  "hashtags": [
+   "#Myanmar",
+   "#AI",
+   "#Tin",
+   "#CriticalMinerals",
+   "#Environment"
+  ]
+ }
+}

@@ -625,7 +625,8 @@ def _merc(lon, lat):
 
 def world_svg(s, W, H):
     """A full-frame world map (Mercator, cropped to s['focus'] = lon0, lat0, lon1, lat1 and scaled to cover the frame).
-    highlight: {country: colour name}; markers: [{lon, lat, label, color}]; arcs: [{from: [lon, lat], to: [lon, lat]}]."""
+    highlight: {country: colour name}; markers: [{lon, lat, label, color}]; arcs: [{from: [lon, lat], to: [lon, lat]}];
+    regions: {Myanmar state/region: colour name} draws Myanmar's internal borders and fills the named ones."""
     C = COLORS
     pal = {"gold": C["gold"], "red": "#ef4b4b", "teal": "#3ad1c1", "blue": "#58a6ff", "white": "#ffffff"}
     lon0, lat0, lon1, lat1 = s.get("focus") or (-170, -56, 190, 76)
@@ -652,6 +653,19 @@ def world_svg(s, W, H):
                        f"stroke='#0b1520' stroke-width='1.2'/>")
         else:
             base.append(f"<path d='{d}' fill='#3a4d66' stroke='#5a6f8a' stroke-width='1'/>")
+    if s.get("regions") is not None:   # Myanmar's states and regions on top: named ones filled, the rest outlined
+        rg = s["regions"]
+        for f in json.load(open(HERE / "data" / "myanmar_regions.geojson"))["features"]:
+            g = f["geometry"]
+            polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+            d = "".join("M" + "L".join("%.1f,%.1f" % P(*c) for c in ring) + "Z" for poly in polys for ring in poly)
+            n = f["properties"]["name"]
+            if n in rg:
+                col = pal.get(rg[n], rg[n])
+                top.append(f"<path class='whl' style='--d:{.35 + list(rg).index(n) * .25:.2f}s;--c:{col}' d='{d}' fill='{col}' "
+                           f"stroke='#0b1520' stroke-width='2'/>")
+            else:
+                top.append(f"<path d='{d}' fill='none' stroke='rgba(11,21,32,.55)' stroke-width='1.5'/>")
     arcs = []
     for i, a in enumerate(s.get("arcs", [])):
         (ax, ay), (bx, by) = P(*a["from"]), P(*a["to"])
