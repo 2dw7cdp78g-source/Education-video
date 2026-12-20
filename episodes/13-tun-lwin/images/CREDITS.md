@@ -25,7 +25,6 @@ No freely licensed photo of Dr. Tun Lwin is on Wikimedia Commons, so he is not p
 - `images/c_sat0501.jpg`: Nargis 2008-05-01 0440Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-01_0440Z.jpg
 - `images/c_sat0502.jpg`: Nargis 2008-05-02 0645Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-02_0645Z.jpg
 - `images/c_screen.jpg`: Stevenson screen exterior.JPG by CambridgeBayWeather, Public domain, https://commons.wikimedia.org/wiki/File:Stevenson_screen_exterior.JPG
-- `images/c_shop.jpg`: Cyclone Nargis (10690810694).jpg by Marianne Jago/AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690810694).jpg
 - `images/c_tents.jpg`: Cyclone Nargis (10690825034).jpg by Marianne Jago/AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690825034).jpg
 - `images/c_thanshwe.jpg`: Than Shwe 2010-10-11.jpg by Government of Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Than_Shwe_2010-10-11.jpg
 - `images/c_village.jpg`: Pathein and Irrawaddy Delta scenery 06.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pathein_and_Irrawaddy_Delta_scenery_06.jpg

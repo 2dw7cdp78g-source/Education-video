@@ -928,7 +928,7 @@
   {
    "type": "view",
    "kicker": "2015",
-   "title": "Nargis and *me*",
+   "title": "*Nargis* and I",
    "bg": {
     "src": "images/c_cart.jpg",
     "dim": 0,
@@ -986,11 +986,11 @@
    "kicker": "May 2023",
    "title": "Storms *still come*",
    "bg": {
-    "src": "images/c_shop.jpg",
+    "src": "images/c_village.jpg",
     "dim": 0,
     "clean": true,
-    "credit": "Marianne Jago/AusAID / CC BY 2.0 (Wikimedia Commons)",
-    "credit_full": "Cyclone Nargis (10690810694).jpg by Marianne Jago/AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690810694).jpg"
+    "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Pathein and Irrawaddy Delta scenery 06.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pathein_and_Irrawaddy_Delta_scenery_06.jpg"
    },
    "lines": [
     {
@@ -1045,7 +1045,7 @@
  "shorts": [],
  "thumbnail": {
   "bg": {
-   "src": "images/c_sat0502.jpg",
+   "src": "images/c_palms.jpg",
    "pos": "center"
   },
   "kicker": "Myanmar · Cyclone Nargis 2008",

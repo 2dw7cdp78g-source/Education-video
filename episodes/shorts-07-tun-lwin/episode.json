@@ -117,7 +117,7 @@
     "src": "../13-tun-lwin/images/c_laputta.jpg",
     "dim": 0,
     "clean": true,
-    "pos": "right",
+    "pos": "30% center",
     "credit": "Phyo WP / CC BY-SA 4.0 (Wikimedia Commons)",
     "credit_full": "Laputta, Myanmar.jpg by Phyo WP, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Laputta,_Myanmar.jpg"
    },
@@ -324,7 +324,7 @@
     "src": "../13-tun-lwin/images/c_hluttaw.jpg",
     "dim": 0,
     "clean": true,
-    "pos": "right",
+    "pos": "left center",
     "credit": "Zawzawaungthwin / CC0 (Wikimedia Commons)",
     "credit_full": "Pyidaungsu Hluttaw Building Naypyidaw 2026.jpg by Zawzawaungthwin, CC0, https://commons.wikimedia.org/wiki/File:Pyidaungsu_Hluttaw_Building_Naypyidaw_2026.jpg"
    },
