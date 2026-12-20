@@ -39,6 +39,7 @@ def narrate(lines, scene_of, chapter_scenes, cfg, out_wav):
         lang = cfg.get("lang", lang)
     lead = cfg.get("lead", 0.6)
     sr, chunks, times, t = 24000, [], [], lead
+    segs = []   # per line: where the voice is actually speaking, as (start, end) seconds from the line's start
     chunks.append(np.zeros(int(sr * lead), dtype=np.float32))
     for i, l in enumerate(lines):
         audio, sr = k.create(l.get("say", l["en"]), voice=voice, speed=speed, lang=lang)
@@ -48,6 +49,7 @@ def narrate(lines, scene_of, chapter_scenes, cfg, out_wav):
         if len(idx):
             audio = audio[max(0, idx[0] - int(0.03 * sr)): idx[-1] + int(0.08 * sr)]
         d = len(audio) / sr
+        segs.append(speech_segments(audio, sr))
         if i + 1 < len(lines):
             nxt = scene_of[i + 1]
             gap = 1.3 if (nxt != scene_of[i] and nxt in chapter_scenes) else 0.9 if nxt != scene_of[i] else 0.45
@@ -70,5 +72,29 @@ def narrate(lines, scene_of, chapter_scenes, cfg, out_wav):
     # subtitles: each line runs until the next line starts (no flicker during short pauses)
     for i in range(len(times) - 1):
         times[i][1] = times[i + 1][0]
+    # speech segments relative to each line's (possibly stretched) subtitle start
+    rel = [[(a + t0 - times[i][0], b + t0 - times[i][0]) for a, b in segs[i]] for i, t0 in enumerate(x[0] for x in times)]
     times[0][0] = 0.0
-    return [tuple(x) for x in times], t
+    rel[0] = [(a + lead, b + lead) for a, b in segs[0]]
+    return [tuple(x) for x in times], t, rel
+
+
+def speech_segments(audio, sr, frame=0.02, quiet=0.012, min_pause=0.12):
+    """Split one spoken line into the stretches where the voice is talking; pauses of min_pause seconds or more split it."""
+    n = int(sr * frame)
+    k = len(audio) // n
+    if k == 0:
+        return [(0.0, len(audio) / sr)]
+    rms = np.sqrt(np.mean(audio[:k * n].reshape(k, n) ** 2, axis=1))
+    loud = rms > quiet
+    out, start, last = [], None, None
+    for i, v in enumerate(loud):
+        if v:
+            if start is None:
+                start = i
+            elif (i - last - 1) * frame >= min_pause:
+                out.append((start * frame, (last + 1) * frame)); start = i
+            last = i
+    if start is not None:
+        out.append((start * frame, (last + 1) * frame))
+    return out or [(0.0, len(audio) / sr)]

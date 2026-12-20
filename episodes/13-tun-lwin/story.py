@@ -205,7 +205,7 @@ CHAPTERS = [
           only="long", value="93.82%"),
         P("hluttaw", "The 2008 constitution", "Seats for the *army*",
           "The new constitution reserved a quarter of the seats in parliament for serving military officers, and put the ministries of defence, home affairs and border affairs under the army's control.",
-          "ဖွဲ့စည်းပုံ အခြေခံဥပဒေသစ်က လွှတ်တော် ကိုယ်စားလှယ် နေရာ လေးပုံတစ်ပုံကို တပ်မတော် အရာရှိတွေအတွက် ချန်ထားပြီး ကာကွယ်ရေး၊ ပြည်ထဲရေးနဲ့ နယ်ခြားရေးရာ ဝန်ကြီးဌာနတွေကို စစ်တပ်ရဲ့ ထိန်းချုပ်မှုအောက် ထားခဲ့ပါတယ်။",
+          "ဖွဲ့စည်းပုံ အခြေခံဥပဒေသစ်က လွှတ်တော် ကိုယ်စားလှယ် နေရာ လေးပုံတစ်ပုံကို တပ်မတော် အရာရှိတွေအတွက် ချန်ထားပြီး ကာကွယ်ရေး ပြည်ထဲရေး နယ်ခြားရေးရာ ဝန်ကြီးဌာနတွေကို စစ်တပ်ရဲ့ ထိန်းချုပ်မှုအောက် ထားခဲ့ပါတယ်။",
           sh="2", value="25%", pos_v="left center"),
         P("thanshwe", "23 May 2008", "Help *finally* allowed in",
           "Only on the twenty-third of May, after Ban Ki-moon met the junta leader, Senior General Than Shwe, did the generals agree to let in aid workers of every nationality.",

@@ -182,7 +182,8 @@ def _my_chunks(text, limit):
         if left[-1] in digits:                        # ၁၉၀၉ | ခုနှစ်, ၃ | ရက်မှာ, နိုဝင်ဘာ ၃ ...
             return True
         if left in ("ဇန်နဝါရီ", "ဖေဖော်ဝါရီ", "မတ်", "ဧပြီ", "မေ", "ဇွန်", "ဇူလိုင်", "ဩဂုတ်", "စက်တင်ဘာ",
-                    "အောက်တိုဘာ", "နိုဝင်ဘာ", "ဒီဇင်ဘာ") and right[0] in digits:   # ဇန်နဝါရီ | ၂၂
+                    "အောက်တိုဘာ", "နိုဝင်ဘာ", "ဒီဇင်ဘာ", "ဇန်နဝါရီလ", "ဖေဖော်ဝါရီလ", "မတ်လ", "ဧပြီလ", "မေလ", "ဇွန်လ",
+                    "ဇူလိုင်လ", "ဩဂုတ်လ", "စက်တင်ဘာလ", "အောက်တိုဘာလ", "နိုဝင်ဘာလ", "ဒီဇင်ဘာလ") and right[0] in digits:   # ဇန်နဝါရီ | ၂၂
             return True
         if right.startswith(units) and left[-1] in digits:
             return True
@@ -200,7 +201,22 @@ def _my_chunks(text, limit):
         cut(t[:sp].strip()); cut(t[sp + 1:].strip())
     for pt in parts:
         cut(pt)
-    return [o for o in out if o]
+    return _merge_orphans([o for o in out if o], limit + 4, "။၊", 4)
+
+
+def _merge_orphans(chunks, cap, stops, short):
+    """Never show a lone tiny word ("UN", "Dr.", "လူ") as its own phrase: join it to its neighbour if the result still fits."""
+    out = list(chunks)
+    i = 0
+    while i < len(out):
+        c = out[i]
+        if len(c) <= short and len(out) > 1:
+            if i + 1 < len(out) and not c.endswith(tuple(stops)) and len(c) + 1 + len(out[i + 1]) <= cap:
+                out[i:i + 2] = [c + " " + out[i + 1]]; continue
+            if i > 0 and not out[i - 1].endswith(tuple(stops)) and len(out[i - 1]) + 1 + len(c) <= cap:
+                out[i - 1:i + 1] = [out[i - 1] + " " + c]; i -= 1; continue
+        i += 1
+    return out
 
 
 _MONTHS = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"}
@@ -232,10 +248,15 @@ def _en_chunks(text, limit):
         if _en_bad(ws, best) and len(t) <= limit * 1.4:   # slightly long line beats a split date or name
             out.append(t); return
         cut(" ".join(ws[:best])); cut(" ".join(ws[best:]))
-    for pt in re.split(r"(?<=[.?!])\s+", text.strip()):
-        if pt:
-            cut(pt)
-    return out
+    for pt in _en_sentences(text):
+        cut(pt)
+    return _merge_orphans(out, round(limit * 1.4), ".?!", 6)
+
+
+def _en_sentences(text):
+    """Split at sentence ends, but not after titles like Dr. or Mr."""
+    import re
+    return [x for x in re.split(r"(?<!\bDr\.)(?<!\bMr\.)(?<!\bMs\.)(?<!\bSt\.)(?<=[.?!])\s+", text.strip()) if x]
 
 
 def _timed(a, b, chunks):
@@ -245,6 +266,79 @@ def _timed(a, b, chunks):
         d = (b - a) * len(c) / tot
         res.append((t, t + d, c)); t += d
     return res
+
+
+def _spoken_weight(text):
+    """Roughly how long a phrase takes to say: numbers take far longer to say than to read (84,537 -> eighty-four thousand ...)."""
+    import re
+    w = 0
+    for tok in text.split():
+        d = len(re.findall(r"[0-9\u1040-\u1049]", tok))
+        if d:
+            w += d * (9 if ("," in tok or d >= 5) else 5) + (6 if "." in tok.strip(".") else 0) + (8 if "%" in tok else 0) + 1
+        else:
+            w += len(tok) + 1
+    return max(w, 1)
+
+
+def _speech_starts(a, b, weights, segs, ends=None):
+    """Start time of each phrase: share out the time the voice is actually speaking (pauses excluded) by spoken weight,
+    then move each change to the moment the voice starts again after a nearby pause, so text and voice change together."""
+    S = [(max(a, x), min(b, y)) for x, y in segs if y > a and x < b] or [(a, b)]
+    total = sum(y - x for x, y in S)
+    W = sum(weights) or 1
+    starts, c = [a], 0
+    for w in weights[:-1]:
+        c += w
+        target, acc, t = total * c / W, 0.0, None
+        for x, y in S:
+            if acc + (y - x) >= target:
+                t = x + (target - acc); break
+            acc += y - x
+        t = S[-1][1] if t is None else t
+        # pauses near the estimate: (time the voice starts again, pause length). A phrase that ends a sentence looks
+        # further and prefers the long pause a sentence end makes.
+        sent = bool(ends and ends[len(starts) - 1])
+        reach = 1.6 if sent else 0.45
+        near = [(S[i][0], S[i][0] - S[i - 1][1]) for i in range(1, len(S)) if abs(S[i][0] - t) <= reach]
+        if near:
+            t = min(near, key=lambda p: abs(p[0] - t) - (2.0 if sent else 0.4) * min(p[1], 1.0))[0] - 0.06
+        starts.append(min(max(t, starts[-1] + 0.3), b - 0.3))
+    return starts
+
+
+def _timed_speech(a, b, chunks, segs, min_show=0.6):
+    st = _speech_starts(a, b, [_spoken_weight(c) for c in chunks], segs, [c.rstrip().endswith((".", "?", "!", "။")) for c in chunks])
+    ends = st[1:] + [b]
+    d = [y - x for x, y in zip(st, ends)]
+    m = min(min_show, (b - a) / max(len(d), 1) * 0.9)
+    short = sum(m - x for x in d if x < m)
+    spare = sum(x - m for x in d if x > m)
+    if short > 0 and spare > 0:   # no phrase flashes by: borrow time from the longer phrases around it, same total
+        k = min(1.0, short / spare)
+        d = [m if x < m else x - (x - m) * k for x in d]
+        st = [a]
+        for x in d[:-1]:
+            st.append(st[-1] + x)
+    return [(st[i], st[i + 1] if i + 1 < len(st) else b, c) for i, c in enumerate(chunks)]
+
+
+def _timed_my(a, b, l, limit):
+    """Burmese phrases: each Burmese sentence follows its English sentence; inside it, phrases share its speaking time."""
+    import re
+    segs = l.get("_segs")
+    if not segs:
+        return _timed(a, b, _my_chunks(l["my"], limit))
+    segs = [(a + x, a + y) for x, y in segs]
+    en_s = _en_sentences(l["en"])
+    my_s = [x.strip() for x in re.split(r"(?<=။)", l["my"]) if x.strip()]
+    if len(en_s) != len(my_s) or len(en_s) < 2:
+        return _timed_speech(a, b, _my_chunks(l["my"], limit), segs)
+    st = _speech_starts(a, b, [_spoken_weight(x) for x in en_s], segs, [True] * len(en_s)) + [b]
+    out = []
+    for k, sent in enumerate(my_s):
+        out += _timed_speech(st[k], st[k + 1], _my_chunks(sent, limit), segs)
+    return out
 
 
 def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None, my_bold=False,
@@ -288,10 +382,13 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 return f"{{\\fscx45\\fscy45\\t(0,110,\\fscx{o}\\fscy{o})\\t(110,200,\\fscx100\\fscy100){tail}}}"
             for a, b, l in items:
                 if english:
-                    for x, y, c in _timed(a, b, _en_chunks(l["en"], en_chunk or 34)):
+                    en_cs = _en_chunks(l["en"], en_chunk or 34)
+                    timed = (_timed_speech(a, b, en_cs, [(a + x, a + y) for x, y in l["_segs"]]) if l.get("_segs")
+                             else _timed(a, b, en_cs))
+                    for x, y, c in timed:
                         f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},EN,,0,0,0,,{zoom(x, y, False)}{esc(c)}\n")
                 if burmese and l.get("my"):
-                    for x, y, c in _timed(a, b, _my_chunks(l["my"], chunk)):
+                    for x, y, c in _timed_my(a, b, l, chunk):
                         f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},MY,,0,0,0,,{zoom(x, y, True)}{esc(c)}\n")
             return
         for a, b, l in items:
@@ -596,15 +693,18 @@ def main():
         print(f"Generating AI narration (voice: {ep['ai_voice'].get('blend') or ep['ai_voice'].get('voice')})")
         audio = out_dir / "narration_ai.wav"
         chapters = {i for i, sc in enumerate(ep["scenes"]) if sc["type"] == "chapter"}
-        key = hashlib.sha1(json.dumps([[l.get("say", l["en"]), l["scene"], l.get("pause", 0)] for l in lines] + [ep["ai_voice"], sorted(chapters)]).encode()).hexdigest()
+        key = hashlib.sha1(json.dumps([[l.get("say", l["en"]), l["scene"], l.get("pause", 0)] for l in lines] + [ep["ai_voice"], sorted(chapters), "speech-segments-v1"]).encode()).hexdigest()
         cache = out_dir / "narration_ai.json"
         if audio.exists() and cache.exists() and json.loads(cache.read_text()).get("key") == key:
             c = json.loads(cache.read_text())
-            times, total = [tuple(t) for t in c["times"]], c["total"]
+            times, total, spsegs = [tuple(t) for t in c["times"]], c["total"], c.get("segs")
             print("  (narration unchanged: reusing it)")
         else:
-            times, total = tts.narrate(lines, [l["scene"] for l in lines], chapters, ep["ai_voice"], audio)
-            cache.write_text(json.dumps({"key": key, "times": times, "total": total}))
+            times, total, spsegs = tts.narrate(lines, [l["scene"] for l in lines], chapters, ep["ai_voice"], audio)
+            cache.write_text(json.dumps({"key": key, "times": times, "total": total, "segs": spsegs}))
+        if spsegs:   # where the voice really speaks inside each line: subtitle phrases follow it
+            for l, sg in zip(lines, spsegs):
+                l["_segs"] = [tuple(x) for x in sg]
     elif draft:
         print("No narration found in audio/: building a silent DRAFT with estimated timing.")
         times, total = estimate(lines)
