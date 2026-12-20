@@ -1,0 +1,1099 @@
+{
+ "id": "13-tun-lwin",
+ "title": "Dr. Tun Lwin: the weatherman who saw Nargis coming",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "short_endcard_title": "The weatherman who saw Nargis coming",
+ "theme": "punch",
+ "author_intro": false,
+ "music": {
+  "style": "sorrow",
+  "level_lufs": -26
+ },
+ "burn_english_long": true,
+ "subtitle_pop": true,
+ "subtitle_my_bold": true,
+ "subtitle_chunk": 30,
+ "subtitle_en_chunk": 42,
+ "subtitle_scale": 1.25,
+ "subtitle_my_scale": 1.9,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "view",
+   "kicker": "Myanmar · May 2008",
+   "title": "The storm he *saw coming*",
+   "bg": {
+    "src": "images/c_palms.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Mohd Nor Azmil Abdul Rahman / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis -Myanmar-3May2008.jpg by Mohd Nor Azmil Abdul Rahman, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_-Myanmar-3May2008.jpg"
+   },
+   "lines": [
+    {
+     "en": "May 2008. A cyclone is racing toward Myanmar's rice bowl, the Irrawaddy Delta. One man has been watching it for days: the country's best-known weatherman, Dr. Tun Lwin.",
+     "my": "၂၀၀၈ မေလ။ ဆိုင်ကလုန်း မုန်တိုင်းတစ်ခုဟာ မြန်မာ့ ဆန်စပါးကျီ ဖြစ်တဲ့ ဧရာဝတီ မြစ်ဝကျွန်းပေါ်ဆီ အရှိန်နဲ့ ဦးတည်လာနေပါတယ်။ လူတစ်ယောက်ကတော့ ရက်ပေါင်းများစွာ စောင့်ကြည့်နေခဲ့ပါတယ်၊ နိုင်ငံရဲ့ အကျော်ကြားဆုံး မိုးလေဝသ ပညာရှင် ဒေါက်တာ ထွန်းလွင် ပါ။",
+     "say": "May 2008. A cyclone is racing toward Myanmar's rice bowl, the Irra-waddy Delta. One man has been watching it for days: the country's best-known weatherman, Dr. Toon Lwin."
+    }
+   ],
+   "chapter_label": "Intro"
+  },
+  {
+   "type": "view",
+   "kicker": "Cyclone Nargis",
+   "title": "A warning and a *vote*",
+   "bg": {
+    "src": "images/c_sat0502.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true,
+    "credit": "NASA / Public domain (Wikimedia Commons)",
+    "credit_full": "Nargis 2008-05-02 0645Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-02_0645Z.jpg"
+   },
+   "lines": [
+    {
+     "en": "This is the story of his warning, a storm that left more than 138,000 people dead or missing, and a government with something else on its mind: a vote on its new constitution.",
+     "my": "ဒါဟာ သူ့ရဲ့ သတိပေးချက်၊ လူ ၁၃၈,၀၀၀ ကျော် သေဆုံး ပျောက်ဆုံးခဲ့တဲ့ မုန်တိုင်းနဲ့ အခြားကိစ္စကိုသာ ဦးစားပေးခဲ့တဲ့ အစိုးရရဲ့ ဇာတ်လမ်း ဖြစ်ပါတယ်။ အဲဒီကိစ္စကတော့ ဖွဲ့စည်းပုံ အခြေခံဥပဒေသစ်အတွက် ဆန္ဒခံယူပွဲ ပါ။",
+     "say": "This is the story of his warning, a storm that left more than a hundred and thirty-eight thousand people dead or missing, and a government with something else on its mind: a vote on its new constitution."
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "Tun Lwin was born in 1948 in a small village in Ngazun township, south-west of Mandalay.",
+     "my": "ထွန်းလွင်ဟာ ၁၉၄၈ ခုနှစ်မှာ မန္တလေးရဲ့ အနောက်တောင်ဘက် ငါန်းဇွန် မြို့နယ်က ရွာလေး တစ်ရွာမှာ မွေးဖွားခဲ့ပါတယ်။",
+     "say": "Toon Lwin was born in 1948 in a small village in Nga-zoon township, south-west of Mandalay."
+    }
+   ],
+   "kicker": "Born 1948",
+   "title": "From a village near *Mandalay*",
+   "focus": [
+    91,
+    14,
+    102,
+    27
+   ],
+   "focus_v": [
+    92,
+    12,
+    101,
+    28
+   ],
+   "zoom": 1.06,
+   "highlight": {
+    "Myanmar": "#62789a"
+   },
+   "regions": {
+    "Mandalay": "gold"
+   },
+   "markers": [
+    {
+     "lon": 95.72,
+     "lat": 21.63,
+     "label": "Ngazun",
+     "dx": -18,
+     "color": "red"
+    },
+    {
+     "lon": 96.08,
+     "lat": 21.97,
+     "label": "Mandalay",
+     "dx": 18
+    }
+   ],
+   "chapter_label": "The people's weatherman"
+  },
+  {
+   "type": "view",
+   "kicker": "1965 · age 17",
+   "title": "A life with the *weather*",
+   "bg": {
+    "src": "images/c_mandalay.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Christophe95 / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Mandalay Palace moat 03.jpg by Christophe95, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Mandalay_Palace_moat_03.jpg"
+   },
+   "lines": [
+    {
+     "en": "He grew up in the royal city of Mandalay. In 1965, at just seventeen, he joined the Department of Meteorology and Hydrology. He would stay for forty-four years.",
+     "my": "မန္တလေး ရွှေမြို့တော်မှာ ကြီးပြင်းခဲ့ပါတယ်။ ၁၉၆၅ ခုနှစ်၊ အသက် ၁၇ နှစ်မှာပဲ မိုးလေဝသနှင့် ဇလဗေဒ ညွှန်ကြားမှု ဦးစီးဌာနမှာ စတင် အလုပ်ဝင်ခဲ့ပါတယ်။ အဲဒီမှာ နှစ်ပေါင်း ၄၄ နှစ် တာဝန်ထမ်းဆောင်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "He earned a master's degree in meteorology at Florida State University in the United States, and rose to lead his department as Director-General.",
+     "my": "အမေရိကန်နိုင်ငံ ဖလော်ရီဒါ ပြည်နယ် တက္ကသိုလ်မှာ မိုးလေဝသ ပညာနဲ့ မဟာဘွဲ့ ရခဲ့ပြီး နောက်ပိုင်းမှာ ဌာနရဲ့ ညွှန်ကြားရေးမှူးချုပ် ဖြစ်လာခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "Florida State University",
+   "title": "Trained in *America*",
+   "focus": [
+    -130,
+    -10,
+    130,
+    62
+   ],
+   "focus_v": [
+    -100,
+    -20,
+    110,
+    65
+   ],
+   "zoom": 1.03,
+   "highlight": {
+    "Myanmar": "red",
+    "United States of America": "gold"
+   },
+   "markers": [
+    {
+     "lon": -84.28,
+     "lat": 30.44,
+     "label": "Florida",
+     "dx": 18
+    },
+    {
+     "lon": 96.0,
+     "lat": 20.0,
+     "label": "Myanmar",
+     "dx": -18,
+     "color": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      96.0,
+      20.0
+     ],
+     "to": [
+      -84.28,
+      30.44
+     ],
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Every night on TV",
+   "title": "The face of the *weather*",
+   "bg": {
+    "src": "images/c_pathein.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Pathein and Irrawaddy Delta scenery 01.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pathein_and_Irrawaddy_Delta_scenery_01.jpg"
+   },
+   "lines": [
+    {
+     "en": "For millions of people, he was the face of the weather. His forecasts ran on state television every night, just before the evening movie. Some viewers grumbled, but everyone knew him.",
+     "my": "လူ သန်းပေါင်းများစွာအတွက် သူဟာ မိုးလေဝသရဲ့ မျက်နှာ ဖြစ်ခဲ့ပါတယ်။ ညစဉ် ရုပ်ရှင် မပြခင်မှာ နိုင်ငံပိုင် ရုပ်မြင်သံကြားကနေ မိုးလေဝသ ခန့်မှန်းချက်တွေ ထုတ်ပြန်ခဲ့ပါတယ်။ တချို့ ကြည့်ရှုသူတွေ ညည်းညူကြပေမယ့် သူ့ကို လူတိုင်း သိကြပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Books for everyone",
+   "title": "Science in plain *Burmese*",
+   "bg": {
+    "src": "images/c_village.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Pathein and Irrawaddy Delta scenery 06.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pathein_and_Irrawaddy_Delta_scenery_06.jpg"
+   },
+   "lines": [
+    {
+     "en": "He also wrote books that explained science in plain Burmese. One, The Girl Called La Niña, won a national literary award for science in 2007.",
+     "my": "သိပ္ပံပညာကို နားလည်လွယ်တဲ့ မြန်မာစကားနဲ့ ရှင်းပြတဲ့ စာအုပ်တွေကိုလည်း ရေးသားခဲ့ပါတယ်။ လာနီညာ လို့ခေါ်တဲ့ မိန်းကလေး စာအုပ်ဟာ ၂၀၀၇ မှာ သုတစွယ်စုံ စာပေဆုရဲ့ သိပ္ပံဆုကို ရရှိခဲ့ပါတယ်။",
+     "say": "He also wrote books that explained science in plain Burmese. One, The Girl Called La Neen-ya, won a national literary award for science in 2007."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "27 April 2008",
+   "title": "A storm *is born*",
+   "bg": {
+    "src": "images/c_sat0501.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true,
+    "credit": "NASA / Public domain (Wikimedia Commons)",
+    "credit_full": "Nargis 2008-05-01 0440Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-01_0440Z.jpg"
+   },
+   "lines": [
+    {
+     "en": "On the twenty-seventh of April 2008, a storm formed in the Bay of Bengal. It was named Nargis.",
+     "my": "၂၀၀၈ ဧပြီ ၂၇ ရက်နေ့မှာ ဘင်္ဂလားပင်လယ်အော်ထဲမှာ မုန်တိုင်းတစ်ခု ဖြစ်ပေါ်လာခဲ့ပါတယ်။ အဲဒီ မုန်တိုင်းကို နာဂစ် လို့ အမည်ပေးခဲ့ပါတယ်။",
+     "say": "On the twenty-seventh of April 2008, a storm formed in the Bay of Bengal. It was named Nar-giss."
+    }
+   ],
+   "chapter_label": "The storm forms"
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "At first it drifted north. Then it turned east, straight toward Myanmar, and on the first of May it grew rapidly stronger.",
+     "my": "အစပိုင်းမှာ မြောက်ဘက်ကို ဖြည်းဖြည်း ရွေ့လာပါတယ်။ ပြီးတော့ အရှေ့ဘက် မြန်မာနိုင်ငံဆီ တည့်တည့် လှည့်လာပြီး မေလ ၁ ရက်နေ့မှာ အရှိန်အဟုန်နဲ့ ပြင်းထန်လာခဲ့ပါတယ်။"
+    }
+   ],
+   "kicker": "Bay of Bengal",
+   "title": "Turning toward *Myanmar*",
+   "focus": [
+    78,
+    5,
+    102,
+    26
+   ],
+   "focus_v": [
+    81,
+    0,
+    103,
+    27
+   ],
+   "zoom": 1.05,
+   "highlight": {
+    "Myanmar": "red",
+    "India": "#3a4d66",
+    "Bangladesh": "#3a4d66"
+   },
+   "markers": [
+    {
+     "lon": 88.0,
+     "lat": 13.0,
+     "label": "Bay of Bengal",
+     "dy": 30
+    },
+    {
+     "lon": 95.0,
+     "lat": 16.0,
+     "label": "Irrawaddy Delta",
+     "dy": 44,
+     "dx": -10,
+     "color": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      88.0,
+      13.0
+     ],
+     "to": [
+      95.0,
+      16.0
+     ],
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Very severe cyclone",
+   "title": "Ferocious *winds*",
+   "bg": {
+    "src": "images/c_envisat.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true,
+    "credit": "ESA / CC BY-SA 3.0 IGO (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis seen by Envisat.jpg by ESA, CC BY-SA 3.0 IGO, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_seen_by_Envisat.jpg"
+   },
+   "lines": [
+    {
+     "en": "By the time it reached the coast, the US Joint Typhoon Warning Center estimated its winds at about 215 kilometres an hour.",
+     "my": "ကမ်းရိုးတန်းကို ရောက်ချိန်မှာ အမေရိကန် ပူးတွဲ တိုင်ဖွန်း သတိပေးရေး စင်တာက လေတိုက်နှုန်းကို တစ်နာရီ ကီလိုမီတာ ၂၁၅ လောက်လို့ ခန့်မှန်းခဲ့ပါတယ်။",
+     "say": "By the time it reached the coast, the US Joint Typhoon Warning Center estimated its winds at about two hundred and fifteen kilometres an hour."
+    }
+   ],
+   "value": "215 km/h"
+  },
+  {
+   "type": "view",
+   "kicker": "Satellite images",
+   "title": "Watching *every 30 minutes*",
+   "bg": {
+    "src": "images/c_sat0502.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true,
+    "credit": "NASA / Public domain (Wikimedia Commons)",
+    "credit_full": "Nargis 2008-05-02 0645Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-02_0645Z.jpg"
+   },
+   "lines": [
+    {
+     "en": "Tun Lwin's team was tracking it closely. In his memoir he wrote that they received satellite images every thirty minutes from a regional weather centre in Singapore.",
+     "my": "ထွန်းလွင်ရဲ့ အဖွဲ့ဟာ မုန်တိုင်းကို အနီးကပ် စောင့်ကြည့်နေခဲ့ပါတယ်။ စင်္ကာပူက ဒေသဆိုင်ရာ မိုးလေဝသ စင်တာကနေ မိနစ် ၃၀ တိုင်း ဂြိုဟ်တုဓာတ်ပုံတွေ ရရှိခဲ့တယ်လို့ သူ့ အမှတ်တရ စာအုပ်မှာ ရေးသားခဲ့ပါတယ်။",
+     "say": "Toon Lwin's team was tracking it closely. In his memoir he wrote that they received satellite images every thirty minutes from a regional weather centre in Singapore."
+    }
+   ],
+   "chapter_label": "The warning"
+  },
+  {
+   "type": "view",
+   "kicker": "Six days ahead",
+   "title": "The warnings *went out*",
+   "bg": {
+    "src": "images/c_screen.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true,
+    "credit": "CambridgeBayWeather / Public domain (Wikimedia Commons)",
+    "credit_full": "Stevenson screen exterior.JPG by CambridgeBayWeather, Public domain, https://commons.wikimedia.org/wiki/File:Stevenson_screen_exterior.JPG"
+   },
+   "lines": [
+    {
+     "en": "According to the World Meteorological Organization, his department began sending out warnings about six days before the storm hit land.",
+     "my": "ကမ္ဘာ့ မိုးလေဝသ အဖွဲ့ရဲ့ အဆိုအရ သူ့ ဌာနဟာ မုန်တိုင်း ကုန်းတွင်းကို မဝင်ခင် ခြောက်ရက်လောက်ကတည်းက သတိပေးချက်တွေ စတင် ထုတ်ပြန်ခဲ့ပါတယ်။"
+    }
+   ],
+   "value": "6 days"
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "India's weather service says it also gave Myanmar forty-eight hours' warning of where the cyclone would come ashore.",
+     "my": "အိန္ဒိယ မိုးလေဝသ ဌာနကလည်း မုန်တိုင်း ဘယ်နေရာ ကမ်းတက်မလဲဆိုတာကို မြန်မာနိုင်ငံကို ၄၈ နာရီ ကြိုတင် သတိပေးခဲ့တယ်လို့ ဆိုပါတယ်။"
+    }
+   ],
+   "kicker": "India's warning",
+   "title": "*48 hours* notice",
+   "focus": [
+    68,
+    3,
+    106,
+    38
+   ],
+   "focus_v": [
+    70,
+    -2,
+    108,
+    36
+   ],
+   "zoom": 1.04,
+   "highlight": {
+    "India": "gold",
+    "Myanmar": "red"
+   },
+   "markers": [
+    {
+     "lon": 77.21,
+     "lat": 28.61,
+     "label": "New Delhi",
+     "dx": 18
+    },
+    {
+     "lon": 96.13,
+     "lat": 19.76,
+     "label": "Naypyidaw",
+     "dx": -18,
+     "dy": 44,
+     "color": "red"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      77.21,
+      28.61
+     ],
+     "to": [
+      96.13,
+      19.76
+     ],
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Naypyidaw",
+   "title": "Eyes on the *referendum*",
+   "bg": {
+    "src": "images/c_hluttaw.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Zawzawaungthwin / CC0 (Wikimedia Commons)",
+    "credit_full": "Pyidaungsu Hluttaw Building Naypyidaw 2026.jpg by Zawzawaungthwin, CC0, https://commons.wikimedia.org/wiki/File:Pyidaungsu_Hluttaw_Building_Naypyidaw_2026.jpg"
+   },
+   "lines": [
+    {
+     "en": "But in Naypyidaw, the generals' new capital, attention was elsewhere. Eight days after the storm, the country was due to vote on a new constitution written under military rule.",
+     "my": "ဒါပေမဲ့ စစ်ခေါင်းဆောင်တွေရဲ့ မြို့တော်သစ် နေပြည်တော်မှာတော့ အာရုံက တခြားဆီ ရောက်နေပါတယ်။ မုန်တိုင်း ဝင်ပြီး ရှစ်ရက်အကြာမှာ စစ်အုပ်ချုပ်ရေးအောက် ရေးဆွဲထားတဲ့ ဖွဲ့စည်းပုံ အခြေခံဥပဒေသစ်အတွက် ဆန္ဒမဲ ပေးရမှာ ဖြစ်ပါတယ်။",
+     "say": "But in Nay-pyee-daw, the generals' new capital, attention was elsewhere. Eight days after the storm, the country was due to vote on a new constitution written under military rule."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Reported by the Irrawaddy",
+   "title": "\"Don't create *panic*\"",
+   "bg": {
+    "src": "images/c_sat0501.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true,
+    "credit": "NASA / Public domain (Wikimedia Commons)",
+    "credit_full": "Nargis 2008-05-01 0440Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-01_0440Z.jpg"
+   },
+   "lines": [
+    {
+     "en": "According to sources quoted by the Irrawaddy news magazine, Tun Lwin suggested that state media carry the warning more widely. His superiors reportedly told him: don't create public panic ahead of the referendum.",
+     "my": "ဧရာဝတီ သတင်းမဂ္ဂဇင်းက ကိုးကားတဲ့ သတင်းရင်းမြစ်တွေအရ ထွန်းလွင်က သတိပေးချက်ကို နိုင်ငံပိုင် မီဒီယာမှာ ပိုကျယ်ကျယ်ပြန့်ပြန့် ထုတ်ပြန်ဖို့ အကြံပြုခဲ့ပါတယ်။ အထက်လူကြီးတွေက ဆန္ဒခံယူပွဲ မတိုင်ခင် ပြည်သူတွေ ထိတ်လန့်အောင် မလုပ်နဲ့ လို့ ပြောခဲ့တယ်လို့ ဆိုပါတယ်။",
+     "say": "According to sources quoted by the Irra-waddy news magazine, Toon Lwin suggested that state media carry the warning more widely. His superiors reportedly told him: don't create public panic ahead of the referendum."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Page 15",
+   "title": "A warning *buried*",
+   "bg": {
+    "src": "images/c_laputta.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Phyo WP / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Laputta, Myanmar.jpg by Phyo WP, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Laputta,_Myanmar.jpg"
+   },
+   "lines": [
+    {
+     "en": "On the day the storm hit, the warning in the state newspaper, the New Light of Myanmar, appeared on page fifteen. In the delta, it was largely ignored, by local people and by the authorities.",
+     "my": "မုန်တိုင်း ဝင်တဲ့နေ့မှာ နိုင်ငံပိုင် မြန်မာ့အလင်း သတင်းစာရဲ့ သတိပေးချက်ဟာ စာမျက်နှာ ၁၅ မှာ ပါခဲ့ပါတယ်။ မြစ်ဝကျွန်းပေါ်မှာတော့ ဒေသခံတွေရော အာဏာပိုင်တွေကပါ အလေးအနက် မထားခဲ့ကြပါဘူး။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "On the second of May, Nargis came ashore in the Irrawaddy Delta at full strength, then swept east toward Yangon.",
+     "my": "မေလ ၂ ရက်နေ့မှာ နာဂစ်ဟာ အပြင်းထန်ဆုံး အခြေအနေနဲ့ ဧရာဝတီ မြစ်ဝကျွန်းပေါ်ကို ဝင်ရောက်ပြီး ရန်ကုန်ဘက်ကို ဖြတ်တိုက်ခဲ့ပါတယ်။",
+     "say": "On the second of May, Nar-giss came ashore in the Irra-waddy Delta at full strength, then swept east toward Yangon."
+    }
+   ],
+   "kicker": "2 May 2008",
+   "title": "Landfall in the *delta*",
+   "focus": [
+    92,
+    14,
+    99.5,
+    20
+   ],
+   "focus_v": [
+    92.5,
+    10.5,
+    99.5,
+    20.5
+   ],
+   "zoom": 1.05,
+   "highlight": {
+    "Myanmar": "#62789a"
+   },
+   "regions": {
+    "Ayeyarwady": "red",
+    "Yangon": "gold"
+   },
+   "markers": [
+    {
+     "lon": 94.76,
+     "lat": 16.15,
+     "label": "Labutta",
+     "dx": -18
+    },
+    {
+     "lon": 95.4,
+     "lat": 16.29,
+     "label": "Bogale",
+     "dy": 34
+    },
+    {
+     "lon": 96.16,
+     "lat": 16.8,
+     "label": "Yangon",
+     "dx": 18
+    }
+   ],
+   "chapter_label": "Landfall"
+  },
+  {
+   "type": "view",
+   "kicker": "Storm surge",
+   "title": "A wall of *seawater*",
+   "bg": {
+    "src": "images/c_palms.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Mohd Nor Azmil Abdul Rahman / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis -Myanmar-3May2008.jpg by Mohd Nor Azmil Abdul Rahman, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_-Myanmar-3May2008.jpg"
+   },
+   "lines": [
+    {
+     "en": "The wind was only part of it. A storm surge, seawater pushed ashore by the storm, rose up to about five metres and swept some forty kilometres up the delta.",
+     "my": "လေပြင်းက တစ်စိတ်တစ်ပိုင်းသာ ဖြစ်ပါတယ်။ မုန်တိုင်းက တွန်းပို့လိုက်တဲ့ ပင်လယ်ရေ လှိုင်းလုံးကြီးဟာ ငါးမီတာလောက်အထိ မြင့်တက်ပြီး မြစ်ဝကျွန်းပေါ်ထဲ ကီလိုမီတာ ၄၀ လောက်အထိ ဝင်ရောက်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Low and flat",
+   "title": "Nowhere to *run*",
+   "bg": {
+    "src": "images/c_flood1.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Neryl Lewis, RRT / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690701526).jpg by Neryl Lewis, RRT, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690701526).jpg"
+   },
+   "lines": [
+    {
+     "en": "The delta is flat and low, cut by hundreds of rivers and creeks. For many villages, there was nowhere higher to go.",
+     "my": "မြစ်ဝကျွန်းပေါ်ဟာ နိမ့်ပြီး ပြန့်ပြူးပါတယ်။ မြစ်ချောင်း ရာပေါင်းများစွာ ဖြတ်စီးနေပါတယ်။ ရွာအများအပြားအတွက် ပိုမြင့်တဲ့ နေရာ ဆိုတာ မရှိခဲ့ပါဘူး။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Labutta and Bogale",
+   "title": "Towns *flattened*",
+   "bg": {
+    "src": "images/c_flood2.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Neryl Lewis, RRT / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690721524).jpg by Neryl Lewis, RRT, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690721524).jpg"
+   },
+   "lines": [
+    {
+     "en": "In Labutta, state television said three quarters of the buildings collapsed. In Bogale alone, at least ten thousand people were reported dead.",
+     "my": "လပွတ္တာမှာ အဆောက်အအုံ လေးပုံသုံးပုံ ပြိုကျခဲ့တယ်လို့ နိုင်ငံပိုင် ရုပ်မြင်သံကြားက ဖော်ပြခဲ့ပါတယ်။ ဘိုကလေး တစ်မြို့တည်းမှာတင် အနည်းဆုံး လူ တစ်သောင်း သေဆုံးခဲ့တယ်လို့ သတင်းရရှိခဲ့ပါတယ်။",
+     "say": "In La-boot-ta, state television said three quarters of the buildings collapsed. In Bo-ga-lay alone, at least ten thousand people were reported dead."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "The toll",
+   "title": "Dead or *missing*",
+   "bg": {
+    "src": "images/c_deltasat.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "European Space Agency / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Irrawaddy Delta, Myanmar ESA381810.jpg by European Space Agency, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Irrawaddy_Delta,_Myanmar_ESA381810.jpg"
+   },
+   "lines": [
+    {
+     "en": "The official count: 84,537 dead and 53,836 missing. The United Nations said one and a half million people were severely affected.",
+     "my": "တရားဝင် စာရင်းအရ လူ ၈၄,၅၃၇ ဦး သေဆုံးပြီး ၅၃,၈၃၆ ဦး ပျောက်ဆုံးခဲ့ပါတယ်။ လူ သန်း ၁.၅ သန်း ပြင်းပြင်းထန်ထန် ထိခိုက်ခဲ့တယ်လို့ ကုလသမဂ္ဂက ဆိုပါတယ်။",
+     "say": "The official count: eighty-four thousand five hundred and thirty-seven dead, and fifty-three thousand eight hundred and thirty-six missing. The United Nations said one and a half million people were severely affected."
+    }
+   ],
+   "value": "138,373"
+  },
+  {
+   "type": "view",
+   "kicker": "Millions homeless",
+   "title": "The worst in *17 years*",
+   "bg": {
+    "src": "images/c_malteser.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Marianne Jago/AusAID / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690794865).jpg by Marianne Jago/AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690794865).jpg"
+   },
+   "lines": [
+    {
+     "en": "Foreign aid workers estimated that two to three million people lost their homes. It was the deadliest cyclone in the northern Indian Ocean since the Bangladesh cyclone of 1991.",
+     "my": "အိုးအိမ်မဲ့ ဖြစ်သွားသူ နှစ်သန်းကနေ သုံးသန်းအထိ ရှိတယ်လို့ နိုင်ငံခြား ကယ်ဆယ်ရေး ဝန်ထမ်းတွေက ခန့်မှန်းခဲ့ကြပါတယ်။ ၁၉၉၁ ဘင်္ဂလားဒေ့ရှ် ဆိုင်ကလုန်းပြီးနောက် အိန္ဒိယ သမုဒ္ဒရာ မြောက်ပိုင်းမှာ အသေအပျောက် အများဆုံး ဆိုင်ကလုန်း ဖြစ်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "7 May 2008",
+   "title": "Relief, *slowly*",
+   "bg": {
+    "src": "images/c_aidtruck.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "U.S. Marine Corps photo by Sgt. Andres / Public domain (Wikimedia Commons)",
+    "credit_full": "Trucks loaded with supplies from USAID, in Thailand, 080522-M-8531A-090.jpg by U.S. Marine Corps photo by Sgt. Andres, Public domain, https://commons.wikimedia.org/wiki/File:Trucks_loaded_with_supplies_from_USAID,_in_Thailand,_080522-M-8531A-090.jpg"
+   },
+   "lines": [
+    {
+     "en": "Relief was let in slowly. Flights carrying UN supplies from Italy were allowed to land on the seventh of May, five days after the storm. Meanwhile, state television kept showing Senior General Than Shwe ceremonially handing out relief supplies.",
+     "my": "ကယ်ဆယ်ရေးကို ဖြည်းဖြည်းချင်းသာ ခွင့်ပြုခဲ့ပါတယ်။ အီတလီကနေ ကုလသမဂ္ဂ ပစ္စည်းတွေ တင်ဆောင်လာတဲ့ လေယာဉ်တွေကို မုန်တိုင်း ဝင်ပြီး ငါးရက်အကြာ မေလ ၇ ရက်နေ့မှာ ဆင်းသက်ခွင့် ပေးခဲ့ပါတယ်။ အဲဒီအချိန်မှာ နိုင်ငံပိုင် ရုပ်မြင်သံကြားက ဗိုလ်ချုပ်မှူးကြီး သန်းရွှေ ကယ်ဆယ်ရေး ပစ္စည်းတွေ အခမ်းအနားနဲ့ ပေးအပ်နေတဲ့ ပုံတွေကို အဆက်မပြတ် ပြသနေခဲ့ပါတယ်။",
+     "say": "Relief was let in slowly. Flights carrying UN supplies from Italy were allowed to land on the seventh of May, five days after the storm. Meanwhile, state television kept showing Senior General Than Shway ceremonially handing out relief supplies."
+    }
+   ],
+   "chapter_label": "The vote goes on"
+  },
+  {
+   "type": "view",
+   "kicker": "1947 · 1974 · 2008",
+   "title": "A *third* constitution",
+   "bg": {
+    "src": "images/c_pathein.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Pathein and Irrawaddy Delta scenery 01.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pathein_and_Irrawaddy_Delta_scenery_01.jpg"
+   },
+   "lines": [
+    {
+     "en": "Myanmar had two constitutions before: one at independence in 1947, and one in 1974. Both were suspended after military coups. This third one had been drafted under military rule.",
+     "my": "မြန်မာနိုင်ငံမှာ အရင်က ဖွဲ့စည်းပုံ အခြေခံဥပဒေ နှစ်ခု ရှိခဲ့ပါတယ်။ ၁၉၄၇ လွတ်လပ်ရေး ရချိန်က တစ်ခုနဲ့ ၁၉၇၄ က တစ်ခု ဖြစ်ပါတယ်။ နှစ်ခုစလုံးကို စစ်အာဏာသိမ်းမှုတွေ အပြီးမှာ ဆိုင်းငံ့ခဲ့ပါတယ်။ ဒီ တတိယ အခြေခံဥပဒေကိုတော့ စစ်အုပ်ချုပ်ရေးအောက်မှာ ရေးဆွဲခဲ့တာပါ။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "10 May 2008",
+   "title": "The vote *goes ahead*",
+   "bg": {
+    "src": "images/c_carry.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Neryl Lewis, RRT / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690891493).jpg by Neryl Lewis, RRT, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690891493).jpg"
+   },
+   "lines": [
+    {
+     "en": "And the referendum? The junta went ahead with it on the tenth of May, just eight days after the storm.",
+     "my": "ဒါဆိုရင် ဆန္ဒခံယူပွဲကော။ စစ်အစိုးရဟာ မုန်တိုင်း ဝင်ပြီး ရှစ်ရက်အကြာ မေလ ၁၀ ရက်နေ့မှာ ဆက်လက် ကျင်းပခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "It delayed the vote only in the worst-hit areas: forty-seven townships in the Yangon and Irrawaddy divisions voted two weeks later, on the twenty-fourth of May.",
+     "my": "အဆိုးဆုံး ထိခိုက်ခဲ့တဲ့ နေရာတွေမှာသာ ရွှေ့ဆိုင်းခဲ့ပါတယ်။ ရန်ကုန်နဲ့ ဧရာဝတီ တိုင်းက မြို့နယ် ၄၇ မြို့နယ်ဟာ နှစ်ပတ်အကြာ မေလ ၂၄ ရက်နေ့မှာ ဆန္ဒမဲ ပေးခဲ့ကြပါတယ်။",
+     "say": "It delayed the vote only in the worst-hit areas: forty-seven townships in the Yangon and Irra-waddy divisions voted two weeks later, on the twenty-fourth of May."
+    }
+   ],
+   "kicker": "Postponed to 24 May",
+   "title": "Only the *worst-hit* areas",
+   "focus": [
+    92,
+    14,
+    99.5,
+    21
+   ],
+   "focus_v": [
+    92.5,
+    11,
+    99.5,
+    21.5
+   ],
+   "zoom": 1.05,
+   "highlight": {
+    "Myanmar": "#62789a"
+   },
+   "regions": {
+    "Ayeyarwady": "red",
+    "Yangon": "gold"
+   },
+   "markers": [
+    {
+     "lon": 96.16,
+     "lat": 16.8,
+     "label": "Yangon",
+     "dx": 18
+    },
+    {
+     "lon": 94.9,
+     "lat": 17.2,
+     "label": "Ayeyarwady",
+     "dx": -18,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "United Nations",
+   "title": "\"Postpone it\" · *No*",
+   "bg": {
+    "src": "images/c_heli.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true,
+    "credit": "AusAID / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690935033).jpg by AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690935033).jpg"
+   },
+   "lines": [
+    {
+     "en": "UN Secretary-General Ban Ki-moon asked the junta to postpone the whole vote and focus on the national tragedy. It refused.",
+     "my": "ကုလသမဂ္ဂ အတွင်းရေးမှူးချုပ် ဘန်ကီမွန်က ဆန္ဒခံယူပွဲ တစ်ခုလုံးကို ရွှေ့ဆိုင်းပြီး အမျိုးသား ဘေးအန္တရာယ်ကို အာရုံစိုက်ဖို့ တောင်းဆိုခဲ့ပါတယ်။ စစ်အစိုးရက ငြင်းပယ်ခဲ့ပါတယ်။",
+     "say": "UN Secretary-General Bahn Kee-moon asked the junta to postpone the whole vote and focus on the national tragedy. It refused."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Survivors waiting",
+   "title": "Aid *held back*",
+   "bg": {
+    "src": "images/c_tents.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Marianne Jago/AusAID / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690825034).jpg by Marianne Jago/AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690825034).jpg"
+   },
+   "lines": [
+    {
+     "en": "Nine days after the cyclone, the generals were still refusing visas to most foreign aid workers. Critics said the vote also pulled resources away from relief, and that in some places survivors sheltering in schools were moved out to make way for polling stations.",
+     "my": "မုန်တိုင်း ဝင်ပြီး ကိုးရက်အကြာမှာတောင် စစ်ခေါင်းဆောင်တွေက နိုင်ငံခြား ကယ်ဆယ်ရေး ဝန်ထမ်း အများစုကို ဗီဇာ ငြင်းဆန်နေဆဲ ဖြစ်ပါတယ်။ ဆန္ဒခံယူပွဲက ကယ်ဆယ်ရေး အရင်းအမြစ်တွေကို လွှဲယူသွားတယ်၊ တချို့နေရာတွေမှာ စာသင်ကျောင်းတွေမှာ ခိုလှုံနေတဲ့ ဘေးသင့်သူတွေကို မဲရုံအတွက် ဖယ်ရှားခဲ့တယ်လို့ ဝေဖန်သူတွေက ဆိုပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "15 May 2008",
+   "title": "Voted *yes*",
+   "bg": {
+    "src": "images/c_wfptent.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Neryl Lewis, RRT / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690793574).jpg by Neryl Lewis, RRT, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690793574).jpg"
+   },
+   "lines": [
+    {
+     "en": "On the fifteenth of May, while many survivors were still waiting for help, the junta announced that 92.4 per cent had voted yes. Opponents alleged fraud, including ballots marked in advance.",
+     "my": "မေလ ၁၅ ရက်နေ့၊ ဘေးသင့်သူ အများအပြား အကူအညီကို စောင့်နေဆဲ အချိန်မှာ ထောက်ခံမဲ ၉၂.၄ ရာခိုင်နှုန်း ရရှိတယ်လို့ စစ်အစိုးရက ကြေညာခဲ့ပါတယ်။ ကြိုတင် အမှတ်ခြစ်ထားတဲ့ မဲစာရွက်တွေ အပါအဝင် မဲလိမ်မှုတွေ ရှိတယ်လို့ အတိုက်အခံတွေက စွပ်စွဲခဲ့ကြပါတယ်။",
+     "say": "On the fifteenth of May, while many survivors were still waiting for help, the junta announced that ninety-two point four per cent had voted yes. Opponents alleged fraud, including ballots marked in advance."
+    }
+   ],
+   "value": "92.4%"
+  },
+  {
+   "type": "view",
+   "kicker": "End of May",
+   "title": "The *final* count",
+   "bg": {
+    "src": "images/c_wfpheli.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Marianne Jago/AusAID / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10691036683).jpg by Marianne Jago/AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10691036683).jpg"
+   },
+   "lines": [
+    {
+     "en": "When the final count was announced at the end of May, the official result was 93.82 per cent yes, on a turnout of 98 per cent.",
+     "my": "မေလကုန်မှာ နောက်ဆုံး ရလဒ်ကို ကြေညာတဲ့အခါ တရားဝင် ရလဒ်က ထောက်ခံမဲ ၉၃.၈၂ ရာခိုင်နှုန်း၊ မဲပေးသူ ၉၈ ရာခိုင်နှုန်း ဖြစ်ပါတယ်။",
+     "say": "When the final count was announced at the end of May, the official result was ninety-three point eight two per cent yes, on a turnout of ninety-eight per cent."
+    }
+   ],
+   "value": "93.82%"
+  },
+  {
+   "type": "view",
+   "kicker": "The 2008 constitution",
+   "title": "Seats for the *army*",
+   "bg": {
+    "src": "images/c_hluttaw.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Zawzawaungthwin / CC0 (Wikimedia Commons)",
+    "credit_full": "Pyidaungsu Hluttaw Building Naypyidaw 2026.jpg by Zawzawaungthwin, CC0, https://commons.wikimedia.org/wiki/File:Pyidaungsu_Hluttaw_Building_Naypyidaw_2026.jpg"
+   },
+   "lines": [
+    {
+     "en": "The new constitution reserved a quarter of the seats in parliament for serving military officers, and put the ministries of defence, home affairs and border affairs under the army's control.",
+     "my": "ဖွဲ့စည်းပုံ အခြေခံဥပဒေသစ်က လွှတ်တော် ကိုယ်စားလှယ် နေရာ လေးပုံတစ်ပုံကို တပ်မတော် အရာရှိတွေအတွက် ချန်ထားပြီး ကာကွယ်ရေး၊ ပြည်ထဲရေးနဲ့ နယ်ခြားရေးရာ ဝန်ကြီးဌာနတွေကို စစ်တပ်ရဲ့ ထိန်းချုပ်မှုအောက် ထားခဲ့ပါတယ်။"
+    }
+   ],
+   "value": "25%"
+  },
+  {
+   "type": "view",
+   "kicker": "23 May 2008",
+   "title": "Help *finally* allowed in",
+   "bg": {
+    "src": "images/c_thanshwe.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true,
+    "credit": "Government of Thailand / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Than Shwe 2010-10-11.jpg by Government of Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Than_Shwe_2010-10-11.jpg"
+   },
+   "lines": [
+    {
+     "en": "Only on the twenty-third of May, after Ban Ki-moon met the junta leader, Senior General Than Shwe, did the generals agree to let in aid workers of every nationality.",
+     "my": "မေလ ၂၃ ရက်နေ့၊ ဘန်ကီမွန်နဲ့ စစ်ခေါင်းဆောင် ဗိုလ်ချုပ်မှူးကြီး သန်းရွှေ တွေ့ဆုံပြီးမှသာ နိုင်ငံအားလုံးက ကယ်ဆယ်ရေး ဝန်ထမ်းတွေကို ဝင်ခွင့်ပြုဖို့ စစ်ခေါင်းဆောင်တွေ သဘောတူခဲ့ပါတယ်။",
+     "say": "Only on the twenty-third of May, after Bahn Kee-moon met the junta leader, Senior General Than Shway, did the generals agree to let in aid workers of every nationality."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Criticised, then commended",
+   "title": "Judged *fairly*",
+   "bg": {
+    "src": "images/c_screen.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true,
+    "credit": "CambridgeBayWeather / Public domain (Wikimedia Commons)",
+    "credit_full": "Stevenson screen exterior.JPG by CambridgeBayWeather, Public domain, https://commons.wikimedia.org/wiki/File:Stevenson_screen_exterior.JPG"
+   },
+   "lines": [
+    {
+     "en": "Tun Lwin was criticised at first. Later he was commended for his forecast and his fast warning, given the limited resources and political bureaucracy he worked under.",
+     "my": "ထွန်းလွင်ဟာ အစပိုင်းမှာ ဝေဖန်ခံခဲ့ရပါတယ်။ နောက်ပိုင်းမှာတော့ အရင်းအမြစ် နည်းပါးမှုနဲ့ နိုင်ငံရေး ဗျူရိုကရေစီ အခက်အခဲတွေကြားက သူ့ရဲ့ ခန့်မှန်းချက်နဲ့ မြန်ဆန်တဲ့ သတိပေးချက်အတွက် ချီးကျူးခံခဲ့ရပါတယ်။",
+     "say": "Toon Lwin was criticised at first. Later he was commended for his forecast and his fast warning, given the limited resources and political bureaucracy he worked under."
+    }
+   ],
+   "chapter_label": "After the storm"
+  },
+  {
+   "type": "view",
+   "kicker": "After 2009",
+   "title": "Still *warning*",
+   "bg": {
+    "src": "images/c_farmer.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "IWMI Flickr Photos / CC BY-SA 2.0 (Wikimedia Commons)",
+    "credit_full": "Kyonkadun farmers 2018.jpg by IWMI Flickr Photos, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Kyonkadun_farmers_2018.jpg"
+   },
+   "lines": [
+    {
+     "en": "He retired in 2009, but kept working: as an adviser to a regional early-warning system based in Thailand, and to the Myanmar Red Cross and aid agencies.",
+     "my": "၂၀၀၉ မှာ အငြိမ်းစား ယူခဲ့ပေမယ့် ဆက်လက် လုပ်ဆောင်ခဲ့ပါတယ်။ ထိုင်းနိုင်ငံ အခြေစိုက် ဒေသဆိုင်ရာ ဘေးအန္တရာယ် ကြိုတင်သတိပေးရေး စနစ်နဲ့ မြန်မာနိုင်ငံ ကြက်ခြေနီ အသင်း၊ ကူညီရေး အဖွဲ့တွေရဲ့ အကြံပေး အဖြစ် ဆောင်ရွက်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Free on Facebook",
+   "title": "The *people's* weatherman",
+   "bg": {
+    "src": "images/c_house.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "IWMI Flickr Photos / CC BY-SA 2.0 (Wikimedia Commons)",
+    "credit_full": "Kyonkadun house 2018.jpg by IWMI Flickr Photos, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Kyonkadun_house_2018.jpg"
+   },
+   "lines": [
+    {
+     "en": "Through Myanmar Climate Change Watch, he posted free forecasts on Facebook for anyone to read. That is why many called him the people's weatherman.",
+     "my": "မြန်မာ့ ရာသီဥတု ပြောင်းလဲမှု စောင့်ကြည့်ရေး အဖွဲ့ကနေ ဖေ့စ်ဘွတ်ခ်ပေါ်မှာ မိုးလေဝသ ခန့်မှန်းချက်တွေကို အခမဲ့ တင်ပေးခဲ့ပါတယ်။ ဒါကြောင့် လူအများက သူ့ကို ပြည်သူ့ မိုးလေဝသ ဆရာ လို့ ခေါ်ကြပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "2011",
+   "title": "Giving *back*",
+   "bg": {
+    "src": "images/c_green.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Pathein and Irrawaddy Delta scenery 16.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pathein_and_Irrawaddy_Delta_scenery_16.jpg"
+   },
+   "lines": [
+    {
+     "en": "In 2011 he set up the Tun Lwin Foundation. He kept giving talks, writing for newspapers and speaking on radio and television, to help people understand the weather and the climate.",
+     "my": "၂၀၁၁ မှာ ထွန်းလွင် ဖောင်ဒေးရှင်းကို တည်ထောင်ခဲ့ပါတယ်။ ပြည်သူတွေ မိုးလေဝသနဲ့ ရာသီဥတုကို နားလည်အောင် ဟောပြောပွဲတွေ၊ သတင်းစာ ဆောင်းပါးတွေ၊ ရေဒီယိုနဲ့ ရုပ်မြင်သံကြား အစီအစဉ်တွေကနေ ဆက်လက် ပညာပေးခဲ့ပါတယ်။",
+     "say": "In 2011 he set up the Toon Lwin Foundation. He kept giving talks, writing for newspapers and speaking on radio and television, to help people understand the weather and the climate."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "2015",
+   "title": "Nargis and *me*",
+   "bg": {
+    "src": "images/c_cart.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Neryl Lewis, RRT / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690773784).jpg by Neryl Lewis, RRT, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690773784).jpg"
+   },
+   "lines": [
+    {
+     "en": "In 2015 he published a memoir, Nargis and I. Its message was simple: learn from what went wrong.",
+     "my": "၂၀၁၅ မှာ နာဂစ်နဲ့ ကျွန်တော် ဆိုတဲ့ အမှတ်တရ စာအုပ်ကို ထုတ်ဝေခဲ့ပါတယ်။ စာအုပ်ရဲ့ သတင်းစကားက ရိုးရှင်းပါတယ်၊ မှားယွင်းခဲ့တာတွေကနေ သင်ခန်းစာ ယူပါ။",
+     "say": "In 2015 he published a memoir, Nar-giss and I. Its message was simple: learn from what went wrong."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Myitsone",
+   "title": "A voice for the *river*",
+   "bg": {
+    "src": "images/c_myitsone.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Thawng / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Myit Sone.jpg by Thawng, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Myit_Sone.jpg"
+   },
+   "lines": [
+    {
+     "en": "He spoke up for nature too. Of the Myitsone dam, planned where the Irrawaddy begins, he said in 2017: I cannot accept any dam project on the Irrawaddy River.",
+     "my": "သဘာဝ ပတ်ဝန်းကျင်အတွက်လည်း ထုတ်ဖော် ပြောဆိုခဲ့ပါတယ်။ ဧရာဝတီမြစ် စတင်ရာ မြစ်ဆုံမှာ ဆောက်မယ့် ဆည်စီမံကိန်းအကြောင်း ၂၀၁၇ မှာ ဧရာဝတီမြစ်ပေါ်က ဘယ်ဆည် စီမံကိန်းကိုမှ လက်မခံနိုင်ဘူး လို့ ပြောခဲ့ပါတယ်။",
+     "say": "He spoke up for nature too. Of the Myit-sone dam, planned where the Irra-waddy begins, he said in 2017: I cannot accept any dam project on the Irra-waddy River."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "2018 · 2019",
+   "title": "A doctor *at seventy*",
+   "bg": {
+    "src": "images/c_yu.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Wagaung / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "YU Convocation Hall.JPG by Wagaung, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:YU_Convocation_Hall.JPG"
+   },
+   "lines": [
+    {
+     "en": "In 2018, at seventy, he earned a PhD from Yangon University. He died in Yangon on the fourth of November 2019, aged seventy-one.",
+     "my": "၂၀၁၈ ခုနှစ်၊ အသက် ၇၀ မှာ ရန်ကုန် တက္ကသိုလ်က ပါရဂူဘွဲ့ ရရှိခဲ့ပါတယ်။ ၂၀၁၉ နိုဝင်ဘာ ၄ ရက်နေ့မှာ အသက် ၇၁ နှစ်အရွယ်နဲ့ ရန်ကုန်မှာ ကွယ်လွန်ခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "May 2023",
+   "title": "Storms *still come*",
+   "bg": {
+    "src": "images/c_shop.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Marianne Jago/AusAID / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690810694).jpg by Marianne Jago/AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690810694).jpg"
+   },
+   "lines": [
+    {
+     "en": "Fifteen years later, in May 2023, Cyclone Mocha struck Rakhine State. The storms have not stopped, and neither has the need for warnings that people can hear and act on.",
+     "my": "ဆယ့်ငါးနှစ်အကြာ ၂၀၂၃ မေလမှာ မိုခါ ဆိုင်ကလုန်းက ရခိုင်ပြည်နယ်ကို တိုက်ခတ်ခဲ့ပါတယ်။ မုန်တိုင်းတွေ မရပ်သေးသလို ပြည်သူတွေ ကြားသိပြီး လိုက်နာ ဆောင်ရွက်နိုင်တဲ့ သတိပေးချက်တွေရဲ့ လိုအပ်ချက်လည်း မရပ်သေးပါဘူး။",
+     "say": "Fifteen years later, in May 2023, Cyclone Mo-ka struck Ra-kine State. The storms have not stopped, and neither has the need for warnings that people can hear and act on."
+    }
+   ],
+   "chapter_label": "The lesson"
+  },
+  {
+   "type": "view",
+   "kicker": "The lesson",
+   "title": "A warning must *reach people*",
+   "bg": {
+    "src": "images/c_envisat.jpg",
+    "dim": 0,
+    "clean": true,
+    "fit": true,
+    "credit": "ESA / CC BY-SA 3.0 IGO (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis seen by Envisat.jpg by ESA, CC BY-SA 3.0 IGO, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_seen_by_Envisat.jpg"
+   },
+   "lines": [
+    {
+     "en": "Dr. Tun Lwin saw the storm coming. But a forecast only saves lives if it reaches the people in its path, and if those in power let it.",
+     "my": "ဒေါက်တာ ထွန်းလွင်ဟာ မုန်တိုင်း လာမယ်ဆိုတာ မြင်ခဲ့ပါတယ်။ ဒါပေမဲ့ ခန့်မှန်းချက်တစ်ခုဟာ ဘေးကြုံမယ့် ပြည်သူတွေဆီ ရောက်မှ၊ အာဏာရှိသူတွေက ရောက်ခွင့်ပေးမှသာ အသက်တွေကို ကယ်တင်နိုင်ပါတယ်။",
+     "say": "Dr. Toon Lwin saw the storm coming. But a forecast only saves lives if it reaches the people in its path, and if those in power let it."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Myanmar · Nargis",
+   "title": "Remember the *weatherman*",
+   "bg": {
+    "src": "images/c_palms.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "Mohd Nor Azmil Abdul Rahman / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis -Myanmar-3May2008.jpg by Mohd Nor Azmil Abdul Rahman, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_-Myanmar-3May2008.jpg"
+   },
+   "lines": [
+    {
+     "en": "Remember Dr. Tun Lwin, the people's weatherman. And remember Nargis: a warning is only as strong as the freedom to hear it.",
+     "my": "ပြည်သူ့ မိုးလေဝသ ဆရာ ဒေါက်တာ ထွန်းလွင်ကို သတိရပါ။ နာဂစ်ကိုလည်း သတိရပါ၊ သတိပေးချက်တစ်ခုရဲ့ အစွမ်းဟာ ကြားသိခွင့် လွတ်လပ်မှုအပေါ်မှာ မူတည်ပါတယ်။",
+     "say": "Remember Dr. Toon Lwin, the people's weatherman. And remember Nar-giss: a warning is only as strong as the freedom to hear it."
+    }
+   ],
+   "chapter_label": "Remember"
+  }
+ ],
+ "shorts": [],
+ "thumbnail": {
+  "bg": {
+   "src": "images/c_sat0502.jpg",
+   "pos": "center"
+  },
+  "kicker": "Myanmar · Cyclone Nargis 2008",
+  "text": "He saw Nargis|coming",
+  "size": 112
+ },
+ "sources": [
+  "Wikipedia: Tun Lwin (https://en.wikipedia.org/wiki/Tun_Lwin); Cyclone Nargis (https://en.wikipedia.org/wiki/Cyclone_Nargis); 2008 Myanmar constitutional referendum (https://en.wikipedia.org/wiki/2008_Myanmar_constitutional_referendum); Constitution of Myanmar.",
+  "The Irrawaddy, Myanmar's 'People's Weatherman' Dies (5 November 2019): https://www.irrawaddy.com/news/burma/myanmars-peoples-weatherman-dies.html",
+  "The Irrawaddy, A Weatherman's Memoir (review of Nargis and I): https://www.irrawaddy.com/from-the-archive/a-weathermans-memoir-2.html",
+  "The Irrawaddy (May 2008), reports citing sources close to the Department of Meteorology and Hydrology on the warning: https://www2.irrawaddy.com/print_article.php?art_id=14749 and https://www2.irrawaddy.com/opinion_story.php?art_id=11918",
+  "Congressional Research Service, Burma and Transition to Democracy: U.S. Foreign Policy (RL34481), on India's 48-hour warning: https://www.everycrsreport.com/reports/RL34481.html",
+  "Jeff Masters, Weather Underground, May 2008: month of the natural disaster (page-15 warning): https://www.wunderground.com/blog/JeffMasters/may-2008-month-of-the-natural-disaster.html",
+  "Human Rights Watch, Burma: Reject Constitutional Referendum (17 May 2008): https://www.hrw.org/news/2008/05/17/burma-reject-constitutional-referendum",
+  "Georgia Tech field survey of the Nargis storm surge (2009): https://phys.org/news/2009-07-scientists-myanmar-cyclone.pdf",
+  "Full claim-by-claim fact check with links: RESEARCH.md in the project files.",
+  "Photos: Wikimedia Commons, each with its author and licence (images/CREDITS.md). No freely licensed photo of Dr. Tun Lwin was available."
+ ],
+ "upload": {
+  "titles": [
+   "Dr. Tun Lwin: The Weatherman Who Saw Cyclone Nargis Coming",
+   "He Warned Myanmar About Nargis. The Generals Wanted a Vote",
+   "Cyclone Nargis and the 2008 Referendum: The Story of Myanmar's People's Weatherman"
+  ],
+  "description": "In May 2008, Cyclone Nargis struck Myanmar's Irrawaddy Delta and left more than 138,000 people dead or missing. Myanmar's best-known weatherman, Dr. Tun Lwin, and his department had been tracking it for days. Who was the man millions saw on TV every night, what reportedly happened to his warning, and why did the junta hold its constitutional referendum just eight days after the storm?\n\nYOUR TURN: do you remember Dr. Tun Lwin's forecasts, or where you were during Nargis? Tell us in the comments.\n\nEnglish narration · မြန်မာစာတန်းထိုး (Burmese subtitles)",
+  "footer": "Narration: AI voice. Music: original. Photos: Wikimedia Commons, each with its author and licence.",
+  "tags": [
+   "Tun Lwin",
+   "Dr Tun Lwin",
+   "Cyclone Nargis",
+   "Nargis 2008",
+   "Myanmar",
+   "Burma",
+   "meteorologist",
+   "weather",
+   "2008 constitution",
+   "2008 referendum",
+   "Irrawaddy Delta",
+   "early warning",
+   "disaster",
+   "Myanmar history"
+  ],
+  "hashtags": [
+   "#Myanmar",
+   "#Nargis",
+   "#TunLwin",
+   "#Weather",
+   "#History"
+  ]
+ }
+}

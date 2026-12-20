@@ -1,0 +1,422 @@
+{
+ "id": "shorts-07-tun-lwin",
+ "title": "Shorts pack 07: Dr. Tun Lwin and Cyclone Nargis",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "theme": "punch",
+ "subtitle_en_chunk": 30,
+ "subtitle_chunk": 22,
+ "subtitle_my_bold": true,
+ "subtitle_pop": true,
+ "author_intro": false,
+ "short_endcard_kicker": "Follow for more",
+ "standard_outro": false,
+ "music": {
+  "style": "sorrow",
+  "level_lufs": -26
+ },
+ "subtitle_scale": 1.3,
+ "subtitle_my_scale": 3.0,
+ "subtitle_v_margins": [
+  670,
+  400
+ ],
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.06,
+  "gap_scale": 0.8,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "view",
+   "kicker": "Myanmar · 2008",
+   "title": "He saw it *coming*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_sat0502.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "NASA / Public domain (Wikimedia Commons)",
+    "credit_full": "Nargis 2008-05-02 0645Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-02_0645Z.jpg"
+   },
+   "lines": [
+    {
+     "en": "In 2008, Myanmar's best-known weatherman saw a deadly cyclone coming. Here is what happened to his warning.",
+     "my": "၂၀၀၈ မှာ မြန်မာ့ အကျော်ကြားဆုံး မိုးလေဝသ ပညာရှင်က သေစေနိုင်တဲ့ မုန်တိုင်း လာမယ်ဆိုတာ မြင်ခဲ့ပါတယ်။ သူ့ သတိပေးချက် ဘာဖြစ်သွားလဲ ကြည့်ရအောင်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Every night on TV",
+   "title": "The face of the *weather*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_pathein.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true,
+    "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Pathein and Irrawaddy Delta scenery 01.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pathein_and_Irrawaddy_Delta_scenery_01.jpg"
+   },
+   "lines": [
+    {
+     "en": "For millions of people, he was the face of the weather. His forecasts ran on state television every night, just before the evening movie. Some viewers grumbled, but everyone knew him.",
+     "my": "လူ သန်းပေါင်းများစွာအတွက် သူဟာ မိုးလေဝသရဲ့ မျက်နှာ ဖြစ်ခဲ့ပါတယ်။ ညစဉ် ရုပ်ရှင် မပြခင်မှာ နိုင်ငံပိုင် ရုပ်မြင်သံကြားကနေ မိုးလေဝသ ခန့်မှန်းချက်တွေ ထုတ်ပြန်ခဲ့ပါတယ်။ တချို့ ကြည့်ရှုသူတွေ ညည်းညူကြပေမယ့် သူ့ကို လူတိုင်း သိကြပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Six days ahead",
+   "title": "The warnings *went out*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_screen.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "CambridgeBayWeather / Public domain (Wikimedia Commons)",
+    "credit_full": "Stevenson screen exterior.JPG by CambridgeBayWeather, Public domain, https://commons.wikimedia.org/wiki/File:Stevenson_screen_exterior.JPG"
+   },
+   "lines": [
+    {
+     "en": "According to the World Meteorological Organization, his department began sending out warnings about six days before the storm hit land.",
+     "my": "ကမ္ဘာ့ မိုးလေဝသ အဖွဲ့ရဲ့ အဆိုအရ သူ့ ဌာနဟာ မုန်တိုင်း ကုန်းတွင်းကို မဝင်ခင် ခြောက်ရက်လောက်ကတည်းက သတိပေးချက်တွေ စတင် ထုတ်ပြန်ခဲ့ပါတယ်။"
+    }
+   ],
+   "value": "6 days"
+  },
+  {
+   "type": "view",
+   "kicker": "Reported by the Irrawaddy",
+   "title": "\"Don't create *panic*\"",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_sat0501.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "NASA / Public domain (Wikimedia Commons)",
+    "credit_full": "Nargis 2008-05-01 0440Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-01_0440Z.jpg"
+   },
+   "lines": [
+    {
+     "en": "According to sources quoted by the Irrawaddy news magazine, Tun Lwin suggested that state media carry the warning more widely. His superiors reportedly told him: don't create public panic ahead of the referendum.",
+     "my": "ဧရာဝတီ သတင်းမဂ္ဂဇင်းက ကိုးကားတဲ့ သတင်းရင်းမြစ်တွေအရ ထွန်းလွင်က သတိပေးချက်ကို နိုင်ငံပိုင် မီဒီယာမှာ ပိုကျယ်ကျယ်ပြန့်ပြန့် ထုတ်ပြန်ဖို့ အကြံပြုခဲ့ပါတယ်။ အထက်လူကြီးတွေက ဆန္ဒခံယူပွဲ မတိုင်ခင် ပြည်သူတွေ ထိတ်လန့်အောင် မလုပ်နဲ့ လို့ ပြောခဲ့တယ်လို့ ဆိုပါတယ်။",
+     "say": "According to sources quoted by the Irra-waddy news magazine, Toon Lwin suggested that state media carry the warning more widely. His superiors reportedly told him: don't create public panic ahead of the referendum."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Page 15",
+   "title": "A warning *buried*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_laputta.jpg",
+    "dim": 0,
+    "clean": true,
+    "pos": "right",
+    "credit": "Phyo WP / CC BY-SA 4.0 (Wikimedia Commons)",
+    "credit_full": "Laputta, Myanmar.jpg by Phyo WP, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Laputta,_Myanmar.jpg"
+   },
+   "lines": [
+    {
+     "en": "On the day the storm hit, the warning in the state newspaper, the New Light of Myanmar, appeared on page fifteen. In the delta, it was largely ignored, by local people and by the authorities.",
+     "my": "မုန်တိုင်း ဝင်တဲ့နေ့မှာ နိုင်ငံပိုင် မြန်မာ့အလင်း သတင်းစာရဲ့ သတိပေးချက်ဟာ စာမျက်နှာ ၁၅ မှာ ပါခဲ့ပါတယ်။ မြစ်ဝကျွန်းပေါ်မှာတော့ ဒေသခံတွေရော အာဏာပိုင်တွေကပါ အလေးအနက် မထားခဲ့ကြပါဘူး။"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "The toll",
+   "title": "Dead or *missing*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_deltasat.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true,
+    "credit": "European Space Agency / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Irrawaddy Delta, Myanmar ESA381810.jpg by European Space Agency, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Irrawaddy_Delta,_Myanmar_ESA381810.jpg"
+   },
+   "lines": [
+    {
+     "en": "The official count: 84,537 dead and 53,836 missing. The United Nations said one and a half million people were severely affected.",
+     "my": "တရားဝင် စာရင်းအရ လူ ၈၄,၅၃၇ ဦး သေဆုံးပြီး ၅၃,၈၃၆ ဦး ပျောက်ဆုံးခဲ့ပါတယ်။ လူ သန်း ၁.၅ သန်း ပြင်းပြင်းထန်ထန် ထိခိုက်ခဲ့တယ်လို့ ကုလသမဂ္ဂက ဆိုပါတယ်။",
+     "say": "The official count: eighty-four thousand five hundred and thirty-seven dead, and fifty-three thousand eight hundred and thirty-six missing. The United Nations said one and a half million people were severely affected."
+    }
+   ],
+   "value": "138,373"
+  },
+  {
+   "type": "view",
+   "kicker": "Dr. Tun Lwin",
+   "title": "The *people's* weatherman",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_palms.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true,
+    "credit": "Mohd Nor Azmil Abdul Rahman / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis -Myanmar-3May2008.jpg by Mohd Nor Azmil Abdul Rahman, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_-Myanmar-3May2008.jpg"
+   },
+   "lines": [
+    {
+     "en": "Dr. Tun Lwin saw the storm coming. A warning only saves lives if it is allowed to reach people.",
+     "my": "ဒေါက်တာ ထွန်းလွင်ဟာ မုန်တိုင်း လာမယ်ဆိုတာ မြင်ခဲ့ပါတယ်။ သတိပေးချက်ဟာ ပြည်သူတွေဆီ ရောက်ခွင့်ရမှသာ အသက်တွေကို ကယ်နိုင်ပါတယ်။",
+     "say": "Dr. Toon Lwin saw the storm coming. A warning only saves lives if it is allowed to reach people."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "Myanmar · May 2008",
+   "title": "A storm, then a *vote*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_flood1.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true,
+    "credit": "Neryl Lewis, RRT / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690701526).jpg by Neryl Lewis, RRT, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690701526).jpg"
+   },
+   "lines": [
+    {
+     "en": "A cyclone left more than 138,000 people dead or missing. Eight days later, the generals held a vote anyway.",
+     "my": "မုန်တိုင်းတစ်ခုကြောင့် လူ ၁၃၈,၀၀၀ ကျော် သေဆုံး ပျောက်ဆုံးခဲ့ပါတယ်။ ရှစ်ရက်အကြာမှာ စစ်ခေါင်းဆောင်တွေက ဆန္ဒခံယူပွဲကို ဆက်ကျင်းပခဲ့ပါတယ်။",
+     "say": "A cyclone left more than a hundred and thirty-eight thousand people dead or missing. Eight days later, the generals held a vote anyway."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "The toll",
+   "title": "Dead or *missing*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_deltasat.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true,
+    "credit": "European Space Agency / CC BY-SA 3.0 (Wikimedia Commons)",
+    "credit_full": "Irrawaddy Delta, Myanmar ESA381810.jpg by European Space Agency, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Irrawaddy_Delta,_Myanmar_ESA381810.jpg"
+   },
+   "lines": [
+    {
+     "en": "The official count: 84,537 dead and 53,836 missing. The United Nations said one and a half million people were severely affected.",
+     "my": "တရားဝင် စာရင်းအရ လူ ၈၄,၅၃၇ ဦး သေဆုံးပြီး ၅၃,၈၃၆ ဦး ပျောက်ဆုံးခဲ့ပါတယ်။ လူ သန်း ၁.၅ သန်း ပြင်းပြင်းထန်ထန် ထိခိုက်ခဲ့တယ်လို့ ကုလသမဂ္ဂက ဆိုပါတယ်။",
+     "say": "The official count: eighty-four thousand five hundred and thirty-seven dead, and fifty-three thousand eight hundred and thirty-six missing. The United Nations said one and a half million people were severely affected."
+    }
+   ],
+   "value": "138,373"
+  },
+  {
+   "type": "view",
+   "kicker": "10 May 2008",
+   "title": "The vote *goes ahead*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_carry.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true,
+    "credit": "Neryl Lewis, RRT / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690891493).jpg by Neryl Lewis, RRT, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690891493).jpg"
+   },
+   "lines": [
+    {
+     "en": "And the referendum? The junta went ahead with it on the tenth of May, just eight days after the storm.",
+     "my": "ဒါဆိုရင် ဆန္ဒခံယူပွဲကော။ စစ်အစိုးရဟာ မုန်တိုင်း ဝင်ပြီး ရှစ်ရက်အကြာ မေလ ၁၀ ရက်နေ့မှာ ဆက်လက် ကျင်းပခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "lines": [
+    {
+     "en": "It delayed the vote only in the worst-hit areas: forty-seven townships in the Yangon and Irrawaddy divisions voted two weeks later, on the twenty-fourth of May.",
+     "my": "အဆိုးဆုံး ထိခိုက်ခဲ့တဲ့ နေရာတွေမှာသာ ရွှေ့ဆိုင်းခဲ့ပါတယ်။ ရန်ကုန်နဲ့ ဧရာဝတီ တိုင်းက မြို့နယ် ၄၇ မြို့နယ်ဟာ နှစ်ပတ်အကြာ မေလ ၂၄ ရက်နေ့မှာ ဆန္ဒမဲ ပေးခဲ့ကြပါတယ်။",
+     "say": "It delayed the vote only in the worst-hit areas: forty-seven townships in the Yangon and Irra-waddy divisions voted two weeks later, on the twenty-fourth of May."
+    }
+   ],
+   "kicker": "Postponed to 24 May",
+   "title": "Only the *worst-hit* areas",
+   "focus": [
+    92,
+    14,
+    99.5,
+    21
+   ],
+   "focus_v": [
+    92.5,
+    11,
+    99.5,
+    21.5
+   ],
+   "zoom": 1.05,
+   "highlight": {
+    "Myanmar": "#62789a"
+   },
+   "regions": {
+    "Ayeyarwady": "red",
+    "Yangon": "gold"
+   },
+   "markers": [
+    {
+     "lon": 96.16,
+     "lat": 16.8,
+     "label": "Yangon",
+     "dx": 18
+    },
+    {
+     "lon": 94.9,
+     "lat": 17.2,
+     "label": "Ayeyarwady",
+     "dx": -18,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "United Nations",
+   "title": "\"Postpone it\" · *No*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_heli.jpg",
+    "dim": 0,
+    "clean": true,
+    "credit": "AusAID / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690935033).jpg by AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690935033).jpg"
+   },
+   "lines": [
+    {
+     "en": "UN Secretary-General Ban Ki-moon asked the junta to postpone the whole vote and focus on the national tragedy. It refused.",
+     "my": "ကုလသမဂ္ဂ အတွင်းရေးမှူးချုပ် ဘန်ကီမွန်က ဆန္ဒခံယူပွဲ တစ်ခုလုံးကို ရွှေ့ဆိုင်းပြီး အမျိုးသား ဘေးအန္တရာယ်ကို အာရုံစိုက်ဖို့ တောင်းဆိုခဲ့ပါတယ်။ စစ်အစိုးရက ငြင်းပယ်ခဲ့ပါတယ်။",
+     "say": "UN Secretary-General Bahn Kee-moon asked the junta to postpone the whole vote and focus on the national tragedy. It refused."
+    }
+   ]
+  },
+  {
+   "type": "view",
+   "kicker": "15 May 2008",
+   "title": "Voted *yes*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_wfptent.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true,
+    "credit": "Neryl Lewis, RRT / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690793574).jpg by Neryl Lewis, RRT, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690793574).jpg"
+   },
+   "lines": [
+    {
+     "en": "On the fifteenth of May, while many survivors were still waiting for help, the junta announced that 92.4 per cent had voted yes. Opponents alleged fraud, including ballots marked in advance.",
+     "my": "မေလ ၁၅ ရက်နေ့၊ ဘေးသင့်သူ အများအပြား အကူအညီကို စောင့်နေဆဲ အချိန်မှာ ထောက်ခံမဲ ၉၂.၄ ရာခိုင်နှုန်း ရရှိတယ်လို့ စစ်အစိုးရက ကြေညာခဲ့ပါတယ်။ ကြိုတင် အမှတ်ခြစ်ထားတဲ့ မဲစာရွက်တွေ အပါအဝင် မဲလိမ်မှုတွေ ရှိတယ်လို့ အတိုက်အခံတွေက စွပ်စွဲခဲ့ကြပါတယ်။",
+     "say": "On the fifteenth of May, while many survivors were still waiting for help, the junta announced that ninety-two point four per cent had voted yes. Opponents alleged fraud, including ballots marked in advance."
+    }
+   ],
+   "value": "92.4%"
+  },
+  {
+   "type": "view",
+   "kicker": "The 2008 constitution",
+   "title": "Seats for the *army*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_hluttaw.jpg",
+    "dim": 0,
+    "clean": true,
+    "pos": "right",
+    "credit": "Zawzawaungthwin / CC0 (Wikimedia Commons)",
+    "credit_full": "Pyidaungsu Hluttaw Building Naypyidaw 2026.jpg by Zawzawaungthwin, CC0, https://commons.wikimedia.org/wiki/File:Pyidaungsu_Hluttaw_Building_Naypyidaw_2026.jpg"
+   },
+   "lines": [
+    {
+     "en": "The new constitution reserved a quarter of the seats in parliament for serving military officers, and put the ministries of defence, home affairs and border affairs under the army's control.",
+     "my": "ဖွဲ့စည်းပုံ အခြေခံဥပဒေသစ်က လွှတ်တော် ကိုယ်စားလှယ် နေရာ လေးပုံတစ်ပုံကို တပ်မတော် အရာရှိတွေအတွက် ချန်ထားပြီး ကာကွယ်ရေး၊ ပြည်ထဲရေးနဲ့ နယ်ခြားရေးရာ ဝန်ကြီးဌာနတွေကို စစ်တပ်ရဲ့ ထိန်းချုပ်မှုအောက် ထားခဲ့ပါတယ်။"
+    }
+   ],
+   "value": "25%"
+  },
+  {
+   "type": "view",
+   "kicker": "Nargis · 2008",
+   "title": "The storm and the *vote*",
+   "bg": {
+    "src": "../13-tun-lwin/images/c_tents.jpg",
+    "dim": 0,
+    "clean": true,
+    "pan": true,
+    "credit": "Marianne Jago/AusAID / CC BY 2.0 (Wikimedia Commons)",
+    "credit_full": "Cyclone Nargis (10690825034).jpg by Marianne Jago/AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690825034).jpg"
+   },
+   "lines": [
+    {
+     "en": "While the delta was still waiting for help, the generals got the constitution they wanted.",
+     "my": "မြစ်ဝကျွန်းပေါ်က အကူအညီကို စောင့်နေဆဲ အချိန်မှာ စစ်ခေါင်းဆောင်တွေကတော့ သူတို့ လိုချင်တဲ့ ဖွဲ့စည်းပုံ အခြေခံဥပဒေကို ရယူသွားခဲ့ပါတယ်။"
+    }
+   ]
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-01-tun-lwin-weatherman",
+   "hook": "He *saw Nargis coming*",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "caption": "Dr. Tun Lwin, Myanmar's best-known weatherman, warned of Cyclone Nargis days ahead. Here is what reportedly happened to his warning.",
+   "hashtags": [
+    "#Myanmar",
+    "#Nargis",
+    "#TunLwin",
+    "#Weather",
+    "#History"
+   ],
+   "endcard_title": "The weatherman who saw Nargis coming"
+  },
+  {
+   "id": "short-02-nargis-and-the-vote",
+   "hook": "The *storm* and the vote",
+   "scenes": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+   ],
+   "caption": "Cyclone Nargis left 138,373 people dead or missing. Eight days later the junta held its constitutional referendum anyway, and announced 92.4% yes.",
+   "hashtags": [
+    "#Myanmar",
+    "#Nargis",
+    "#2008Constitution",
+    "#History",
+    "#Burma"
+   ],
+   "endcard_title": "Cyclone Nargis and the 2008 vote"
+  }
+ ],
+ "sources": [
+  "See episodes/13-tun-lwin/RESEARCH.md for every claim and its source.",
+  "Photos: Wikimedia Commons, each with its author and licence (episodes/13-tun-lwin/images/CREDITS.md)."
+ ],
+ "upload": {
+  "titles": [
+   "Shorts pack 07: Dr. Tun Lwin and Cyclone Nargis"
+  ],
+  "description": "Two standalone Shorts. See the Shorts section for each caption.",
+  "footer": "Narration: AI voice. Music: original. Photos: Wikimedia Commons, each with its author and licence.",
+  "tags": [],
+  "hashtags": [
+   "#Myanmar",
+   "#Nargis"
+  ]
+ }
+}
