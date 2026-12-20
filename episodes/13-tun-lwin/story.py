@@ -13,7 +13,7 @@ A slide is one scene with one narration line.
 
 SAY = {
     # longest first wins; changes only what the voice says, never the subtitles
-    "Tun Lwin": "Toon Lwin", "Nargis": "Nar-giss", "Labutta": "La-boot-ta", "Bogale": "Bo-ga-lay",
+    "Dr. Tun Lwin": "Doctor Tohng Lu-in", "Tun Lwin": "Tohng Lu-in", "Nargis": "Nar-giss", "Labutta": "La-boot-ta", "Bogale": "Bo-ga-lay",
     "Than Shwe": "Than Shway", "Naypyidaw": "Nay-pyee-daw", "Ngazun": "Nga-zoon", "Myitsone": "Myit-sone",
     "Irrawaddy": "Irra-waddy", "Mocha": "Mo-ka", "Rakhine": "Ra-kine", "Ban Ki-moon": "Bahn Kee-moon", "La Niña": "La Neen-ya",
 }
