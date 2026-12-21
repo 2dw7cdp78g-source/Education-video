@@ -3,7 +3,7 @@
 Myanmar's best-known weatherman: who he was and why people knew him, how his department tracked and warned of Cyclone
 Nargis in 2008, what reportedly happened to that warning while the junta prepared its constitutional referendum, the
 storm itself, the vote that went ahead eight days later, and his later life. Every claim is checked in RESEARCH.md.
-No freely licensed photo of Dr. Tun Lwin exists on Wikimedia Commons, so he is not pictured.
+Photos of Dr. Tun Lwin (images/c_tl_*.jpg) were provided to the channel; all other photos are from Wikimedia Commons.
 
 A slide is one scene with one narration line.
   k      photo key (images/c_<k>.jpg) or "world" for a map
@@ -49,7 +49,7 @@ def P(k, kicker, title, en, my, sp=None, sh="", only=None, pos=None, value=None,
 
 CHAPTERS = [
     ("Intro", [
-        P("palms", "Myanmar · May 2008", "The storm he *saw coming*",
+        P("tl_portrait", "Myanmar · May 2008", "The storm he *saw coming*",
           "May 2008. A cyclone is racing toward Myanmar's rice bowl, the Irrawaddy Delta. One man has been watching it for days: the country's best-known weatherman, Dr. Tun Lwin.",
           "၂၀၀၈ မေလ။ ဆိုင်ကလုန်း မုန်တိုင်းတစ်ခုဟာ မြန်မာ့ ဆန်စပါးကျီ ဖြစ်တဲ့ ဧရာဝတီ မြစ်ဝကျွန်းပေါ်ဆီ အရှိန်နဲ့ ဦးတည်လာနေပါတယ်။ လူတစ်ယောက်ကတော့ ရက်ပေါင်းများစွာ စောင့်ကြည့်နေခဲ့ပါတယ်၊ နိုင်ငံရဲ့ အကျော်ကြားဆုံး မိုးလေဝသ ပညာရှင် ဒေါက်တာ ထွန်းလွင် ပါ။"),
         P("sat0502", "Cyclone Nargis", "A warning and a *vote*",
@@ -77,7 +77,7 @@ CHAPTERS = [
           en="He earned a master's degree in meteorology at Florida State University in the United States, and rose to lead his department as Director-General.",
           my="အမေရိကန်နိုင်ငံ ဖလော်ရီဒါ ပြည်နယ် တက္ကသိုလ်မှာ မိုးလေဝသ ပညာနဲ့ မဟာဘွဲ့ ရခဲ့ပြီး နောက်ပိုင်းမှာ ဌာနရဲ့ ညွှန်ကြားရေးမှူးချုပ် ဖြစ်လာခဲ့ပါတယ်။",
           only="long"),
-        P("pathein", "Every night on TV", "The face of the *weather*",
+        P("tl_smile", "Every night on TV", "The face of the *weather*",
           "For millions of people, he was the face of the weather. His forecasts ran on state television every night, just before the evening movie. Some viewers grumbled, but everyone knew him.",
           "လူ သန်းပေါင်းများစွာအတွက် သူဟာ မိုးလေဝသရဲ့ မျက်နှာ ဖြစ်ခဲ့ပါတယ်။ ညစဉ် ရုပ်ရှင် မပြခင်မှာ နိုင်ငံပိုင် ရုပ်မြင်သံကြားကနေ မိုးလေဝသ ခန့်မှန်းချက်တွေ ထုတ်ပြန်ခဲ့ပါတယ်။ တချို့ ကြည့်ရှုသူတွေ ညည်းညူကြပေမယ့် သူ့ကို လူတိုင်း သိကြပါတယ်။",
           sh="1"),
@@ -105,7 +105,7 @@ CHAPTERS = [
           value="215 km/h", only="long"),
     ]),
     ("The warning", [
-        P("sat0502", "Satellite images", "Watching *every 30 minutes*",
+        P("tl_white", "Satellite images", "Watching *every 30 minutes*",
           "Tun Lwin's team was tracking it closely. In his memoir he wrote that they received satellite images every thirty minutes from a regional weather centre in Singapore.",
           "ထွန်းလွင်ရဲ့ အဖွဲ့ဟာ မုန်တိုင်းကို အနီးကပ် စောင့်ကြည့်နေခဲ့ပါတယ်။ စင်္ကာပူက ဒေသဆိုင်ရာ မိုးလေဝသ စင်တာကနေ မိနစ် ၃၀ တိုင်း ဂြိုဟ်တုဓာတ်ပုံတွေ ရရှိခဲ့တယ်လို့ သူ့ အမှတ်တရ စာအုပ်မှာ ရေးသားခဲ့ပါတယ်။",
           only="long"),
@@ -125,7 +125,7 @@ CHAPTERS = [
           "But in Naypyidaw, the generals' new capital, attention was elsewhere. Eight days after the storm, the country was due to vote on a new constitution written under military rule.",
           "ဒါပေမဲ့ စစ်ခေါင်းဆောင်တွေရဲ့ မြို့တော်သစ် နေပြည်တော်မှာတော့ အာရုံက တခြားဆီ ရောက်နေပါတယ်။ မုန်တိုင်း ဝင်ပြီး ရှစ်ရက်အကြာမှာ စစ်အုပ်ချုပ်ရေးအောက် ရေးဆွဲထားတဲ့ ဖွဲ့စည်းပုံ အခြေခံဥပဒေသစ်အတွက် ဆန္ဒမဲ ပေးရမှာ ဖြစ်ပါတယ်။",
           only="long"),
-        P("sat0501", "Reported by the Irrawaddy", "\"Don't create *panic*\"",
+        P("tl_portrait", "Reported by the Irrawaddy", "\"Don't create *panic*\"",
           "According to sources quoted by the Irrawaddy news magazine, Tun Lwin suggested that state media carry the warning more widely. His superiors reportedly told him: don't create public panic ahead of the referendum.",
           "ဧရာဝတီ သတင်းမဂ္ဂဇင်းက ကိုးကားတဲ့ သတင်းရင်းမြစ်တွေအရ ထွန်းလွင်က သတိပေးချက်ကို နိုင်ငံပိုင် မီဒီယာမှာ ပိုကျယ်ကျယ်ပြန့်ပြန့် ထုတ်ပြန်ဖို့ အကြံပြုခဲ့ပါတယ်။ အထက်လူကြီးတွေက ဆန္ဒခံယူပွဲ မတိုင်ခင် ပြည်သူတွေ ထိတ်လန့်အောင် မလုပ်နဲ့ လို့ ပြောခဲ့တယ်လို့ ဆိုပါတယ်။",
           sh="1"),
@@ -213,7 +213,7 @@ CHAPTERS = [
           only="long"),
     ]),
     ("After the storm", [
-        P("screen", "Criticised, then commended", "Judged *fairly*",
+        P("tl_white", "Criticised, then commended", "Judged *fairly*",
           "Tun Lwin was criticised at first. Later he was commended for his forecast and his fast warning, given the limited resources and political bureaucracy he worked under.",
           "ထွန်းလွင်ဟာ အစပိုင်းမှာ ဝေဖန်ခံခဲ့ရပါတယ်။ နောက်ပိုင်းမှာတော့ အရင်းအမြစ် နည်းပါးမှုနဲ့ နိုင်ငံရေး ဗျူရိုကရေစီ အခက်အခဲတွေကြားက သူ့ရဲ့ ခန့်မှန်းချက်နဲ့ မြန်ဆန်တဲ့ သတိပေးချက်အတွက် ချီးကျူးခံခဲ့ရပါတယ်။",
           only="long"),
@@ -221,7 +221,7 @@ CHAPTERS = [
           "He retired in 2009, but kept working: as an adviser to a regional early-warning system based in Thailand, and to the Myanmar Red Cross and aid agencies.",
           "၂၀၀၉ မှာ အငြိမ်းစား ယူခဲ့ပေမယ့် ဆက်လက် လုပ်ဆောင်ခဲ့ပါတယ်။ ထိုင်းနိုင်ငံ အခြေစိုက် ဒေသဆိုင်ရာ ဘေးအန္တရာယ် ကြိုတင်သတိပေးရေး စနစ်နဲ့ မြန်မာနိုင်ငံ ကြက်ခြေနီ အသင်း၊ ကူညီရေး အဖွဲ့တွေရဲ့ အကြံပေး အဖြစ် ဆောင်ရွက်ခဲ့ပါတယ်။",
           only="long"),
-        P("house", "Free on Facebook", "The *people's* weatherman",
+        P("tl_smile", "Free on Facebook", "The *people's* weatherman",
           "Through Myanmar Climate Change Watch, he posted free forecasts on Facebook for anyone to read. That is why many called him the people's weatherman.",
           "မြန်မာ့ ရာသီဥတု ပြောင်းလဲမှု စောင့်ကြည့်ရေး အဖွဲ့ကနေ ဖေ့စ်ဘွတ်ခ်ပေါ်မှာ မိုးလေဝသ ခန့်မှန်းချက်တွေကို အခမဲ့ တင်ပေးခဲ့ပါတယ်။ ဒါကြောင့် လူအများက သူ့ကို ပြည်သူ့ မိုးလေဝသ ဆရာ လို့ ခေါ်ကြပါတယ်။",
           only="long"),
@@ -247,7 +247,7 @@ CHAPTERS = [
           "Fifteen years later, in May 2023, Cyclone Mocha struck Rakhine State. The storms have not stopped, and neither has the need for warnings that people can hear and act on.",
           "ဆယ့်ငါးနှစ်အကြာ ၂၀၂၃ မေလမှာ မိုခါ ဆိုင်ကလုန်းက ရခိုင်ပြည်နယ်ကို တိုက်ခတ်ခဲ့ပါတယ်။ မုန်တိုင်းတွေ မရပ်သေးသလို ပြည်သူတွေ ကြားသိပြီး လိုက်နာ ဆောင်ရွက်နိုင်တဲ့ သတိပေးချက်တွေရဲ့ လိုအပ်ချက်လည်း မရပ်သေးပါဘူး။",
           only="long"),
-        P("envisat", "The lesson", "A warning must *reach people*",
+        P("tl_portrait", "The lesson", "A warning must *reach people*",
           "Dr. Tun Lwin saw the storm coming. But a forecast only saves lives if it reaches the people in its path, and if those in power let it.",
           "ဒေါက်တာ ထွန်းလွင်ဟာ မုန်တိုင်း လာမယ်ဆိုတာ မြင်ခဲ့ပါတယ်။ ဒါပေမဲ့ ခန့်မှန်းချက်တစ်ခုဟာ ဘေးကြုံမယ့် ပြည်သူတွေဆီ ရောက်မှ၊ အာဏာရှိသူတွေက ရောက်ခွင့်ပေးမှသာ အသက်တွေကို ကယ်တင်နိုင်ပါတယ်။",
           only="long"),
@@ -255,7 +255,7 @@ CHAPTERS = [
 ]
 
 OUTRO = [
-    P("palms", "Myanmar · Nargis", "Remember the *weatherman*",
+    P("tl_smile", "Myanmar · Nargis", "Remember the *weatherman*",
       "Remember Dr. Tun Lwin, the people's weatherman. And remember Nargis: a warning is only as strong as the freedom to hear it.",
       "ပြည်သူ့ မိုးလေဝသ ဆရာ ဒေါက်တာ ထွန်းလွင်ကို သတိရပါ။ နာဂစ်ကိုလည်း သတိရပါ၊ သတိပေးချက်တစ်ခုရဲ့ အစွမ်းဟာ ကြားသိခွင့် လွတ်လပ်မှုအပေါ်မှာ မူတည်ပါတယ်။"),
 ]
@@ -266,7 +266,7 @@ SHORTS = [
      "intro": P("sat0502", "Myanmar · 2008", "He saw it *coming*",
                 "In 2008, Myanmar's best-known weatherman saw a deadly cyclone coming. Here is what happened to his warning.",
                 "၂၀၀၈ မှာ မြန်မာ့ အကျော်ကြားဆုံး မိုးလေဝသ ပညာရှင်က သေစေနိုင်တဲ့ မုန်တိုင်း လာမယ်ဆိုတာ မြင်ခဲ့ပါတယ်။ သူ့ သတိပေးချက် ဘာဖြစ်သွားလဲ ကြည့်ရအောင်။"),
-     "end": P("palms", "Dr. Tun Lwin", "The *people's* weatherman",
+     "end": P("tl_portrait", "Dr. Tun Lwin", "The *people's* weatherman",
               "Dr. Tun Lwin saw the storm coming. A warning only saves lives if it is allowed to reach people.",
               "ဒေါက်တာ ထွန်းလွင်ဟာ မုန်တိုင်း လာမယ်ဆိုတာ မြင်ခဲ့ပါတယ်။ သတိပေးချက်ဟာ ပြည်သူတွေဆီ ရောက်ခွင့်ရမှသာ အသက်တွေကို ကယ်နိုင်ပါတယ်။"),
      "endcard_title": "The weatherman who saw Nargis coming",
@@ -325,8 +325,8 @@ def scene(sl, mode, img, credits):
     w, h = _size(k)
     a = w / h
     bg = {"src": f"{img}c_{k}.jpg", "dim": 0, "clean": True}
-    if mode == "long" and a < 1.15:
-        bg["fit"] = True          # portraits and old square photos: show all of it, blurred copy at the sides
+    if k.startswith("tl_") or (mode == "long" and a < 1.15):
+        bg["fit"] = True          # portraits, old square photos and the small photos of Dr. Tun Lwin: show all of it          # portraits and old square photos: show all of it, blurred copy at the sides
     elif mode == "short" and sl.get("pos_v"):
         bg["pos"] = sl["pos_v"]   # wide photo, but hold on one spot instead of panning
     elif mode == "short" and a > 0.95:
@@ -335,7 +335,7 @@ def scene(sl, mode, img, credits):
         bg["pos"] = sl["pos"]
     c = credits.get(f"c_{k}")
     if c:
-        bg.update(credit=c["short"] + " (Wikimedia Commons)", credit_full=c["full"])
+        bg.update(credit=c["short"] + ("" if c.get("own") else " (Wikimedia Commons)"), credit_full=c["full"])
     d = {"type": "view", "kicker": sl["kicker"], "title": sl["title"], "bg": bg, "lines": [line]}
     if sl.get("value"):
         d["value"] = sl["value"]

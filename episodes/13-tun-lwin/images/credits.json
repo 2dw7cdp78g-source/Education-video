@@ -106,5 +106,20 @@
  "c_yu": {
   "short": "Wagaung / CC BY-SA 3.0",
   "full": "YU Convocation Hall.JPG by Wagaung, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:YU_Convocation_Hall.JPG"
+ },
+ "c_tl_portrait": {
+  "short": "Dr. Tun Lwin, provided to the channel",
+  "full": "Photo of Dr. Tun Lwin, provided to the channel for this video",
+  "own": true
+ },
+ "c_tl_smile": {
+  "short": "Dr. Tun Lwin, provided to the channel",
+  "full": "Photo of Dr. Tun Lwin, provided to the channel for this video",
+  "own": true
+ },
+ "c_tl_white": {
+  "short": "Dr. Tun Lwin, provided to the channel",
+  "full": "Photo of Dr. Tun Lwin, provided to the channel for this video",
+  "own": true
  }
 }

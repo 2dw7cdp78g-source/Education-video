@@ -35,11 +35,12 @@
    "kicker": "Myanmar · May 2008",
    "title": "The storm he *saw coming*",
    "bg": {
-    "src": "images/c_palms.jpg",
+    "src": "images/c_tl_portrait.jpg",
     "dim": 0,
     "clean": true,
-    "credit": "Mohd Nor Azmil Abdul Rahman / CC BY 2.0 (Wikimedia Commons)",
-    "credit_full": "Cyclone Nargis -Myanmar-3May2008.jpg by Mohd Nor Azmil Abdul Rahman, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_-Myanmar-3May2008.jpg"
+    "fit": true,
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {
@@ -196,11 +197,12 @@
    "kicker": "Every night on TV",
    "title": "The face of the *weather*",
    "bg": {
-    "src": "images/c_pathein.jpg",
+    "src": "images/c_tl_smile.jpg",
     "dim": 0,
     "clean": true,
-    "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
-    "credit_full": "Pathein and Irrawaddy Delta scenery 01.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pathein_and_Irrawaddy_Delta_scenery_01.jpg"
+    "fit": true,
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {
@@ -333,12 +335,12 @@
    "kicker": "Satellite images",
    "title": "Watching *every 30 minutes*",
    "bg": {
-    "src": "images/c_sat0502.jpg",
+    "src": "images/c_tl_white.jpg",
     "dim": 0,
     "clean": true,
     "fit": true,
-    "credit": "NASA / Public domain (Wikimedia Commons)",
-    "credit_full": "Nargis 2008-05-02 0645Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-02_0645Z.jpg"
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {
@@ -450,12 +452,12 @@
    "kicker": "Reported by the Irrawaddy",
    "title": "\"Don't create *panic*\"",
    "bg": {
-    "src": "images/c_sat0501.jpg",
+    "src": "images/c_tl_portrait.jpg",
     "dim": 0,
     "clean": true,
     "fit": true,
-    "credit": "NASA / Public domain (Wikimedia Commons)",
-    "credit_full": "Nargis 2008-05-01 0440Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-01_0440Z.jpg"
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {
@@ -854,12 +856,12 @@
    "kicker": "Criticised, then commended",
    "title": "Judged *fairly*",
    "bg": {
-    "src": "images/c_screen.jpg",
+    "src": "images/c_tl_white.jpg",
     "dim": 0,
     "clean": true,
     "fit": true,
-    "credit": "CambridgeBayWeather / Public domain (Wikimedia Commons)",
-    "credit_full": "Stevenson screen exterior.JPG by CambridgeBayWeather, Public domain, https://commons.wikimedia.org/wiki/File:Stevenson_screen_exterior.JPG"
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {
@@ -893,11 +895,12 @@
    "kicker": "Free on Facebook",
    "title": "The *people's* weatherman",
    "bg": {
-    "src": "images/c_house.jpg",
+    "src": "images/c_tl_smile.jpg",
     "dim": 0,
     "clean": true,
-    "credit": "IWMI Flickr Photos / CC BY-SA 2.0 (Wikimedia Commons)",
-    "credit_full": "Kyonkadun house 2018.jpg by IWMI Flickr Photos, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Kyonkadun_house_2018.jpg"
+    "fit": true,
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {
@@ -1006,12 +1009,12 @@
    "kicker": "The lesson",
    "title": "A warning must *reach people*",
    "bg": {
-    "src": "images/c_envisat.jpg",
+    "src": "images/c_tl_portrait.jpg",
     "dim": 0,
     "clean": true,
     "fit": true,
-    "credit": "ESA / CC BY-SA 3.0 IGO (Wikimedia Commons)",
-    "credit_full": "Cyclone Nargis seen by Envisat.jpg by ESA, CC BY-SA 3.0 IGO, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_seen_by_Envisat.jpg"
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {
@@ -1026,11 +1029,12 @@
    "kicker": "Myanmar · Nargis",
    "title": "Remember the *weatherman*",
    "bg": {
-    "src": "images/c_palms.jpg",
+    "src": "images/c_tl_smile.jpg",
     "dim": 0,
     "clean": true,
-    "credit": "Mohd Nor Azmil Abdul Rahman / CC BY 2.0 (Wikimedia Commons)",
-    "credit_full": "Cyclone Nargis -Myanmar-3May2008.jpg by Mohd Nor Azmil Abdul Rahman, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_-Myanmar-3May2008.jpg"
+    "fit": true,
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {
@@ -1048,6 +1052,14 @@
    "src": "images/c_palms.jpg",
    "pos": "center"
   },
+  "inset": {
+   "photo": "/home/user/Education-video/episodes/13-tun-lwin/images/c_tl_portrait.jpg",
+   "pos": "62% 30%",
+   "w": 470,
+   "h": 560,
+   "top": 120,
+   "right": 70
+  },
   "kicker": "Myanmar · Cyclone Nargis 2008",
   "text": "He saw Nargis|coming",
   "size": 112
@@ -1062,7 +1074,7 @@
   "Human Rights Watch, Burma: Reject Constitutional Referendum (17 May 2008): https://www.hrw.org/news/2008/05/17/burma-reject-constitutional-referendum",
   "Georgia Tech field survey of the Nargis storm surge (2009): https://phys.org/news/2009-07-scientists-myanmar-cyclone.pdf",
   "Full claim-by-claim fact check with links: RESEARCH.md in the project files.",
-  "Photos: Wikimedia Commons, each with its author and licence (images/CREDITS.md). No freely licensed photo of Dr. Tun Lwin was available."
+  "Photos of Dr. Tun Lwin: provided to the channel. Other photos: Wikimedia Commons, each with its author and licence (images/CREDITS.md)."
  ],
  "upload": {
   "titles": [

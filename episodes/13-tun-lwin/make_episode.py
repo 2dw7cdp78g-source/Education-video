@@ -32,7 +32,7 @@ for name, slides in CHAPTERS + [("Remember", OUTRO)]:
             first = False
         S.append(sc)
 
-THUMB = {"bg": {"src": "images/c_palms.jpg", "pos": "center"}, "kicker": "Myanmar · Cyclone Nargis 2008",
+THUMB = {"bg": {"src": "images/c_palms.jpg", "pos": "center"}, "inset": {"photo": str((HERE / "images" / "c_tl_portrait.jpg").resolve()), "pos": "62% 30%", "w": 470, "h": 560, "top": 120, "right": 70}, "kicker": "Myanmar · Cyclone Nargis 2008",
          "text": "He saw Nargis|coming", "size": 112}
 
 ep = {
@@ -71,7 +71,7 @@ ep = {
         "Human Rights Watch, Burma: Reject Constitutional Referendum (17 May 2008): https://www.hrw.org/news/2008/05/17/burma-reject-constitutional-referendum",
         "Georgia Tech field survey of the Nargis storm surge (2009): https://phys.org/news/2009-07-scientists-myanmar-cyclone.pdf",
         "Full claim-by-claim fact check with links: RESEARCH.md in the project files.",
-        "Photos: Wikimedia Commons, each with its author and licence (images/CREDITS.md). No freely licensed photo of Dr. Tun Lwin was available.",
+        "Photos of Dr. Tun Lwin: provided to the channel. Other photos: Wikimedia Commons, each with its author and licence (images/CREDITS.md).",
     ],
     "upload": {
         "titles": [

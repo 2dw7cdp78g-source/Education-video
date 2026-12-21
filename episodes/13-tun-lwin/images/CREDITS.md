@@ -1,8 +1,8 @@
 # Photo credits
 
-All photos from Wikimedia Commons under the licenses shown. Credit is shown on screen and in the video description. Maps drawn from Natural Earth (public domain).
+Other photos from Wikimedia Commons under the licenses shown. Credit is shown on screen and in the video description. Maps drawn from Natural Earth (public domain).
 
-No freely licensed photo of Dr. Tun Lwin is on Wikimedia Commons, so he is not pictured. The weather-instrument photo and the Mandalay, Naypyidaw and Yangon University photos are illustrations of places and work in his story, not photos of him. Relief photos from May 2008 were chosen to avoid graphic images of victims.
+The three photos of Dr. Tun Lwin (`images/c_tl_*.jpg`) were provided to the channel for this video; the first is cropped to show him alone. The weather-instrument photo and the Mandalay, Naypyidaw and Yangon University photos are illustrations of places and work in his story, not photos of him. Relief photos from May 2008 were chosen to avoid graphic images of victims.
 
 - `images/c_aidtruck.jpg`: Trucks loaded with supplies from USAID, in Thailand, 080522-M-8531A-090.jpg by U.S. Marine Corps photo by Sgt. Andres, Public domain, https://commons.wikimedia.org/wiki/File:Trucks_loaded_with_supplies_from_USAID,_in_Thailand,_080522-M-8531A-090.jpg
 - `images/c_carry.jpg`: Cyclone Nargis (10690891493).jpg by Neryl Lewis, RRT, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690891493).jpg
@@ -31,3 +31,4 @@ No freely licensed photo of Dr. Tun Lwin is on Wikimedia Commons, so he is not p
 - `images/c_wfpheli.jpg`: Cyclone Nargis (10691036683).jpg by Marianne Jago/AusAID, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10691036683).jpg
 - `images/c_wfptent.jpg`: Cyclone Nargis (10690793574).jpg by Neryl Lewis, RRT, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_(10690793574).jpg
 - `images/c_yu.jpg`: YU Convocation Hall.JPG by Wagaung, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:YU_Convocation_Hall.JPG
+- `images/c_tl_portrait.jpg`, `images/c_tl_smile.jpg`, `images/c_tl_white.jpg`: photos of Dr. Tun Lwin, provided to the channel for this video

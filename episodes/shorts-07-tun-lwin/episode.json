@@ -57,12 +57,12 @@
    "kicker": "Every night on TV",
    "title": "The face of the *weather*",
    "bg": {
-    "src": "../13-tun-lwin/images/c_pathein.jpg",
+    "src": "../13-tun-lwin/images/c_tl_smile.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true,
-    "credit": "Go-Myanmar / CC BY-SA 3.0 (Wikimedia Commons)",
-    "credit_full": "Pathein and Irrawaddy Delta scenery 01.jpg by Go-Myanmar, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Pathein_and_Irrawaddy_Delta_scenery_01.jpg"
+    "fit": true,
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {
@@ -95,11 +95,12 @@
    "kicker": "Reported by the Irrawaddy",
    "title": "\"Don't create *panic*\"",
    "bg": {
-    "src": "../13-tun-lwin/images/c_sat0501.jpg",
+    "src": "../13-tun-lwin/images/c_tl_portrait.jpg",
     "dim": 0,
     "clean": true,
-    "credit": "NASA / Public domain (Wikimedia Commons)",
-    "credit_full": "Nargis 2008-05-01 0440Z.jpg by NASA, Public domain, https://commons.wikimedia.org/wiki/File:Nargis_2008-05-01_0440Z.jpg"
+    "fit": true,
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {
@@ -154,12 +155,12 @@
    "kicker": "Dr. Tun Lwin",
    "title": "The *people's* weatherman",
    "bg": {
-    "src": "../13-tun-lwin/images/c_palms.jpg",
+    "src": "../13-tun-lwin/images/c_tl_portrait.jpg",
     "dim": 0,
     "clean": true,
-    "pan": true,
-    "credit": "Mohd Nor Azmil Abdul Rahman / CC BY 2.0 (Wikimedia Commons)",
-    "credit_full": "Cyclone Nargis -Myanmar-3May2008.jpg by Mohd Nor Azmil Abdul Rahman, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Cyclone_Nargis_-Myanmar-3May2008.jpg"
+    "fit": true,
+    "credit": "Dr. Tun Lwin, provided to the channel",
+    "credit_full": "Photo of Dr. Tun Lwin, provided to the channel for this video"
    },
    "lines": [
     {

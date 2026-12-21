@@ -946,6 +946,12 @@ def thumbnail(t):
             f"<div style='flex:1;background:url(\"file://{f['photo']}\") {f.get('pos', 'center 15%')}/cover;{gray}"
             f"{'border-left:10px solid ' + COLORS['gold'] + ';' if i else ''}'></div>" for i, f in enumerate(t["faces"]))
         art = f"<div style='position:absolute;right:0;top:0;bottom:0;width:{560 * n}px;display:flex'>{panels}</div>"
+    elif t.get("inset"):   # one framed portrait laid over the full background photo
+        ins = t["inset"]
+        w, h = ins.get("w", 560), ins.get("h", 620)
+        art = (f"<div style='position:absolute;right:{ins.get('right', 90)}px;top:{ins.get('top', 230)}px;width:{w}px;height:{h}px;z-index:2;"
+               f"background:url(\"file://{ins['photo']}\") {ins.get('pos', 'center 25%')}/cover;border:10px solid {COLORS['gold']};"
+               f"border-radius:28px;box-shadow:0 30px 90px rgba(0,0,0,.75), 0 0 0 16px rgba(0,0,0,.25);transform:rotate({ins.get('rot', 2)}deg)'></div>")
     elif t.get("letters"):
         art = (f"<div style='position:absolute;right:40px;top:0;bottom:0;width:900px;display:flex;align-items:center;justify-content:center;"
                f"font-family:MM,sans-serif;font-size:{t.get('letter_size', 330)}px;line-height:1.1;color:{COLORS['gold']};text-align:center;"
