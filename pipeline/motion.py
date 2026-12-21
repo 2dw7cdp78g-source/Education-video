@@ -457,7 +457,7 @@ def scene_cards(s, v, state):
     out = []
     for i, c in enumerate(cards):
         if v:
-            pos = f"left:50%;top:{390 + i * 245}px;margin-left:-410px"
+            pos = f"left:50%;top:{404 + i * 262}px;margin-left:-410px"
         else:
             pos = f"left:{150 + i * 560}px;top:300px"
         rot = (-4, 2, 5)[i % 3]
@@ -467,8 +467,8 @@ def scene_cards(s, v, state):
                    f"<div class='idt'>{e(c['title'])}</div><div class='idmy'>{e(c['my'])}</div>"
                    f"<div class='idn'>{e(c.get('note', ''))}</div><div class='idlines'><i></i><i></i><i></i></div></div>")
     css = f"""<style>
-.idc {{ position:absolute; width:{820 if v else 500}px; height:{300 if v else 380}px; border-radius:22px; background:var(--bg); color:#1b1420;
-  padding:22px 30px; box-shadow:0 30px 80px rgba(0,0,0,.55); transform:rotate(var(--r)); font-family:Inter,MM,sans-serif;
+.idc {{ position:absolute; width:{820 if v else 500}px; height:{250 if v else 380}px; border-radius:22px; background:var(--bg); color:#1b1420;
+  padding:{'16px 28px' if v else '22px 30px'}; box-shadow:0 30px 80px rgba(0,0,0,.55); transform:rotate(var(--r)); font-family:Inter,MM,sans-serif;
   animation: deal .7s cubic-bezier(.2,.9,.25,1.15) var(--at) both; overflow:hidden; }}
 .idc::after {{ content:''; position:absolute; inset:0; background:linear-gradient(115deg, transparent 30%, rgba(255,255,255,.55) 45%, transparent 60%);
   transform:translateX(-120%); animation: shine 1.2s ease-out calc(var(--at) + .6s) both; }}
@@ -476,8 +476,8 @@ def scene_cards(s, v, state):
 @keyframes deal {{ from {{ opacity:0; transform:translate(0,-900px) rotate(-30deg); }} }}
 .idtop {{ display:flex; justify-content:space-between; align-items:flex-start; font-weight:800; letter-spacing:.3em; font-size:20px; opacity:.7; }}
 .ph {{ position:absolute; right:28px; top:24px; width:{90 if v else 96}px; height:{110 if v else 116}px; border-radius:10px; background:rgba(27,20,32,.18); display:block; }}
-.idt {{ font-family:Anton,Inter,sans-serif; font-size:{58 if v else 50}px; line-height:1.02; text-transform:uppercase; margin-top:14px; max-width:72%; }}
-.idmy {{ font-family:MMS,MM,serif; font-weight:900; font-size:{38 if v else 34}px; line-height:1.9; margin-top:14px; }}
+.idt {{ font-family:Anton,Inter,sans-serif; font-size:{58 if v else 50}px; line-height:1.02; text-transform:uppercase; margin-top:{8 if v else 14}px; max-width:72%; }}
+.idmy {{ font-family:MMS,MM,serif; font-weight:900; font-size:{36 if v else 34}px; line-height:{1.75 if v else 1.9}; margin-top:{12 if v else 14}px; }}
 .idn {{ font-size:{26 if v else 24}px; font-weight:700; opacity:.85; margin-top:2px; }}
 .idlines {{ position:absolute; left:30px; right:30px; bottom:20px; display:flex; gap:10px; }}
 .idlines i {{ flex:1; height:8px; border-radius:4px; background:rgba(27,20,32,.16); }}
@@ -497,7 +497,7 @@ def scene_cards(s, v, state):
               "const f=t=>{let k=null; for(const [a,i] of Q) if(t+T0>=a) k=i;"
               " cs.forEach((c,j)=>{c.classList.toggle('foc',k===j); c.classList.toggle('dim',k!==null&&k!==j);});};"
               "const p=window.__frame; window.__frame=t=>{if(p)p(t); f(t);}; f(0);})();</script>")
-    drift = f"<style>.cdrift {{ position:absolute; inset:0; animation: cdr {sd:.2f}s linear {-t0:.2f}s both; }} @keyframes cdr {{ from {{ transform:scale(1); }} to {{ transform:scale(1.07); }} }}</style>"
+    drift = f"<style>.cdrift {{ position:absolute; inset:0; animation: cdr {sd:.2f}s linear {-t0:.2f}s both; }} @keyframes cdr {{ from {{ transform:scale(1); }} to {{ transform:scale({1.03 if v else 1.07}); }} }}</style>"
     return css + drift + f"<div class='chead'>{headh}</div><div class='cdrift'>" + "".join(out) + "</div>" + js
 
 
