@@ -1,0 +1,545 @@
+"""Ep14 visual system: fast photo reels, a tilted 3D relief map with a flying camera, a 135-dot breakdown, and
+citizenship cards. Scene functions here are registered into scenes.py (scene_<type>), so episodes use them like any
+other scene type. Everything is deterministic: CSS animations are stepped by render.js, and the map camera runs from
+window.__frame(t), which render.js calls with the segment time for every frame.
+
+Scene time: a scene can span several rendered segments; CTX["t0"] is where this segment starts inside the scene and
+CTX["sd"] is the whole scene's length. Animations use negative delays (-t0) so motion continues across segments.
+"""
+import json
+import math
+import random
+from pathlib import Path
+
+import scenes as S
+
+HERE = Path(__file__).resolve().parent
+e = S.e
+
+# ---------------------------------------------------------------- theme: "loom" (Ep14)
+# Ink-dark base, marigold, ruby and jade accents from Myanmar textiles; Anton headlines, Playfair italic kickers,
+# Noto Serif Myanmar for Burmese titles.
+S.THEMES["loom"] = {
+    "colors": {"bg": "#0f0c12", "panel": "#1b1520", "land": "#2a2230", "land_line": "#0f0c12", "neighbour": "#17121b",
+               "neighbour_line": "#2c2433", "text": "#fbf6ee", "muted": "#cbbfb2", "gold": "#f4b324", "red": "#e03b4f",
+               "green": "#19b39c", "blue": "#3f86e0"},
+    "shade": "15,12,18",
+    "art": {"GOLD": "#f4b324", "NAVY": "#0f0c12", "PANEL": "#1b1520", "LAND": "#2a2230", "LINE": "#3a3040", "RED": "#e03b4f"},
+    "css": """
+@font-face {{ font-family: Anton; src: url('file://{fonts}/anton-latin-400-normal.woff2'); }}
+@font-face {{ font-family: Playfair; src: url('file://{fonts}/playfair-display-latin-700-italic.woff2'); font-style: italic; font-weight: 700; }}
+@font-face {{ font-family: Playfair; src: url('file://{fonts}/playfair-display-latin-600-normal.woff2'); font-weight: 600; }}
+@font-face {{ font-family: MMS; src: url('file://{fonts}/noto-serif-myanmar-myanmar-700-normal.woff2'); font-weight: 700; }}
+@font-face {{ font-family: MMS; src: url('file://{fonts}/noto-serif-myanmar-myanmar-900-normal.woff2'); font-weight: 900; }}
+.p {{ display: none; }}
+.grain {{ opacity: .6; }}
+.brand {{ font-family: Anton, Inter, sans-serif !important; letter-spacing: .08em; font-weight: 400 !important; }}
+""",
+}
+
+PALETTE = {"Kachin": "#e03b4f", "Kayah": "#f08a24", "Kayin": "#19b39c", "Chin": "#f4b324", "Bamar": "#9b6bd6",
+           "Mon": "#3f86e0", "Rakhine": "#e05fa0", "Shan": "#7cc242"}
+
+
+def _go():
+    return bool(S.CTX.get("enter") or S.CTX.get("new"))
+
+
+def _t():
+    return float(S.CTX.get("t0", 0)), max(float(S.CTX.get("sd", 6)), 0.2)
+
+
+# ---------------------------------------------------------------- reel: fast photo cuts
+TRANS = ["whip", "zoom", "wipe", "flash", "rise", "whipl"]
+
+
+def _shot_img(sh, v, idx, seed):
+    """One photo filling the frame (or contained with a blurred fill when its shape is far from the frame)."""
+    rnd = random.Random(seed * 31 + idx)
+    src = sh["src"]
+    pos = sh.get("pos", "center")
+    kx, ky = rnd.choice([-1, 1]) * rnd.uniform(1.5, 4), rnd.choice([-1, 1]) * rnd.uniform(1, 3)
+    z0, z1 = (1.04, 1.2) if rnd.random() < .5 else (1.2, 1.04)
+    kb = f"--kx:{kx:.1f}%;--ky:{ky:.1f}%;--z0:{z0};--z1:{z1}"
+    if sh.get("fit"):
+        return (f"<div class='rfill' style=\"background-image:url('file://{src}')\"></div>"
+                f"<div class='rimg rfit' style=\"background-image:url('file://{src}');background-position:{pos};{kb}\"></div>")
+    return f"<div class='rimg' style=\"background-image:url('file://{src}');background-position:{pos};{kb}\"></div>"
+
+
+def _chip(text, sub="", cls=""):
+    if not text:
+        return ""
+    s = f"<i>{e(sub)}</i>" if sub else ""
+    return f"<div class='rchip {cls}'><span class='pin'></span><b>{e(text)}</b>{s}</div>"
+
+
+def scene_reel(s, v, state):
+    """Rapid photo sequence. s["shots"]: [{src, pos, fit, credit, label, sub}] or {"pair": [shotA, shotB], "labels": [..]}.
+    Each shot holds sd/n seconds (sd = scene length), entering with a different cut. Optional group title:
+    s["name"] (big Latin), s["name_my"] (Burmese), s["count"] ("12 groups"), s["kicker"]."""
+    C = S.COLORS
+    t0, sd = _t()
+    shots = s["shots"]
+    n = len(shots)
+    wts = [float(sh.get("w", 1)) for sh in shots]   # optional per-shot weight: a shot with w=2 holds twice as long
+    starts = [sd * sum(wts[:i]) / sum(wts) for i in range(n)]
+    seed = s.get("seed", 3)
+    W, H = (1080, 1920) if v else (1920, 1080)
+    out = []
+    for i, sh in enumerate(shots):
+        a = starts[i]
+        seg = sd * wts[i] / sum(wts)
+        tr = sh.get("cut") or ("cut" if i == 0 and s.get("first_cut") == "none" else TRANS[(i + seed) % len(TRANS)])
+        if i == 0 and not s.get("first_trans"):
+            tr = "none"
+        dur = seg + .6
+        style = f"--a:{a - t0:.3f}s;--dur:{dur:.3f}s;z-index:{10 + i}"
+        if sh.get("pair"):
+            A, B = sh["pair"]
+            labs = sh.get("labels", ["", ""])
+            halves = []
+            for j, (P, lab) in enumerate(((A, labs[0]), (B, labs[1]))):
+                side = (f"top:{0 if j == 0 else 50}%;left:0;right:0;height:50%" if v else f"left:{0 if j == 0 else 50}%;top:0;bottom:0;width:50%")
+                cred = f"<div class='rcred'>{e(P.get('credit', ''))}</div>" if P.get("credit") else ""
+                halves.append(f"<div class='rhalf rh{j}' style='{side}'>{_shot_img(P, v, i * 2 + j, seed)}"
+                              f"<div class='rlab'>{e(lab)}</div>{cred}</div>")
+            body = "".join(halves) + "<div class='rdiv'></div>"
+        else:
+            cred = f"<div class='rcred'>{e(sh.get('credit', ''))}</div>" if sh.get("credit") else ""
+            body = _shot_img(sh, v, i, seed) + cred
+        chip = _chip(sh.get("label", ""), sh.get("sub", ""))
+        flash = "<div class='rflash'></div>" if tr == "flash" else ""
+        edge = "<div class='redge'></div>" if tr == "wipe" else ""
+        out.append(f"<div class='shot t-{tr}' style='{style}'>{body}{chip}{flash}{edge}</div>")
+    title = ""
+    if s.get("name"):
+        cnt = f"<div class='rcount'>{e(s['count'])}</div>" if s.get("count") else ""
+        kick = f"<div class='rkick'>{e(s['kicker'])}</div>" if s.get("kicker") else ""
+        my = f"<div class='rmy'>{e(s['name_my'])}</div>" if s.get("name_my") else ""
+        col = s.get("color", C["gold"])
+        title = (f"<div class='rtitle{' go' if _go() else ''}' style='--c:{col}'>{kick}<div class='rname'>{e(s['name'])}</div>"
+                 f"<div class='rbar'></div>{my}{cnt}</div>")
+    elif s.get("title"):
+        txt = "".join(f"<b>{e(w)}</b>" if k % 2 else e(w) for k, w in enumerate(s["title"].split("*")))
+        kick = f"<div class='rkick'>{e(s['kicker'])}</div>" if s.get("kicker") else ""
+        title = f"<div class='rtitle rplain{' go' if _go() else ''}'>{kick}<div class='rhead'>{txt}</div></div>"
+    if s.get("big"):
+        sub = f"<div class='bsub'>{e(s['big_sub'])}</div>" if s.get("big_sub") else ""
+        title += (f"<div class='bigw{' go' if _go() else ''}'><div class='bignum' style='font-size:{s.get('big_size', 300 if v else 280)}px'>"
+                  f"{''.join(f'<span style=--i:{k}>{e(ch)}</span>' for k, ch in enumerate(s['big']))}</div>{sub}</div>")
+    css = f"""<style>
+.bigw {{ position:absolute; inset:0; z-index:55; display:flex; flex-direction:column; align-items:center; justify-content:center;
+  {'padding-bottom:300px' if v else 'padding-bottom:120px'}; background:radial-gradient(ellipse at center, rgba(15,12,18,.7), rgba(15,12,18,.25) 70%); }}
+.bignum {{ font-family:Anton,Inter,sans-serif; line-height:1; color:#fff; letter-spacing:.02em; text-shadow:0 14px 60px rgba(0,0,0,.7); white-space:nowrap; }}
+.bignum span {{ display:inline-block; }}
+.go .bignum span {{ animation: bpop .5s cubic-bezier(.2,.9,.3,1.4) calc(var(--i) * .07s + .1s) both; }}
+@keyframes bpop {{ from {{ opacity:0; transform:translateY(60px) scale(.5); }} }}
+.bsub {{ font-family:Playfair,serif; font-style:italic; font-weight:700; font-size:{50 if v else 46}px; color:{C['gold']}; margin-top:10px;
+  text-shadow:0 3px 16px rgba(0,0,0,.9); text-align:center; max-width:{940 if v else 1300}px; }}
+.go .bsub {{ animation: tin .6s cubic-bezier(.2,.9,.2,1) .5s both; }}
+.shot {{ position:absolute; inset:0; overflow:hidden; opacity:0; animation: sh-on .01s linear var(--a) both; }}
+@keyframes sh-on {{ to {{ opacity:1; }} }}
+.rimg {{ position:absolute; inset:-2%; background-size:cover; filter:saturate(1.12) contrast(1.06);
+  animation: rkb var(--dur) linear var(--a) both; }}
+.rfit {{ background-size:contain; background-repeat:no-repeat; inset:0; filter:drop-shadow(0 20px 60px rgba(0,0,0,.6)) saturate(1.1); }}
+.rfill {{ position:absolute; inset:-6%; background-size:cover; background-position:center; filter:blur(34px) brightness(.55) saturate(1.2); }}
+@keyframes rkb {{ from {{ transform:scale(var(--z0)) translate(var(--kx),var(--ky)); }} to {{ transform:scale(var(--z1)) translate(0,0); }} }}
+.t-whip {{ animation: sh-on .01s linear var(--a) both, whip .38s cubic-bezier(.7,0,.2,1) var(--a) both; }}
+.t-whipl {{ animation: sh-on .01s linear var(--a) both, whipl .38s cubic-bezier(.7,0,.2,1) var(--a) both; }}
+@keyframes whip {{ from {{ transform:translateX(100%); filter:blur(24px); }} 60% {{ filter:blur(8px); }} to {{ transform:none; filter:none; }} }}
+@keyframes whipl {{ from {{ transform:translateX(-100%); filter:blur(24px); }} 60% {{ filter:blur(8px); }} to {{ transform:none; filter:none; }} }}
+.t-zoom {{ animation: zin .45s cubic-bezier(.2,.8,.2,1) var(--a) both; }}
+@keyframes zin {{ from {{ opacity:0; transform:scale(1.35); filter:blur(10px); }} to {{ opacity:1; transform:none; filter:none; }} }}
+.t-wipe {{ animation: sh-on .01s linear var(--a) both, wipe .5s cubic-bezier(.65,0,.25,1) var(--a) both; }}
+@keyframes wipe {{ from {{ clip-path:polygon(100% 0,100% 0,100% 100%,100% 100%); }} to {{ clip-path:polygon(-20% 0,100% 0,100% 100%,0 100%); }} }}
+.redge {{ position:absolute; top:0; bottom:0; width:10px; background:{C['gold']}; box-shadow:0 0 30px {C['gold']}; left:100%;
+  animation: edge .5s cubic-bezier(.65,0,.25,1) var(--a) both; z-index:5; }}
+@keyframes edge {{ from {{ left:100%; opacity:1; }} 90% {{ opacity:1; }} to {{ left:-2%; opacity:0; }} }}
+.t-flash {{ animation: sh-on .01s linear var(--a) both; }}
+.rflash {{ position:absolute; inset:0; background:#fff; z-index:6; opacity:0; animation: fl .35s ease-out var(--a) both; }}
+@keyframes fl {{ 0% {{ opacity:.95; }} to {{ opacity:0; }} }}
+.t-rise {{ animation: sh-on .01s linear var(--a) both, rise .45s cubic-bezier(.2,.9,.2,1) var(--a) both; }}
+@keyframes rise {{ from {{ transform:translateY(100%); }} to {{ transform:none; }} }}
+.t-none {{ animation: sh-on .01s linear var(--a) both; }}
+.rhalf {{ position:absolute; overflow:hidden; }}
+.rh0 {{ animation: hin0 .5s cubic-bezier(.2,.9,.2,1) var(--a) both; }}
+.rh1 {{ animation: hin1 .5s cubic-bezier(.2,.9,.2,1) calc(var(--a) + .12s) both; }}
+@keyframes hin0 {{ from {{ transform:translate{'Y' if v else 'X'}(-100%); }} }}
+@keyframes hin1 {{ from {{ transform:translate{'Y' if v else 'X'}(100%); }} }}
+.rdiv {{ position:absolute; {'left:0;right:0;top:50%;height:8px;margin-top:-4px' if v else 'top:0;bottom:0;left:50%;width:8px;margin-left:-4px'};
+  background:{C['gold']}; z-index:4; box-shadow:0 0 24px rgba(0,0,0,.6); }}
+.rlab {{ position:absolute; {'left:40px;top:40px' if v else 'left:36px;bottom:300px'}; font-family:Anton,Inter,sans-serif; font-size:{46 if v else 44}px;
+  letter-spacing:.06em; text-transform:uppercase; color:#fff; background:rgba(15,12,18,.78); padding:6px 20px 8px; border-left:6px solid {C['gold']};
+  animation: lab .5s cubic-bezier(.2,.9,.2,1) calc(var(--a) + .35s) both; }}
+.rhalf.rh1 .rlab {{ {'top:auto;bottom:40px' if v else ''} }}
+@keyframes lab {{ from {{ opacity:0; transform:translateY(20px); }} }}
+.rcred {{ position:absolute; {'right:24px;bottom:16px' if not v else 'left:0;right:0;text-align:center;bottom:14px'}; font-size:{15 if not v else 18}px;
+  color:rgba(255,255,255,.7); text-shadow:0 1px 4px rgba(0,0,0,.9); z-index:7; }}
+.rhalf .rcred {{ {'right:16px;bottom:10px;left:auto;text-align:right' if not v else 'bottom:10px'}; font-size:13px; }}
+.rchip {{ position:absolute; {'left:50%;transform:translateX(-50%);top:560px' if v else 'right:64px;top:120px'}; z-index:8; display:flex; align-items:center; gap:14px;
+  background:rgba(15,12,18,.8); border:2px solid rgba(255,255,255,.18); border-radius:40px; padding:10px 26px 10px 16px; white-space:nowrap;
+  font-family:Inter,MM,sans-serif; color:#fff; animation: chip .5s cubic-bezier(.2,.9,.3,1.3) calc(var(--a) + .3s) both; }}
+.rchip b {{ font-size:{34 if v else 30}px; font-weight:800; }}
+.rchip i {{ font-style:normal; font-size:{26 if v else 24}px; color:{C['muted']}; }}
+.pin {{ width:18px; height:18px; border-radius:50% 50% 50% 0; transform:rotate(-45deg); background:{C['gold']}; box-shadow:0 0 0 5px rgba(244,179,36,.25); }}
+@keyframes chip {{ from {{ opacity:0; transform:{'translateX(-50%) ' if v else ''}scale(.6); }} }}
+.rtitle {{ position:absolute; z-index:60; {'left:0;right:0;top:250px;align-items:center;text-align:center' if v else 'left:70px;top:90px;align-items:flex-start'};
+  display:flex; flex-direction:column; transform-origin:{'50% 0' if v else '0 0'}; animation: rshrink .6s cubic-bezier(.6,0,.2,1) {s.get('shrink_at', 2.4) - t0:.2f}s both; }}
+@keyframes rshrink {{ to {{ transform:{'translateY(-60px) scale(.6)' if v else 'translate(-20px,-40px) scale(.55)'}; }} }}
+.rkick {{ font-family:Playfair,serif; font-style:italic; font-weight:700; font-size:{40 if v else 36}px; color:{C['gold']}; text-shadow:0 3px 14px rgba(0,0,0,.9); }}
+.rname {{ font-family:Anton,Inter,sans-serif; font-size:{s.get('name_size', 170 if v else 150)}px; line-height:.92; color:#fff; text-transform:uppercase;
+  letter-spacing:.01em; text-shadow:0 10px 40px rgba(0,0,0,.65), 0 3px 0 rgba(0,0,0,.35); }}
+.rbar {{ width:{260 if v else 300}px; height:10px; background:var(--c); margin:14px 0 6px; box-shadow:0 4px 18px rgba(0,0,0,.5); transform-origin:left; }}
+.rmy {{ font-family:MMS,MM,serif; font-weight:900; font-size:{70 if v else 62}px; line-height:1.55; color:#fff; text-shadow:0 4px 22px rgba(0,0,0,.85); }}
+.rcount {{ font-family:Anton,Inter,sans-serif; font-size:{50 if v else 44}px; color:var(--c); letter-spacing:.04em; text-shadow:0 3px 14px rgba(0,0,0,.9);
+  background:rgba(15,12,18,.75); padding:2px 18px; margin-top:4px; }}
+.rhead {{ font-family:Anton,Inter,sans-serif; font-size:{s.get('size', 112 if v else 96)}px; line-height:1; color:#fff; text-transform:uppercase;
+  max-width:{960 if v else 1300}px; text-shadow:0 8px 34px rgba(0,0,0,.75); }}
+.rhead b {{ font-weight:400; color:{C['gold']}; }}
+.go.rtitle > * {{ animation: tin .6s cubic-bezier(.2,.9,.2,1) both; }}
+.go.rtitle > *:nth-child(2) {{ animation-delay:.1s; }} .go.rtitle > *:nth-child(3) {{ animation:bar .5s .25s cubic-bezier(.7,0,.2,1) both; }}
+.go.rtitle > *:nth-child(4) {{ animation-delay:.35s; }} .go.rtitle > *:nth-child(5) {{ animation-delay:.5s; }}
+@keyframes tin {{ from {{ opacity:0; transform:translateY(40px); clip-path:inset(0 0 100% 0); }} to {{ clip-path:inset(0 0 -20% 0); }} }}
+@keyframes bar {{ from {{ transform:scaleX(0); }} }}
+.rshade {{ position:absolute; inset:0; z-index:50; pointer-events:none;
+  background:{'linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(0,0,0,.6) 100%)' if v else
+              'linear-gradient(90deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 45%), linear-gradient(0deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 30%)'}; }}
+</style>"""
+    return css + "".join(out) + "<div class='rshade'></div>" + title
+
+
+# ---------------------------------------------------------------- terrain: tilted relief map, flying camera
+_MAPS = {}
+
+
+def _relief(d):
+    d = Path(d)
+    if str(d) not in _MAPS:
+        meta = json.loads((d / "relief.json").read_text())
+        _MAPS[str(d)] = meta
+    return _MAPS[str(d)]
+
+
+def _mpx(meta, lon, lat):
+    z = meta["zoom"]
+    n = 256 * 2 ** z
+    r = math.radians(lat)
+    x = (lon + 180) / 360 * n - meta["origin"][0]
+    y = (1 - math.log(math.tan(r) + 1 / math.cos(r)) / math.pi) / 2 * n - meta["origin"][1]
+    return x, y
+
+
+def _region_paths(meta):
+    regions = json.load(open(HERE / "data" / "myanmar_regions.geojson"))
+    out = {}
+    for f in regions["features"]:
+        g = f["geometry"]
+        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
+        d = []
+        for poly in polys:
+            for ring in poly:
+                pts = [_mpx(meta, lon, lat) for lon, lat in ring]
+                d.append("M" + "L".join(f"{x:.1f},{y:.1f}" for x, y in pts) + "Z")
+        out[f["properties"]["name"]] = "".join(d)
+    return out
+
+
+def scene_terrain(s, v, state):
+    """3D relief map. s["map"]: folder with relief.jpg/json. s["cam"]: list of [lon, lat, zoom, tilt_deg, rot_deg]
+    keyframes, spread over the scene (or s["cam_t"]: their times in seconds). zoom = screen px per map px.
+    s["states"]: {region: colour} filled and outlined in order (s["draw_at"] seconds for the first, then every s["draw_step"]).
+    s["labels"]: [{lon, lat, text, my, at, kind: group|town|big, color}] standing upright on the map."""
+    C = S.COLORS
+    t0, sd = _t()
+    meta = _relief(s["map"])
+    mw, mh = meta["size"]
+    paths = _region_paths(meta)
+    states = s.get("states", {})
+    da, dstep = s.get("draw_at", .3), s.get("draw_step", .5)
+    svg = [f"<svg class='tsvg' width='{mw}' height='{mh}' viewBox='0 0 {mw} {mh}'>"]
+    allmm = "".join(paths.values())
+    # everything outside Myanmar is darkened, so the country stands out
+    svg.append(f"<path d='M-12000,-12000H{mw + 12000}V{mh + 12000}H-12000Z{allmm}' fill='rgba(8,6,12,{s.get('dim', .58)})' fill-rule='evenodd'/>")
+    if states and s.get("dim_others", True):
+        rest = "".join(p for k, p in paths.items() if k not in states)
+        svg.append(f"<path d='{rest}' fill='rgba(8,6,12,.32)'/>")
+    svg.append(f"<path d='{allmm}' fill='none' stroke='rgba(255,255,255,.62)' stroke-width='2.6'/>")
+    for i, (name, col) in enumerate(states.items()):
+        col = C.get(col, col)
+        at = da + i * dstep - t0
+        svg.append(f"<path class='tfill' style='--at:{at:.2f}s' d='{paths[name]}' fill='{col}' fill-opacity='.30'/>"
+                   f"<path class='tglow' style='--at:{at:.2f}s' pathLength='1' d='{paths[name]}' fill='none' stroke='{col}' stroke-width='22' stroke-opacity='.35' stroke-linejoin='round'/>"
+                   f"<path class='tline' style='--at:{at:.2f}s' pathLength='1' d='{paths[name]}' fill='none' stroke='{col}' stroke-width='7' stroke-linejoin='round'/>")
+    svg.append("</svg>")
+    labs = []
+    for L in s.get("labels", []):
+        x, y = _mpx(meta, L["lon"], L["lat"])
+        kind = L.get("kind", "group")
+        col = C.get(L.get("color", "gold"), L.get("color", C["gold"]))
+        my = f"<span class='lmy'>{e(L['my'])}</span>" if L.get("my") else ""
+        at = L.get("at", .8) - t0
+        inner = (f"<div class='lin {kind}' style='--at:{at:.2f}s;--c:{col}'><div class='lbox'><b>{e(L['text'])}</b>{my}</div>"
+                 f"<div class='lstem'></div><div class='ldot'></div></div>")
+        labs.append(f"<div class='tlab' data-x='{x:.1f}' data-y='{y:.1f}' data-k='{L.get('k', 1)}'>{inner}</div>")
+    cams = [[*_mpx(meta, c[0], c[1]), c[2], c[3], c[4] if len(c) > 4 else 0] for c in s["cam"]]
+    ct = s.get("cam_t") or [sd * i / max(1, len(cams) - 1) for i in range(len(cams))]
+    W, H = (1080, 1920) if v else (1920, 1080)
+    title = ""
+    if s.get("title"):
+        txt = "".join(f"<b>{e(w)}</b>" if k % 2 else e(w) for k, w in enumerate(s["title"].split("*")))
+        kick = f"<div class='rkick'>{e(s['kicker'])}</div>" if s.get("kicker") else ""
+        title = f"<div class='ttitle{' go' if _go() else ''}'>{kick}<div class='thead'>{txt}</div></div>"
+    css = f"""<style>
+.tcam {{ position:absolute; inset:0; perspective:{s.get('persp', 1500)}px; perspective-origin:50% {s.get('horizon', 40)}%; overflow:hidden;
+  background:radial-gradient(ellipse at 50% 30%, #1d2a3a 0%, #0b0f16 70%); }}
+.tworld {{ position:absolute; left:50%; top:{s.get('cy', 60 if not v else 56)}%; width:{mw}px; height:{mh}px; transform-origin:0 0; transform-style:preserve-3d; }}
+.tworld img {{ position:absolute; left:0; top:0; filter:saturate(1.08) contrast(1.04); }}
+.tworld img.tmain {{ width:{mw}px; height:{mh}px; }}
+.tfog {{ position:absolute; left:0; right:0; top:0; height:{'30%' if v else '34%'}; pointer-events:none; z-index:30;
+  background:linear-gradient(180deg, #0d1420 0%, rgba(13,20,32,.85) 28%, rgba(13,20,32,0) 100%); }}
+.rkick {{ font-family:Playfair,serif; font-style:italic; font-weight:700; font-size:{40 if v else 36}px; color:{C['gold']}; text-shadow:0 3px 14px rgba(0,0,0,.9); }}
+.tsvg {{ position:absolute; left:0; top:0; overflow:visible; }}
+.tfill {{ animation: tf .8s ease-out calc(var(--at) + .4s) both; }}
+@keyframes tf {{ from {{ fill-opacity:0; }} }}
+.tline, .tglow {{ stroke-dasharray:1; animation: td 1.3s cubic-bezier(.5,0,.2,1) var(--at) both; }}
+@keyframes td {{ from {{ stroke-dashoffset:1; }} to {{ stroke-dashoffset:0; }} }}
+.tlab {{ position:absolute; left:0; top:0; width:0; height:0; transform-style:preserve-3d; }}
+.lin {{ position:absolute; left:0; bottom:0; transform:translateX(-50%); display:flex; flex-direction:column; align-items:center;
+  animation: lp .55s cubic-bezier(.2,.9,.3,1.35) var(--at) both; transform-origin:50% 100%; }}
+@keyframes lp {{ from {{ opacity:0; transform:translateX(-50%) translateY(30px) scale(.4); }} }}
+.lbox {{ background:rgba(15,12,18,.86); border:3px solid var(--c); border-radius:14px; padding:8px 22px 10px; text-align:center; white-space:nowrap;
+  box-shadow:0 14px 40px rgba(0,0,0,.55); display:flex; flex-direction:column; align-items:center; }}
+.lbox b {{ font-family:Anton,Inter,sans-serif; font-weight:400; font-size:44px; line-height:1.05; color:#fff; letter-spacing:.03em; text-transform:uppercase; }}
+.lmy {{ font-family:MMS,MM,serif; font-weight:700; font-size:30px; line-height:1.5; color:var(--c); }}
+.lstem {{ width:4px; height:46px; background:var(--c); }}
+.ldot {{ width:20px; height:20px; border-radius:50%; background:var(--c); border:4px solid #fff; margin-top:-4px; box-shadow:0 0 18px var(--c); }}
+.lin.town .lbox {{ background:rgba(255,255,255,.92); border:none; padding:4px 14px 6px; border-radius:8px; }}
+.lin.town .lbox b {{ font-family:Inter,sans-serif; font-weight:800; font-size:30px; color:#151018; text-transform:none; letter-spacing:0; }}
+.lin.town .lstem {{ height:24px; background:#fff; }} .lin.town .ldot {{ width:14px; height:14px; background:#151018; border:3px solid #fff; }}
+.lin.side, .lin.sidel {{ bottom:auto; top:0; flex-direction:row; transform:translate(-10px,-50%); animation-name:lps; transform-origin:0 50%; }}
+.lin.sidel {{ left:auto; right:0; flex-direction:row-reverse; transform:translate(10px,-50%); transform-origin:100% 50%; animation-name:lpl; }}
+@keyframes lps {{ from {{ opacity:0; transform:translate(-10px,-50%) scale(.3); }} }}
+@keyframes lpl {{ from {{ opacity:0; transform:translate(10px,-50%) scale(.3); }} }}
+.lin.side .lbox, .lin.sidel .lbox {{ flex-direction:row; align-items:baseline; gap:12px; padding:4px 16px 6px; border-width:3px; border-radius:10px; }}
+.lin.side .lbox b, .lin.sidel .lbox b {{ font-size:36px; }} .lin.side .lmy, .lin.sidel .lmy {{ font-size:26px; line-height:1.3; }}
+.lin.side .lstem, .lin.sidel .lstem {{ width:34px; height:4px; order:-1; }} .lin.side .ldot, .lin.sidel .ldot {{ margin:0; order:-2; }}
+.lin.big .lbox {{ padding:12px 34px 14px; border-width:4px; }} .lin.big .lbox b {{ font-size:74px; }} .lin.big .lmy {{ font-size:44px; }}
+.ttitle {{ position:absolute; z-index:60; {'left:0;right:0;top:230px;align-items:center;text-align:center' if v else 'left:70px;top:84px;align-items:flex-start'};
+  display:flex; flex-direction:column; }}
+.thead {{ font-family:Anton,Inter,sans-serif; font-size:{s.get('size', 100 if v else 84)}px; line-height:1; color:#fff; text-transform:uppercase;
+  max-width:{980 if v else 1200}px; text-shadow:0 8px 34px rgba(0,0,0,.8); }}
+.thead b {{ font-weight:400; color:{C['gold']}; }}
+.go.ttitle > * {{ animation: tin .6s cubic-bezier(.2,.9,.2,1) both; }} .go.ttitle > *:nth-child(2) {{ animation-delay:.1s; }}
+.tvig {{ position:absolute; inset:0; pointer-events:none; z-index:40;
+  background:radial-gradient(ellipse at 50% 55%, transparent 55%, rgba(5,4,8,.6) 100%), linear-gradient(180deg, rgba(5,4,8,.55) 0%, rgba(5,4,8,0) 22%); }}
+</style>"""
+    js = f"""<script>
+(function(){{
+const CAM={json.dumps(cams)}, CT={json.dumps(ct)}, T0={t0:.3f}, W={W}, H={H};
+const world=document.querySelector('.tworld'), labs=[...document.querySelectorAll('.tlab')];
+const ease=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+function cam(T){{
+  if(T<=CT[0]) return CAM[0]; const n=CAM.length-1; if(T>=CT[n]) return CAM[n];
+  let i=0; while(i<n-1 && T>CT[i+1]) i++;
+  const u=ease((T-CT[i])/Math.max(.001,CT[i+1]-CT[i])), a=CAM[i], b=CAM[i+1];
+  // zoom interpolates in log space so a fly-in feels even
+  return [a[0]+(b[0]-a[0])*u, a[1]+(b[1]-a[1])*u, Math.exp(Math.log(a[2])+(Math.log(b[2])-Math.log(a[2]))*u), a[3]+(b[3]-a[3])*u, a[4]+(b[4]-a[4])*u];
+}}
+window.__frame=function(t){{
+  const [x,y,z,tilt,rot]=cam(T0+t);
+  world.style.transform=`rotateX(${{tilt}}deg) rotateZ(${{rot}}deg) scale(${{z}}) translate(${{-x}}px,${{-y}}px)`;
+  for(const l of labs){{ const k=+l.dataset.k;
+    l.style.transform=`translate(${{l.dataset.x}}px,${{l.dataset.y}}px) rotateZ(${{-rot}}deg) rotateX(${{-tilt}}deg) scale(${{k/z}})`; }}
+}};
+window.__frame(0);
+}})();
+</script>"""
+    mdir = Path(s["map"]).resolve()
+    ctx = ""
+    if meta.get("context"):  # wide, coarser relief under the detailed one: no edge in view however the camera tilts
+        c = meta["context"]
+        f = 2 ** (meta["zoom"] - c["zoom"])
+        ctx = (f"<img class='tctx' src='file://{mdir}/context.jpg' style='left:{c['origin'][0] * f - meta['origin'][0]}px;"
+               f"top:{c['origin'][1] * f - meta['origin'][1]}px;width:{c['size'][0] * f}px;height:{c['size'][1] * f}px'>")
+    return (css + f"<div class='tcam'><div class='tworld'>{ctx}<img class='tmain' src='file://{mdir}/relief.jpg'>{''.join(svg)}{''.join(labs)}</div></div>"
+            + "<div class='tfog'></div><div class='tvig'></div>" + title + js)
+
+
+# ---------------------------------------------------------------- 135 dots -> eight national races
+GROUPS = [("Kachin", "ကချင်", 12), ("Kayah", "ကယား", 9), ("Kayin", "ကရင်", 11), ("Chin", "ချင်း", 53),
+          ("Bamar", "ဗမာ", 9), ("Mon", "မွန်", 1), ("Rakhine", "ရခိုင်", 7), ("Shan", "ရှမ်း", 33)]
+
+
+def scene_dots(s, v, state):
+    """135 dots fill the frame while a counter runs to 135, then fly into eight coloured groups (at s["split_at"] s).
+    s["focus"]: optional group name to highlight at s["focus_at"]."""
+    C = S.COLORS
+    t0, sd = _t()
+    W, H = (1080, 1920) if v else (1920, 1080)
+    split = s.get("split_at", 3.2)
+    if split < 0:   # counted from the end of the scene (its last narration line)
+        split = max(2.6, sd + split)
+    # phase 1: a centred grid
+    cols = 15 if not v else 9
+    r = 26 if not v else 34
+    gap = 56 if not v else 84
+    rows = math.ceil(135 / cols)
+    gx0 = W / 2 - (cols - 1) * gap / 2
+    gy0 = (H / 2 + (40 if not v else 60)) - (rows - 1) * gap / 2
+    # phase 2: eight clusters in two rows (long) or four rows of two (vertical)
+    if v:
+        slots = [(270 + (i % 2) * 540, 640 + (i // 2) * 300) for i in range(8)]
+    else:
+        slots = [(240 + (i % 4) * 480, 360 + (i // 4) * 360) for i in range(8)]
+    dots, labels = [], []
+    k = 0
+    for gi, (name, my, n) in enumerate(GROUPS):
+        col = PALETTE[name]
+        cx, cy = slots[gi]
+        cc = max(1, math.ceil(math.sqrt(n * 1.6)))
+        sp = 22 if not v else 26
+        crow = math.ceil(n / cc)
+        for j in range(n):
+            ax, ay = gx0 + (k % cols) * gap, gy0 + (k // cols) * gap
+            bx, by = cx + (j % cc - (cc - 1) / 2) * sp, cy - 40 + (j // cc - (crow - 1) / 2) * sp
+            d_in = .2 + k * .014
+            dots.append(f"<i style='left:{ax:.0f}px;top:{ay:.0f}px;--dx:{bx - ax:.0f}px;--dy:{by - ay:.0f}px;--c:{col};"
+                        f"--din:{d_in - t0:.3f}s;--dsp:{split + gi * .06 + j * .004 - t0:.3f}s'></i>")
+            k += 1
+        hl = " hl" if s.get("focus") == name else ""
+        labels.append(f"<div class='glab2{hl}' style='left:{cx}px;top:{cy - 40 + (crow - 1) * sp / 2 + 34:.0f}px;--c:{col};--dl:{split + .5 + gi * .08 - t0:.2f}s'>"
+                      f"<b>{e(name)}</b><span>{e(my)}</span><em>{n}</em></div>")
+    css = f"""<style>
+.dots i {{ position:absolute; width:{r}px; height:{r}px; margin:-{r / 2}px 0 0 -{r / 2}px; border-radius:50%; background:#f3ece0;
+  box-shadow:0 0 14px rgba(255,255,255,.25); animation: din .35s cubic-bezier(.2,.9,.3,1.5) var(--din) both, dsp 1.1s cubic-bezier(.6,0,.2,1) var(--dsp) both; }}
+@keyframes din {{ from {{ transform:scale(0); }} }}
+@keyframes dsp {{ from {{ transform:none; background:#f3ece0; }} to {{ transform:translate(var(--dx),var(--dy)) scale(.62); background:var(--c); box-shadow:0 0 12px var(--c); }} }}
+.dcount {{ position:absolute; {'left:0;right:0;top:250px;text-align:center' if v else 'left:0;right:0;top:40px;text-align:center'}; font-family:Anton,Inter,sans-serif;
+  font-size:{200 if v else 150}px; line-height:1; color:{C['gold']}; text-shadow:0 10px 40px rgba(0,0,0,.6);
+  animation: dfade .6s ease-in calc({split - t0:.3f}s - .2s) both; }}
+.dcount span {{ counter-reset:n var(--n); animation: dcnt 2.2s cubic-bezier(.3,.6,.3,1) {.2 - t0:.3f}s both; }}
+.dcount span::after {{ content:counter(n); }}
+@property --n {{ syntax:'<integer>'; initial-value:0; inherits:false; }}
+@keyframes dcnt {{ from {{ --n:0; }} to {{ --n:135; }} }}
+@keyframes dfade {{ to {{ opacity:0; transform:translateY(-40px); }} }}
+.glab2 {{ position:absolute; transform:translate(-50%,0); text-align:center; display:flex; flex-direction:column; align-items:center;
+  animation: gl .5s cubic-bezier(.2,.9,.3,1.3) var(--dl) both; }}
+.glab2 b {{ font-family:Anton,Inter,sans-serif; font-weight:400; font-size:{46 if v else 40}px; line-height:1; color:#fff; letter-spacing:.04em; text-transform:uppercase; }}
+.glab2 span {{ font-family:MMS,MM,serif; font-weight:700; font-size:{30 if v else 26}px; line-height:1.5; color:var(--c); }}
+.glab2 em {{ position:absolute; top:-6px; {'right:-70px' if v else 'right:-62px'}; font-style:normal; font-family:Anton,Inter,sans-serif; font-size:{40 if v else 34}px;
+  background:var(--c); color:#120e15; border-radius:30px; padding:0 14px; }}
+.glab2.hl b {{ color:var(--c); }}
+@keyframes gl {{ from {{ opacity:0; transform:translate(-50%,24px); }} }}
+.dhead {{ position:absolute; {'left:0;right:0;top:250px;text-align:center' if v else 'left:0;right:0;top:56px;text-align:center'};
+  font-family:Anton,Inter,sans-serif; font-size:{96 if v else 72}px; color:#fff; text-transform:uppercase; text-shadow:0 6px 30px rgba(0,0,0,.7);
+  animation: gl2 .6s cubic-bezier(.2,.9,.2,1) {split + .3 - t0:.2f}s both; }}
+.dhead b {{ font-weight:400; color:{C['gold']}; }}
+@keyframes gl2 {{ from {{ opacity:0; transform:translateY(-30px); }} }}
+</style>"""
+    head = s.get("after_title", "8 *national races*")
+    headh = "".join(f"<b>{e(w)}</b>" if k2 % 2 else e(w) for k2, w in enumerate(head.split("*")))
+    return (css + f"<div class='dcount'><span></span></div><div class='dhead'>{headh}</div>"
+            f"<div class='dots'>{''.join(dots)}</div>{''.join(labels)}")
+
+
+# ---------------------------------------------------------------- citizenship cards
+def scene_cards(s, v, state):
+    """Three ID cards (pink / blue / green) dealt onto the screen one after another; s["focus"] index glows.
+    s["cards"]: [{title, my, note}] (defaults: the three tiers of the 1982 law); s["at"]: when each card lands."""
+    C = S.COLORS
+    t0, sd = _t()
+    cards = s.get("cards") or [
+        {"title": "Citizen", "my": "နိုင်ငံသား", "note": "135 national races · settled before 1823", "col": "#f2b7cf"},
+        {"title": "Associate citizen", "my": "ဧည့်နိုင်ငံသား", "note": "applied under the 1948 law", "col": "#a9c9f0"},
+        {"title": "Naturalised citizen", "my": "နိုင်ငံသားပြုခွင့်ရသူ", "note": "here before 1948, applied later", "col": "#a8e2c4"}]
+    at = s.get("at") or [.3 + i * .9 for i in range(len(cards))]
+    out = []
+    for i, c in enumerate(cards):
+        if v:
+            pos = f"left:50%;top:{560 + i * 330}px;margin-left:-410px"
+        else:
+            pos = f"left:{150 + i * 560}px;top:300px"
+        rot = (-4, 2, 5)[i % 3]
+        foc = " foc" if s.get("focus") == i else (" dim" if s.get("focus") is not None else "")
+        out.append(f"<div class='idc{foc}' style='{pos};--bg:{c['col']};--r:{rot}deg;--at:{at[i] - t0:.2f}s'>"
+                   f"<div class='idtop'><span>MYANMAR</span></div><span class='ph'></span>"
+                   f"<div class='idt'>{e(c['title'])}</div><div class='idmy'>{e(c['my'])}</div>"
+                   f"<div class='idn'>{e(c.get('note', ''))}</div><div class='idlines'><i></i><i></i><i></i></div></div>")
+    css = f"""<style>
+.idc {{ position:absolute; width:{820 if v else 500}px; height:{330 if v else 380}px; border-radius:22px; background:var(--bg); color:#1b1420;
+  padding:22px 30px; box-shadow:0 30px 80px rgba(0,0,0,.55); transform:rotate(var(--r)); font-family:Inter,MM,sans-serif;
+  animation: deal .7s cubic-bezier(.2,.9,.25,1.15) var(--at) both; overflow:hidden; }}
+.idc::after {{ content:''; position:absolute; inset:0; background:linear-gradient(115deg, transparent 30%, rgba(255,255,255,.55) 45%, transparent 60%);
+  transform:translateX(-120%); animation: shine 1.2s ease-out calc(var(--at) + .6s) both; }}
+@keyframes shine {{ to {{ transform:translateX(120%); }} }}
+@keyframes deal {{ from {{ opacity:0; transform:translate(0,-900px) rotate(-30deg); }} }}
+.idtop {{ display:flex; justify-content:space-between; align-items:flex-start; font-weight:800; letter-spacing:.3em; font-size:20px; opacity:.7; }}
+.ph {{ position:absolute; right:28px; top:24px; width:{90 if v else 96}px; height:{110 if v else 116}px; border-radius:10px; background:rgba(27,20,32,.18); display:block; }}
+.idt {{ font-family:Anton,Inter,sans-serif; font-size:{58 if v else 50}px; line-height:1.02; text-transform:uppercase; margin-top:14px; max-width:72%; }}
+.idmy {{ font-family:MMS,MM,serif; font-weight:900; font-size:{38 if v else 34}px; line-height:1.9; margin-top:14px; }}
+.idn {{ font-size:{26 if v else 24}px; font-weight:700; opacity:.85; margin-top:2px; }}
+.idlines {{ position:absolute; left:30px; right:30px; bottom:20px; display:flex; gap:10px; }}
+.idlines i {{ flex:1; height:8px; border-radius:4px; background:rgba(27,20,32,.16); }}
+.idc.foc {{ box-shadow:0 0 0 8px {C['gold']}, 0 30px 90px rgba(0,0,0,.6); z-index:3; }}
+.idc.dim {{ filter:brightness(.55) saturate(.6); }}
+.chead {{ position:absolute; {'left:0;right:0;top:250px;text-align:center' if v else 'left:0;right:0;top:110px;text-align:center'};
+  font-family:Anton,Inter,sans-serif; font-size:{92 if v else 74}px; color:#fff; text-transform:uppercase; text-shadow:0 6px 30px rgba(0,0,0,.7);
+  animation: gl2 .6s cubic-bezier(.2,.9,.2,1) {-t0:.2f}s both; }}
+.chead b {{ font-weight:400; color:{C['gold']}; }}
+@keyframes gl2 {{ from {{ opacity:0; transform:translateY(-30px); }} }}
+</style>"""
+    head = s.get("title", "Three kinds of *citizen*")
+    headh = "".join(f"<b>{e(w)}</b>" if k % 2 else e(w) for k, w in enumerate(head.split("*")))
+    return css + f"<div class='chead'>{headh}</div>" + "".join(out)
+
+
+for _n, _f in list(globals().items()):
+    if _n.startswith("scene_"):
+        setattr(S, _n, _f)
+
+
+def scene_names(s, v, state):
+    """A wall of names. Names light up one after another (s["times"]: seconds from scene start, else spread evenly over
+    s["span"] or the scene); s["dups"]: groups of indexes drawn in red and linked (duplicates); s["title"]."""
+    C = S.COLORS
+    t0, sd = _t()
+    names = s["names"]
+    n = len(names)
+    times = s.get("times") or [s.get("start", .4) + i * (s.get("span", sd - 1.2) / max(1, n)) for i in range(n)]
+    cols = s.get("cols") or (3 if v else (6 if n > 30 else 4 if n > 8 else 3))
+    fs = s.get("fs") or (34 if v else (30 if n > 30 else 40))
+    dupcls = {}
+    for gi, grp in enumerate(s.get("dups", [])):
+        for i in grp:
+            dupcls[i] = gi
+    cells = []
+    for i, nm in enumerate(names):
+        d = f" dup d{dupcls[i]}" if i in dupcls else ""
+        cells.append(f"<div class='nm{d}' style='--at:{times[i] - t0:.2f}s'><em>{s.get('first', 1) + i}</em>{e(nm)}</div>")
+    head = s.get("title", "")
+    headh = "".join(f"<b>{e(w)}</b>" if k % 2 else e(w) for k, w in enumerate(head.split("*")))
+    col = s.get("color", C["gold"])
+    dup_at = s.get("dup_at", 1.0) - t0
+    css = f"""<style>
+.nwrap {{ position:absolute; {'left:50px;right:50px;top:420px;bottom:640px' if v else 'left:90px;right:90px;top:190px;bottom:250px'};
+  display:grid; grid-template-columns:repeat({cols}, 1fr); align-content:center; gap:{'14px 18px' if v else '10px 22px'}; }}
+.nm {{ font-family:Inter,sans-serif; font-weight:800; font-size:{fs}px; line-height:1.15; color:rgba(251,246,238,.28); white-space:nowrap;
+  overflow:hidden; text-overflow:ellipsis; animation: nmon .35s ease-out var(--at) both; }}
+.nm em {{ font-style:normal; font-family:Anton,Inter,sans-serif; font-weight:400; font-size:.7em; color:{col}; margin-right:10px; opacity:.8; }}
+@keyframes nmon {{ from {{ color:rgba(251,246,238,.28); transform:none; }} 30% {{ color:{col}; transform:scale(1.12); }} to {{ color:#fbf6ee; transform:none; }} }}
+.nm.dup {{ animation: nmon .35s ease-out var(--at) both, dup .6s ease-out {dup_at:.2f}s both; border-radius:8px; padding:0 8px; }}
+@keyframes dup {{ to {{ background:{C['red']}; color:#fff; box-shadow:0 0 30px rgba(224,59,79,.6); }} }}
+.nhead {{ position:absolute; {'left:0;right:0;top:250px;text-align:center' if v else 'left:90px;top:80px'}; font-family:Anton,Inter,sans-serif;
+  font-size:{s.get('size', 96 if v else 76)}px; color:#fff; text-transform:uppercase; text-shadow:0 6px 30px rgba(0,0,0,.7);
+  animation: gl2 .6s cubic-bezier(.2,.9,.2,1) {-t0:.2f}s both; }}
+.nhead b {{ font-weight:400; color:{col}; }}
+@keyframes gl2 {{ from {{ opacity:0; transform:translateY(-30px); }} }}
+</style>"""
+    bg = ""
+    if s.get("photo"):
+        bg = f"<div class='rfill' style=\"position:absolute;inset:-6%;background:url('file://{s['photo']}') center/cover;filter:blur(30px) brightness(.32) saturate(1.2)\"></div>"
+    return css + bg + f"<div class='nhead'>{headh}</div><div class='nwrap'>{''.join(cells)}</div>"
+
+
+S.scene_names = scene_names

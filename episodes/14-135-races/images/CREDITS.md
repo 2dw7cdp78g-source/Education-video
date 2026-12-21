@@ -1,0 +1,75 @@
+# Photo credits: Episode 14 (Myanmar's 135 national races)
+
+All photos are from Wikimedia Commons. Each line gives the file, its author and its licence.
+
+- `c_akh_1.jpg`: Akha woman, Myanmar.jpg by paveita, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Akha_woman,_Myanmar.jpg
+- `c_bmr_1.jpg`: A Burmese family in the 1880s.JPG by Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:A_Burmese_family_in_the_1880s.JPG
+- `c_bmr_13.jpg`: Burmese.jpg by Horace S. Tarbell, Public domain, https://commons.wikimedia.org/wiki/File:Burmese.jpg
+- `c_bmr_15.jpg`: Cigar Seller in Mingun, Myanmar.jpg by Scsykora, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Cigar_Seller_in_Mingun,_Myanmar.jpg
+- `c_bmr_2.jpg`: AmCyc Burmah - Burmese Lady and Gentleman.jpg by Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:AmCyc_Burmah_-_Burmese_Lady_and_Gentleman.jpg
+- `c_bmr_9.jpg`: Burmese girl from Inle Lake region; February 2011.jpg by Edson Walker from Traveling in North of Africa, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Burmese_girl_from_Inle_Lake_region;_February_2011.jpg
+- `c_chn_0.jpg`: ChinWoman.jpg by Jmhullot - Jean-Marie Hullot, CC BY 3.0, https://commons.wikimedia.org/wiki/File:ChinWoman.jpg
+- `c_chn_1.jpg`: 75th Annual Chin National Day.jpg by City of Indianapolis Mayor's Office, Public domain, https://commons.wikimedia.org/wiki/File:75th_Annual_Chin_National_Day.jpg
+- `c_chn_20.jpg`: Siyin chiefs.jpg by Survey of India Offices, Public domain, https://commons.wikimedia.org/wiki/File:Siyin_chiefs.jpg
+- `c_chn_24.jpg`: Zomi guy.jpg by Junosang, CC0, https://commons.wikimedia.org/wiki/File:Zomi_guy.jpg
+- `c_chn_6.jpg`: DSC0011 Burma Chin State Village and Traditional Marriage (7479944774).jpg by DANIEL JULIE from Paris, France, CC BY 2.0, https://commons.wikimedia.org/wiki/File:DSC0011_Burma_Chin_State_Village_and_Traditional_Marriage_(7479944774).jpg
+- `c_cl_12.jpg`: 2016 Rangun, Park Maha Bandula, Kobiety w tradycyjnych strojach.jpg by Marcin Konsek, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:2016_Rangun,_Park_Maha_Bandula,_Kobiety_w_tradycyjnych_strojach.jpg
+- `c_cl_13.jpg`: A Burmese girl in 1907 (2).jpg by The National Archives UK, see file page, https://commons.wikimedia.org/wiki/File:A_Burmese_girl_in_1907_(2).jpg
+- `c_cl_31.jpg`: Elderly Lahu woman.jpg by Steve Jurvetson, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Elderly_Lahu_woman.jpg
+- `c_cl_35.jpg`: Girl painted with thanaka.JPG by Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:Girl_painted_with_thanaka.JPG
+- `c_cl_41.jpg`: Kayan women Burma 1.jpg by Thomas Schoch, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kayan_women_Burma_1.jpg
+- `c_cl_46.jpg`: A Burmese Lady, photograph by Philip Adolphe Klier.jpg by Philip Adolphe Klier, Public domain, https://commons.wikimedia.org/wiki/File:A_Burmese_Lady,_photograph_by_Philip_Adolphe_Klier.jpg
+- `c_cl_47.jpg`: A Burmese man, photograph by Philip Adolphe Klier.jpg by Philip Adolphe Klier, Public domain, https://commons.wikimedia.org/wiki/File:A_Burmese_man,_photograph_by_Philip_Adolphe_Klier.jpg
+- `c_dan_0.jpg`: Danu dance troup, Pindaya.jpg by Scott, J. G, Public domain, https://commons.wikimedia.org/wiki/File:Danu_dance_troup,_Pindaya.jpg
+- `c_hindu.jpg`: Hindu temple procession, Yangon.jpg by onourownpath.com, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Hindu_temple_procession,_Yangon.jpg
+- `c_int_5.jpg`: Inle Lake, Fisherman rowing the boat, Myanmar.jpg by Vyacheslav Argenberg, see file page, https://commons.wikimedia.org/wiki/File:Inle_Lake,_Fisherman_rowing_the_boat,_Myanmar.jpg
+- `c_int_7.jpg`: Inle Lake, Intha woman rowing the boat, Myanmar.jpg by Vyacheslav Argenberg, see file page, https://commons.wikimedia.org/wiki/File:Inle_Lake,_Intha_woman_rowing_the_boat,_Myanmar.jpg
+- `c_int_8.jpg`: Inle Lake, Intha woman, Myanmar.jpg by Vyacheslav Argenberg, see file page, https://commons.wikimedia.org/wiki/File:Inle_Lake,_Intha_woman,_Myanmar.jpg
+- `c_kac_0.jpg`: Kachin women in traditional dress.jpg by Yoav David, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Kachin_women_in_traditional_dress.jpg
+- `c_kac_13.jpg`: Myikyina Manau Park's Manau Post.jpg by Lashi Nan Mai Pan, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Myikyina_Manau_Park's_Manau_Post.jpg
+- `c_kac_6.jpg`: Kachin jingpo lady with traditional dress.jpg by EricOng77, CC0, https://commons.wikimedia.org/wiki/File:Kachin_jingpo_lady_with_traditional_dress.jpg
+- `c_kaw.jpg`: Kawthaung entrance, Myanmar.jpg by apes_abroad, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Kawthaung_entrance,_Myanmar.jpg
+- `c_kok_1.jpg`: Kokang.jpg by 魔城彩石, Public domain, https://commons.wikimedia.org/wiki/File:Kokang.jpg
+- `c_kyh_3.jpg`: Karenni women.jpg by Survey of India Offices, Public domain, https://commons.wikimedia.org/wiki/File:Karenni_women.jpg
+- `c_kyh_4.jpg`: Kayanlahta.jpg by User:Tawoo, Public domain, https://commons.wikimedia.org/wiki/File:Kayanlahta.jpg
+- `c_kyh_5.jpg`: Kayar.jpg by User:Tawoo, Public domain, https://commons.wikimedia.org/wiki/File:Kayar.jpg
+- `c_kyn_11.jpg`: Ethnic Karen dancers.png by Steve Sanford, Public domain, https://commons.wikimedia.org/wiki/File:Ethnic_Karen_dancers.png
+- `c_kyn_18.jpg`: Karen Elder (Unsplash).jpg by zjtcpts on Unsplash, CC0, https://commons.wikimedia.org/wiki/File:Karen_Elder_(Unsplash).jpg
+- `c_kyn_25.jpg`: Karen New Celebration.jpg by Khant Bo Bo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Karen_New_Celebration.jpg
+- `c_kyn_35.jpg`: Karen Wedding - 02.jpg by Reiiina, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Karen_Wedding_-_02.jpg
+- `c_kyn_36.jpg`: Karen women at Kyaikkami Ye-Le Pagoda.jpg by Francis Lim from Bangkok, Thailand, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Karen_women_at_Kyaikkami_Ye-Le_Pagoda.jpg
+- `c_kyn_41.jpg`: Myanmar Kayan Tribe girl.jpg by Swisslady70, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Myanmar_Kayan_Tribe_girl.jpg
+- `c_kyn_7.jpg`: Buddhist Karen in Yangon.JPG by Wagaung (talk), CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Buddhist_Karen_in_Yangon.JPG
+- `c_kyn_8.jpg`: Culture of Karen Village.jpg by Amitashok285, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Culture_of_Karen_Village.jpg
+- `c_lis_2.jpg`: Hsihseng Lisu.jpg by Ericwinny, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Hsihseng_Lisu.jpg
+- `c_lis_3.jpg`: Jingpo girl, Lisu girl and Rawang girl.jpg by Yarzaryeni, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Jingpo_girl,_Lisu_girl_and_Rawang_girl.jpg
+- `c_mon_0.jpg`: Mon people girls in traditional dress.jpg by at project, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Mon_people_girls_in_traditional_dress.jpg
+- `c_mon_1.jpg`: 20200206 150859 Mon Girls in Mawlamyaing Myanmar anagoria.JPG by Anagoria, CC BY 4.0, https://commons.wikimedia.org/wiki/File:20200206_150859_Mon_Girls_in_Mawlamyaing_Myanmar_anagoria.JPG
+- `c_mon_30.jpg`: First Mon National Day cerebrated Mon Leaders.jpg by Nai T Nyah, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:First_Mon_National_Day_cerebrated_Mon_Leaders.jpg
+- `c_pal_2.jpg`: Felice Beato (British, born Italy - Palaung Woman - Google Art Project.jpg by Felice Beato, Public domain, https://commons.wikimedia.org/wiki/File:Felice_Beato_(British,_born_Italy_-_Palaung_Woman_-_Google_Art_Project.jpg
+- `c_pal_8.jpg`: Palaung Woman Kalaw Shan Myanmar.jpg by Jialiang Gao www.peace-on-earth.org, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Palaung_Woman_Kalaw_Shan_Myanmar.jpg
+- `c_pan_0.jpg`: 3 panthay men 1899 (cropped).jpg by Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:3_panthay_men_1899_(cropped).jpg
+- `c_pan_4.jpg`: Panthay khauk swe.JPG by Hintha, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Panthay_khauk_swe.JPG
+- `c_pan_5.jpg`: Panthay men.jpg by Survey of India Offices, Public domain, https://commons.wikimedia.org/wiki/File:Panthay_men.jpg
+- `c_pan_m.jpg`: Panthay mosque, Mandalay, Myanmar.JPG by Wagaung, GFDL, https://commons.wikimedia.org/wiki/File:Panthay_mosque,_Mandalay,_Myanmar.JPG
+- `c_pao_0.jpg`: Pa-O women selling vegetables, Myanmar.jpg by exfordy, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Pa-O_women_selling_vegetables,_Myanmar.jpg
+- `c_pao_12.jpg`: Inle See-In Dein-Pa-O-Frau-12-2006-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Inle_See-In_Dein-Pa-O-Frau-12-2006-gje.jpg
+- `c_pao_37.jpg`: Pa O Tribe Kalaw Shan Myanmar.jpg by Jialiang Gao www.peace-on-earth.org, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Pa_O_Tribe_Kalaw_Shan_Myanmar.jpg
+- `c_pao_41.jpg`: Pa'O Girl in Pinlaung near Potato Field.jpg by Ye Myat Tun, Discover Myanmar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pa'O_Girl_in_Pinlaung_near_Potato_Field.jpg
+- `c_rkh_13.jpg`: ရခိုင်တိုင်းရင်းသားများ.jpg by Mgzinmyo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ရခိုင်တိုင်းရင်းသားများ.jpg
+- `c_rkh_14.jpg`: ရခိုင်ရိုးရာ.jpg by Mgzinmyo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ရခိုင်ရိုးရာ.jpg
+- `c_rkh_3.jpg`: Rakhain Water Festival.jpg by Mustmamun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rakhain_Water_Festival.jpg
+- `c_rkh_5.jpg`: Rakhine Jacket, Etc.jpg by Pyuiliea, CC0, https://commons.wikimedia.org/wiki/File:Rakhine_Jacket,_Etc.jpg
+- `c_roh_camp.jpg`: Rohingya Camps in Cox's Bazar, Bangladesh.jpg by Tauheed, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rohingya_Camps_in_Cox's_Bazar,_Bangladesh.jpg
+- `c_roh_camp2.jpg`: Refugees in Kutupalong.jpg by Anton Gutmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Refugees_in_Kutupalong.jpg
+- `c_roh_kids.jpg`: Displaced Rohingya children in Bangladesh - 000189753.jpg by Australian Humanitarian Partnership (AHP) Bangladesh, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Displaced_Rohingya_children_in_Bangladesh_-_000189753.jpg
+- `c_roh_school.jpg`: Islamic school in Kutupalong RRC.jpg by Anton Gutmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Islamic_school_in_Kutupalong_RRC.jpg
+- `c_roh_woman.jpg`: Rohingya woman.jpg by Anton Gutmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rohingya_woman.jpg
+- `c_shn_15.jpg`: Felice Beato (British, born Italy - Shan Beauty - Google Art Project.jpg by Felice Beato, Public domain, https://commons.wikimedia.org/wiki/File:Felice_Beato_(British,_born_Italy_-_Shan_Beauty_-_Google_Art_Project.jpg
+- `c_shn_19.jpg`: Frauen und Mädchen vom Stamme der Shan.jpg by (Phot. M. Ferrars.) Vgl. Max und Berta Ferrars, Burma. II. edit. Sampson Low. Marston and Co. London 1901, Public domain, https://commons.wikimedia.org/wiki/File:Frauen_und_Mädchen_vom_Stamme_der_Shan.jpg
+- `c_shn_5.jpg`: A Shan ceremony.jpg by Photo: R. W. Marshall, Public domain, https://commons.wikimedia.org/wiki/File:A_Shan_ceremony.jpg
+- `c_shn_6.jpg`: Beautiful night at SSBU 01.jpg by Ven. Khemananda (Hsainamteng), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Beautiful_night_at_SSBU_01.jpg
+- `c_wa_0.jpg`: Wa villagers 02.jpg by Evangelos Petratos, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Wa_villagers_02.jpg
+- `c_wa_9.jpg`: Wa Headman in Hat.jpg by Pratyeka, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Wa_Headman_in_Hat.jpg
+
+Map: elevation from AWS Terrain Tiles (SRTM and other public sources), rivers from Natural Earth (public domain).

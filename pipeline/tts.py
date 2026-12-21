@@ -42,8 +42,11 @@ def narrate(lines, scene_of, chapter_scenes, cfg, out_wav):
     segs = []   # per line: where the voice is actually speaking, as (start, end) seconds from the line's start
     chunks.append(np.zeros(int(sr * lead), dtype=np.float32))
     for i, l in enumerate(lines):
-        audio, sr = k.create(l.get("say", l["en"]), voice=voice, speed=speed, lang=lang)
-        audio = np.asarray(audio, dtype=np.float32)
+        if l.get("clip"):   # a recorded human clip (e.g. the narrator reading names) instead of the AI voice
+            audio = load_clip(l["clip"], l.get("clip_range"), sr)
+        else:
+            audio, sr = k.create(l.get("say", l["en"]), voice=voice, speed=speed, lang=lang)
+            audio = np.asarray(audio, dtype=np.float32)
         # trim leading/trailing near-silence so pauses are consistent
         idx = np.where(np.abs(audio) > 0.01)[0]
         if len(idx):
@@ -77,6 +80,17 @@ def narrate(lines, scene_of, chapter_scenes, cfg, out_wav):
     times[0][0] = 0.0
     rel[0] = [(a + lead, b + lead) for a, b in segs[0]]
     return [tuple(x) for x in times], t, rel
+
+
+def load_clip(path, rng=None, sr=24000):
+    """A recording as mono float audio at sr: cut to rng=(start, end) seconds if given, cleaned (rumble, hiss) and
+    brought to about the AI voice's loudness."""
+    cmd = ["ffmpeg", "-v", "error"]
+    if rng:
+        cmd += ["-ss", f"{rng[0]:.3f}", "-to", f"{rng[1]:.3f}"]
+    cmd += ["-i", str(path), "-af", "highpass=f=80,afftdn=nf=-25,loudnorm=I=-17:TP=-2:LRA=9", "-ar", str(sr), "-ac", "1", "-f", "f32le", "-"]
+    raw = subprocess.run(cmd, capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype=np.float32).copy()
 
 
 def speech_segments(audio, sr, frame=0.02, quiet=0.012, min_pause=0.12):

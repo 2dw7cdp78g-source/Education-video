@@ -1,0 +1,935 @@
+{
+ "id": "shorts-08-135-races",
+ "title": "Shorts pack 08: Myanmar's 135 national races",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "theme": "loom",
+ "subtitle_en_chunk": 30,
+ "subtitle_chunk": 22,
+ "subtitle_my_bold": true,
+ "subtitle_pop": true,
+ "author_intro": false,
+ "short_endcard_kicker": "Follow for more",
+ "standard_outro": false,
+ "music": {
+  "style": "pulse",
+  "level_lufs": -25
+ },
+ "subtitle_scale": 1.3,
+ "subtitle_my_scale": 3.0,
+ "subtitle_v_margins": [
+  670,
+  400
+ ],
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.08,
+  "gap_scale": 0.6,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "first_trans": false,
+   "lines": [
+    {
+     "en": "Myanmar says it has one hundred and thirty-five national races. Here are the eight big families, in one minute.",
+     "my": "မြန်မာနိုင်ငံမှာ တိုင်းရင်းသား ၁၃၅ မျိုး ရှိတယ်လို့ ဆိုပါတယ်။ အဓိက မိသားစု ကြီး ရှစ်ခုကို တစ်မိနစ်အတွင်း ကြည့်ရအောင်။"
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kac_0.jpg",
+     "credit": "Yoav David / CC BY-SA 3.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyh_5.jpg",
+     "credit": "User:Tawoo / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_chn_0.jpg",
+     "credit": "Jmhullot - Jean-Marie Hullot / CC BY 3.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyn_41.jpg",
+     "credit": "Swisslady70 / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pao_12.jpg",
+     "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_mon_0.jpg",
+     "credit": "at project / CC BY-SA 2.5 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 6
+  },
+  {
+   "lines": [
+    {
+     "en": "In Burmese they are called taingyintha. Officially there are one hundred and thirty-five groups, sorted into eight major races.",
+     "my": "မြန်မာလို တိုင်းရင်းသား လို့ ခေါ်ပါတယ်။ တရားဝင်အားဖြင့် လူမျိုးစု ၁၃၅ စု ရှိပြီး အဓိက တိုင်းရင်းသား ၈ မျိုး အောက်မှာ ခွဲထားပါတယ်။",
+     "say": "In Burmese they are called tine-yin-tha. Officially there are one hundred and thirty-five groups, sorted into eight major races."
+    }
+   ],
+   "type": "dots"
+  },
+  {
+   "name": "Kachin",
+   "name_my": "ကချင်",
+   "count": "12 groups",
+   "color": "#e03b4f",
+   "lines": [
+    {
+     "en": "Kachin: twelve groups in the far north.",
+     "my": "ကချင်။ မြောက်ဖျားဒေသမှာ လူမျိုးစု ၁၂ စု။"
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kac_0.jpg",
+     "credit": "Yoav David / CC BY-SA 3.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kac_6.jpg",
+     "credit": "EricOng77 / CC0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 4
+  },
+  {
+   "name": "Kayah",
+   "name_my": "ကယား",
+   "count": "9 groups",
+   "color": "#f08a24",
+   "lines": [
+    {
+     "en": "Kayah: nine groups, including the Kayan.",
+     "my": "ကယား။ ကယန်း အပါအဝင် လူမျိုးစု ၉ စု။",
+     "say": "Ka-yah: nine groups, including the Ka-yan."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "pair": [
+      {
+       "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyh_5.jpg",
+       "credit": "User:Tawoo / Public domain (Wikimedia Commons)"
+      },
+      {
+       "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyh_4.jpg",
+       "credit": "User:Tawoo / Public domain (Wikimedia Commons)"
+      }
+     ],
+     "labels": [
+      "Kayah",
+      "Kayan Lahta"
+     ]
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyn_41.jpg",
+     "credit": "Swisslady70 / CC BY-SA 4.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 5
+  },
+  {
+   "name": "Kayin",
+   "name_my": "ကရင်",
+   "count": "11 groups",
+   "color": "#19b39c",
+   "lines": [
+    {
+     "en": "Kayin, or Karen: eleven groups.",
+     "my": "ကရင်။ လူမျိုးစု ၁၁ စု။",
+     "say": "Ka-yin, or Karen: eleven groups."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyn_35.jpg",
+     "credit": "Reiiina / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyn_7.jpg",
+     "credit": "Wagaung (talk) / CC BY-SA 3.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 3
+  },
+  {
+   "name": "Chin",
+   "name_my": "ချင်း",
+   "count": "53 groups",
+   "color": "#f4b324",
+   "lines": [
+    {
+     "en": "Chin: fifty-three, the longest list.",
+     "my": "ချင်း။ အရှည်ဆုံး စာရင်း ဖြစ်တဲ့ လူမျိုးစု ၅၃ စု။"
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_chn_0.jpg",
+     "credit": "Jmhullot - Jean-Marie Hullot / CC BY 3.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_chn_20.jpg",
+     "credit": "Survey of India Offices / Public domain (Wikimedia Commons)"
+    }
+   ],
+   "seed": 1
+  },
+  {
+   "name": "Bamar",
+   "name_my": "ဗမာ",
+   "count": "9 groups",
+   "color": "#9b6bd6",
+   "lines": [
+    {
+     "en": "Bamar: nine groups, the largest race.",
+     "my": "ဗမာ။ လူဦးရေ အများဆုံး ဖြစ်ပြီး လူမျိုးစု ၉ စု။",
+     "say": "Ba-mar: nine groups, the largest race."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "pair": [
+      {
+       "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_47.jpg",
+       "credit": "Philip Adolphe Klier / Public domain (Wikimedia Commons)"
+      },
+      {
+       "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_46.jpg",
+       "credit": "Philip Adolphe Klier / Public domain (Wikimedia Commons)"
+      }
+     ],
+     "labels": [
+      "Men",
+      "Women"
+     ]
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_12.jpg",
+     "credit": "Marcin Konsek / CC BY-SA 4.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 2
+  },
+  {
+   "name": "Mon",
+   "name_my": "မွန်",
+   "count": "1 group",
+   "color": "#3f86e0",
+   "lines": [
+    {
+     "en": "Mon: just one.",
+     "my": "မွန်။ တစ်စုတည်း။"
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_mon_0.jpg",
+     "credit": "at project / CC BY-SA 2.5 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_mon_1.jpg",
+     "credit": "Anagoria / CC BY 4.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 0
+  },
+  {
+   "name": "Rakhine",
+   "name_my": "ရခိုင်",
+   "count": "7 groups",
+   "color": "#e05fa0",
+   "lines": [
+    {
+     "en": "Rakhine: seven groups on the western coast.",
+     "my": "ရခိုင်။ အနောက်ဘက် ကမ်းရိုးတန်းမှာ လူမျိုးစု ၇ စု။",
+     "say": "Ra-kine: seven groups on the western coast."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_rkh_3.jpg",
+     "credit": "Mustmamun / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_rkh_13.jpg",
+     "credit": "Mgzinmyo / CC BY-SA 4.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 1
+  },
+  {
+   "name": "Shan",
+   "name_my": "ရှမ်း",
+   "count": "33 groups",
+   "color": "#7cc242",
+   "lines": [
+    {
+     "en": "And Shan: thirty-three groups, from the Intha of Inle Lake to the Wa.",
+     "my": "ရှမ်း။ အင်းလေးက အင်းသား ကနေ ဝ လူမျိုးအထိ လူမျိုးစု ၃၃ စု။",
+     "say": "And Shan: thirty-three groups, from the In-tha of In-lay Lake to the Wa."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_int_5.jpg",
+     "credit": "Vyacheslav Argenberg / see file page (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pao_12.jpg",
+     "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pal_8.jpg",
+     "credit": "Jialiang Gao www.peace-on-earth.org / CC BY-SA 2.5 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 6
+  },
+  {
+   "title": "Which is *yours*?",
+   "lines": [
+    {
+     "en": "Which one is your family? Tell us in the comments.",
+     "my": "သင့် မိသားစုက ဘယ် လူမျိုး ကလဲ။ မှတ်ချက်မှာ ပြောပြပေးပါ။"
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyn_35.jpg",
+     "credit": "Reiiina / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kac_6.jpg",
+     "credit": "EricOng77 / CC0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_int_5.jpg",
+     "credit": "Vyacheslav Argenberg / see file page (Wikimedia Commons)"
+    }
+   ],
+   "seed": 1
+  },
+  {
+   "big": "135",
+   "big_sub": "where did it come from?",
+   "lines": [
+    {
+     "en": "Myanmar has one hundred and thirty-five official national races. But where did that number come from?",
+     "my": "မြန်မာမှာ တရားဝင် တိုင်းရင်းသား ၁၃၅ မျိုး ရှိပါတယ်။ ဒါပေမဲ့ ဒီဂဏန်း ဘယ်က လာတာလဲ။"
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_chn_6.jpg",
+     "credit": "DANIEL JULIE from Paris, France / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyh_5.jpg",
+     "credit": "User:Tawoo / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pao_12.jpg",
+     "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 3
+  },
+  {
+   "big": "1931",
+   "big_sub": "about 20 groups listed",
+   "lines": [
+    {
+     "en": "So where does the number come from? Its roots are colonial. British censuses sorted people mainly by language. But the 1931 census listed only about twenty groups.",
+     "my": "ဒါဆိုရင် ဒီဂဏန်း ဘယ်က လာတာလဲ။ အမြစ်က ကိုလိုနီခေတ်ပါ။ ဗြိတိသျှ သန်းခေါင်စာရင်းတွေက လူတွေကို ဘာသာစကားအလိုက် အဓိက ခွဲခြားခဲ့ပါတယ်။ ဒါပေမဲ့ ၁၉၃၁ သန်းခေါင်စာရင်းမှာ လူမျိုးစု အုပ်စု နှစ်ဆယ်ခန့်သာ ပါခဲ့ပါတယ်။",
+     "say": "So where does the number come from? Its roots are colonial. British censuses sorted people mainly by language. But the nineteen thirty-one census listed only about twenty groups."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_13.jpg",
+     "credit": "The National Archives UK / see file page (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_shn_15.jpg",
+     "credit": "Felice Beato / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pal_2.jpg",
+     "credit": "Felice Beato / Public domain (Wikimedia Commons)"
+    }
+   ],
+   "seed": 2
+  },
+  {
+   "big": "1823",
+   "big_sub": "the 1982 law's cut-off year",
+   "lines": [
+    {
+     "en": "In 1982, a new citizenship law named eight races, plus groups settled in the country before 1823, the year before the first war with Britain.",
+     "my": "၁၉၈၂ ခုနှစ်မှာ နိုင်ငံသား ဥပဒေ အသစ်က တိုင်းရင်းသား ၈ မျိုးနဲ့ ၁၈၂၃ ခုနှစ် မတိုင်ခင်ကတည်းက အခြေချ နေထိုင်ခဲ့တဲ့ လူမျိုးစုတွေကို သတ်မှတ်ခဲ့ပါတယ်။ ၁၈၂၃ ဟာ ပထမ အင်္ဂလိပ် မြန်မာ စစ်ပွဲ မတိုင်မီ တစ်နှစ် ဖြစ်ပါတယ်။",
+     "say": "In nineteen eighty-two, a new citizenship law named eight races, plus groups settled in the country before eighteen twenty-three, the year before the first war with Britain."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_bmr_1.jpg",
+     "credit": "Unknown author / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_13.jpg",
+     "credit": "The National Archives UK / see file page (Wikimedia Commons)"
+    }
+   ],
+   "seed": 1
+  },
+  {
+   "big": "135",
+   "big_sub": "first heard in the early 1990s",
+   "lines": [
+    {
+     "en": "The number one hundred and thirty-five appeared only in the early 1990s, under the military junta. For years, no full list of names was published.",
+     "my": "၁၃၅ ဆိုတဲ့ ဂဏန်းကတော့ ၁၉၉၀ ပြည့်လွန်နှစ် အစောပိုင်း စစ်အစိုးရ လက်ထက်မှာမှ ပေါ်လာတာပါ။ နှစ်ပေါင်းများစွာ အမည်စာရင်း အပြည့်အစုံကို ထုတ်ပြန်ခြင်း မရှိခဲ့ပါဘူး။",
+     "say": "The number one hundred and thirty-five appeared only in the early nineteen-nineties, under the military junta. For years, no full list of names was published."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyn_18.jpg",
+     "credit": "zjtcpts on Unsplash / CC0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyn_11.jpg",
+     "fit": true,
+     "credit": "Steve Sanford / Public domain (Wikimedia Commons)"
+    }
+   ],
+   "seed": 6
+  },
+  {
+   "big": "1+3+5=9",
+   "big_sub": "a lucky number?",
+   "lines": [
+    {
+     "en": "Some analysts noted that one plus three plus five makes nine, a number the generals were said to consider lucky.",
+     "my": "သုံးသပ်သူ အချို့ကတော့ ၁ ပေါင်း ၃ ပေါင်း ၅ ဟာ ၉ ဖြစ်ပြီး စစ်ခေါင်းဆောင်တွေ ကံကောင်းတယ်လို့ ယူဆကြတဲ့ ဂဏန်း ဖြစ်တယ်လို့ ထောက်ပြကြပါတယ်။"
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyh_3.jpg",
+     "credit": "Survey of India Offices / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_bmr_13.jpg",
+     "credit": "Horace S. Tarbell / Public domain (Wikimedia Commons)"
+    }
+   ],
+   "seed": 0
+  },
+  {
+   "names": [
+    "Chin",
+    "Meithei (Kathe)",
+    "Saline",
+    "Ka-Lin-Kaw (Lushay)",
+    "Khami",
+    "Awa Khami",
+    "Khawno",
+    "Kaungso",
+    "Kaung Saing Chin",
+    "Kwelshin",
+    "Kwangli (Sim)",
+    "Gunte (Lyente)",
+    "Gwete",
+    "Ngorn",
+    "Zizan",
+    "Sentang",
+    "Saing Zan",
+    "Za-How",
+    "Zotung",
+    "Zo-Pe",
+    "Zo",
+    "Zahnyet (Zanniet)",
+    "Tapong",
+    "Tiddim (Hai-Dim)",
+    "Tay-Zan",
+    "Taishon",
+    "Thado",
+    "Torr",
+    "Dim",
+    "Dai (Yindu)",
+    "Naga",
+    "Tangkhul",
+    "Malin",
+    "Panun",
+    "Magun",
+    "Matu",
+    "Miram (Mara)",
+    "Mi-er",
+    "Mgan",
+    "Lushei (Lushay)",
+    "Laymyo",
+    "Lyente",
+    "Lawhtu",
+    "Lai",
+    "Laizao",
+    "Wakim (Mro)",
+    "Haulngo",
+    "Anu",
+    "Anun",
+    "Oo-Pu",
+    "Lhinbu",
+    "Asho (Plain)",
+    "Rongtu"
+   ],
+   "first": 33,
+   "dups": [
+    [
+     3,
+     39
+    ],
+    [
+     11,
+     41
+    ],
+    [
+     45
+    ]
+   ],
+   "title": "The *Chin* list: 53 names",
+   "color": "#f4b324",
+   "span": 3.0,
+   "dup_at": 3.4,
+   "lines": [
+    {
+     "en": "And the list has problems. Lushay appears twice in the Chin list. So does Lyente. And the Mro are counted under both Chin and Rakhine.",
+     "my": "စာရင်းမှာ ပြဿနာတွေလည်း ရှိပါတယ်။ ချင်း စာရင်းထဲမှာ နာမည် တစ်ခု နှစ်ကြိမ် ပါနေတာ နှစ်ခု ရှိပါတယ်။ မြို လူမျိုးကိုတော့ ချင်းနဲ့ ရခိုင် နှစ်ခုလုံးမှာ ထည့်တွက်ထားပါတယ်။",
+     "say": "And the list has problems. Loo-shay appears twice in the Chin list. So does Lyen-tay. And the Mro are counted under both Chin and Ra-kine."
+    }
+   ],
+   "type": "names",
+   "photo": "/home/user/Education-video/episodes/14-135-races/images/c_chn_6.jpg"
+  },
+  {
+   "big": "59",
+   "big_sub": "of 135 could be verified, one researcher found",
+   "lines": [
+    {
+     "en": "One researcher, Gamanii, writing in the Shan Herald, found that only fifty-nine of the hundred and thirty-five could be verified as distinct groups. Critics say many Chin entries are clans or dialects, not separate peoples.",
+     "my": "ရှမ်းဟဲရယ် သတင်းစာမှာ ရေးသားခဲ့တဲ့ သုတေသီ တစ်ဦးရဲ့ အဆိုအရ ၁၃၅ ထဲက ၅၉ စုကိုသာ သီးခြား လူမျိုးစုအဖြစ် အတည်ပြုနိုင်ပါတယ်။ ချင်း စာရင်းထဲက အများအပြားဟာ သီးခြား လူမျိုးတွေ မဟုတ်ဘဲ မျိုးနွယ်စုတွေ၊ ဒေသိယ စကားတွေ ဖြစ်တယ်လို့ ဝေဖန်သူတွေက ဆိုပါတယ်။",
+     "say": "One researcher, Ga-ma-nee, writing in the Shan Herald, found that only fifty-nine of the hundred and thirty-five could be verified as distinct groups. Critics say many Chin entries are clans or dialects, not separate peoples."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_chn_1.jpg",
+     "credit": "City of Indianapolis Mayor's Office / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pao_37.jpg",
+     "credit": "Jialiang Gao www.peace-on-earth.org / CC BY-SA 2.5 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 6
+  },
+  {
+   "title": "The story of *135*",
+   "lines": [
+    {
+     "en": "A number that decides who belongs, with a history few people know.",
+     "my": "ဘယ်သူ ပိုင်ဆိုင်တယ်ဆိုတာ ဆုံးဖြတ်ပေးနေတဲ့ ဂဏန်း၊ လူသိနည်းတဲ့ နောက်ကြောင်းနဲ့ ပါ။"
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kac_0.jpg",
+     "credit": "Yoav David / CC BY-SA 3.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_chn_0.jpg",
+     "credit": "Jmhullot - Jean-Marie Hullot / CC BY 3.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 3
+  },
+  {
+   "title": "Who was *left off*?",
+   "lines": [
+    {
+     "en": "Myanmar's list of one hundred and thirty-five races decides who is a full citizen most easily. Who was left off?",
+     "my": "မြန်မာရဲ့ တိုင်းရင်းသား ၁၃၅ မျိုး စာရင်းက နိုင်ငံသား အပြည့်အဝ ဖြစ်ဖို့ လမ်းကို ဆုံးဖြတ်ပေးနေပါတယ်။ ဘယ်သူတွေ မပါခဲ့လဲ။",
+     "say": "Myan-mar's list of one hundred and thirty-five races decides who is a full citizen most easily. Who was left off?"
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pan_0.jpg",
+     "credit": "Unknown author / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_kids.jpg",
+     "credit": "Australian Humanitarian Partnership (AHP) Bangladesh / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kaw.jpg",
+     "credit": "apes_abroad / CC BY-SA 2.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 0
+  },
+  {
+   "lines": [
+    {
+     "en": "Why does the list matter? Because the 1982 law created three kinds of citizen. In practice, being on the list is the easiest road to the top tier, the pink card.",
+     "my": "ဒီစာရင်း ဘာကြောင့် အရေးကြီးသလဲ။ ၁၉၈၂ ဥပဒေက နိုင်ငံသား သုံးမျိုး ခွဲခြားခဲ့လို့ပါ။ လက်တွေ့မှာ စာရင်းဝင် ဖြစ်တာဟာ အမြင့်ဆုံး အဆင့် ဖြစ်တဲ့ ပန်းရောင်ကတ်ကို ရဖို့ အလွယ်ဆုံး လမ်းပါ။",
+     "say": "Why does the list matter? Because the nineteen eighty-two law created three kinds of citizen. In practice, being on the list is the easiest road to the top tier, the pink card."
+    },
+    {
+     "en": "Others must prove their family history to get an associate or naturalised card, with fewer rights, and the risk of losing them.",
+     "my": "ကျန်သူတွေကတော့ မိသားစု နောက်ကြောင်းကို သက်သေပြပြီး ဧည့်နိုင်ငံသား ဒါမှမဟုတ် နိုင်ငံသားပြုခွင့်ရသူ ကတ်ကို လျှောက်ရပါတယ်။ အခွင့်အရေး နည်းပြီး ပြန်လည် ရုပ်သိမ်းခံရနိုင်ပါတယ်။"
+    }
+   ],
+   "type": "cards"
+  },
+  {
+   "cam": [
+    [
+     96.5,
+     21.0,
+     0.3,
+     10,
+     0
+    ],
+    [
+     96.8,
+     22.6,
+     0.62,
+     44,
+     -4
+    ]
+   ],
+   "title": "*Gurkhas*: not on the list",
+   "labels": [
+    {
+     "lon": 96.47,
+     "lat": 22.03,
+     "text": "Pyin Oo Lwin",
+     "kind": "town",
+     "at": 1.4,
+     "k": 1
+    },
+    {
+     "lon": 96.5,
+     "lat": 22.92,
+     "text": "Mogok",
+     "kind": "town",
+     "at": 2.0,
+     "k": 1
+    },
+    {
+     "lon": 97.39,
+     "lat": 25.38,
+     "text": "Myitkyina",
+     "kind": "town",
+     "at": 2.6,
+     "k": 1
+    }
+   ],
+   "lines": [
+    {
+     "en": "The Gurkhas are not on the list. Most arrived under British rule, many as soldiers, and settled in towns like Pyin Oo Lwin, Mogok and Myitkyina.",
+     "my": "ဂေါ်ရခါး တွေဟာ စာရင်းထဲမှာ မပါပါဘူး။ အများစုဟာ ဗြိတိသျှ အုပ်ချုပ်ချိန်မှာ စစ်သား အများအပြား အဖြစ် ရောက်လာခဲ့ကြပြီး ပြင်ဦးလွင်၊ မိုးကုတ်၊ မြစ်ကြီးနား စတဲ့ မြို့တွေမှာ အခြေချခဲ့ကြပါတယ်။",
+     "say": "The Gurkas are not on the list. Most arrived under British rule, many as soldiers, and settled in towns like Pyin Oo Lu-in, Mo-gok and Myit-chee-na."
+    }
+   ],
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map"
+  },
+  {
+   "title": "Also *off the list*",
+   "lines": [
+    {
+     "en": "The Panthay, Chinese Muslims from Yunnan; the Pashu, Malay Muslims around Kawthaung; and most people of Indian and Chinese descent are also off the list.",
+     "my": "ယူနန်က တရုတ် မွတ်စလင် ပန်းသေး၊ ကော့သောင်း ဝန်းကျင်က မလေး မွတ်စလင် ပသျှူး နဲ့ အိန္ဒိယ၊ တရုတ် နွယ်ဖွား အများစုလည်း စာရင်းထဲ မပါကြပါဘူး။",
+     "say": "The Pan-thay, Chinese Muslims from Yunnan; the Pa-shoo, Malay Muslims around Kaw-thaung; and most people of Indian and Chinese descent are also off the list."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pan_0.jpg",
+     "credit": "Unknown author / Public domain (Wikimedia Commons)",
+     "label": "Panthay",
+     "sub": "1899"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pan_m.jpg",
+     "credit": "Wagaung / GFDL (Wikimedia Commons)",
+     "label": "Panthay mosque",
+     "sub": "Mandalay"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kaw.jpg",
+     "credit": "apes_abroad / CC BY-SA 2.0 (Wikimedia Commons)",
+     "label": "Kawthaung",
+     "sub": "home of the Pashu"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_hindu.jpg",
+     "credit": "onourownpath.com / CC BY-SA 2.0 (Wikimedia Commons)",
+     "label": "Yangon",
+     "sub": ""
+    }
+   ],
+   "seed": 6
+  },
+  {
+   "cam": [
+    [
+     94.5,
+     20.0,
+     0.3,
+     10,
+     0
+    ],
+    [
+     92.6,
+     20.9,
+     0.7,
+     42,
+     0
+    ]
+   ],
+   "states": {
+    "Rakhine": "#e05fa0"
+   },
+   "draw_at": 1.0,
+   "labels": [
+    {
+     "lon": 92.37,
+     "lat": 20.82,
+     "text": "Maungdaw",
+     "kind": "town",
+     "at": 2.0,
+     "k": 1
+    },
+    {
+     "lon": 92.9,
+     "lat": 20.15,
+     "text": "Sittwe",
+     "kind": "town",
+     "at": 2.4,
+     "k": 1
+    },
+    {
+     "lon": 91.98,
+     "lat": 21.43,
+     "text": "Cox's Bazar · Bangladesh",
+     "kind": "town",
+     "at": 2.8,
+     "k": 1
+    }
+   ],
+   "title": "The *Rohingya*",
+   "lines": [
+    {
+     "en": "The starkest case is the Rohingya, a mostly Muslim people of northern Rakhine State. The government rejects the name, and calls them Bengali.",
+     "my": "အထင်ရှားဆုံး ဥပမာကတော့ ရခိုင်ပြည်နယ် မြောက်ပိုင်းက မွတ်စလင် အများစု ဖြစ်တဲ့ ရိုဟင်ဂျာ တွေပါ။ အစိုးရက ဒီနာမည်ကို လက်မခံဘဲ ဘင်္ဂါလီ လို့ ခေါ်ပါတယ်။",
+     "say": "The starkest case is the Ro-hing-ya, a mostly Muslim people of northern Ra-kine State. The government rejects the name, and calls them Bengali."
+    }
+   ],
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map"
+  },
+  {
+   "lines": [
+    {
+     "en": "Under the 1982 law most were left without citizenship, making them one of the largest stateless groups in the world.",
+     "my": "၁၉၈၂ ဥပဒေအောက်မှာ အများစုဟာ နိုင်ငံသား ဖြစ်ခွင့် မရှိဘဲ ကျန်ခဲ့ပြီး ကမ္ဘာ့ အကြီးဆုံး နိုင်ငံမဲ့ လူအုပ်စုတွေထဲက တစ်ခု ဖြစ်လာပါတယ်။",
+     "say": "Under the nineteen eighty-two law most were left without citizenship, making them one of the largest stateless groups in the world."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_school.jpg",
+     "credit": "Anton Gutmann / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_kids.jpg",
+     "credit": "Australian Humanitarian Partnership (AHP) Bangladesh / CC BY-SA 4.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 4
+  },
+  {
+   "big": "700,000+",
+   "big_sub": "fled to Bangladesh in 2017",
+   "lines": [
+    {
+     "en": "In 2017, a military crackdown drove more than 700,000 across the border. Today about 1.1 million Rohingya refugees live in camps in Bangladesh.",
+     "my": "၂၀၁၇ ခုနှစ်မှာ စစ်တပ်ရဲ့ နှိမ်နင်းမှုကြောင့် လူ ၇ သိန်းကျော် နယ်စပ်ကို ဖြတ်ပြီး ထွက်ပြေးခဲ့ရပါတယ်။ ယနေ့ ဘင်္ဂလားဒေ့ရှ်က စခန်းတွေမှာ ရိုဟင်ဂျာ ဒုက္ခသည် ၁၁ သိန်းခန့် နေထိုင်နေကြပါတယ်။",
+     "say": "In twenty seventeen, a military crackdown drove more than seven hundred thousand across the border. Today about one point one million Ro-hing-ya refugees live in camps in Bangladesh."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_camp2.jpg",
+     "credit": "Anton Gutmann / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_camp.jpg",
+     "fit": true,
+     "credit": "Tauheed / CC BY-SA 4.0 (Wikimedia Commons)",
+     "w": 1.5
+    }
+   ],
+   "seed": 3
+  },
+  {
+   "title": "Part of the *story*",
+   "lines": [
+    {
+     "en": "On the list, or off it, they are all part of Myanmar's story.",
+     "my": "စာရင်းထဲ ပါသည်ဖြစ်စေ၊ မပါသည်ဖြစ်စေ သူတို့ အားလုံးဟာ မြန်မာ့ ဇာတ်လမ်းရဲ့ အစိတ်အပိုင်း ဖြစ်ပါတယ်။",
+     "say": "On the list, or off it, they are all part of Myan-mar's story."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_camp.jpg",
+     "fit": true,
+     "credit": "Tauheed / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kac_0.jpg",
+     "credit": "Yoav David / CC BY-SA 3.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 5
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-01-135-races",
+   "hook": "*135* races. 8 families.",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "caption": "Myanmar officially counts 135 national races in 8 major groups: Kachin, Kayah, Kayin, Chin, Bamar, Mon, Rakhine and Shan.",
+   "hashtags": [
+    "#Myanmar",
+    "#Burma",
+    "#EthnicGroups",
+    "#TraditionalDress",
+    "#Culture"
+   ],
+   "endcard_title": "Myanmar's 135 national races"
+  },
+  {
+   "id": "short-02-where-135-came-from",
+   "hook": "Where did *135* come from?",
+   "scenes": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "caption": "The 1931 census listed about 20 groups. The number 135 appeared in the early 1990s under the junta, and one researcher found only 59 could be verified.",
+   "hashtags": [
+    "#Myanmar",
+    "#Burma",
+    "#History",
+    "#Census",
+    "#EthnicGroups"
+   ],
+   "endcard_title": "Where Myanmar's 135 came from"
+  },
+  {
+   "id": "short-03-left-off-the-list",
+   "hook": "Left *off the list*",
+   "scenes": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "caption": "Gurkhas, Panthay, Pashu, most people of Indian and Chinese descent, and the Rohingya are not among Myanmar's 135 national races.",
+   "hashtags": [
+    "#Myanmar",
+    "#Burma",
+    "#Citizenship",
+    "#Rohingya",
+    "#Gurkha"
+   ],
+   "endcard_title": "Left off Myanmar's 135 list"
+  }
+ ],
+ "sources": [
+  "See episodes/14-135-races/RESEARCH.md for every claim and its source.",
+  "Photos: Wikimedia Commons, each with its author and licence (episodes/14-135-races/images/CREDITS.md).",
+  "Map: AWS Terrain Tiles (SRTM) and Natural Earth."
+ ],
+ "upload": {
+  "titles": [
+   "Shorts pack 08: Myanmar's 135 national races"
+  ],
+  "description": "Three standalone Shorts. See the Shorts section for each caption.",
+  "footer": "Narration: AI voice. Music: original. Photos: Wikimedia Commons, each with its author and licence.",
+  "tags": [],
+  "hashtags": [
+   "#Myanmar",
+   "#Burma"
+  ]
+ }
+}

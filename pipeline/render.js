@@ -18,6 +18,8 @@ async function encode(page, job) {
     const t = (i / job.fps) * 1000;
     await page.evaluate((t) => {
       for (const a of document.getAnimations()) { a.pause(); a.currentTime = t; }
+      // scenes driven by script (the 3D map camera) get the same clock
+      if (window.__frame) window.__frame(t / 1000);
     }, t);
     const buf = await page.screenshot({ type: 'jpeg', quality: 92 });
     if (!ff.stdin.write(buf)) await new Promise((r) => ff.stdin.once('drain', r));
@@ -45,6 +47,12 @@ async function encode(page, job) {
       await encode(page, job);
       process.stdout.write('.');
     } else {
+      if (job.at !== undefined) {  // a still taken at a given moment of the scene's animation
+        await page.evaluate((t) => {
+          for (const a of document.getAnimations()) { a.pause(); a.currentTime = t * 1000; }
+          if (window.__frame) window.__frame(t);
+        }, job.at);
+      }
       await page.screenshot({ path: job.png });
     }
   }

@@ -22,6 +22,7 @@ import sys
 from pathlib import Path
 
 import scenes as S
+import motion  # noqa: F401  (registers the Ep14 scene types and the "loom" theme)
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -684,6 +685,9 @@ def main():
     work.mkdir(parents=True, exist_ok=True)
 
     lines = [dict(l, scene=si) for si, sc in enumerate(ep["scenes"]) for l in sc["lines"]]
+    for l in lines:   # recorded clips are given relative to the episode folder
+        if l.get("clip") and not os.path.isabs(l["clip"]):
+            l["clip"] = str((ep_dir / l["clip"]).resolve())
     found = find_audio(ep_dir)
     use_ai = not found and ep.get("ai_voice") and not args.silent
     draft = not found and not use_ai
@@ -693,7 +697,8 @@ def main():
         print(f"Generating AI narration (voice: {ep['ai_voice'].get('blend') or ep['ai_voice'].get('voice')})")
         audio = out_dir / "narration_ai.wav"
         chapters = {i for i, sc in enumerate(ep["scenes"]) if sc["type"] == "chapter"}
-        key = hashlib.sha1(json.dumps([[l.get("say", l["en"]), l["scene"], l.get("pause", 0)] for l in lines] + [ep["ai_voice"], sorted(chapters), "speech-segments-v1"]).encode()).hexdigest()
+        key = hashlib.sha1(json.dumps([[l.get("say", l["en"]), l["scene"], l.get("pause", 0),
+                                         [l["clip"], os.path.getmtime(l["clip"]), l.get("clip_range")] if l.get("clip") else 0] for l in lines] + [ep["ai_voice"], sorted(chapters), "speech-segments-v1"]).encode()).hexdigest()
         cache = out_dir / "narration_ai.json"
         if audio.exists() and cache.exists() and json.loads(cache.read_text()).get("key") == key:
             c = json.loads(cache.read_text())
