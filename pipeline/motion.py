@@ -126,7 +126,7 @@ def scene_reel(s, v, state):
         title = f"<div class='rtitle rplain{' go' if _go() else ''}'>{kick}<div class='rhead'>{txt}</div></div>"
     if s.get("big"):
         sub = f"<div class='bsub'>{e(s['big_sub'])}</div>" if s.get("big_sub") else ""
-        title += (f"<div class='bigw{' go' if _go() else ''}'><div class='bignum' style='font-size:{s.get('big_size', 300 if v else 280)}px'>"
+        title += (f"<div class='bigw{' go' if _go() else ''}'><div class='bignum' style='font-size:{s.get('big_size', min(300 if v else 280, int((940 if v else 1700) / (.5 * len(s['big'])))))}px'>"
                   f"{''.join(f'<span style=--i:{k}>{e(ch)}</span>' for k, ch in enumerate(s['big']))}</div>{sub}</div>")
     css = f"""<style>
 .bigw {{ position:absolute; inset:0; z-index:55; display:flex; flex-direction:column; align-items:center; justify-content:center;
@@ -457,7 +457,7 @@ def scene_cards(s, v, state):
     out = []
     for i, c in enumerate(cards):
         if v:
-            pos = f"left:50%;top:{560 + i * 330}px;margin-left:-410px"
+            pos = f"left:50%;top:{390 + i * 245}px;margin-left:-410px"
         else:
             pos = f"left:{150 + i * 560}px;top:300px"
         rot = (-4, 2, 5)[i % 3]
@@ -467,7 +467,7 @@ def scene_cards(s, v, state):
                    f"<div class='idt'>{e(c['title'])}</div><div class='idmy'>{e(c['my'])}</div>"
                    f"<div class='idn'>{e(c.get('note', ''))}</div><div class='idlines'><i></i><i></i><i></i></div></div>")
     css = f"""<style>
-.idc {{ position:absolute; width:{820 if v else 500}px; height:{330 if v else 380}px; border-radius:22px; background:var(--bg); color:#1b1420;
+.idc {{ position:absolute; width:{820 if v else 500}px; height:{300 if v else 380}px; border-radius:22px; background:var(--bg); color:#1b1420;
   padding:22px 30px; box-shadow:0 30px 80px rgba(0,0,0,.55); transform:rotate(var(--r)); font-family:Inter,MM,sans-serif;
   animation: deal .7s cubic-bezier(.2,.9,.25,1.15) var(--at) both; overflow:hidden; }}
 .idc::after {{ content:''; position:absolute; inset:0; background:linear-gradient(115deg, transparent 30%, rgba(255,255,255,.55) 45%, transparent 60%);
