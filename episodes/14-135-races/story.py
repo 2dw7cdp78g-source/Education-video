@@ -228,22 +228,22 @@ CHAPTERS = [
           only="long"),
     ]),
     ("Where 135 came from", [
-        R(["cl_13", "shn_15", "pal_2"],
+        R(["cl_13", "shn_15", "pal_2", "cl_47", "cl_46"],
           "So where does the number come from? Its roots are colonial. British censuses sorted people mainly by language. But the 1931 census listed only about twenty groups.",
           "ဒါဆိုရင် ဒီဂဏန်း ဘယ်က လာတာလဲ။ အမြစ်က ကိုလိုနီခေတ်ပါ။ ဗြိတိသျှ သန်းခေါင်စာရင်းတွေက လူတွေကို ဘာသာစကားအလိုက် အဓိက ခွဲခြားခဲ့ပါတယ်။ ဒါပေမဲ့ ၁၉၃၁ သန်းခေါင်စာရင်းမှာ လူမျိုးစု အုပ်စု နှစ်ဆယ်ခန့်သာ ပါခဲ့ပါတယ်။",
           sp="So where does the number come from? Its roots are colonial. British censuses sorted people mainly by language. But the nineteen thirty-one census listed only about twenty groups.",
           sh="2", big="1931", big_sub="about 20 groups listed"),
-        R(["bmr_1", "cl_13"],
+        R(["bmr_1", "dan_0", "pan_5", "chn_20"],
           "In 1982, a new citizenship law named eight races, plus groups settled in the country before 1823, the year before the first war with Britain.",
           "၁၉၈၂ ခုနှစ်မှာ နိုင်ငံသား ဥပဒေ အသစ်က တိုင်းရင်းသား ၈ မျိုးနဲ့ ၁၈၂၃ ခုနှစ် မတိုင်ခင်ကတည်းက အခြေချ နေထိုင်ခဲ့တဲ့ လူမျိုးစုတွေကို သတ်မှတ်ခဲ့ပါတယ်။ ၁၈၂၃ ဟာ ပထမ အင်္ဂလိပ် မြန်မာ စစ်ပွဲ မတိုင်မီ တစ်နှစ် ဖြစ်ပါတယ်။",
           sp="In nineteen eighty-two, a new citizenship law named eight races, plus groups settled in the country before eighteen twenty-three, the year before the first war with Britain.",
           sh="2", big="1823", big_sub="the 1982 law's cut-off year"),
-        R(["kyn_18", "kyn_11"],
+        R(["kyn_18", "kyn_11", "pao_37", "cl_41", "akh_1"],
           "The number one hundred and thirty-five appeared only in the early 1990s, under the military junta. For years, no full list of names was published.",
           "၁၃၅ ဆိုတဲ့ ဂဏန်းကတော့ ၁၉၉၀ ပြည့်လွန်နှစ် အစောပိုင်း စစ်အစိုးရ လက်ထက်မှာမှ ပေါ်လာတာပါ။ နှစ်ပေါင်းများစွာ အမည်စာရင်း အပြည့်အစုံကို ထုတ်ပြန်ခြင်း မရှိခဲ့ပါဘူး။",
           sp="The number one hundred and thirty-five appeared only in the early nineteen-nineties, under the military junta. For years, no full list of names was published.",
           sh="2", big="135", big_sub="first heard in the early 1990s"),
-        R(["kyh_3", "bmr_13"],
+        R(["kyh_3", "bmr_13", "wa_0", "rkh_3"],
           "Some analysts noted that one plus three plus five makes nine, a number the generals were said to consider lucky.",
           "သုံးသပ်သူ အချို့ကတော့ ၁ ပေါင်း ၃ ပေါင်း ၅ ဟာ ၉ ဖြစ်ပြီး စစ်ခေါင်းဆောင်တွေ ကံကောင်းတယ်လို့ ယူဆကြတဲ့ ဂဏန်း ဖြစ်တယ်လို့ ထောက်ပြကြပါတယ်။",
           sh="2", big="1+3+5=9", big_sub="a lucky number?"),
@@ -251,11 +251,11 @@ CHAPTERS = [
           "စာရင်းမှာ ပြဿနာတွေလည်း ရှိပါတယ်။ ချင်း စာရင်းထဲမှာ နာမည် တစ်ခု နှစ်ကြိမ် ပါနေတာ နှစ်ခု ရှိပါတယ်။ မြို လူမျိုးကိုတော့ ချင်းနဲ့ ရခိုင် နှစ်ခုလုံးမှာ ထည့်တွက်ထားပါတယ်။",
           sh="2", names=LIST["Chin"], first=33, dups=[[3, 39], [11, 41], [45]], title="The *Chin* list: 53 names", color="#f4b324",
           span=3.0, dup_at=3.4, photo="chn_6"),
-        R(["chn_1", "pao_37"],
+        R(["chn_1", "chn_6", "cl_31", "pao_12", "int_5", "kyn_7"],
           "One researcher, Gamanii, writing in the Shan Herald, found that only fifty-nine of the hundred and thirty-five could be verified as distinct groups. Critics say many Chin entries are clans or dialects, not separate peoples.",
           "ရှမ်းဟဲရယ် သတင်းစာမှာ ရေးသားခဲ့တဲ့ သုတေသီ တစ်ဦးရဲ့ အဆိုအရ ၁၃၅ ထဲက ၅၉ စုကိုသာ သီးခြား လူမျိုးစုအဖြစ် အတည်ပြုနိုင်ပါတယ်။ ချင်း စာရင်းထဲက အများအပြားဟာ သီးခြား လူမျိုးတွေ မဟုတ်ဘဲ မျိုးနွယ်စုတွေ၊ ဒေသိယ စကားတွေ ဖြစ်တယ်လို့ ဝေဖန်သူတွေက ဆိုပါတယ်။",
           sh="2", big="59", big_sub="of 135 could be verified, one researcher found"),
-        R(["kyn_36", "rkh_13"],
+        R(["kyn_36", "rkh_13", "cl_12"],
           "Even the 2014 census, which used the list, withheld its results on ethnicity.",
           "စာရင်းကို အသုံးပြုခဲ့တဲ့ ၂၀၁၄ သန်းခေါင်စာရင်းကတောင် လူမျိုးဆိုင်ရာ ရလဒ်တွေကို ထုတ်ပြန်ခြင်း မပြုဘဲ ထိန်းထားခဲ့ပါတယ်။",
           sp="Even the twenty fourteen census, which used the list, withheld its results on ethnicity.",
@@ -265,14 +265,15 @@ CHAPTERS = [
         X("cards", "Why does the list matter? Because the 1982 law created three kinds of citizen. In practice, being on the list is the easiest road to the top tier, the pink card.",
           "ဒီစာရင်း ဘာကြောင့် အရေးကြီးသလဲ။ ၁၉၈၂ ဥပဒေက နိုင်ငံသား သုံးမျိုး ခွဲခြားခဲ့လို့ပါ။ လက်တွေ့မှာ စာရင်းဝင် ဖြစ်တာဟာ အမြင့်ဆုံး အဆင့် ဖြစ်တဲ့ ပန်းရောင်ကတ်ကို ရဖို့ အလွယ်ဆုံး လမ်းပါ။",
           sp="Why does the list matter? Because the nineteen eighty-two law created three kinds of citizen. In practice, being on the list is the easiest road to the top tier, the pink card.",
-          sh="3", group="cards"),
+          sh="3", group="cards", at=[3.6, 4.2, 4.8], focus_seq=[[8.8, 0], [13.0, 1], [14.0, 2], [15.6, None]]),
         X("cards", "Others must prove their family history to get an associate or naturalised card, with fewer rights, and the risk of losing them.",
           "ကျန်သူတွေကတော့ မိသားစု နောက်ကြောင်းကို သက်သေပြပြီး ဧည့်နိုင်ငံသား ဒါမှမဟုတ် နိုင်ငံသားပြုခွင့်ရသူ ကတ်ကို လျှောက်ရပါတယ်။ အခွင့်အရေး နည်းပြီး ပြန်လည် ရုပ်သိမ်းခံရနိုင်ပါတယ်။",
           sh="3", group="cards"),
         T("The Gurkhas are not on the list. Most arrived under British rule, many as soldiers, and settled in towns like Pyin Oo Lwin, Mogok and Myitkyina.",
           "ဂေါ်ရခါး တွေဟာ စာရင်းထဲမှာ မပါပါဘူး။ အများစုဟာ ဗြိတိသျှ အုပ်ချုပ်ချိန်မှာ စစ်သား အများအပြား အဖြစ် ရောက်လာခဲ့ကြပြီး ပြင်ဦးလွင်၊ မိုးကုတ်၊ မြစ်ကြီးနား စတဲ့ မြို့တွေမှာ အခြေချခဲ့ကြပါတယ်။",
           sh="3", cam=[[96.5, 21.0, 0.3, 10, 0], [96.8, 22.6, 0.62, 44, -4]], title="*Gurkhas*: not on the list",
-          labels=[town(PYINOOLWIN, "Pyin Oo Lwin", 1.4, 1), town(MOGOK, "Mogok", 2.0, 1), town(MYITKYINA, "Myitkyina", 2.6, 1)],
+          labels=[dict(town(PYINOOLWIN, "Pyin Oo Lwin", 1.4, 1), kind="town sidel"), dict(town(MOGOK, "Mogok", 2.0, 1), kind="town side"),
+                  town(MYITKYINA, "Myitkyina", 2.6, 1)],
           group="gurkha"),
         T("One of them, Suk Bahadur, captained Myanmar's national football team for nearly two decades. Yet Gurkha families describe years of waiting for papers.",
           "သူတို့ထဲက ဗဟာဒူး ဟာ မြန်မာ့ အမျိုးသား ဘောလုံးအသင်းကို နှစ်ပေါင်း နှစ်ဆယ်နီးပါး ခေါင်းဆောင်ခဲ့ပါတယ်။ ဒါပေမဲ့ ဂေါ်ရခါး မိသားစုတွေကတော့ စာရွက်စာတမ်း ရဖို့ နှစ်ပေါင်းများစွာ စောင့်ခဲ့ရတယ်လို့ ပြောကြပါတယ်။",
@@ -284,14 +285,15 @@ CHAPTERS = [
         T("The starkest case is the Rohingya, a mostly Muslim people of northern Rakhine State. The government rejects the name, and calls them Bengali.",
           "အထင်ရှားဆုံး ဥပမာကတော့ ရခိုင်ပြည်နယ် မြောက်ပိုင်းက မွတ်စလင် အများစု ဖြစ်တဲ့ ရိုဟင်ဂျာ တွေပါ။ အစိုးရက ဒီနာမည်ကို လက်မခံဘဲ ဘင်္ဂါလီ လို့ ခေါ်ပါတယ်။",
           sh="3", cam=[[94.5, 20.0, 0.3, 10, 0], [92.6, 20.9, 0.7, 42, 0]], states={"Rakhine": "#e05fa0"}, draw_at=1.0,
-          labels=[town(MAUNGDAW, "Maungdaw", 2.0, 1), town(SITTWE, "Sittwe", 2.4, 1), town(COXS, "Cox's Bazar · Bangladesh", 2.8, 1)],
+          labels=[dict(town(MAUNGDAW, "Maungdaw", 2.0, 1), kind="town side"), dict(town(SITTWE, "Sittwe", 2.4, 1), kind="town side"),
+                  dict(town(COXS, "Cox's Bazar · Bangladesh", 2.8, 1), kind="town sidel")],
           title="The *Rohingya*"),
-        R(["roh_school", "roh_kids"],
+        R(["roh_school", "roh_camp"],
           "Under the 1982 law most were left without citizenship, making them one of the largest stateless groups in the world.",
           "၁၉၈၂ ဥပဒေအောက်မှာ အများစုဟာ နိုင်ငံသား ဖြစ်ခွင့် မရှိဘဲ ကျန်ခဲ့ပြီး ကမ္ဘာ့ အကြီးဆုံး နိုင်ငံမဲ့ လူအုပ်စုတွေထဲက တစ်ခု ဖြစ်လာပါတယ်။",
           sp="Under the nineteen eighty-two law most were left without citizenship, making them one of the largest stateless groups in the world.",
           sh="3"),
-        R(["roh_camp2", "roh_camp*1.5"],
+        R(["roh_camp2", "roh_kids", "roh_camp"],
           "In 2017, a military crackdown drove more than 700,000 across the border. Today about 1.1 million Rohingya refugees live in camps in Bangladesh.",
           "၂၀၁၇ ခုနှစ်မှာ စစ်တပ်ရဲ့ နှိမ်နင်းမှုကြောင့် လူ ၇ သိန်းကျော် နယ်စပ်ကို ဖြတ်ပြီး ထွက်ပြေးခဲ့ရပါတယ်။ ယနေ့ ဘင်္ဂလားဒေ့ရှ်က စခန်းတွေမှာ ရိုဟင်ဂျာ ဒုက္ခသည် ၁၁ သိန်းခန့် နေထိုင်နေကြပါတယ်။",
           sp="In twenty seventeen, a military crackdown drove more than seven hundred thousand across the border. Today about one point one million Rohingya refugees live in camps in Bangladesh.",
@@ -423,6 +425,12 @@ def scene(sl, mode, img, credits):
     if sl["k"] == "terrain":
         d.update(type="terrain", map=MAP)
         return d
+    if mode == "short":
+        for key in ("at",):
+            if isinstance(d.get(key), list):
+                d[key] = [round(x * .93, 2) for x in d[key]]
+        if d.get("focus_seq"):
+            d["focus_seq"] = [[round(a * .93, 2), i] for a, i in d["focus_seq"]]
     d["type"] = sl["k"]
     if sl.get("photo"):
         d["photo"] = str((HERE / "images" / f"c_{sl['photo']}.jpg").resolve())

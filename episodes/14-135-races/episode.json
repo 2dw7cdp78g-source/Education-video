@@ -1050,6 +1050,16 @@
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_pal_2.jpg",
      "fit": true,
      "credit": "Felice Beato / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_47.jpg",
+     "fit": true,
+     "credit": "Philip Adolphe Klier / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_46.jpg",
+     "fit": true,
+     "credit": "Philip Adolphe Klier / Public domain (Wikimedia Commons)"
     }
    ],
    "seed": 2,
@@ -1072,9 +1082,17 @@
      "credit": "Unknown author / Public domain (Wikimedia Commons)"
     },
     {
-     "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_13.jpg",
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_dan_0.jpg",
+     "credit": "Scott, J. G / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pan_5.jpg",
      "fit": true,
-     "credit": "The National Archives UK / see file page (Wikimedia Commons)"
+     "credit": "Survey of India Offices / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_chn_20.jpg",
+     "credit": "Survey of India Offices / Public domain (Wikimedia Commons)"
     }
    ],
    "seed": 1
@@ -1099,6 +1117,19 @@
     {
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyn_11.jpg",
      "credit": "Steve Sanford / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pao_37.jpg",
+     "credit": "Jialiang Gao www.peace-on-earth.org / CC BY-SA 2.5 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_41.jpg",
+     "credit": "Thomas Schoch / CC BY-SA 3.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_akh_1.jpg",
+     "fit": true,
+     "credit": "paveita / CC BY 2.0 (Wikimedia Commons)"
     }
    ],
    "seed": 6
@@ -1123,6 +1154,14 @@
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_bmr_13.jpg",
      "fit": true,
      "credit": "Horace S. Tarbell / Public domain (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_wa_0.jpg",
+     "credit": "Evangelos Petratos / CC BY-SA 2.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_rkh_3.jpg",
+     "credit": "Mustmamun / CC BY-SA 4.0 (Wikimedia Commons)"
     }
    ],
    "seed": 0
@@ -1228,8 +1267,26 @@
      "credit": "City of Indianapolis Mayor's Office / Public domain (Wikimedia Commons)"
     },
     {
-     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pao_37.jpg",
-     "credit": "Jialiang Gao www.peace-on-earth.org / CC BY-SA 2.5 (Wikimedia Commons)"
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_chn_6.jpg",
+     "credit": "DANIEL JULIE from Paris, France / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_31.jpg",
+     "fit": true,
+     "credit": "Steve Jurvetson / CC BY 2.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_pao_12.jpg",
+     "fit": true,
+     "credit": "Gerd Eichmann / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_int_5.jpg",
+     "credit": "Vyacheslav Argenberg / see file page (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_kyn_7.jpg",
+     "credit": "Wagaung (talk) / CC BY-SA 3.0 (Wikimedia Commons)"
     }
    ],
    "seed": 6
@@ -1252,11 +1309,39 @@
     {
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_rkh_13.jpg",
      "credit": "Mgzinmyo / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_cl_12.jpg",
+     "fit": true,
+     "credit": "Marcin Konsek / CC BY-SA 4.0 (Wikimedia Commons)"
     }
    ],
    "seed": 0
   },
   {
+   "at": [
+    3.6,
+    4.2,
+    4.8
+   ],
+   "focus_seq": [
+    [
+     8.8,
+     0
+    ],
+    [
+     13.0,
+     1
+    ],
+    [
+     14.0,
+     2
+    ],
+    [
+     15.6,
+     null
+    ]
+   ],
    "lines": [
     {
      "en": "Why does the list matter? Because the 1982 law created three kinds of citizen. In practice, being on the list is the easiest road to the top tier, the pink card.",
@@ -1294,7 +1379,7 @@
      "lon": 96.47,
      "lat": 22.03,
      "text": "Pyin Oo Lwin",
-     "kind": "town",
+     "kind": "town sidel",
      "at": 1.4,
      "k": 1
     },
@@ -1302,7 +1387,7 @@
      "lon": 96.5,
      "lat": 22.92,
      "text": "Mogok",
-     "kind": "town",
+     "kind": "town side",
      "at": 2.0,
      "k": 1
     },
@@ -1396,7 +1481,7 @@
      "lon": 92.37,
      "lat": 20.82,
      "text": "Maungdaw",
-     "kind": "town",
+     "kind": "town side",
      "at": 2.0,
      "k": 1
     },
@@ -1404,7 +1489,7 @@
      "lon": 92.9,
      "lat": 20.15,
      "text": "Sittwe",
-     "kind": "town",
+     "kind": "town side",
      "at": 2.4,
      "k": 1
     },
@@ -1412,7 +1497,7 @@
      "lon": 91.98,
      "lat": 21.43,
      "text": "Cox's Bazar · Bangladesh",
-     "kind": "town",
+     "kind": "town sidel",
      "at": 2.8,
      "k": 1
     }
@@ -1443,8 +1528,8 @@
      "credit": "Anton Gutmann / CC BY-SA 4.0 (Wikimedia Commons)"
     },
     {
-     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_kids.jpg",
-     "credit": "Australian Humanitarian Partnership (AHP) Bangladesh / CC BY-SA 4.0 (Wikimedia Commons)"
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_camp.jpg",
+     "credit": "Tauheed / CC BY-SA 4.0 (Wikimedia Commons)"
     }
    ],
    "seed": 4
@@ -1466,9 +1551,12 @@
      "credit": "Anton Gutmann / CC BY-SA 4.0 (Wikimedia Commons)"
     },
     {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_kids.jpg",
+     "credit": "Australian Humanitarian Partnership (AHP) Bangladesh / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_camp.jpg",
-     "credit": "Tauheed / CC BY-SA 4.0 (Wikimedia Commons)",
-     "w": 1.5
+     "credit": "Tauheed / CC BY-SA 4.0 (Wikimedia Commons)"
     }
    ],
    "seed": 3

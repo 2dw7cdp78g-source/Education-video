@@ -382,11 +382,11 @@ def scene_dots(s, v, state):
         split = max(2.6, sd + split)
     # phase 1: a centred grid
     cols = 15 if not v else 9
-    r = 26 if not v else 34
-    gap = 56 if not v else 84
+    r = 26 if not v else 28
+    gap = 56 if not v else 66
     rows = math.ceil(135 / cols)
     gx0 = W / 2 - (cols - 1) * gap / 2
-    gy0 = (H / 2 + (40 if not v else 60)) - (rows - 1) * gap / 2
+    gy0 = (H / 2 + 40) - (rows - 1) * gap / 2 if not v else 500
     # phase 2: eight clusters in two rows (long) or four rows of two (vertical)
     if v:
         slots = [(270 + (i % 2) * 540, 640 + (i // 2) * 300) for i in range(8)]
@@ -481,8 +481,8 @@ def scene_cards(s, v, state):
 .idn {{ font-size:{26 if v else 24}px; font-weight:700; opacity:.85; margin-top:2px; }}
 .idlines {{ position:absolute; left:30px; right:30px; bottom:20px; display:flex; gap:10px; }}
 .idlines i {{ flex:1; height:8px; border-radius:4px; background:rgba(27,20,32,.16); }}
-.idc.foc {{ box-shadow:0 0 0 8px {C['gold']}, 0 30px 90px rgba(0,0,0,.6); z-index:3; }}
-.idc.dim {{ filter:brightness(.55) saturate(.6); }}
+.idc.foc {{ box-shadow:0 0 0 8px {C['gold']}, 0 30px 90px rgba(0,0,0,.6); z-index:3; scale:1.08; }}
+.idc.dim {{ filter:brightness(.45) saturate(.5); }}
 .chead {{ position:absolute; {'left:0;right:0;top:250px;text-align:center' if v else 'left:0;right:0;top:110px;text-align:center'};
   font-family:Anton,Inter,sans-serif; font-size:{92 if v else 74}px; color:#fff; text-transform:uppercase; text-shadow:0 6px 30px rgba(0,0,0,.7);
   animation: gl2 .6s cubic-bezier(.2,.9,.2,1) {-t0:.2f}s both; }}
@@ -491,7 +491,14 @@ def scene_cards(s, v, state):
 </style>"""
     head = s.get("title", "Three kinds of *citizen*")
     headh = "".join(f"<b>{e(w)}</b>" if k % 2 else e(w) for k, w in enumerate(head.split("*")))
-    return css + f"<div class='chead'>{headh}</div>" + "".join(out)
+    js = ""
+    if s.get("focus_seq"):   # [[t, index or null], ...]: the card in focus over time (scene seconds)
+        js = (f"<script>(function(){{const Q={json.dumps(s['focus_seq'])}, T0={t0:.3f}, cs=[...document.querySelectorAll('.idc')];"
+              "const f=t=>{let k=null; for(const [a,i] of Q) if(t+T0>=a) k=i;"
+              " cs.forEach((c,j)=>{c.classList.toggle('foc',k===j); c.classList.toggle('dim',k!==null&&k!==j);});};"
+              "const p=window.__frame; window.__frame=t=>{if(p)p(t); f(t);}; f(0);})();</script>")
+    drift = f"<style>.cdrift {{ position:absolute; inset:0; animation: cdr {sd:.2f}s linear {-t0:.2f}s both; }} @keyframes cdr {{ from {{ transform:scale(1); }} to {{ transform:scale(1.07); }} }}</style>"
+    return css + drift + f"<div class='chead'>{headh}</div><div class='cdrift'>" + "".join(out) + "</div>" + js
 
 
 for _n, _f in list(globals().items()):
@@ -508,7 +515,7 @@ def scene_names(s, v, state):
     n = len(names)
     times = s.get("times") or [s.get("start", .4) + i * (s.get("span", sd - 1.2) / max(1, n)) for i in range(n)]
     cols = s.get("cols") or (3 if v else (6 if n > 30 else 4 if n > 8 else 3))
-    fs = s.get("fs") or (34 if v else (30 if n > 30 else 40))
+    fs = s.get("fs") or (26 if v else (30 if n > 30 else 40))
     dupcls = {}
     for gi, grp in enumerate(s.get("dups", [])):
         for i in grp:
@@ -522,8 +529,8 @@ def scene_names(s, v, state):
     col = s.get("color", C["gold"])
     dup_at = s.get("dup_at", 1.0) - t0
     css = f"""<style>
-.nwrap {{ position:absolute; {'left:50px;right:50px;top:420px;bottom:640px' if v else 'left:90px;right:90px;top:190px;bottom:250px'};
-  display:grid; grid-template-columns:repeat({cols}, 1fr); align-content:center; gap:{'14px 18px' if v else '10px 22px'}; }}
+.nwrap {{ position:absolute; {'left:26px;right:26px;top:400px;bottom:620px' if v else 'left:90px;right:90px;top:190px;bottom:250px'};
+  display:grid; grid-template-columns:repeat({cols}, 1fr); align-content:center; gap:{'10px 12px' if v else '10px 22px'}; }}
 .nm {{ font-family:Inter,sans-serif; font-weight:800; font-size:{fs}px; line-height:1.15; color:rgba(251,246,238,.28); white-space:nowrap;
   overflow:hidden; text-overflow:ellipsis; animation: nmon .35s ease-out var(--at) both; }}
 .nm em {{ font-style:normal; font-family:Anton,Inter,sans-serif; font-weight:400; font-size:.7em; color:{col}; margin-right:10px; opacity:.8; }}
