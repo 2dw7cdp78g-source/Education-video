@@ -5,6 +5,8 @@
  "theme": "loom",
  "subtitle_en_chunk": 30,
  "subtitle_chunk": 22,
+ "subtitle_my_min": 2.0,
+ "subtitle_my_cap": 58,
  "subtitle_my_bold": true,
  "subtitle_pop": true,
  "author_intro": false,
@@ -15,7 +17,7 @@
   "level_lufs": -25
  },
  "subtitle_scale": 1.3,
- "subtitle_my_scale": 3.0,
+ "subtitle_my_scale": 2.4,
  "subtitle_v_margins": [
   670,
   400

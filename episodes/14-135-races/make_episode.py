@@ -46,6 +46,7 @@ ep = {
     "subtitle_pop": True,
     "subtitle_my_bold": True,
     "subtitle_chunk": 30,
+    "subtitle_my_min": 2.0,   # each Burmese phrase stays at least 2 s (Burmese reads slower than the English is spoken)
     "subtitle_en_chunk": 42,
     "subtitle_scale": 1.25,
     "subtitle_my_scale": 1.9,

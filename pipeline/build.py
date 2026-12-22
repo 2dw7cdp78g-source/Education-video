@@ -324,8 +324,39 @@ def _timed_speech(a, b, chunks, segs, min_show=0.6):
     return [(st[i], st[i + 1] if i + 1 < len(st) else b, c) for i, c in enumerate(chunks)]
 
 
-def _timed_my(a, b, l, limit):
+def _hold(items, min_d, cap):
+    """Burmese takes longer to read than English: join a phrase that would be on screen for less than min_d seconds to
+    its neighbour (the shorter one, preferably inside the same sentence), as long as the joined phrase fits in cap."""
+    items = list(items)
+    skip = set()
+    while True:
+        short = [i for i, (x, y, c) in enumerate(items) if y - x < min_d and i not in skip]
+        if not short or len(items) < 2:
+            return items
+        i = min(short, key=lambda k: items[k][1] - items[k][0])
+        opts = []
+        for j in (i - 1, i + 1):
+            if 0 <= j < len(items):
+                lo, hi = min(i, j), max(i, j)
+                txt = items[lo][2] + " " + items[hi][2]
+                if len(txt) <= cap:
+                    crosses = items[lo][2].rstrip().endswith("။")
+                    opts.append((crosses, items[j][1] - items[j][0], lo, hi, txt))
+        if not opts:
+            skip.add(i); continue
+        _, _, lo, hi, txt = min(opts)
+        items[lo:hi + 1] = [(items[lo][0], items[hi][1], txt)]
+        skip = {k if k < lo else k - 1 for k in skip if k != lo and k != hi}
+
+
+def _timed_my(a, b, l, limit, min_d=None, cap=None):
     """Burmese phrases: each Burmese sentence follows its English sentence; inside it, phrases share its speaking time."""
+    import re
+    out = _timed_my_raw(a, b, l, limit)
+    return _hold(out, min_d, cap or round(limit * 2)) if min_d else out
+
+
+def _timed_my_raw(a, b, l, limit):
     import re
     segs = l.get("_segs")
     if not segs:
@@ -343,7 +374,7 @@ def _timed_my(a, b, l, limit):
 
 
 def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None, my_bold=False,
-              chunk=None, en_chunk=None, pop=False):
+              chunk=None, en_chunk=None, pop=False, my_min=None, my_cap=None):
     my_scale = my_scale or scale
     if vertical:
         W, H = 1080, 1920
@@ -389,7 +420,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     for x, y, c in timed:
                         f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},EN,,0,0,0,,{zoom(x, y, False)}{esc(c)}\n")
                 if burmese and l.get("my"):
-                    for x, y, c in _timed_my(a, b, l, chunk):
+                    for x, y, c in _timed_my(a, b, l, chunk, my_min, my_cap):
                         f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},MY,,0,0,0,,{zoom(x, y, True)}{esc(c)}\n")
             return
         for a, b, l in items:
@@ -545,7 +576,7 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
     write_ass(ass, items, vertical, english=english, scale=sub.get("subtitle_scale", 1.0),
               my_scale=sub.get("subtitle_my_scale"), v_margins=sub.get("subtitle_v_margins"), my_bold=sub.get("subtitle_my_bold", False),
               chunk=sub.get("subtitle_chunk"), en_chunk=sub.get("subtitle_en_chunk"),
-              pop=sub.get("subtitle_pop", False))
+              pop=sub.get("subtitle_pop", False), my_min=sub.get("subtitle_my_min"), my_cap=sub.get("subtitle_my_cap"))
     out = out_dir / f"{name}.mp4"
     assemble(files, audio, ass, out, fast, audio_filter)
     return out

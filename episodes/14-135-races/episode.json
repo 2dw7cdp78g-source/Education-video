@@ -13,6 +13,7 @@
  "subtitle_pop": true,
  "subtitle_my_bold": true,
  "subtitle_chunk": 30,
+ "subtitle_my_min": 2.0,
  "subtitle_en_chunk": 42,
  "subtitle_scale": 1.25,
  "subtitle_my_scale": 1.9,
