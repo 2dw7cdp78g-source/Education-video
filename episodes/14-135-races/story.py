@@ -297,6 +297,15 @@ CHAPTERS = [
           "၂၀၁၇ ခုနှစ်မှာ စစ်တပ်ရဲ့ နှိမ်နင်းမှုကြောင့် လူ ၇ သိန်းကျော် နယ်စပ်ကို ဖြတ်ပြီး ထွက်ပြေးခဲ့ရပါတယ်။ ယနေ့ ဘင်္ဂလားဒေ့ရှ်က စခန်းတွေမှာ ရိုဟင်ဂျာ ဒုက္ခသည် ၁၁ သိန်းခန့် နေထိုင်နေကြပါတယ်။",
           sp="In twenty seventeen, a military crackdown drove more than seven hundred thousand across the border. Today about one point one million Rohingya refugees live in camps in Bangladesh.",
           sh="3", big="700,000+", big_sub="fled to Bangladesh in 2017"),
+        # The channel author's own view, labelled as opinion (history: Burmese Gurkha and 1942 Arakan / V Force on Wikipedia)
+        R(["gur_0", "gur_2", "roh_school", "roh_camp2"],
+          "This is my own view, not an official explanation. Gurkhas served in the British forces that ruled Burma. And in the Second World War, the British armed Rohingya villagers in northern Rakhine against the Japanese.",
+          "ဒါက ကျွန်တော့် ကိုယ်ပိုင် အမြင်ပါ။ တရားဝင် ရှင်းပြချက် မဟုတ်ပါဘူး။ ဂေါ်ရခါး တွေဟာ မြန်မာနိုင်ငံကို အုပ်ချုပ်ခဲ့တဲ့ ဗြိတိသျှ တပ်တွေမှာ အမှုထမ်းခဲ့ကြပါတယ်။ ဒုတိယ ကမ္ဘာစစ် အတွင်းမှာလည်း ဗြိတိသျှတွေက ဂျပန်ကို ခုခံဖို့ ရခိုင် မြောက်ပိုင်းက ရိုဟင်ဂျာ ရွာသားတွေကို လက်နက် တပ်ဆင်ပေးခဲ့ပါတယ်။",
+          sh="3", title="*My view*"),
+        R(["gur_1", "roh_kids"],
+          "I believe the hatred of that past is one reason the government still refuses to call them taingyintha.",
+          "အဲဒီ အတိတ်က အမုန်းတရားဟာ အစိုးရက သူတို့ကို တိုင်းရင်းသား အဖြစ် အသိအမှတ် မပြုသေးတဲ့ အကြောင်းရင်း တစ်ခု ဖြစ်တယ်လို့ ကျွန်တော် ယုံကြည်ပါတယ်။",
+          sh="3", title="*My view*"),
     ]),
 ]
 

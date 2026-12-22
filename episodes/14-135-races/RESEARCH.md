@@ -69,3 +69,16 @@ All photos are from Wikimedia Commons; each is credited on screen and in `images
 ## Map
 
 The 3D relief map is built from real elevation data: [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) (SRTM and other public sources) and [Natural Earth](https://www.naturalearthdata.com/) rivers, with Myanmar's state and region borders from the channel's map data (`pipeline/relief.py`).
+
+## The author's own view (labelled as opinion in the video)
+
+The narrator's view, added at the author's request: the government does not recognise the Gurkhas and the Rohingya as
+taingyintha partly because of the hatred of the past, since both fought on the British side. The video presents this as
+"my own view, not an official explanation". The history behind it:
+
+- Most Gurkhas came to Burma with the British administration, and many served in British units, including in the
+  Burma Campaign of the Second World War ([Burmese Gurkha](https://en.wikipedia.org/wiki/Burmese_Gurkha)).
+- In 1942 the British "V Force" armed Rohingya locals in northern Arakan as a buffer against the Japanese advance, while
+  many Rakhine sided with the Japanese; communal violence followed
+  ([1942 Arakan massacres](https://en.wikipedia.org/wiki/1942_Arakan_massacres), [V Force](https://en.wikipedia.org/wiki/V_Force)).
+- The official reason given is the 1982 law's pre-1823 settlement rule (see above).

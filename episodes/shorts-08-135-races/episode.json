@@ -933,6 +933,59 @@
    "seed": 3
   },
   {
+   "title": "*My view*",
+   "lines": [
+    {
+     "en": "This is my own view, not an official explanation. Gurkhas served in the British forces that ruled Burma. And in the Second World War, the British armed Rohingya villagers in northern Rakhine against the Japanese.",
+     "my": "ဒါက ကျွန်တော့် ကိုယ်ပိုင် အမြင်ပါ။ တရားဝင် ရှင်းပြချက် မဟုတ်ပါဘူး။ ဂေါ်ရခါး တွေဟာ မြန်မာနိုင်ငံကို အုပ်ချုပ်ခဲ့တဲ့ ဗြိတိသျှ တပ်တွေမှာ အမှုထမ်းခဲ့ကြပါတယ်။ ဒုတိယ ကမ္ဘာစစ် အတွင်းမှာလည်း ဗြိတိသျှတွေက ဂျပန်ကို ခုခံဖို့ ရခိုင် မြောက်ပိုင်းက ရိုဟင်ဂျာ ရွာသားတွေကို လက်နက် တပ်ဆင်ပေးခဲ့ပါတယ်။",
+     "say": "This is my own view, not an official explanation. Gurkas served in the British forces that ruled Burma. And in the Second World War, the British armed Ro-hing-ya villagers in northern Ra-kine against the Japanese."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_0.jpg",
+     "fit": true,
+     "credit": "Archive photo, c. 1900"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_2.jpg",
+     "credit": "Archive photo, c. 1900"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_school.jpg",
+     "credit": "Anton Gutmann / CC BY-SA 4.0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_camp2.jpg",
+     "credit": "Anton Gutmann / CC BY-SA 4.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 2
+  },
+  {
+   "title": "*My view*",
+   "lines": [
+    {
+     "en": "I believe the hatred of that past is one reason the government still refuses to call them taingyintha.",
+     "my": "အဲဒီ အတိတ်က အမုန်းတရားဟာ အစိုးရက သူတို့ကို တိုင်းရင်းသား အဖြစ် အသိအမှတ် မပြုသေးတဲ့ အကြောင်းရင်း တစ်ခု ဖြစ်တယ်လို့ ကျွန်တော် ယုံကြည်ပါတယ်။",
+     "say": "I believe the hatred of that past is one reason the government still refuses to call them tine-yin-tha."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_1.jpg",
+     "credit": "Archive photo, c. 1900"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_roh_kids.jpg",
+     "credit": "Australian Humanitarian Partnership (AHP) Bangladesh / CC BY-SA 4.0 (Wikimedia Commons)"
+    }
+   ],
+   "seed": 4
+  },
+  {
    "title": "Part of the *story*",
    "lines": [
     {
@@ -1018,7 +1071,9 @@
     24,
     25,
     26,
-    27
+    27,
+    28,
+    29
    ],
    "caption": "Gurkhas, Panthay, Pashu, most people of Indian and Chinese descent, and the Rohingya are not among Myanmar's 135 national races.",
    "hashtags": [
