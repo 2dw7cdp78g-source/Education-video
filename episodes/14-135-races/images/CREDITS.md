@@ -1,6 +1,6 @@
 # Photo credits: Episode 14 (Myanmar's 135 national races)
 
-All photos are from Wikimedia Commons. Each line gives the file, its author and its licence.
+Photos are from Wikimedia Commons (file, author and licence on each line), plus three archive photos from the channel's collection.
 
 - `c_akh_1.jpg`: Akha woman, Myanmar.jpg by paveita, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Akha_woman,_Myanmar.jpg
 - `c_bmr_1.jpg`: A Burmese family in the 1880s.JPG by Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:A_Burmese_family_in_the_1880s.JPG
@@ -21,6 +21,9 @@ All photos are from Wikimedia Commons. Each line gives the file, its author and 
 - `c_cl_46.jpg`: A Burmese Lady, photograph by Philip Adolphe Klier.jpg by Philip Adolphe Klier, Public domain, https://commons.wikimedia.org/wiki/File:A_Burmese_Lady,_photograph_by_Philip_Adolphe_Klier.jpg
 - `c_cl_47.jpg`: A Burmese man, photograph by Philip Adolphe Klier.jpg by Philip Adolphe Klier, Public domain, https://commons.wikimedia.org/wiki/File:A_Burmese_man,_photograph_by_Philip_Adolphe_Klier.jpg
 - `c_dan_0.jpg`: Danu dance troup, Pindaya.jpg by Scott, J. G, Public domain, https://commons.wikimedia.org/wiki/File:Danu_dance_troup,_Pindaya.jpg
+- `c_gur_0.jpg`: Gurkhas of the Burma Military Police, c. 1900. Archive photo from the channel's collection; original source not given
+- `c_gur_1.jpg`: Gurkhas of the Burma Military Police, c. 1900. Archive photo from the channel's collection; original source not given
+- `c_gur_2.jpg`: Gurkhas of the Burma Military Police, c. 1900. Archive photo from the channel's collection; original source not given
 - `c_hindu.jpg`: Hindu temple procession, Yangon.jpg by onourownpath.com, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Hindu_temple_procession,_Yangon.jpg
 - `c_int_5.jpg`: Inle Lake, Fisherman rowing the boat, Myanmar.jpg by Vyacheslav Argenberg, see file page, https://commons.wikimedia.org/wiki/File:Inle_Lake,_Fisherman_rowing_the_boat,_Myanmar.jpg
 - `c_int_7.jpg`: Inle Lake, Intha woman rowing the boat, Myanmar.jpg by Vyacheslav Argenberg, see file page, https://commons.wikimedia.org/wiki/File:Inle_Lake,_Intha_woman_rowing_the_boat,_Myanmar.jpg
@@ -56,6 +59,7 @@ All photos are from Wikimedia Commons. Each line gives the file, its author and 
 - `c_pao_12.jpg`: Inle See-In Dein-Pa-O-Frau-12-2006-gje.jpg by Gerd Eichmann, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Inle_See-In_Dein-Pa-O-Frau-12-2006-gje.jpg
 - `c_pao_37.jpg`: Pa O Tribe Kalaw Shan Myanmar.jpg by Jialiang Gao www.peace-on-earth.org, CC BY-SA 2.5, https://commons.wikimedia.org/wiki/File:Pa_O_Tribe_Kalaw_Shan_Myanmar.jpg
 - `c_pao_41.jpg`: Pa'O Girl in Pinlaung near Potato Field.jpg by Ye Myat Tun, Discover Myanmar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Pa'O_Girl_in_Pinlaung_near_Potato_Field.jpg
+- `c_psh_0.jpg`: Historic group photo. Archive photo from the channel's collection; original source not given
 - `c_rkh_13.jpg`: ရခိုင်တိုင်းရင်းသားများ.jpg by Mgzinmyo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ရခိုင်တိုင်းရင်းသားများ.jpg
 - `c_rkh_14.jpg`: ရခိုင်ရိုးရာ.jpg by Mgzinmyo, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:ရခိုင်ရိုးရာ.jpg
 - `c_rkh_3.jpg`: Rakhain Water Festival.jpg by Mustmamun, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Rakhain_Water_Festival.jpg

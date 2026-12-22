@@ -1404,15 +1404,40 @@
      "en": "The Gurkhas are not on the list. Most arrived under British rule, many as soldiers, and settled in towns like Pyin Oo Lwin, Mogok and Myitkyina.",
      "my": "ဂေါ်ရခါး တွေဟာ စာရင်းထဲမှာ မပါပါဘူး။ အများစုဟာ ဗြိတိသျှ အုပ်ချုပ်ချိန်မှာ စစ်သား အများအပြား အဖြစ် ရောက်လာခဲ့ကြပြီး ပြင်ဦးလွင်၊ မိုးကုတ်၊ မြစ်ကြီးနား စတဲ့ မြို့တွေမှာ အခြေချခဲ့ကြပါတယ်။",
      "say": "The Gurkas are not on the list. Most arrived under British rule, many as soldiers, and settled in towns like Pyin Oo Lu-in, Mo-gok and Myit-chee-na."
-    },
+    }
+   ],
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map"
+  },
+  {
+   "title": "*Gurkhas*",
+   "lines": [
     {
      "en": "One of them, Suk Bahadur, captained Myanmar's national football team for nearly two decades. Yet Gurkha families describe years of waiting for papers.",
      "my": "သူတို့ထဲက ဗဟာဒူး ဟာ မြန်မာ့ အမျိုးသား ဘောလုံးအသင်းကို နှစ်ပေါင်း နှစ်ဆယ်နီးပါး ခေါင်းဆောင်ခဲ့ပါတယ်။ ဒါပေမဲ့ ဂေါ်ရခါး မိသားစုတွေကတော့ စာရွက်စာတမ်း ရဖို့ နှစ်ပေါင်းများစွာ စောင့်ခဲ့ရတယ်လို့ ပြောကြပါတယ်။",
      "say": "One of them, Sook Ba-ha-door, captained Myan-mar's national football team for nearly two decades. Yet Gurka families describe years of waiting for papers."
     }
    ],
-   "type": "terrain",
-   "map": "/home/user/Education-video/episodes/14-135-races/map"
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_0.jpg",
+     "credit": "Archive photo, c. 1900",
+     "label": "Gurkhas, Burma Military Police",
+     "sub": "c. 1900"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_2.jpg",
+     "fit": true,
+     "credit": "Archive photo, c. 1900"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_1.jpg",
+     "fit": true,
+     "credit": "Archive photo, c. 1900"
+    }
+   ],
+   "seed": 3
   },
   {
    "title": "Also *off the list*",
@@ -1437,6 +1462,12 @@
      "credit": "Wagaung / GFDL (Wikimedia Commons)",
      "label": "Panthay mosque",
      "sub": "Mandalay"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_psh_0.jpg",
+     "credit": "Archive photo",
+     "label": "Pashu",
+     "sub": "historic photo"
     },
     {
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_kaw.jpg",

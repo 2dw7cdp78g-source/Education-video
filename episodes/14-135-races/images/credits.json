@@ -274,5 +274,25 @@
  "c_cl_35": {
   "short": "Unknown author / Public domain",
   "full": "Girl painted with thanaka.JPG by Unknown author, Public domain, https://commons.wikimedia.org/wiki/File:Girl_painted_with_thanaka.JPG"
+ },
+ "c_gur_0": {
+  "short": "Archive photo, c. 1900",
+  "full": "Gurkhas of the Burma Military Police, c. 1900. Archive photo from the channel's collection; original source not given",
+  "own": true
+ },
+ "c_gur_1": {
+  "short": "Archive photo, c. 1900",
+  "full": "Gurkhas of the Burma Military Police, c. 1900. Archive photo from the channel's collection; original source not given",
+  "own": true
+ },
+ "c_psh_0": {
+  "short": "Archive photo",
+  "full": "Historic group photo. Archive photo from the channel's collection; original source not given",
+  "own": true
+ },
+ "c_gur_2": {
+  "short": "Archive photo, c. 1900",
+  "full": "Gurkhas of the Burma Military Police, c. 1900. Archive photo from the channel's collection; original source not given",
+  "own": true
  }
 }

@@ -752,6 +752,35 @@
    "map": "/home/user/Education-video/episodes/14-135-races/map"
   },
   {
+   "title": "*Gurkhas*",
+   "lines": [
+    {
+     "en": "One of them, Suk Bahadur, captained Myanmar's national football team for nearly two decades. Yet Gurkha families describe years of waiting for papers.",
+     "my": "သူတို့ထဲက ဗဟာဒူး ဟာ မြန်မာ့ အမျိုးသား ဘောလုံးအသင်းကို နှစ်ပေါင်း နှစ်ဆယ်နီးပါး ခေါင်းဆောင်ခဲ့ပါတယ်။ ဒါပေမဲ့ ဂေါ်ရခါး မိသားစုတွေကတော့ စာရွက်စာတမ်း ရဖို့ နှစ်ပေါင်းများစွာ စောင့်ခဲ့ရတယ်လို့ ပြောကြပါတယ်။",
+     "say": "One of them, Sook Ba-ha-door, captained Myan-mar's national football team for nearly two decades. Yet Gurka families describe years of waiting for papers."
+    }
+   ],
+   "type": "reel",
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_0.jpg",
+     "fit": true,
+     "credit": "Archive photo, c. 1900",
+     "label": "Gurkhas, Burma Military Police",
+     "sub": "c. 1900"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_2.jpg",
+     "credit": "Archive photo, c. 1900"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_1.jpg",
+     "credit": "Archive photo, c. 1900"
+    }
+   ],
+   "seed": 3
+  },
+  {
    "title": "Also *off the list*",
    "lines": [
     {
@@ -773,6 +802,12 @@
      "credit": "Wagaung / GFDL (Wikimedia Commons)",
      "label": "Panthay mosque",
      "sub": "Mandalay"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/14-135-races/images/c_psh_0.jpg",
+     "credit": "Archive photo",
+     "label": "Pashu",
+     "sub": "historic photo"
     },
     {
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_kaw.jpg",
@@ -982,7 +1017,8 @@
     23,
     24,
     25,
-    26
+    26,
+    27
    ],
    "caption": "Gurkhas, Panthay, Pashu, most people of Indian and Chinese descent, and the Rohingya are not among Myanmar's 135 national races.",
    "hashtags": [
