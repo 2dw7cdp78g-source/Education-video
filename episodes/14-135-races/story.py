@@ -395,9 +395,14 @@ def _size(k):
     return _SIZES[k]
 
 
+POS = {"gur_1": "50% 6%", "gur_2": "50% 15%"}   # keep faces in frame when a tall photo is cropped
+
+
 def _shot(k, mode, img, credits, label="", sub=""):
     w, h = _size(k)
     d = {"src": f"{img}c_{k}.jpg"}
+    if k in POS:
+        d["pos"] = POS[k]
     if mode == "long" and w / h < 1.15:
         d["fit"] = True          # portraits in a wide frame: the whole photo, with a blurred copy behind
     if mode == "short" and w / h > 1.6:

@@ -771,10 +771,12 @@
     },
     {
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_2.jpg",
+     "pos": "50% 15%",
      "credit": "Archive photo, c. 1900"
     },
     {
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_1.jpg",
+     "pos": "50% 6%",
      "credit": "Archive photo, c. 1900"
     }
    ],
@@ -950,6 +952,7 @@
     },
     {
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_2.jpg",
+     "pos": "50% 15%",
      "credit": "Archive photo, c. 1900"
     },
     {
@@ -976,6 +979,7 @@
    "shots": [
     {
      "src": "/home/user/Education-video/episodes/14-135-races/images/c_gur_1.jpg",
+     "pos": "50% 6%",
      "credit": "Archive photo, c. 1900"
     },
     {
