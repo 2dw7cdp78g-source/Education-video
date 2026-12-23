@@ -424,7 +424,8 @@ def scene(sl, mode, img, credits):
         # the narrator, cut out and lip-synced to this line (made by pipeline/presenter.py from the Shorts narration)
         pr = sl["presenter_short"]
         d["presenter"] = {"src": str((HERE.parent / "shorts-08-135-races" / "presenter" / pr["clip"]).resolve()),
-                          "w": 340, "x": 24, "bottom": 2010, "fade": pr.get("fade", [])}   # lower-left corner
+                          "w": 640, "x": -40, "bottom": 1920, "fade": pr.get("fade", [])}   # large, lower-left
+        line["sub_v"] = [1350, 1030]   # lift the subtitles above the presenter's head for this line
     d["lines"] = [line]
     if sl["k"] == "reel":
         shots = []

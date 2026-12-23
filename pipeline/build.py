@@ -413,15 +413,16 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 tail = f"\\t({ms - 110},{ms},\\fscx70\\fscy70\\alpha&HFF&)" if ms > 400 else ""
                 return f"{{\\fscx45\\fscy45\\t(0,110,\\fscx{o}\\fscy{o})\\t(110,200,\\fscx100\\fscy100){tail}}}"
             for a, b, l in items:
+                env, myv = l.get("sub_v") or (0, 0)   # per-line subtitle height (0 = the style's), e.g. above a presenter
                 if english:
                     en_cs = _en_chunks(l["en"], en_chunk or 34)
                     timed = (_timed_speech(a, b, en_cs, [(a + x, a + y) for x, y in l["_segs"]]) if l.get("_segs")
                              else _timed(a, b, en_cs))
                     for x, y, c in timed:
-                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},EN,,0,0,0,,{zoom(x, y, False)}{esc(c)}\n")
+                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},EN,,0,0,{env},,{zoom(x, y, False)}{esc(c)}\n")
                 if burmese and l.get("my"):
                     for x, y, c in _timed_my(a, b, l, chunk, my_min, my_cap):
-                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},MY,,0,0,0,,{zoom(x, y, True)}{esc(c)}\n")
+                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},MY,,0,0,{myv},,{zoom(x, y, True)}{esc(c)}\n")
             return
         for a, b, l in items:
             if vertical and english and burmese and l.get("my"):
