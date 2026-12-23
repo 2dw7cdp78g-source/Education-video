@@ -498,7 +498,12 @@ def scene_cards(s, v, state):
               " cs.forEach((c,j)=>{c.classList.toggle('foc',k===j); c.classList.toggle('dim',k!==null&&k!==j);});};"
               "const p=window.__frame; window.__frame=t=>{if(p)p(t); f(t);}; f(0);})();</script>")
     drift = f"<style>.cdrift {{ position:absolute; inset:0; animation: cdr {sd:.2f}s linear {-t0:.2f}s both; }} @keyframes cdr {{ from {{ transform:scale(1); }} to {{ transform:scale({1.03 if v else 1.07}); }} }}</style>"
-    return css + drift + f"<div class='chead'>{headh}</div><div class='cdrift'>" + "".join(out) + "</div>" + js
+    deck = "".join(out)
+    if v and s.get("compact"):   # a smaller, overlapped deck in the right-middle (room for subtitles and a presenter)
+        out = [o.replace(f"top:{404 + i * 262}px", f"top:{i * 110}px") for i, o in enumerate(out)]
+        deck = ("<div style='position:absolute;left:0;top:0;width:1080px;height:600px;transform:translate(330px,800px) scale(.65);"
+                "transform-origin:0 0'>" + "".join(out) + "</div>")
+    return css + drift + f"<div class='chead'>{headh}</div><div class='cdrift'>" + deck + "</div>" + js
 
 
 for _n, _f in list(globals().items()):

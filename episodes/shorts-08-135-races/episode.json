@@ -690,14 +690,23 @@
     {
      "en": "Why does the list matter? Because the 1982 law created three kinds of citizen. In practice, being on the list is the easiest road to the top tier, the pink card.",
      "my": "ဒီစာရင်း ဘာကြောင့် အရေးကြီးသလဲ။ ၁၉၈၂ ဥပဒေက နိုင်ငံသား သုံးမျိုး ခွဲခြားခဲ့လို့ပါ။ လက်တွေ့မှာ စာရင်းဝင် ဖြစ်တာဟာ အမြင့်ဆုံး အဆင့် ဖြစ်တဲ့ ပန်းရောင်ကတ်ကို ရဖို့ အလွယ်ဆုံး လမ်းပါ။",
-     "say": "Why does the list matter? Because the nineteen eighty-two law created three kinds of citizen. In practice, being on the list is the easiest road to the top tier, the pink card."
+     "say": "Why does the list matter? Because the nineteen eighty-two law created three kinds of citizen. In practice, being on the list is the easiest road to the top tier, the pink card.",
+     "sub_v": [
+      1470,
+      1160
+     ]
     },
     {
      "en": "Others must prove their family history to get an associate or naturalised card, with fewer rights, and the risk of losing them.",
-     "my": "ကျန်သူတွေကတော့ မိသားစု နောက်ကြောင်းကို သက်သေပြပြီး ဧည့်နိုင်ငံသား ဒါမှမဟုတ် နိုင်ငံသားပြုခွင့်ရသူ ကတ်ကို လျှောက်ရပါတယ်။ အခွင့်အရေး နည်းပြီး ပြန်လည် ရုပ်သိမ်းခံရနိုင်ပါတယ်။"
+     "my": "ကျန်သူတွေကတော့ မိသားစု နောက်ကြောင်းကို သက်သေပြပြီး ဧည့်နိုင်ငံသား ဒါမှမဟုတ် နိုင်ငံသားပြုခွင့်ရသူ ကတ်ကို လျှောက်ရပါတယ်။ အခွင့်အရေး နည်းပြီး ပြန်လည် ရုပ်သိမ်းခံရနိုင်ပါတယ်။",
+     "sub_v": [
+      1470,
+      1160
+     ]
     }
    ],
-   "type": "cards"
+   "type": "cards",
+   "compact": true
   },
   {
    "cam": [
@@ -915,7 +924,11 @@
     {
      "en": "In 2017, a military crackdown drove more than 700,000 across the border. Today about 1.1 million Rohingya refugees live in camps in Bangladesh.",
      "my": "၂၀၁၇ ခုနှစ်မှာ စစ်တပ်ရဲ့ နှိမ်နင်းမှုကြောင့် လူ ၇ သိန်းကျော် နယ်စပ်ကို ဖြတ်ပြီး ထွက်ပြေးခဲ့ရပါတယ်။ ယနေ့ ဘင်္ဂလားဒေ့ရှ်က စခန်းတွေမှာ ရိုဟင်ဂျာ ဒုက္ခသည် ၁၁ သိန်းခန့် နေထိုင်နေကြပါတယ်။",
-     "say": "In twenty seventeen, a military crackdown drove more than seven hundred thousand across the border. Today about one point one million Ro-hing-ya refugees live in camps in Bangladesh."
+     "say": "In twenty seventeen, a military crackdown drove more than seven hundred thousand across the border. Today about one point one million Ro-hing-ya refugees live in camps in Bangladesh.",
+     "sub_v": [
+      1640,
+      1330
+     ]
     }
    ],
    "type": "reel",

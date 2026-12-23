@@ -32,6 +32,15 @@ for sh in SHORTS:
     if sh.get("presenter"):
         OUT[-1]["presenter"] = {**{k: v for k, v in sh["presenter"].items() if k != "clip"},
                                 "src": str((HERE / "presenter" / sh["presenter"]["clip"]).resolve())}
+        for si in idx:   # make room: subtitles go where each layout has free space, clear of the presenter's head
+            sc = S[si]
+            if sc.get("type") == "cards":
+                sc["compact"] = True
+                for l in sc["lines"]:
+                    l["sub_v"] = [1470, 1160]   # between the heading and the (compact) cards
+            elif sc.get("big"):
+                for l in sc["lines"]:
+                    l["sub_v"] = [1640, 1330]   # above the big number
         OUT[-1]["altered"] = ("The narrator appears on camera, with the mouth re-animated by AI (lip sync) to match the narration. "
                               "It is the narrator's own face and view, but YouTube asks for the label when a real person's face is altered.")
     w = sum(len(sl["en"].split()) for sl in slides)
