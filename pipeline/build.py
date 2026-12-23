@@ -536,11 +536,35 @@ def segment_context(segs):
     return ctx
 
 
+def overlay_presenter(raw, out, pres, t0, sd, dur, W, H, fast):
+    """Lay a cut-out presenter (a video with alpha, e.g. VP9 WebM made by presenter.py) over a rendered segment.
+    pres: {src, w (px wide), bottom (y of its bottom edge), x (left edge; centred if absent), fade: ["in", "out"]}.
+    The presenter clip starts with the scene: this segment shows it from t0 seconds in."""
+    src = pres["src"]
+    w = pres.get("w", 560)
+    x = pres.get("x", f"({W}-w)/2")
+    fades = []
+    if "in" in pres.get("fade", []) and t0 < 0.4:
+        fades.append(f"fade=t=in:st={0.0:.3f}:d=0.35:alpha=1")
+    if "out" in pres.get("fade", []):
+        fades.append(f"fade=t=out:st={max(0.0, sd - t0 - 0.35):.3f}:d=0.35:alpha=1")
+    chain = ",".join([f"scale={w}:-2", "format=yuva420p", *fades])
+    cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(raw)]
+    if str(src).endswith(".webm"):
+        cmd += ["-c:v", "libvpx-vp9"]     # the native VP9 decoder drops the alpha channel
+    cmd += ["-ss", f"{t0:.3f}", "-i", str(src), "-filter_complex",
+            f"[1:v]{chain}[p];[0:v][p]overlay=x={x}:y={pres.get('bottom', H - 740)}-h:eof_action=pass:format=auto[v]",
+            "-map", "[v]", "-t", f"{dur:.3f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "ultrafast" if fast else "veryfast",
+            "-crf", "16", "-pix_fmt", "yuv420p", str(out)]
+    run(cmd)
+    Path(raw).unlink(missing_ok=True)
+
+
 def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fast, hook="", endcard=None,
                 audio_filter=None, english=None):
     tag = "v" if vertical else "h"
     W, H = (1080, 1920) if vertical else (1920, 1080)
-    jobs, files = [], []
+    jobs, files, overlays = [], [], []
     ctxs = segment_context(segs)
     for i, ((si, stt, a, b, per), ctx) in enumerate(zip(segs, ctxs)):
         sc = ep["scenes"][si] if si >= 0 else endcard
@@ -556,16 +580,24 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
         # include every referenced file's size and mtime, so a replaced photo is re-rendered
         refs = sorted(set(re.findall(r"file://([^'\")]+)", html_text)))
         stamp = "|".join(f"{r}:{os.path.getsize(r)}:{os.path.getmtime(r)}" for r in refs if os.path.exists(r))
+        pres = sc.get("presenter") if si >= 0 and sc and sc.get("presenter") and os.path.exists(sc["presenter"]["src"]) else None
+        if pres:   # a cut-out presenter video laid over this scene (see overlay_presenter)
+            stamp += f"|presenter:{json.dumps(pres, sort_keys=True)}:{os.path.getmtime(pres['src'])}:{ctx['t0']:.3f}"
         sig = hashlib.sha1(f"{html_text}|{stamp}|{frames}|{W}x{H}|{fast}".encode()).hexdigest()
         sigf = mp4.with_suffix(".sig")
         files.append(mp4)
         if mp4.exists() and sigf.exists() and sigf.read_text() == sig:
             continue  # unchanged since the last build: reuse the rendered segment
         sigf.unlink(missing_ok=True)  # the marker is written only after this segment has rendered
-        jobs.append({"html": str(htmlp), "mp4": str(mp4), "w": W, "h": H, "dur": frames / FPS, "fps": FPS,
+        raw = work / f"{key}_raw.mp4" if pres else mp4
+        if pres:
+            overlays.append((raw, mp4, pres, ctx["t0"], ctx["sd"], frames / FPS))
+        jobs.append({"html": str(htmlp), "mp4": str(raw), "w": W, "h": H, "dur": frames / FPS, "fps": FPS,
                      "preset": "ultrafast" if fast else "veryfast", "sig": str(sigf), "sigval": sig})
     print(f"  [{name}] rendering {len(jobs)} of {len(files)} animated segments (rest unchanged) ...", flush=True)
     render_parallel(jobs, work, name)
+    for raw, mp4, pres, t0, sd, dur in overlays:
+        overlay_presenter(raw, mp4, pres, t0, sd, dur, W, H, fast)
     for j in jobs:  # mark as done only now, so an interrupted build never reuses a stale segment
         if Path(j["mp4"]).exists():
             Path(j["sig"]).write_text(j["sigval"])
@@ -635,6 +667,8 @@ def write_upload(ep, segs, total, out_dir, draft):
     for sh in ep.get("shorts", []):
         lines += [f"## Short: `{sh['id']}.mp4`", "", f"**Caption:** {sh.get('caption', sh.get('hook', ''))}", "",
                   f"**Hashtags:** {' '.join(sh.get('hashtags', up.get('hashtags', [])))}", ""]
+        if sh.get("altered"):   # e.g. a real person's face lip-synced by AI: YouTube asks for the label
+            lines += [f"**Altered or synthetic content:** answer *Yes* for this Short. {sh['altered']}", ""]
     (out_dir / "upload.md").write_text("\n".join(lines), encoding="utf-8")
 
 
@@ -679,6 +713,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("episode")
     ap.add_argument("--only", choices=["long", "shorts", "thumb"])
+    ap.add_argument("--short", help="with --only shorts: build just the Short with this id (the others are left as they are)")
     ap.add_argument("--fast", action="store_true", help="quicker, lower-quality encode for previews")
     ap.add_argument("--silent", action="store_true", help="skip AI voice; silent draft with estimated timing")
     args = ap.parse_args()
@@ -786,6 +821,8 @@ def main():
 
     if args.only in (None, "shorts"):
         for sh in ep.get("shorts", []):
+            if args.short and sh["id"] != args.short:
+                continue
             want = set(sh["scenes"])
             spans = []  # (orig_start, orig_end) for each kept scene
             for si in sh["scenes"]:

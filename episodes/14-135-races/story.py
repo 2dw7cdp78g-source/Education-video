@@ -301,11 +301,11 @@ CHAPTERS = [
         R(["gur_0", "gur_2", "roh_school", "roh_camp2"],
           "This is my own view, not an official explanation. Gurkhas served in the British forces that ruled Burma. And in the Second World War, the British armed Rohingya villagers in northern Rakhine against the Japanese.",
           "ဒါက ကျွန်တော့် ကိုယ်ပိုင် အမြင်ပါ။ တရားဝင် ရှင်းပြချက် မဟုတ်ပါဘူး။ ဂေါ်ရခါး တွေဟာ မြန်မာနိုင်ငံကို အုပ်ချုပ်ခဲ့တဲ့ ဗြိတိသျှ တပ်တွေမှာ အမှုထမ်းခဲ့ကြပါတယ်။ ဒုတိယ ကမ္ဘာစစ် အတွင်းမှာလည်း ဗြိတိသျှတွေက ဂျပန်ကို ခုခံဖို့ ရခိုင် မြောက်ပိုင်းက ရိုဟင်ဂျာ ရွာသားတွေကို လက်နက် တပ်ဆင်ပေးခဲ့ပါတယ်။",
-          sh="3", title="*My view*"),
+          sh="3", title="*My view*", presenter_short={"clip": "presenter_0.webm", "fade": ["in"]}),
         R(["gur_1", "roh_kids"],
           "I believe the hatred of that past is one reason the government still refuses to call them taingyintha.",
           "အဲဒီ အတိတ်က အမုန်းတရားဟာ အစိုးရက သူတို့ကို တိုင်းရင်းသား အဖြစ် အသိအမှတ် မပြုသေးတဲ့ အကြောင်းရင်း တစ်ခု ဖြစ်တယ်လို့ ကျွန်တော် ယုံကြည်ပါတယ်။",
-          sh="3", title="*My view*"),
+          sh="3", title="*My view*", presenter_short={"clip": "presenter_1.webm", "fade": ["out"]}),
     ]),
 ]
 
@@ -418,8 +418,13 @@ def _shot(k, mode, img, credits, label="", sub=""):
 def scene(sl, mode, img, credits):
     """One slide -> one scene. mode "long" (16:9) or "short" (9:16)."""
     line = _line(sl["en"], sl["my"], sl.get("sp"))
-    skip = ("k", "en", "my", "sp", "sh", "only", "group", "shots", "photo")
+    skip = ("k", "en", "my", "sp", "sh", "only", "group", "shots", "photo", "presenter_short")
     d = {a: b for a, b in sl.items() if a not in skip}
+    if mode == "short" and sl.get("presenter_short"):
+        # the narrator, cut out and lip-synced to this line (made by pipeline/presenter.py from the Shorts narration)
+        pr = sl["presenter_short"]
+        d["presenter"] = {"src": str((HERE.parent / "shorts-08-135-races" / "presenter" / pr["clip"]).resolve()),
+                          "w": 340, "x": 24, "bottom": 2010, "fade": pr.get("fade", [])}   # lower-left corner
     d["lines"] = [line]
     if sl["k"] == "reel":
         shots = []

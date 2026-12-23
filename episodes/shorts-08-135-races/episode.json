@@ -938,6 +938,15 @@
   },
   {
    "title": "*My view*",
+   "presenter": {
+    "src": "/home/user/Education-video/episodes/shorts-08-135-races/presenter/presenter_0.webm",
+    "w": 340,
+    "x": 24,
+    "bottom": 2010,
+    "fade": [
+     "in"
+    ]
+   },
    "lines": [
     {
      "en": "This is my own view, not an official explanation. Gurkhas served in the British forces that ruled Burma. And in the Second World War, the British armed Rohingya villagers in northern Rakhine against the Japanese.",
@@ -970,6 +979,15 @@
   },
   {
    "title": "*My view*",
+   "presenter": {
+    "src": "/home/user/Education-video/episodes/shorts-08-135-races/presenter/presenter_1.webm",
+    "w": 340,
+    "x": 24,
+    "bottom": 2010,
+    "fade": [
+     "out"
+    ]
+   },
    "lines": [
     {
      "en": "I believe the hatred of that past is one reason the government still refuses to call them taingyintha.",
@@ -1089,7 +1107,8 @@
     "#Rohingya",
     "#Gurkha"
    ],
-   "endcard_title": "Left off Myanmar's 135 list"
+   "endcard_title": "Left off Myanmar's 135 list",
+   "altered": "The narrator appears on camera, with the mouth re-animated by AI (lip sync) to match the narration. It is the narrator's own face and view, but YouTube asks for the label when a real person's face is altered."
   }
  ],
  "sources": [

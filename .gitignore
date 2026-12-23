@@ -4,3 +4,6 @@ __pycache__/
 episodes/*/audio/
 pipeline/models/
 pipeline/cache/
+
+# the narrator's own face video (cut-out presenter clips): kept out of git
+episodes/*/presenter/

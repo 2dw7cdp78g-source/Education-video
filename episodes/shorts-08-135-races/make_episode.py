@@ -29,6 +29,9 @@ for sh in SHORTS:
     S += scs
     OUT.append({"id": sh["id"], "hook": sh["hook"], "scenes": idx, "caption": sh["caption"],
                 "hashtags": sh["hashtags"], "endcard_title": sh["endcard_title"]})
+    if any(sl.get("presenter_short") for sl in slides):
+        OUT[-1]["altered"] = ("The narrator appears on camera, with the mouth re-animated by AI (lip sync) to match the narration. "
+                              "It is the narrator's own face and view, but YouTube asks for the label when a real person's face is altered.")
     w = sum(len(sl["en"].split()) for sl in slides)
     print(f"{sh['id']}: {len(scs)} scenes, {w} words (about {w * .45:.0f} s)")
 
