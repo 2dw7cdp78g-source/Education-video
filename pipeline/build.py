@@ -537,23 +537,24 @@ def segment_context(segs):
     return ctx
 
 
-def overlay_presenter(raw, out, pres, t0, sd, dur, W, H, fast):
+def overlay_presenter(raw, out, pres, ss, fade_in, fade_out_at, dur, W, H, fast):
     """Lay a cut-out presenter (a video with alpha, e.g. VP9 WebM made by presenter.py) over a rendered segment.
-    pres: {src, w (px wide), bottom (y of its bottom edge), x (left edge; centred if absent), fade: ["in", "out"]}.
-    The presenter clip starts with the scene: this segment shows it from t0 seconds in."""
+    pres: {src, w (px wide), bottom (y of its bottom edge), x (left edge; centred if absent)}.
+    ss: where in the presenter clip this segment starts. fade_in: fade in at the segment start.
+    fade_out_at: segment-local time to start a 0.35 s fade out (None for no fade)."""
     src = pres["src"]
     w = pres.get("w", 560)
     x = pres.get("x", f"({W}-w)/2")
     fades = []
-    if "in" in pres.get("fade", []) and t0 < 0.4:
-        fades.append(f"fade=t=in:st={0.0:.3f}:d=0.35:alpha=1")
-    if "out" in pres.get("fade", []):
-        fades.append(f"fade=t=out:st={max(0.0, sd - t0 - 0.35):.3f}:d=0.35:alpha=1")
+    if fade_in:
+        fades.append("fade=t=in:st=0:d=0.35:alpha=1")
+    if fade_out_at is not None:
+        fades.append(f"fade=t=out:st={max(0.0, fade_out_at):.3f}:d=0.35:alpha=1")
     chain = ",".join([f"scale={w}:-2", "format=yuva420p", *fades])
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(raw)]
     if str(src).endswith(".webm"):
         cmd += ["-c:v", "libvpx-vp9"]     # the native VP9 decoder drops the alpha channel
-    cmd += ["-ss", f"{t0:.3f}", "-i", str(src), "-filter_complex",
+    cmd += ["-ss", f"{ss:.3f}", "-i", str(src), "-filter_complex",
             f"[1:v]{chain}[p];[0:v][p]overlay=x={x}:y={pres.get('bottom', H - 740)}-h:eof_action=pass:format=auto[v]",
             "-map", "[v]", "-t", f"{dur:.3f}", "-r", str(FPS), "-c:v", "libx264", "-preset", "ultrafast" if fast else "veryfast",
             "-crf", "16", "-pix_fmt", "yuv420p", str(out)]
@@ -562,7 +563,14 @@ def overlay_presenter(raw, out, pres, t0, sd, dur, W, H, fast):
 
 
 def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fast, hook="", endcard=None,
-                audio_filter=None, english=None):
+                audio_filter=None, english=None, presenter=None):
+    """presenter: a cut-out presenter over the whole video (not the end card), its clip time = video time."""
+    if presenter and not os.path.exists(presenter["src"]):
+        print(f"  WARNING: presenter clip missing: {presenter['src']} (building without it)")
+        presenter = None
+    if presenter and presenter.get("sub_v"):   # lift the subtitles above the presenter
+        items = [(x, y, {**l, "sub_v": l.get("sub_v") or presenter["sub_v"]}) for x, y, l in items]
+    p_end = max((b for si, _, _, b, _ in segs if si >= 0), default=0.0)
     tag = "v" if vertical else "h"
     W, H = (1080, 1920) if vertical else (1920, 1080)
     jobs, files, overlays = [], [], []
@@ -582,8 +590,13 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
         refs = sorted(set(re.findall(r"file://([^'\")]+)", html_text)))
         stamp = "|".join(f"{r}:{os.path.getsize(r)}:{os.path.getmtime(r)}" for r in refs if os.path.exists(r))
         pres = sc.get("presenter") if si >= 0 and sc and sc.get("presenter") and os.path.exists(sc["presenter"]["src"]) else None
-        if pres:   # a cut-out presenter video laid over this scene (see overlay_presenter)
-            stamp += f"|presenter:{json.dumps(pres, sort_keys=True)}:{os.path.getmtime(pres['src'])}:{ctx['t0']:.3f}"
+        if pres:   # a cut-out presenter laid over this one scene; the clip starts with the scene
+            po = (ctx["t0"], ctx["t0"] < 0.4, ctx["sd"] - ctx["t0"] - 0.35)
+        elif presenter and si >= 0:   # one presenter across the whole video
+            pres = presenter
+            po = (a, a < 0.4, (b - a) - 0.35 if b >= p_end - 0.01 else None)
+        if pres:
+            stamp += f"|presenter:{json.dumps(pres, sort_keys=True)}:{os.path.getmtime(pres['src'])}:{po}"
         sig = hashlib.sha1(f"{html_text}|{stamp}|{frames}|{W}x{H}|{fast}".encode()).hexdigest()
         sigf = mp4.with_suffix(".sig")
         files.append(mp4)
@@ -592,13 +605,13 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
         sigf.unlink(missing_ok=True)  # the marker is written only after this segment has rendered
         raw = work / f"{key}_raw.mp4" if pres else mp4
         if pres:
-            overlays.append((raw, mp4, pres, ctx["t0"], ctx["sd"], frames / FPS))
+            overlays.append((raw, mp4, pres, *po, frames / FPS))
         jobs.append({"html": str(htmlp), "mp4": str(raw), "w": W, "h": H, "dur": frames / FPS, "fps": FPS,
                      "preset": "ultrafast" if fast else "veryfast", "sig": str(sigf), "sigval": sig})
     print(f"  [{name}] rendering {len(jobs)} of {len(files)} animated segments (rest unchanged) ...", flush=True)
     render_parallel(jobs, work, name)
-    for raw, mp4, pres, t0, sd, dur in overlays:
-        overlay_presenter(raw, mp4, pres, t0, sd, dur, W, H, fast)
+    for raw, mp4, pres, ss, fin, fout, dur in overlays:
+        overlay_presenter(raw, mp4, pres, ss, fin, fout, dur, W, H, fast)
     for j in jobs:  # mark as done only now, so an interrupted build never reuses a stale segment
         if Path(j["mp4"]).exists():
             Path(j["sig"]).write_text(j["sigval"])
@@ -852,11 +865,15 @@ def main():
             sh_audio = work / f"{sh['id']}.wav"
             run(["ffmpeg", "-y", "-i", str(audio), "-filter_complex", af, "-map", "[aout]",
                  "-t", f"{off + end_len:.3f}", str(sh_audio)])
+            voice = out_dir / "narration_ai.wav"
+            if voice.exists() and voice != Path(audio):   # the narration without music, cut the same way (for lip sync)
+                run(["ffmpeg", "-y", "-i", str(voice), "-filter_complex", af, "-map", "[aout]",
+                     "-t", f"{off + end_len:.3f}", str(work / f"{sh['id']}_voice.wav")])
             if off + end_len > 180:
                 print(f"  WARNING: {sh['id']} is {off + end_len:.0f}s. YouTube Shorts max is 180s.")
             hook = S.e(sh.get("hook", "")).replace("*", "<span>", 1).replace("*", "</span>", 1)
             p = build_video(ep, sh_segs, sh_items, sh_audio, off + end_len, out_dir, work, True, sh["id"],
-                            args.fast, hook=hook, endcard=endcard)
+                            args.fast, hook=hook, endcard=endcard, presenter=sh.get("presenter"))
             print(f"Short: {p} ({off + end_len:.0f}s)")
 
     write_upload(ep, segs, total, out_dir, draft)

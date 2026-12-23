@@ -938,24 +938,11 @@
   },
   {
    "title": "*My view*",
-   "presenter": {
-    "src": "/home/user/Education-video/episodes/shorts-08-135-races/presenter/presenter_0.webm",
-    "w": 640,
-    "x": -40,
-    "bottom": 1920,
-    "fade": [
-     "in"
-    ]
-   },
    "lines": [
     {
      "en": "This is my own view, not an official explanation. Gurkhas served in the British forces that ruled Burma. And in the Second World War, the British armed Rohingya villagers in northern Rakhine against the Japanese.",
      "my": "ဒါက ကျွန်တော့် ကိုယ်ပိုင် အမြင်ပါ။ တရားဝင် ရှင်းပြချက် မဟုတ်ပါဘူး။ ဂေါ်ရခါး တွေဟာ မြန်မာနိုင်ငံကို အုပ်ချုပ်ခဲ့တဲ့ ဗြိတိသျှ တပ်တွေမှာ အမှုထမ်းခဲ့ကြပါတယ်။ ဒုတိယ ကမ္ဘာစစ် အတွင်းမှာလည်း ဗြိတိသျှတွေက ဂျပန်ကို ခုခံဖို့ ရခိုင် မြောက်ပိုင်းက ရိုဟင်ဂျာ ရွာသားတွေကို လက်နက် တပ်ဆင်ပေးခဲ့ပါတယ်။",
-     "say": "This is my own view, not an official explanation. Gurkas served in the British forces that ruled Burma. And in the Second World War, the British armed Ro-hing-ya villagers in northern Ra-kine against the Japanese.",
-     "sub_v": [
-      1350,
-      1030
-     ]
+     "say": "This is my own view, not an official explanation. Gurkas served in the British forces that ruled Burma. And in the Second World War, the British armed Ro-hing-ya villagers in northern Ra-kine against the Japanese."
     }
    ],
    "type": "reel",
@@ -983,24 +970,11 @@
   },
   {
    "title": "*My view*",
-   "presenter": {
-    "src": "/home/user/Education-video/episodes/shorts-08-135-races/presenter/presenter_1.webm",
-    "w": 640,
-    "x": -40,
-    "bottom": 1920,
-    "fade": [
-     "out"
-    ]
-   },
    "lines": [
     {
      "en": "I believe the hatred of that past is one reason the government still refuses to call them taingyintha.",
      "my": "အဲဒီ အတိတ်က အမုန်းတရားဟာ အစိုးရက သူတို့ကို တိုင်းရင်းသား အဖြစ် အသိအမှတ် မပြုသေးတဲ့ အကြောင်းရင်း တစ်ခု ဖြစ်တယ်လို့ ကျွန်တော် ယုံကြည်ပါတယ်။",
-     "say": "I believe the hatred of that past is one reason the government still refuses to call them tine-yin-tha.",
-     "sub_v": [
-      1350,
-      1030
-     ]
+     "say": "I believe the hatred of that past is one reason the government still refuses to call them tine-yin-tha."
     }
    ],
    "type": "reel",
@@ -1116,6 +1090,16 @@
     "#Gurkha"
    ],
    "endcard_title": "Left off Myanmar's 135 list",
+   "presenter": {
+    "w": 640,
+    "x": -40,
+    "bottom": 1920,
+    "sub_v": [
+     1350,
+     1030
+    ],
+    "src": "/home/user/Education-video/episodes/shorts-08-135-races/presenter/presenter_short3.webm"
+   },
    "altered": "The narrator appears on camera, with the mouth re-animated by AI (lip sync) to match the narration. It is the narrator's own face and view, but YouTube asks for the label when a real person's face is altered."
   }
  ],
