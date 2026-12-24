@@ -62,5 +62,6 @@
   "Ne Win": "Nay Win",
   "Win Myint": "Win Myin"
  },
- "logo": "assets/logo.png"
+ "logo": "assets/logo.png",
+ "watermark": {"file": "assets/watermark.png", "opacity": 0.16, "size_v": 460, "size_h": 380}
 }

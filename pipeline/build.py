@@ -518,12 +518,24 @@ def assemble(seg_files, audio, ass, out, fast, audio_filter=None):
     cmd = ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio)]
     vf = f"ass={ass}:fontsdir={HERE / 'fonts'}"
     logo = CHANNEL.get("logo")
+    wm = CHANNEL.get("watermark") or {}
     if logo and (HERE / logo).exists():
         # channel logo, small, top-right corner, on every frame
         vertical = "short" in out.name
         size, margin = (96, 18) if vertical else (104, 22)
-        cmd += ["-i", str(HERE / logo), "-filter_complex",
-                f"[0:v]{vf}[v0];[2:v]scale={size}:{size},format=rgba,colorchannelmixer=aa=0.95[lg];"
+        cmd += ["-i", str(HERE / logo)]
+        pre = ""
+        if wm.get("file") and (HERE / wm["file"]).exists():
+            # faint RBS mark in the middle of every frame, under the subtitles: cropping the corner logo off
+            # doesn't remove it
+            ws = wm.get("size_v", 460) if vertical else wm.get("size_h", 380)
+            cmd += ["-i", str(HERE / wm["file"])]
+            pre = (f"[3:v]scale={ws}:{ws},format=rgba,colorchannelmixer=aa={wm.get('opacity', 0.16)}[wm];"
+                   f"[0:v][wm]overlay=(W-w)/2:(H-h)/2[v00];[v00]")
+        else:
+            pre = "[0:v]"
+        cmd += ["-filter_complex",
+                f"{pre}{vf}[v0];[2:v]scale={size}:{size},format=rgba,colorchannelmixer=aa=0.95[lg];"
                 f"[v0][lg]overlay=W-w-{margin}:{margin}[v]", "-map", "[v]", "-map", "1:a"]
     else:
         cmd += ["-vf", vf]
