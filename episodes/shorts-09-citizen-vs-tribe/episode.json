@@ -1,0 +1,1366 @@
+{
+ "id": "shorts-09-citizen-vs-tribe",
+ "title": "Citizen vs original tribe",
+ "channel_html": "Maung Yel Hkawng <b>· Myanmar Community Researcher</b>",
+ "theme": "doodle",
+ "subtitle_en_chunk": 30,
+ "subtitle_chunk": 22,
+ "subtitle_my_min": 2.0,
+ "subtitle_my_cap": 58,
+ "subtitle_my_bold": true,
+ "subtitle_pop": true,
+ "author_intro": false,
+ "short_endcard_kicker": "Follow for more",
+ "standard_outro": false,
+ "music": {
+  "style": "pulse",
+  "level_lufs": -27
+ },
+ "subtitle_scale": 1.3,
+ "subtitle_my_scale": 2.4,
+ "subtitle_v_margins": [
+  670,
+  400
+ ],
+ "subtitle_my_top": 1282,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.16,
+  "gap_scale": 0.6,
+  "lead": 0.15,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "stick",
+   "title": "Citizen or *tribe*?",
+   "title_my": "နိုင်ငံသားလား၊ ဌာနေ လူမျိုးစုလား",
+   "items": [
+    {
+     "k": "sun",
+     "x": 940,
+     "y": 600,
+     "at": 0.0,
+     "s": 0.7
+    },
+    {
+     "k": "cloud",
+     "x": 170,
+     "y": 560,
+     "at": 0.0,
+     "s": 0.7,
+     "loop": "float",
+     "loop_d": 4
+    },
+    {
+     "k": "hill",
+     "x": 760,
+     "y": 1140,
+     "at": 0.0,
+     "s": 1.0,
+     "z": 2
+    },
+    {
+     "k": "tree",
+     "x": 975,
+     "y": 1140,
+     "at": 0.29,
+     "s": 0.9,
+     "z": 3
+    },
+    {
+     "k": "man",
+     "x": 220,
+     "y": 1140,
+     "at": 0.77,
+     "pose": "hold",
+     "c": "#3b7de0",
+     "acc": [
+      "tie"
+     ],
+     "s": 0.85,
+     "holds": "passport"
+    },
+    {
+     "k": "bubble",
+     "x": 250,
+     "y": 760,
+     "at": 4.44,
+     "text": "Citizen",
+     "fs": 56,
+     "my": "နိုင်ငံသား"
+    },
+    {
+     "k": "crowd",
+     "x": 700,
+     "y": 1140,
+     "at": 2.51,
+     "count": 3,
+     "s": 0.7,
+     "acc": [
+      "sash"
+     ],
+     "cols": [
+      "#20a982",
+      "#f08a24",
+      "#ef4b5a",
+      "#8a5cd6",
+      "#ffb21e"
+     ],
+     "pose": "stand"
+    },
+    {
+     "k": "bubble",
+     "x": 720,
+     "y": 820,
+     "at": 5.79,
+     "text": "Original *tribe*",
+     "fs": 56,
+     "tail": "left",
+     "my": "ဌာနေ လူမျိုးစု"
+    },
+    {
+     "k": "mark",
+     "x": 520,
+     "y": 560,
+     "at": 7.05,
+     "s": 0.7,
+     "m": "q",
+     "loop": "pulse",
+     "loop_d": 1.2
+    }
+   ],
+   "lines": [
+    {
+     "en": "Many countries recognise people in two ways: as citizens, and as original tribes, or indigenous peoples. What's the difference?",
+     "my": "နိုင်ငံ အများစုက လူတွေကို နိုင်ငံသား နဲ့ မူလ ဌာနေ လူမျိုးစု ဆိုပြီး နှစ်မျိုး အသိအမှတ်ပြုပါတယ်။ ဘာကွာလဲ။"
+    }
+   ],
+   "sky": "sky",
+   "ground": 1140
+  },
+  {
+   "type": "stick",
+   "title": "What is a *citizen*?",
+   "title_my": "နိုင်ငံသား ဆိုတာ",
+   "items": [
+    {
+     "k": "man",
+     "x": 200,
+     "y": 1140,
+     "at": 0.29,
+     "pose": "wave",
+     "c": "#3b7de0",
+     "acc": [
+      "tie"
+     ],
+     "s": 0.95
+    },
+    {
+     "k": "capitol",
+     "x": 790,
+     "y": 1140,
+     "at": 0.77,
+     "s": 1.0
+    },
+    {
+     "k": "flag",
+     "x": 790,
+     "y": 805,
+     "at": 1.26,
+     "s": 0.5,
+     "c": "#3b7de0"
+    },
+    {
+     "k": "chain",
+     "x": 470,
+     "y": 960,
+     "at": 1.93,
+     "s": 0.6,
+     "loop": "pulse",
+     "loop_d": 1.4
+    },
+    {
+     "k": "chip",
+     "x": 190,
+     "y": 600,
+     "at": 4.83,
+     "text": "Birth",
+     "c": "#ffb21e",
+     "s": 0.85,
+     "my": "မွေးဖွားခြင်း"
+    },
+    {
+     "k": "chip",
+     "x": 540,
+     "y": 600,
+     "at": 5.79,
+     "text": "Parents",
+     "c": "#9fd3ff",
+     "s": 0.85,
+     "my": "မိဘ"
+    },
+    {
+     "k": "chip",
+     "x": 890,
+     "y": 600,
+     "at": 6.57,
+     "text": "Naturalise",
+     "c": "#bfe3a5",
+     "s": 0.85,
+     "my": "ခံယူခြင်း"
+    },
+    {
+     "k": "passport",
+     "x": 370,
+     "y": 830,
+     "at": 6.95,
+     "s": 0.4,
+     "in": "drop"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Citizenship is a bond between one person and a state. You get it by birth, through your parents, or by naturalising later.",
+     "my": "နိုင်ငံသားဖြစ်မှုဆိုတာ လူတစ်ယောက်နဲ့ နိုင်ငံကြား ဆက်နွယ်မှုပါ။ မွေးဖွားခြင်း၊ မိဘ၊ ဒါမှမဟုတ် နောက်မှ ခံယူခြင်းနဲ့ ရပါတယ်။"
+    }
+   ],
+   "ground": 1140
+  },
+  {
+   "type": "stick",
+   "title": "What is an *original tribe*?",
+   "title_my": "ဌာနေ လူမျိုးစု ဆိုတာ",
+   "items": [
+    {
+     "k": "hill",
+     "x": 540,
+     "y": 1140,
+     "at": 0.0,
+     "s": 1.25,
+     "z": 2,
+     "c": "#cfe9b5"
+    },
+    {
+     "k": "tree",
+     "x": 950,
+     "y": 1140,
+     "at": 0.39,
+     "s": 0.85,
+     "z": 3
+    },
+    {
+     "k": "crowd",
+     "x": 500,
+     "y": 1140,
+     "at": 0.97,
+     "count": 5,
+     "s": 0.6,
+     "acc": [
+      "sash",
+      "band"
+     ],
+     "cols": [
+      "#20a982",
+      "#f08a24",
+      "#ef4b5a",
+      "#8a5cd6",
+      "#ffb21e"
+     ],
+     "pose": "stand"
+    },
+    {
+     "k": "drum",
+     "x": 100,
+     "y": 1140,
+     "at": 2.32,
+     "s": 0.5,
+     "z": 30
+    },
+    {
+     "k": "bubble",
+     "x": 540,
+     "y": 850,
+     "at": 4.44,
+     "text": "The *first people* of a land",
+     "fs": 48,
+     "w": 640,
+     "my": "ဒီမြေရဲ့ ပထမဆုံး လူတွေ"
+    },
+    {
+     "k": "text",
+     "x": 790,
+     "y": 560,
+     "at": 6.86,
+     "text": "own *language*",
+     "fs": 60
+    },
+    {
+     "k": "book",
+     "x": 930,
+     "y": 660,
+     "at": 6.95,
+     "s": 0.4,
+     "c": "#ffd166"
+    },
+    {
+     "k": "text",
+     "x": 260,
+     "y": 560,
+     "at": 7.34,
+     "text": "own *customs*",
+     "fs": 60
+    }
+   ],
+   "lines": [
+    {
+     "en": "Tribal recognition is about a whole people: a group the state accepts as the first people of a land, with its own language and customs.",
+     "my": "ဌာနေ လူမျိုးစု အသိအမှတ်ပြုမှုကတော့ ကိုယ်ပိုင် ဘာသာစကား၊ ဓလေ့နဲ့ ဒီမြေရဲ့ ပထမဆုံး လူတွေ အဖြစ် နိုင်ငံက လက်ခံထားတဲ့ လူမျိုးစု တစ်ခုလုံးအတွက်ပါ။"
+    }
+   ],
+   "sky": "dusk",
+   "ground": 1140,
+   "title_size": 88
+  },
+  {
+   "type": "stick",
+   "title": "*Rights*",
+   "title_my": "အခွင့်အရေး",
+   "items": [
+    {
+     "k": "man",
+     "x": 130,
+     "y": 1140,
+     "at": 0.58,
+     "pose": "cheer",
+     "c": "#3b7de0",
+     "acc": [
+      "tie"
+     ],
+     "s": 0.72
+    },
+    {
+     "k": "ballot",
+     "x": 110,
+     "y": 765,
+     "at": 2.41,
+     "s": 0.42
+    },
+    {
+     "k": "text",
+     "x": 110,
+     "y": 835,
+     "at": 2.61,
+     "text": "vote",
+     "fs": 44
+    },
+    {
+     "k": "passport",
+     "x": 265,
+     "y": 765,
+     "at": 3.19,
+     "s": 0.38
+    },
+    {
+     "k": "text",
+     "x": 265,
+     "y": 835,
+     "at": 3.38,
+     "text": "passport",
+     "fs": 44
+    },
+    {
+     "k": "coin",
+     "x": 415,
+     "y": 765,
+     "at": 3.48,
+     "s": 0.45,
+     "text": "$"
+    },
+    {
+     "k": "text",
+     "x": 415,
+     "y": 835,
+     "at": 3.67,
+     "text": "work",
+     "fs": 44
+    },
+    {
+     "k": "scales",
+     "x": 390,
+     "y": 1140,
+     "at": 5.02,
+     "s": 0.5
+    },
+    {
+     "k": "text",
+     "x": 390,
+     "y": 1000,
+     "at": 5.21,
+     "text": "equal",
+     "fs": 44
+    },
+    {
+     "k": "crowd",
+     "x": 810,
+     "y": 1140,
+     "at": 5.6,
+     "count": 3,
+     "s": 0.55,
+     "acc": [
+      "sash"
+     ],
+     "cols": [
+      "#20a982",
+      "#f08a24",
+      "#ef4b5a",
+      "#8a5cd6",
+      "#ffb21e"
+     ],
+     "pose": "stand"
+    },
+    {
+     "k": "house",
+     "x": 655,
+     "y": 765,
+     "at": 8.01,
+     "s": 0.42,
+     "c": "#20a982"
+    },
+    {
+     "k": "text",
+     "x": 655,
+     "y": 835,
+     "at": 8.21,
+     "text": "land",
+     "fs": 44
+    },
+    {
+     "k": "book",
+     "x": 815,
+     "y": 765,
+     "at": 8.59,
+     "s": 0.45,
+     "c": "#ffd166"
+    },
+    {
+     "k": "text",
+     "x": 815,
+     "y": 835,
+     "at": 8.79,
+     "text": "language",
+     "fs": 44
+    },
+    {
+     "k": "drum",
+     "x": 965,
+     "y": 765,
+     "at": 9.17,
+     "s": 0.45
+    },
+    {
+     "k": "text",
+     "x": 965,
+     "y": 835,
+     "at": 9.37,
+     "text": "culture",
+     "fs": 44
+    }
+   ],
+   "lines": [
+    {
+     "en": "Rights. Citizens get individual rights: to vote, hold a passport, work, and be equal before the law. Recognised tribes add group rights to their land, language and culture.",
+     "my": "အခွင့်အရေး။ နိုင်ငံသားက မဲပေးခွင့်၊ နိုင်ငံကူးလက်မှတ်၊ အလုပ်နဲ့ ဥပဒေရှေ့ တန်းတူမှု စတဲ့ တစ်ဦးချင်း အခွင့်အရေး ရပါတယ်။ ဌာနေ လူမျိုးစုက မြေ၊ ဘာသာစကား၊ ယဉ်ကျေးမှုအပေါ် အုပ်စု အခွင့်အရေး ထပ်ရပါတယ်။"
+    }
+   ],
+   "tag": "1 / 4",
+   "split": {
+    "left": "Citizen",
+    "left_my": "နိုင်ငံသား",
+    "right": "Original tribe",
+    "right_my": "ဌာနေ လူမျိုးစု"
+   },
+   "ground": 1140,
+   "split_h": 667
+  },
+  {
+   "type": "stick",
+   "title": "*Opportunities*",
+   "title_my": "အခွင့်အလမ်း",
+   "items": [
+    {
+     "k": "man",
+     "x": 120,
+     "y": 1140,
+     "at": 0.48,
+     "pose": "point",
+     "c": "#3b7de0",
+     "acc": [
+      "tie"
+     ],
+     "s": 0.72
+    },
+    {
+     "k": "school",
+     "x": 120,
+     "y": 765,
+     "at": 1.74,
+     "s": 0.42
+    },
+    {
+     "k": "text",
+     "x": 120,
+     "y": 835,
+     "at": 1.93,
+     "text": "study",
+     "fs": 44
+    },
+    {
+     "k": "capitol",
+     "x": 330,
+     "y": 765,
+     "at": 2.7,
+     "s": 0.36
+    },
+    {
+     "k": "text",
+     "x": 330,
+     "y": 835,
+     "at": 2.9,
+     "text": "state jobs",
+     "fs": 44
+    },
+    {
+     "k": "sign",
+     "x": 400,
+     "y": 1140,
+     "at": 4.25,
+     "s": 0.85,
+     "text": "Vote *me!*",
+     "fs": 46
+    },
+    {
+     "k": "chip",
+     "x": 810,
+     "y": 705,
+     "at": 6.76,
+     "text": "India",
+     "c": "#ffd166",
+     "s": 0.75,
+     "my": "အိန္ဒိယ"
+    },
+    {
+     "k": "seat",
+     "x": 810,
+     "y": 905,
+     "at": 7.34,
+     "s": 0.45,
+     "text": "RESERVED",
+     "fs": 22
+    },
+    {
+     "k": "text",
+     "x": 810,
+     "y": 965,
+     "at": 8.3,
+     "text": "+ university places",
+     "fs": 46
+    },
+    {
+     "k": "text",
+     "x": 810,
+     "y": 1025,
+     "at": 9.08,
+     "text": "+ jobs",
+     "fs": 46
+    },
+    {
+     "k": "text",
+     "x": 810,
+     "y": 1080,
+     "at": 9.85,
+     "text": "+ seats in parliament",
+     "fs": 46
+    }
+   ],
+   "lines": [
+    {
+     "en": "Opportunities. Citizens can study, work for the government and run for office. Some countries add more for tribes. India reserves university places, jobs and seats in parliament for Scheduled Tribes.",
+     "my": "အခွင့်အလမ်း။ နိုင်ငံသားက ပညာသင်၊ အစိုးရ အလုပ်လုပ်၊ ရွေးကောက်ပွဲ ဝင်နိုင်ပါတယ်။ တချို့ နိုင်ငံက ဌာနေ လူမျိုးစုကို ထပ်ပေးပါတယ်။ အိန္ဒိယက တက္ကသိုလ်၊ အလုပ်နဲ့ လွှတ်တော် နေရာတွေ သီးသန့် ချန်ပေးပါတယ်။"
+    }
+   ],
+   "tag": "2 / 4",
+   "split": {
+    "left": "Citizen",
+    "left_my": "နိုင်ငံသား",
+    "right": "Original tribe",
+    "right_my": "ဌာနေ လူမျိုးစု"
+   },
+   "ground": 1140,
+   "split_h": 667,
+   "title_size": 92
+  },
+  {
+   "type": "stick",
+   "title": "*Protection*",
+   "title_my": "အကာအကွယ်",
+   "items": [
+    {
+     "k": "shield",
+     "x": 270,
+     "y": 1130,
+     "at": 1.35,
+     "s": 0.95,
+     "c": "#9fd3ff",
+     "z": 5
+    },
+    {
+     "k": "man",
+     "x": 270,
+     "y": 1140,
+     "at": 0.39,
+     "pose": "stand",
+     "c": "#3b7de0",
+     "acc": [
+      "tie"
+     ],
+     "s": 0.8,
+     "z": 20
+    },
+    {
+     "k": "text",
+     "x": 270,
+     "y": 760,
+     "at": 1.74,
+     "text": "protected",
+     "fs": 50
+    },
+    {
+     "k": "scroll",
+     "x": 690,
+     "y": 800,
+     "at": 4.83,
+     "s": 0.38,
+     "text": "UN",
+     "sub": "2007"
+    },
+    {
+     "k": "text",
+     "x": 690,
+     "y": 860,
+     "at": 5.12,
+     "text": "UN 2007",
+     "fs": 40
+    },
+    {
+     "k": "man",
+     "x": 660,
+     "y": 1140,
+     "at": 5.79,
+     "pose": "hold",
+     "c": "#20a982",
+     "acc": [
+      "sash",
+      "band"
+     ],
+     "s": 0.62
+    },
+    {
+     "k": "sign",
+     "x": 860,
+     "y": 1140,
+     "at": 7.34,
+     "s": 0.8,
+     "text": "Ask *us* first",
+     "fs": 40
+    },
+    {
+     "k": "dozer",
+     "x": 1200,
+     "y": 1140,
+     "at": 8.3,
+     "s": 0.38,
+     "to": [
+      1010,
+      1140
+     ],
+     "dur": 1.6,
+     "z": 5
+    },
+    {
+     "k": "mark",
+     "x": 1000,
+     "y": 930,
+     "at": 9.66,
+     "s": 0.32,
+     "m": "no"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Protection. A state must protect its citizens. For indigenous peoples, a 2007 UN declaration adds free, prior and informed consent before projects touch their land.",
+     "my": "အကာအကွယ်။ နိုင်ငံက မိမိ နိုင်ငံသားကို ကာကွယ်ရပါတယ်။ ဌာနေ လူမျိုးစုအတွက်တော့ ၂၀၀၇ ကုလ ကြေညာစာတမ်းက သူတို့ မြေပေါ် စီမံကိန်း မလုပ်ခင် လွတ်လပ်စွာ၊ ကြိုတင် အသိပေးပြီး သဘောတူညီချက် ယူရမယ် ဆိုပါတယ်။",
+     "say": "Protection. A state must protect its citizens. For indigenous peoples, a two thousand seven U.N. declaration adds free, prior and informed consent before projects touch their land."
+    }
+   ],
+   "tag": "3 / 4",
+   "split": {
+    "left": "Citizen",
+    "left_my": "နိုင်ငံသား",
+    "right": "Original tribe",
+    "right_my": "ဌာနေ လူမျိုးစု"
+   },
+   "ground": 1140,
+   "split_h": 667
+  },
+  {
+   "type": "stick",
+   "title": "*Privileges*",
+   "title_my": "အထူး အခွင့်အရေး",
+   "items": [
+    {
+     "k": "chip",
+     "x": 290,
+     "y": 590,
+     "at": 0.97,
+     "text": "New Zealand",
+     "c": "#9fd3ff",
+     "s": 0.85,
+     "my": "နယူးဇီလန်"
+    },
+    {
+     "k": "capitol",
+     "x": 290,
+     "y": 880,
+     "at": 1.74,
+     "s": 0.72
+    },
+    {
+     "k": "seat",
+     "x": 80,
+     "y": 1140,
+     "at": 5.79,
+     "s": 0.2,
+     "text": "",
+     "c": "#ef4b5a"
+    },
+    {
+     "k": "seat",
+     "x": 150,
+     "y": 1140,
+     "at": 5.94,
+     "s": 0.2,
+     "text": "",
+     "c": "#ef4b5a"
+    },
+    {
+     "k": "seat",
+     "x": 220,
+     "y": 1140,
+     "at": 6.08,
+     "s": 0.2,
+     "text": "",
+     "c": "#ef4b5a"
+    },
+    {
+     "k": "seat",
+     "x": 290,
+     "y": 1140,
+     "at": 6.23,
+     "s": 0.2,
+     "text": "",
+     "c": "#ef4b5a"
+    },
+    {
+     "k": "seat",
+     "x": 360,
+     "y": 1140,
+     "at": 6.37,
+     "s": 0.2,
+     "text": "",
+     "c": "#ef4b5a"
+    },
+    {
+     "k": "seat",
+     "x": 430,
+     "y": 1140,
+     "at": 6.52,
+     "s": 0.2,
+     "text": "",
+     "c": "#ef4b5a"
+    },
+    {
+     "k": "seat",
+     "x": 500,
+     "y": 1140,
+     "at": 6.66,
+     "s": 0.2,
+     "text": "",
+     "c": "#ef4b5a"
+    },
+    {
+     "k": "text",
+     "x": 290,
+     "y": 1030,
+     "at": 6.76,
+     "text": "7 Māori *seats*",
+     "fs": 54
+    },
+    {
+     "k": "chip",
+     "x": 800,
+     "y": 590,
+     "at": 7.34,
+     "text": "Norway",
+     "c": "#ffd166",
+     "s": 0.85,
+     "my": "နော်ဝေ"
+    },
+    {
+     "k": "capitol",
+     "x": 800,
+     "y": 880,
+     "at": 7.72,
+     "s": 0.72
+    },
+    {
+     "k": "text",
+     "x": 800,
+     "y": 970,
+     "at": 8.3,
+     "text": "Sámi *Parliament*",
+     "fs": 54
+    },
+    {
+     "k": "text",
+     "x": 800,
+     "y": 1045,
+     "at": 9.08,
+     "text": "since 1989",
+     "fs": 50
+    }
+   ],
+   "lines": [
+    {
+     "en": "Privileges. In New Zealand, Māori voters can elect their own members of parliament, in seven special seats. Norway has had a Sámi Parliament since 1989.",
+     "my": "အထူး အခွင့်အရေး။ နယူးဇီလန်မှာ မာအိုရီ မဲဆန္ဒရှင်တွေက သီးသန့် နေရာ ခုနစ်နေရာမှာ ကိုယ်ပိုင် ကိုယ်စားလှယ် ရွေးနိုင်ပါတယ်။ နော်ဝေမှာ ၁၉၈၉ ကတည်းက ဆာမီ လွှတ်တော် ရှိပါတယ်။",
+     "say": "Privileges. In New Zealand, Maori voters can elect their own members of parliament, in seven special seats. Norway has had a Sahmi Parliament since nineteen eighty-nine."
+    }
+   ],
+   "tag": "4 / 4",
+   "ground": 1140
+  },
+  {
+   "type": "stick",
+   "title": "*Weaknesses*",
+   "title_my": "အားနည်းချက်",
+   "items": [
+    {
+     "k": "man",
+     "x": 170,
+     "y": 1140,
+     "at": 2.51,
+     "pose": "point",
+     "c": "#ef4b5a",
+     "acc": [
+      "tie"
+     ],
+     "s": 0.8,
+     "out": 7.34
+    },
+    {
+     "k": "text",
+     "x": 170,
+     "y": 700,
+     "at": 2.9,
+     "text": "the state decides",
+     "fs": 48,
+     "out": 7.34
+    },
+    {
+     "k": "crowd",
+     "x": 580,
+     "y": 1140,
+     "at": 3.09,
+     "count": 3,
+     "s": 0.5,
+     "acc": [
+      "sash"
+     ],
+     "cols": [
+      "#20a982",
+      "#f08a24",
+      "#ef4b5a",
+      "#8a5cd6",
+      "#ffb21e"
+     ],
+     "pose": "stand",
+     "out": 7.34
+    },
+    {
+     "k": "mark",
+     "x": 580,
+     "y": 910,
+     "at": 4.06,
+     "s": 0.35,
+     "m": "yes",
+     "out": 7.34
+    },
+    {
+     "k": "man",
+     "x": 930,
+     "y": 1140,
+     "at": 4.63,
+     "pose": "sad",
+     "c": "#9aa3ad",
+     "acc": [
+      "sash"
+     ],
+     "s": 0.55,
+     "out": 7.34
+    },
+    {
+     "k": "mark",
+     "x": 930,
+     "y": 890,
+     "at": 5.21,
+     "s": 0.3,
+     "m": "no",
+     "out": 7.34
+    },
+    {
+     "k": "scroll",
+     "x": 540,
+     "y": 1140,
+     "at": 7.43,
+     "s": 0.5,
+     "text": "UN",
+     "sub": "2007",
+     "out": 9.56
+    },
+    {
+     "k": "text",
+     "x": 540,
+     "y": 760,
+     "at": 7.72,
+     "text": "not legally *binding*",
+     "fs": 78,
+     "out": 9.56
+    },
+    {
+     "k": "house",
+     "x": 790,
+     "y": 1140,
+     "at": 9.66,
+     "s": 0.5,
+     "c": "#20a982",
+     "out": 12.17
+    },
+    {
+     "k": "man",
+     "x": 600,
+     "y": 1140,
+     "at": 9.85,
+     "pose": "point",
+     "c": "#20a982",
+     "acc": [
+      "sash"
+     ],
+     "s": 0.6,
+     "out": 12.17
+    },
+    {
+     "k": "man",
+     "x": 980,
+     "y": 1140,
+     "at": 10.04,
+     "pose": "point",
+     "c": "#3b7de0",
+     "acc": [
+      "tie"
+     ],
+     "s": 0.6,
+     "flip": true,
+     "out": 12.17
+    },
+    {
+     "k": "bubble",
+     "x": 580,
+     "y": 860,
+     "at": 10.43,
+     "text": "*Ours!*",
+     "fs": 46,
+     "out": 12.17
+    },
+    {
+     "k": "bubble",
+     "x": 990,
+     "y": 860,
+     "at": 10.72,
+     "text": "*Ours!*",
+     "fs": 46,
+     "tail": "left",
+     "out": 12.17
+    },
+    {
+     "k": "text",
+     "x": 540,
+     "y": 690,
+     "at": 9.94,
+     "text": "land *clash*",
+     "fs": 72,
+     "out": 12.17
+    },
+    {
+     "k": "crowd",
+     "x": 540,
+     "y": 1140,
+     "at": 12.36,
+     "count": 4,
+     "s": 0.68,
+     "acc": [
+      "sash"
+     ],
+     "cols": [
+      "#20a982",
+      "#f08a24",
+      "#ef4b5a",
+      "#8a5cd6",
+      "#ffb21e"
+     ],
+     "pose": "sad"
+    },
+    {
+     "k": "text",
+     "x": 540,
+     "y": 760,
+     "at": 13.32,
+     "text": "among the *poorest*",
+     "fs": 80
+    }
+   ],
+   "lines": [
+    {
+     "en": "But tribal recognition has weaknesses. In practice, the state often decides who counts; groups left out get nothing. The UN declaration is not legally binding. Land claims can clash with other citizens. And indigenous peoples remain among the poorest of the poor.",
+     "my": "ဒါပေမဲ့ ဌာနေ လူမျိုးစု အသိအမှတ်ပြုမှုမှာ အားနည်းချက် ရှိပါတယ်။ လက်တွေ့မှာ ဘယ်သူ ပါမလဲ နိုင်ငံက ဆုံးဖြတ်ပြီး မပါတဲ့ အုပ်စု ဘာမှ မရပါဘူး။ ကုလ ကြေညာစာတမ်းက ဥပဒေအရ မဖြစ်မနေ လိုက်နာရတာ မဟုတ်ပါဘူး။ မြေ တောင်းဆိုမှုက တခြား နိုင်ငံသားတွေနဲ့ ပဋိပက္ခ ဖြစ်နိုင်ပါတယ်။ ဌာနေ လူမျိုးစုတွေဟာ အခုထိ အဆင်းရဲဆုံးတွေထဲမှာ ပါနေဆဲပါ။",
+     "say": "But tribal recognition has weaknesses. In practice, the state often decides who counts; groups left out get nothing. The U.N. declaration is not legally binding. Land claims can clash with other citizens. And indigenous peoples remain among the poorest of the poor."
+    }
+   ],
+   "tag": "Challenges",
+   "ground": 1140
+  },
+  {
+   "type": "stick",
+   "title": "Citizenship has *limits*",
+   "title_my": "နိုင်ငံသားဖြစ်မှုရဲ့ ကန့်သတ်ချက်",
+   "items": [
+    {
+     "k": "crowd",
+     "x": 380,
+     "y": 1140,
+     "at": 1.16,
+     "count": 5,
+     "s": 0.55,
+     "acc": [
+      "tie"
+     ],
+     "cols": [
+      "#9aa3ad"
+     ],
+     "pose": "stand",
+     "out": 6.57
+    },
+    {
+     "k": "text",
+     "x": 380,
+     "y": 830,
+     "at": 1.74,
+     "text": "all the same",
+     "fs": 52,
+     "out": 6.57
+    },
+    {
+     "k": "fade",
+     "x": 880,
+     "y": 1140,
+     "at": 1.74,
+     "s": 0.65,
+     "c": "#f08a24",
+     "acc": [
+      "sash",
+      "band"
+     ],
+     "fade_at": 2.4,
+     "out": 6.57
+    },
+    {
+     "k": "text",
+     "x": 880,
+     "y": 800,
+     "at": 4.44,
+     "text": "fading...",
+     "fs": 60,
+     "c": "#ef4b5a",
+     "out": 6.57
+    },
+    {
+     "k": "man",
+     "x": 400,
+     "y": 1140,
+     "at": 6.76,
+     "pose": "sad",
+     "c": "#9aa3ad",
+     "acc": [
+      "tie"
+     ],
+     "s": 0.85
+    },
+    {
+     "k": "passport",
+     "x": 790,
+     "y": 930,
+     "at": 7.34,
+     "s": 0.45
+    },
+    {
+     "k": "mark",
+     "x": 850,
+     "y": 870,
+     "at": 7.82,
+     "s": 0.32,
+     "m": "no"
+    },
+    {
+     "k": "text",
+     "x": 540,
+     "y": 700,
+     "at": 8.3,
+     "text": "*stateless*",
+     "fs": 104
+    }
+   ],
+   "lines": [
+    {
+     "en": "Citizenship alone has limits too. Treating everyone the same can let a small culture fade away. And without citizenship, a person is stateless, with few legal protections.",
+     "my": "နိုင်ငံသားဖြစ်မှု တစ်ခုတည်းမှာလည်း ကန့်သတ်ချက် ရှိပါတယ်။ လူတိုင်းကို အတူတူ ဆက်ဆံရင် လူနည်းစု ယဉ်ကျေးမှု ပျောက်သွားနိုင်ပါတယ်။ နိုင်ငံသား မဖြစ်ရင်တော့ နိုင်ငံမဲ့ ဖြစ်ပြီး ဥပဒေ အကာအကွယ် နည်းပါတယ်။"
+    }
+   ],
+   "title_size": 86,
+   "ground": 1140
+  },
+  {
+   "type": "stick",
+   "title": "In *short*",
+   "title_my": "အတိုချုပ်",
+   "items": [
+    {
+     "k": "shield",
+     "x": 270,
+     "y": 1134,
+     "at": 1.35,
+     "s": 1.0,
+     "c": "#9fd3ff",
+     "z": 5
+    },
+    {
+     "k": "man",
+     "x": 270,
+     "y": 1140,
+     "at": 0.77,
+     "pose": "cheer",
+     "c": "#3b7de0",
+     "acc": [
+      "tie"
+     ],
+     "s": 0.7,
+     "z": 20
+    },
+    {
+     "k": "chip",
+     "x": 270,
+     "y": 790,
+     "at": 1.93,
+     "text": "a person",
+     "c": "#9fd3ff",
+     "s": 0.8,
+     "my": "လူတစ်ယောက်"
+    },
+    {
+     "k": "shield",
+     "x": 810,
+     "y": 1134,
+     "at": 3.28,
+     "s": 1.15,
+     "c": "#bfe3a5",
+     "z": 5
+    },
+    {
+     "k": "crowd",
+     "x": 810,
+     "y": 1140,
+     "at": 3.09,
+     "count": 3,
+     "s": 0.5,
+     "acc": [
+      "sash"
+     ],
+     "cols": [
+      "#20a982",
+      "#f08a24",
+      "#ef4b5a",
+      "#8a5cd6",
+      "#ffb21e"
+     ],
+     "pose": "cheer",
+     "z": 20
+    },
+    {
+     "k": "chip",
+     "x": 810,
+     "y": 790,
+     "at": 4.15,
+     "text": "a people",
+     "c": "#bfe3a5",
+     "s": 0.8,
+     "my": "လူမျိုး တစ်မျိုး"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In short: citizenship protects you as a person. Tribal recognition protects you as a people.",
+     "my": "အတိုချုပ်ရရင် နိုင်ငံသားဖြစ်မှုက သင့်ကို လူတစ်ယောက် အနေနဲ့ ကာကွယ်ပါတယ်။ ဌာနေ အသိအမှတ်ပြုမှုက လူမျိုး တစ်မျိုး အနေနဲ့ ကာကွယ်ပါတယ်။"
+    }
+   ],
+   "split": {
+    "left": "Citizen",
+    "left_my": "နိုင်ငံသား",
+    "right": "Original tribe",
+    "right_my": "ဌာနေ လူမျိုးစု"
+   },
+   "ground": 1140,
+   "split_h": 667
+  },
+  {
+   "type": "stick",
+   "title": "What do *you* think?",
+   "title_my": "သင် ဘယ်လို ထင်လဲ",
+   "items": [
+    {
+     "k": "crowd",
+     "x": 540,
+     "y": 1140,
+     "at": 0.39,
+     "count": 5,
+     "s": 0.62,
+     "acc": [
+      "tie"
+     ],
+     "cols": [
+      "#3b7de0",
+      "#20a982",
+      "#ef4b5a",
+      "#8a5cd6",
+      "#ffb21e"
+     ],
+     "pose": "think"
+    },
+    {
+     "k": "bubble",
+     "x": 260,
+     "y": 830,
+     "at": 1.35,
+     "text": "Equal for *all*?",
+     "fs": 48,
+     "my": "လူတိုင်း တန်းတူ"
+    },
+    {
+     "k": "bubble",
+     "x": 820,
+     "y": 830,
+     "at": 3.28,
+     "text": "Special *rights*?",
+     "fs": 48,
+     "tail": "left",
+     "my": "အထူး အခွင့်အရေး"
+    },
+    {
+     "k": "bubble",
+     "x": 540,
+     "y": 620,
+     "at": 5.41,
+     "text": "*Both?*",
+     "fs": 60,
+     "my": "နှစ်ခုလုံး"
+    },
+    {
+     "k": "mark",
+     "x": 940,
+     "y": 600,
+     "at": 6.57,
+     "s": 0.45,
+     "m": "q",
+     "loop": "pulse",
+     "loop_d": 1.0
+    }
+   ],
+   "lines": [
+    {
+     "en": "Which matters more: equal citizenship for all, or special rights for original peoples? Can a country have both? Tell us in the comments.",
+     "my": "လူတိုင်း တန်းတူ နိုင်ငံသားဖြစ်မှုနဲ့ ဌာနေ လူမျိုးစု အထူး အခွင့်အရေး၊ ဘယ်ဟာ ပိုအရေးကြီးလဲ။ နိုင်ငံ တစ်ခုမှာ နှစ်ခုလုံး ရှိနိုင်သလား။ မှတ်ချက်မှာ ပြောပြပေးပါ။"
+    }
+   ],
+   "sky": "sky",
+   "ground": 1140,
+   "title_size": 86
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-citizen-vs-tribe",
+   "hook": "Citizen *vs* tribe",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "caption": "Citizen or original tribe? What each one gives: rights, opportunities, protection and privileges, and the weaknesses of each. Which matters more? Tell us in the comments.",
+   "hashtags": [
+    "#Citizenship",
+    "#IndigenousPeoples",
+    "#HumanRights",
+    "#Explained",
+    "#YourOpinion"
+   ],
+   "endcard_title": "Comment your opinion"
+  }
+ ],
+ "sources": [
+  "See episodes/shorts-09-citizen-vs-tribe/RESEARCH.md for every claim and its source."
+ ],
+ "upload": {
+  "titles": [
+   "Citizen vs original tribe: what's the difference?"
+  ],
+  "description": "One Short. See the Shorts section for the caption.",
+  "footer": "Narration: AI voice. Animation and music: original.",
+  "tags": [],
+  "hashtags": [
+   "#Citizenship",
+   "#IndigenousPeoples"
+  ]
+ }
+}

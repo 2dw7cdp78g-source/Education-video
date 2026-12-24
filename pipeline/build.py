@@ -23,6 +23,7 @@ from pathlib import Path
 
 import scenes as S
 import motion  # noqa: F401  (registers the Ep14 scene types and the "loom" theme)
+import stick  # noqa: F401  (registers the stick-figure cartoon scene and the "doodle" theme)
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -349,11 +350,38 @@ def _hold(items, min_d, cap):
         skip = {k if k < lo else k - 1 for k in skip if k != lo and k != hi}
 
 
+def _balance(items, min_d):
+    """After _hold: a phrase still shorter than min_d (it could not be joined: too long together) borrows time from a
+    neighbour that has more than min_d, by moving the boundary between them. Reading time beats exact sync."""
+    items = [list(x) for x in items]
+    for _ in range(4 * len(items)):
+        short = [i for i, (x, y, _c) in enumerate(items) if y - x < min_d - 0.01]
+        if not short:
+            break
+        i = min(short, key=lambda k: items[k][1] - items[k][0])
+        need = min_d - (items[i][1] - items[i][0])
+        best = None
+        for j in (i + 1, i - 1):
+            if 0 <= j < len(items):
+                spare = (items[j][1] - items[j][0]) - min_d
+                if spare > 0.05 and (best is None or spare > best[1]):
+                    best = (j, spare)
+        if not best:
+            break
+        j, spare = best
+        give = min(need, spare)
+        if j > i:
+            items[i][1] += give; items[j][0] += give
+        else:
+            items[i][0] -= give; items[j][1] -= give
+    return [tuple(x) for x in items]
+
+
 def _timed_my(a, b, l, limit, min_d=None, cap=None):
     """Burmese phrases: each Burmese sentence follows its English sentence; inside it, phrases share its speaking time."""
     import re
     out = _timed_my_raw(a, b, l, limit)
-    return _hold(out, min_d, cap or round(limit * 2)) if min_d else out
+    return _balance(_hold(out, min_d, cap or round(limit * 2)), min_d) if min_d else out
 
 
 def _timed_my_raw(a, b, l, limit):
@@ -374,7 +402,9 @@ def _timed_my_raw(a, b, l, limit):
 
 
 def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None, my_bold=False,
-              chunk=None, en_chunk=None, pop=False, my_min=None, my_cap=None):
+              chunk=None, en_chunk=None, pop=False, my_min=None, my_cap=None, my_top=None):
+    """my_top (vertical only): hang the Burmese block from this many px below the top of the frame, so a phrase that
+    wraps to a third line grows down into free space instead of up into the English line."""
     my_scale = my_scale or scale
     if vertical:
         W, H = 1080, 1920
@@ -384,6 +414,9 @@ def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=
         W, H = 1920, 1080
         st = [("EN", "Inter", round(44 * scale), 1, 2, 150), ("MY", "Noto Sans Myanmar", round(48 * my_scale), 0, 2, 56)]
     my_margin = st[1][5]
+    my_align = 2
+    if vertical and my_top:
+        my_margin, my_align = my_top, 8
     en_margin = st[0][5] if vertical else (my_margin + round(110 * my_scale) if burmese else 52)
     hdr = f"""[Script Info]
 ScriptType: v4.00+
@@ -395,7 +428,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: EN,{st[0][1]},{st[0][2]},&H00FFFFFF,&H00FFFFFF,&H00141B0E,&H96141B0E,{-1 if vertical else 0},0,0,0,100,100,0,0,{3 if not vertical else 1},{10 if not vertical else 5},0,2,{90 if vertical else 200},{90 if vertical else 200},{en_margin},1
-Style: MY,{st[1][1]},{st[1][2]},&H0066E0FF,&H0066E0FF,&H00141B0E,&H50141B0E,{-1 if my_bold else 0},0,0,0,100,100,0,0,3,12,0,2,{50 if vertical else 120},{50 if vertical else 120},{my_margin},1
+Style: MY,{st[1][1]},{st[1][2]},&H0066E0FF,&H0066E0FF,&H00141B0E,&H50141B0E,{-1 if my_bold else 0},0,0,0,100,100,0,0,3,12,0,{my_align},{50 if vertical else 120},{50 if vertical else 120},{my_margin},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -622,7 +655,8 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
     write_ass(ass, items, vertical, english=english, scale=sub.get("subtitle_scale", 1.0),
               my_scale=sub.get("subtitle_my_scale"), v_margins=sub.get("subtitle_v_margins"), my_bold=sub.get("subtitle_my_bold", False),
               chunk=sub.get("subtitle_chunk"), en_chunk=sub.get("subtitle_en_chunk"),
-              pop=sub.get("subtitle_pop", False), my_min=sub.get("subtitle_my_min"), my_cap=sub.get("subtitle_my_cap"))
+              pop=sub.get("subtitle_pop", False), my_min=sub.get("subtitle_my_min"), my_cap=sub.get("subtitle_my_cap"),
+              my_top=sub.get("subtitle_my_top"))
     out = out_dir / f"{name}.mp4"
     assemble(files, audio, ass, out, fast, audio_filter)
     return out
