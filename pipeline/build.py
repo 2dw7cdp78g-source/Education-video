@@ -165,7 +165,10 @@ def write_srt(path, items, key):
 
 
 def _my_chunks(text, limit):
-    """Split a Burmese subtitle into short phrases: at ။ and ၊ first, then at the space nearest the middle."""
+    """Split a Burmese subtitle into short phrases: at ။ and ၊ first, then at the space nearest the middle.
+    A line written with "|" marks (a line's "my_split") is split only at those marks, exactly as written."""
+    if "|" in text:
+        return [p.strip() for p in text.split("|") if p.strip()]
     parts, cur = [], ""
     for ch in text:
         cur += ch
@@ -325,7 +328,7 @@ def _timed_speech(a, b, chunks, segs, min_show=0.6):
     return [(st[i], st[i + 1] if i + 1 < len(st) else b, c) for i, c in enumerate(chunks)]
 
 
-def _hold(items, min_d, cap):
+def _hold(items, min_d, cap, sep=" ", max_lines=None):
     """Burmese takes longer to read than English: join a phrase that would be on screen for less than min_d seconds to
     its neighbour (the shorter one, preferably inside the same sentence), as long as the joined phrase fits in cap."""
     items = list(items)
@@ -339,8 +342,8 @@ def _hold(items, min_d, cap):
         for j in (i - 1, i + 1):
             if 0 <= j < len(items):
                 lo, hi = min(i, j), max(i, j)
-                txt = items[lo][2] + " " + items[hi][2]
-                if len(txt) <= cap:
+                txt = items[lo][2] + sep + items[hi][2]
+                if (len(txt) <= cap) if max_lines is None else (txt.count("\n") < max_lines):
                     crosses = items[lo][2].rstrip().endswith("။")
                     opts.append((crosses, items[j][1] - items[j][0], lo, hi, txt))
         if not opts:
@@ -381,6 +384,8 @@ def _timed_my(a, b, l, limit, min_d=None, cap=None):
     """Burmese phrases: each Burmese sentence follows its English sentence; inside it, phrases share its speaking time."""
     import re
     out = _timed_my_raw(a, b, l, limit)
+    if l.get("my_split"):   # hand-broken phrases: each is one line; a subtitle shows at most two of them
+        return _balance(_hold(out, min_d or 2.0, 0, sep="\n", max_lines=2), min_d or 2.0)
     return _balance(_hold(out, min_d, cap or round(limit * 2)), min_d) if min_d else out
 
 
@@ -388,21 +393,22 @@ def _timed_my_raw(a, b, l, limit):
     import re
     segs = l.get("_segs")
     if not segs:
-        return _timed(a, b, _my_chunks(l["my"], limit))
+        return _timed(a, b, _my_chunks(l.get("my_split") or l["my"], limit))
     segs = [(a + x, a + y) for x, y in segs]
     en_s = _en_sentences(l["en"])
-    my_s = [x.strip() for x in re.split(r"(?<=။)", l["my"]) if x.strip()]
+    my_s = [x.strip(" |") for x in re.split(r"(?<=။)", l.get("my_split") or l["my"]) if x.strip(" |")]
     if len(en_s) != len(my_s) or len(en_s) < 2:
-        return _timed_speech(a, b, _my_chunks(l["my"], limit), segs)
+        return _timed_speech(a, b, _my_chunks(l.get("my_split") or l["my"], limit), segs)
     st = _speech_starts(a, b, [_spoken_weight(x) for x in en_s], segs, [True] * len(en_s)) + [b]
     out = []
     for k, sent in enumerate(my_s):
-        out += _timed_speech(st[k], st[k + 1], _my_chunks(sent, limit), segs)
+        cs = [p.strip() for p in sent.split("|") if p.strip()] if l.get("my_split") else _my_chunks(sent, limit)
+        out += _timed_speech(st[k], st[k + 1], cs, segs)
     return out
 
 
 def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None, my_bold=False,
-              chunk=None, en_chunk=None, pop=False, my_min=None, my_cap=None, my_top=None):
+              chunk=None, en_chunk=None, pop=False, my_min=None, my_cap=None, my_top=None, my_pop=True, my_box=True):
     """my_top (vertical only): hang the Burmese block from this many px below the top of the frame, so a phrase that
     wraps to a third line grows down into free space instead of up into the English line."""
     my_scale = my_scale or scale
@@ -428,7 +434,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: EN,{st[0][1]},{st[0][2]},&H00FFFFFF,&H00FFFFFF,&H00141B0E,&H96141B0E,{-1 if vertical else 0},0,0,0,100,100,0,0,{3 if not vertical else 1},{10 if not vertical else 5},0,2,{90 if vertical else 200},{90 if vertical else 200},{en_margin},1
-Style: MY,{st[1][1]},{st[1][2]},&H0066E0FF,&H0066E0FF,&H00141B0E,&H50141B0E,{-1 if my_bold else 0},0,0,0,100,100,0,0,3,12,0,{my_align},{50 if vertical else 120},{50 if vertical else 120},{my_margin},1
+Style: MY,{st[1][1]},{st[1][2]},&H0066E0FF,&H0066E0FF,&H00141B0E,&H50141B0E,{-1 if my_bold else 0},0,0,0,100,100,0,0,{3 if my_box else 1},{12 if my_box else 4},{0 if my_box else 1},{my_align},{50 if vertical else 120},{50 if vertical else 120},{my_margin},1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -439,7 +445,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         if chunk:  # one short phrase at a time; English and Burmese each follow their own rhythm
             def zoom(x, y, big):
                 """Fast zoom: each phrase pops in from small, overshoots, settles, then zooms out as it leaves."""
-                if not pop:
+                if not pop or (big and not my_pop):   # my_pop False: Burmese appears still (a zoom re-wraps it mid-animation)
                     return ""
                 ms = round((y - 0.04 - x) * 1000)
                 o = 118 if big else 110
@@ -454,8 +460,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                     for x, y, c in timed:
                         f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},EN,,0,0,{env},,{zoom(x, y, False)}{esc(c)}\n")
                 if burmese and l.get("my"):
+                    nowrap = "{\\q2}" if l.get("my_split") else ""   # hand-broken lines: never re-wrap them
                     for x, y, c in _timed_my(a, b, l, chunk, my_min, my_cap):
-                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},MY,,0,0,{myv},,{zoom(x, y, True)}{esc(c)}\n")
+                        y_end = y if not my_pop else y - 0.04   # still Burmese: no blank frame between phrases
+                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y_end)},MY,,0,0,{myv},,{zoom(x, y, True)}{nowrap}{esc(c)}\n")
             return
         for a, b, l in items:
             if vertical and english and burmese and l.get("my"):
@@ -656,7 +664,8 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
               my_scale=sub.get("subtitle_my_scale"), v_margins=sub.get("subtitle_v_margins"), my_bold=sub.get("subtitle_my_bold", False),
               chunk=sub.get("subtitle_chunk"), en_chunk=sub.get("subtitle_en_chunk"),
               pop=sub.get("subtitle_pop", False), my_min=sub.get("subtitle_my_min"), my_cap=sub.get("subtitle_my_cap"),
-              my_top=sub.get("subtitle_my_top"))
+              my_top=sub.get("subtitle_my_top"), my_pop=sub.get("subtitle_my_pop", True),
+              my_box=sub.get("subtitle_my_box", True))
     out = out_dir / f"{name}.mp4"
     assemble(files, audio, ass, out, fast, audio_filter)
     return out
