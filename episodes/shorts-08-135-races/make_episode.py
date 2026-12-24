@@ -20,7 +20,7 @@ IMG = str((EP / "images").resolve()) + "/"
 
 S, OUT = [], []
 for sh in SHORTS:
-    body = [sl for _, ch in CHAPTERS for sl in ch if sh["sh"] in sl.get("sh", "") and sl.get("only") != "long"]
+    body = sh.get("body") or [sl for _, ch in CHAPTERS for sl in ch if sh["sh"] in sl.get("sh", "") and sl.get("only") != "long"]
     if sh["sh"] == "1":
         body += QUICK
     slides = [sh["intro"]] + body + [sh["end"]]

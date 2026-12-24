@@ -82,3 +82,28 @@ taingyintha partly because of the hatred of the past, since both fought on the B
   many Rakhine sided with the Japanese; communal violence followed
   ([1942 Arakan massacres](https://en.wikipedia.org/wiki/1942_Arakan_massacres), [V Force](https://en.wikipedia.org/wiki/V_Force)).
 - The official reason given is the 1982 law's pre-1823 settlement rule (see above).
+
+## Short 4: on the list vs off the list (shorts pack 08)
+
+A comparison Short that ends by asking viewers for their opinion. Sources:
+[Burma Citizenship Law 1982, English text (Burma Library)](https://www.burmalibrary.org/docs/Citizenship%20Law.htm) (LAW) and
+[Constitution of the Republic of the Union of Myanmar, 2008, English text (Burma Library)](https://www.burmalibrary.org/docs5/Myanmar_Constitution-2008-en.pdf) (CONST).
+
+| Claim in the Short | Source |
+|---|---|
+| Three tiers; card colours pink / blue / green | LAW (chapters II, III, IV); W-NAT |
+| A child of two national-race parents is a citizen by birth | LAW s.3, s.5 ("Every national and every person born of parents, both of whom are nationals are citizens by birth") |
+| Others apply with "conclusive evidence" of residence before 4 January 1948 | LAW s.42 (naturalised); s.23 (associate: applied under the 1948 Act) |
+| Citizenship by birth can never be revoked | LAW s.17 (only ceases under s.16: leaving permanently, or taking another citizenship or passport) |
+| Associate and naturalised citizenship can be revoked for "disaffection or disloyalty to the State by any act or speech", or an offence of moral turpitude with at least one year in prison | LAW s.35(d), (f); s.58(d), (f) |
+| Associate and naturalised citizens have a citizen's rights "with the exception of the rights stipulated from time to time" by the state | LAW s.30(c), s.53(c) |
+| Pyithu Hluttaw candidates: "citizen who was born of both parents who are citizens" | CONST s.120(b) |
+| President: both parents born in the Union and "being Myanmar Nationals" | CONST s.59(b) |
+| National races of 0.1% or more of the population get their own State/Region Hluttaw representatives; National Races Affairs ministers | CONST s.161(b), (c); s.262 |
+| Six self-administered areas (Naga, Danu, Pa-O, Palaung, Kokang zones; Wa division) | CONST s.56 |
+| The Union shall assist to develop the language, literature, arts and culture of the national races | CONST s.22(a) |
+| Rohingya: restrictions on freedom of movement, state education and civil service jobs | W-ROH (citing HRW) |
+| "The Union shall not discriminate any citizen ... based on race, birth, religion ..." | CONST s.348 |
+
+"Many families off the list cannot meet these rules for generations" follows from LAW s.7 and s.43: a child becomes a
+full citizen only through certain combinations of parents' and grandparents' status.

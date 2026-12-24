@@ -506,6 +506,70 @@ def scene_cards(s, v, state):
     return css + drift + f"<div class='chead'>{headh}</div><div class='cdrift'>" + deck + "</div>" + js
 
 
+# ---------------------------------------------------------------- versus: one comparison, two cards side by side
+def scene_versus(s, v, state):
+    """One row of a comparison. s["topic"] (Latin heading), s["topic_my"] (Burmese heading), s["num"], s["of"] (progress),
+    s["left"] / s["right"]: {head, my, text, mark: "yes" | "no" | "warn"}, s["at"]: [left card, right card] (scene seconds),
+    s["photo"] (blurred, darkened background) and s["credit"]."""
+    C = S.COLORS
+    t0, sd = _t()
+    at = s.get("at") or [1.2, 3.5]
+    marks = {"yes": ("&#10003;", C["green"]), "no": ("&#10005;", C["red"]), "warn": ("!", C["gold"])}
+    cards = []
+    for j, side in enumerate(("left", "right")):
+        c = s[side]
+        sym, col = marks[c.get("mark", "yes")]
+        hcol = "#f2b7cf" if j == 0 else "#9aa3ad"
+        cards.append(f"<div class='vc vc{j}' style='--at:{at[j] - t0:.2f}s;--hc:{hcol};--mc:{col}'>"
+                     f"<div class='vh'><b>{e(c['head'])}</b><i>{e(c.get('my', ''))}</i></div>"
+                     f"<div class='vm'>{sym}</div><div class='vt'{f" style='font-size:{c['text_size']}px'" if c.get('text_size') else ''}>{e(c['text'])}</div></div>")
+    pips = "".join(f"<i class='{'on' if k + 1 == s.get('num') else ('done' if k + 1 < (s.get('num') or 0) else '')}'></i>"
+                   for k in range(s.get("of", 0)))
+    prog = (f"<div class='vprog'>{pips}<span>{s['num']} / {s['of']}</span></div>" if s.get("num") else "")
+    topic = "".join(f"<b>{e(w)}</b>" if k % 2 else e(w) for k, w in enumerate(s.get("topic", "").split("*")))
+    my = f"<div class='vtmy'>{e(s['topic_my'])}</div>" if s.get("topic_my") else ""
+    bg = (f"<div class='vbg' style=\"background-image:url('file://{s['photo']}')\"></div>" if s.get("photo") else "")
+    cred = f"<div class='rcred vcred'>{e(s['credit'])}</div>" if s.get("credit") else ""
+    css = f"""<style>
+.vbg {{ position:absolute; inset:-4%; background-size:cover; background-position:center; filter:blur(10px) brightness(.38) saturate(1.1);
+  animation: vkb {sd:.2f}s linear {-t0:.2f}s both; }}
+@keyframes vkb {{ from {{ transform:scale(1.04); }} to {{ transform:scale(1.16) translateY(-1.5%); }} }}
+.vshade {{ position:absolute; inset:0; background:radial-gradient(ellipse at 50% 40%, rgba(15,12,18,.25), rgba(15,12,18,.85) 80%); }}
+.vprog {{ position:absolute; left:0; right:0; top:{262 if v else 60}px; display:flex; justify-content:center; align-items:center; gap:14px; }}
+.vprog i {{ width:46px; height:10px; border-radius:5px; background:rgba(255,255,255,.22); }}
+.vprog i.done {{ background:rgba(244,179,36,.55); }}
+.vprog i.on {{ background:{C['gold']}; box-shadow:0 0 18px {C['gold']}; animation: vpip .6s ease-out {-t0:.2f}s both; }}
+@keyframes vpip {{ from {{ transform:scaleX(.2); }} }}
+.vprog span {{ font-family:Anton,Inter,sans-serif; font-size:30px; color:{C['gold']}; letter-spacing:.1em; margin-left:10px; }}
+.vtop {{ position:absolute; left:40px; right:40px; top:{300 if v else 100}px; text-align:center; animation: tin .6s cubic-bezier(.2,.9,.2,1) {-t0:.2f}s both; }}
+.vtl {{ font-family:Anton,Inter,sans-serif; font-size:{s.get('size', 96 if v else 84)}px; line-height:1.02; color:#fff; text-transform:uppercase;
+  text-shadow:0 8px 34px rgba(0,0,0,.75); }}
+.vtl b {{ font-weight:400; color:{C['gold']}; }}
+.vtmy {{ font-family:MMS,MM,serif; font-weight:900; font-size:{48 if v else 44}px; line-height:1.7; color:{C['muted']}; margin-top:4px; }}
+.vc {{ position:absolute; top:{560 if v else 330}px; width:{490 if v else 760}px; height:{540 if v else 560}px; border-radius:26px;
+  background:rgba(27,21,32,.92); box-shadow:0 30px 80px rgba(0,0,0,.6); overflow:hidden; display:flex; flex-direction:column; align-items:center;
+  animation: vin .6s cubic-bezier(.2,.9,.3,1.2) var(--at) both; border:2px solid rgba(255,255,255,.08); }}
+.vc0 {{ left:{28 if v else 150}px; }} .vc1 {{ right:{28 if v else 150}px; }}
+@keyframes vin {{ from {{ opacity:0; transform:translateY(120px) scale(.85); }} }}
+.vh {{ align-self:stretch; background:var(--hc); color:#1b1420; padding:14px 18px 10px; text-align:center; }}
+.vh b {{ display:block; font-family:Anton,Inter,sans-serif; font-weight:400; font-size:{40 if v else 40}px; letter-spacing:.04em; text-transform:uppercase; line-height:1.1; }}
+.vh i {{ display:block; font-style:normal; font-family:MMS,MM,serif; font-weight:900; font-size:{30 if v else 30}px; line-height:1.7; }}
+.vm {{ width:120px; height:120px; border-radius:50%; margin:26px 0 18px; display:flex; align-items:center; justify-content:center;
+  background:var(--mc); color:#fff; font-family:Inter,sans-serif; font-weight:900; font-size:74px; line-height:1;
+  box-shadow:0 0 0 10px rgba(255,255,255,.06), 0 0 50px var(--mc); animation: vmk .5s cubic-bezier(.2,.9,.3,1.6) calc(var(--at) + .35s) both; }}
+@keyframes vmk {{ from {{ transform:scale(0) rotate(-40deg); }} }}
+.vt {{ font-family:Inter,sans-serif; font-weight:800; font-size:{s.get('text_size', 46 if v else 40)}px; line-height:1.18; color:#fbf6ee; text-align:center;
+  padding:0 28px; animation: tin .6s cubic-bezier(.2,.9,.2,1) calc(var(--at) + .25s) both; }}
+.vvs {{ position:absolute; left:50%; top:{790 if v else 560}px; width:96px; height:96px; margin-left:-48px; border-radius:50%; z-index:5;
+  background:{C['gold']}; color:#1b1420; font-family:Anton,Inter,sans-serif; font-size:44px; display:flex; align-items:center; justify-content:center;
+  box-shadow:0 0 0 8px rgba(15,12,18,.9), 0 10px 40px rgba(0,0,0,.6); animation: vmk .5s cubic-bezier(.2,.9,.3,1.6) {at[1] - t0 - .15:.2f}s both; }}
+.vcred {{ z-index:7; }}
+@keyframes tin {{ from {{ opacity:0; transform:translateY(40px); clip-path:inset(0 0 100% 0); }} to {{ clip-path:inset(0 0 -20% 0); }} }}
+</style>"""
+    return (css + bg + "<div class='vshade'></div>" + prog + f"<div class='vtop'><div class='vtl'>{topic}</div>{my}</div>"
+            + "".join(cards) + "<div class='vvs'>VS</div>" + cred)
+
+
 for _n, _f in list(globals().items()):
     if _n.startswith("scene_"):
         setattr(S, _n, _f)
