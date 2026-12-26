@@ -678,33 +678,40 @@ only as a gentle aside, attributed.
 ---
 
 ## 5. Fact-check log
-*(For the Fact-checking agent. Pre-filled with the items most in need of checking; results left blank.)*
+*Filled in by the Fact-checking agent, first pass (research stage), 26 Dec 2026. The full table, with independent
+sources and script-safe wordings for all 69 sub-claims, is in `FACTCHECK.md`. Summary: ✅ 36 · ⚠️ 30 · ❌ 3. Research
+stage: **ready for scripting, with conditions** (FACTCHECK §7).*
 
 | Item | Type (name / date / figure / location / quote) | Verified against | Result |
 |---|---|---|---|
-| US$31bn = 48% of official GDP, 46× health spending (F90) | figure | GW2015 p.6 (read) + independent check of 2014 GDP | |
-| < US$374m state revenue (F92) | figure | GW2015 p.27 | |
-| 5.402m kg vs 16.684m kg (F62) | figure | GW2015 p.102; Chinese customs / MEITI if reachable | |
-| Hutton-Mdivani: HK$214m / US$27.44m, 7 Apr 2014 (F13) | figure / date | Sotheby's lot page; Guinness | |
-| 2 Jul 2020 toll "at least 170" (F52) | figure | AFP 4–5 Jul 2020; Lin 2021 abstract | |
-| Rainfall 393 mm vs 475 mm (F54) | figure | Lin 2021 full text | |
-| 21 vs 22 Nov 2015; at least 116 dead (F49) | date / figure | BBC 22 Nov 2015; Reuters | |
-| Treaty of Kaungton 13 or 22 Dec 1769 (F25) | date | Kyaw Thet 1962; Myint-U 2006 | |
-| Jadeite in China "in quantity only after about 1800" (F10) | date | Hansford 1948 / Keverne 1991 or a museum source | |
-| MGE sanction dates 8 Apr / 17 May / 21 Jun 2021 (F73–75) | date | Treasury, FCDO, Council | |
-| JADE Act 29 Jul 2008; EO 13742 7 Oct 2016 (F71–72) | date | statute; Federal Register | |
-| Gemstone Law: passed Dec 2018, Law 4/2019 of 31 Jan 2019 (F107) | date | law text | |
-| EITI delisting 29 Feb 2024 (F108) | date | EITI Board decision | |
-| ~400,000 hand-pickers (F79) | figure | IGC 2019 / MONREC | |
-| "yemase" = "unwashed" (F81) | name | AFP; second source | |
-| Hpakant 350 km north of Mandalay; Uyu River (F20) | location | map / gazetteer | |
-| 2014 census 312,278 (F43) | figure | census report vol. 2 | |
-| KIA founded 5 Feb 1961; ceasefire 24 Feb 1994 (F38–39) | date | second source | |
-| KIA control of Hpakant mines, current status (F103) | situation | latest reporting | |
-| A Nang Pa airstrike, 23 Oct 2022, 80+ dead (F105) | date / figure | UN/OHCHR or AP | |
-| King Mindon reign 1853–78 (F29) | date | standard history | |
-| W-2020 infobox coordinate (98°18′E) is wrong; Hpakant is ~96°18′E | location | W-HPAKANT; map | |
-| Quotes in "Published interviews" | quote | originals (Reuters, AFP, Irrawaddy) | |
+| US$31bn = 48% of official GDP, 46× health spending (F90) | figure | GW2015 p.6 (re-read); IMF PR 14/462: GDP FY2014/15 US$65.3bn (31 ÷ 65.3 = 47.5%); Reuters, Irrawaddy, Al Jazeera, 23 Oct 2015 | ✅ as **GW's estimate** only; the value itself is DISPUTED. Never "half the economy" |
+| < US$374m state revenue (F92) | figure | GW2015 p.27; MEITI FY2014/15 (NRGI summary): jade+gem revenue ≈ MMK 387bn ≈ US$389m | ⚠️ NGO estimate, but the scale is corroborated by MEITI; "under 2%" depends on the US$31bn |
+| 5.402m kg vs 16.684m kg (F62) | figure | GW2015 p.102 (arithmetic 32.4% checks); no independent source | ⚠️ attribute to GW; don't say "the rest vanished" |
+| Hutton-Mdivani: HK$214m / US$27.44m, 7 Apr 2014 (F13) | figure / date | Guinness, National Jeweler, China Daily, JCK, Tatler Asia | ✅ figures; day is 6 or 7 Apr in sources → say "April 2014" |
+| 2 Jul 2020 toll "at least 170" (F52) | figure | Lin 2021 abstract (≥172); Academia Sinica (≥170); AFP (174 by 4 Jul); AP (>160 on day 1) | ✅ |
+| Rainfall 393 mm vs 475 mm (F54) | figure | Lin 2021 abstract via WUR and NIE repositories: "normal to drier conditions" | ✅ finding; ⚠️ the numbers: an "annual average" of 475 mm is implausible for Kachin State → don't use the numbers until the paper is read |
+| 21 vs 22 Nov 2015; at least 116 dead (F49) | date / figure | AP (CBS/PBS), Al Jazeera, AGU Landslide Blog, W-2015 | ✅ 21 Nov 2015; ⚠️ toll 113–116 → "more than 100" |
+| Treaty of Kaungton 13 or 22 Dec 1769 (F25) | date | W-SBW (Kyaw Thet vs Myint-U) | ⚠️ say "December 1769" |
+| Jadeite in China "in quantity only after about 1800" (F10) | date | Royal Collection (jadeite used from the 18th c.; Qianlong-reign jadeite cup RCIN 11636); Lotus Gemology (feicui for Burmese jade by 1719; court by 1726–27) | ⚠️ outdated → "in the 1700s; fashionable at the Qing court by the late 1700s" |
+| MGE sanction dates 8 Apr / 17 May / 21 Jun 2021 (F73–75) | date | Treasury jy0115 (search), UPI, VOA; OFSI notice 17 May 2021; Council, Baker McKenzie, White & Case | ✅ |
+| JADE Act 29 Jul 2008; EO 13742 7 Oct 2016 (F71–72) | date | Pub. L. 110-286; OFAC fact sheet; Federal Register 2017 (CBP rule) | ✅ (EO 13742 waived JADE Act §5(b) and revoked EO 13651; not a repeal) |
+| Gemstone Law: passed Dec 2018, Law 4/2019 of 31 Jan 2019 (F107) | date | Oxford Business Group (passed Dec 2018); Open Development Mekong (enacted 31 Jan 2019, No. 4/2019) | ✅ → "early 2019" in narration |
+| EITI delisting 29 Feb 2024 (F108) | date | EITI Board decision page and EITI news (search); suspension Feb 2021 | ✅; "nearly half of data missing" ⚠️ not found |
+| ~400,000 hand-pickers (F79) | figure | IGC 2019 + project page (MONREC estimate); RFA citing GW ("nearly 400,000"); TIME, AFP, Pulitzer (~300,000) | ✅ as an attributed estimate; give the range |
+| "yemase" = "unwashed" (F81) | name | AFP (Jakarta Post, 6 Jul 2020); Pulitzer Center; Columban magazine | ✅ English gloss; no sourced Burmese spelling |
+| Hpakant 350 km north of Mandalay; Uyu River (F20) | location | Coordinates (W-Hpakant, W-Mandalay): ≈404 km straight line; ≈112 km W of Myitkyina; river named Uyu and Uru in the same article | ❌ 350 km → "about 400 km"; ⚠️ river name → omit; ⚠️ "near the border with China" → "in Kachin State, which borders China" |
+| 2014 census 312,278 (F43) | figure | not re-checked (not in the flagged 27) | open |
+| KIA founded 5 Feb 1961; ceasefire 24 Feb 1994 (F38–39) | date | Kachinland News / Burmalink; Free Burma Rangers (60th Kachin Revolution Day, 5 Feb 2021); UCDP conflict 231 | ✅ both |
+| KIA control of Hpakant mines, current status (F103) | situation | Irrawaddy, DMG 2025–26 (search) | ✅ 2024 KIA gains; ⚠️ now: split KIO/military and contested (2026 counter-offensive, blockade). Re-check at script lock |
+| A Nang Pa airstrike, 23 Oct 2022, 80+ dead (F105) | date / figure | not re-checked (not in the flagged 27) | open |
+| King Mindon reign 1853–78 (F29) | date | W-Mindon Min infobox: 18 Feb 1853 – 1 Oct 1878; W-JTM's 1857 is the founding of Mandalay | ✅ |
+| W-2020 infobox coordinate (98°18′E) is wrong; Hpakant is ~96°18′E | location | W-2020 `lon_deg = 96.290260`; W-HPAKANT 96°18′41″E | ✅ infobox is wrong |
+| Quotes in "Published interviews" | quote | GW2015 quotes re-read (pp.6, 8, 14, 27, 74, 95): verbatim. "Tree in our garden": p.14 "as some put it", p.74 credited to a "jade businessman". Ohn Win "greed": Irrawaddy + BBC | ✅ GW quotes; ⚠️ "tree" saying: attribute to a jade businessman via GW, not "an old Kachin proverb"; Reuters/AFP originals not opened |
+| Official figures "US$0.75–1.4bn" (F63, C1) | figure | NRGI on MEITI (US$1.4bn = FY2013/14 emporium); first MEITI report ≈US$3.4bn official 2014 gem sales; GW p.101 table: 2014 emporium US$3.58bn | ❌ as framed → "official 2014 auction sales ≈ US$3.5bn" |
+| Ruili livestream 1.6bn yuan 2018 (F67) | figure | Xinhua, 17 Jan 2020: one market (Jiegao) via Taobao Live; Yicai | ❌ scope → "one Ruili market"; 10bn yuan (2019) ⚠️ municipal estimate |
+| MEHL largest permit holder (F99) | name / figure | GW 2021 (and outlets repeating it); UN IIFFMM A/HRC/42/CRP.3 (2019): MEHL/MEC hold "numerous" jade licences | ⚠️ "largest" is GW's finding: attribute |
+| 1964 first Emporium; 1969 state property (F34–35) | date | mdn.gov.mm, OBG (1964); US Bureau of Mines (1969 = "fifth annual" emporium) | ⚠️ "since the mid-1960s"; 1969 decree single-chain |
+| Current governing body (first-mention table) | name | Al Jazeera, AP, Anadolu (Mar–Apr 2026) | ⚠️ outdated: new parliament 16 Mar 2026; Min Aung Hlaing elected president 3 Apr, sworn in 10 Apr 2026. Use the name of the body at the time described |
 
 ---
 
