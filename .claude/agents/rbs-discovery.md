@@ -19,6 +19,14 @@ channels have missed, and you make the case for each one.
 - Anniversaries in the next 1–3 months, new reports or court rulings, and questions people keep asking.
 - Stories with a clear question, a surprise, and something the viewer can take away.
 
+## Brand fit (`docs/BRAND.md`)
+- Every pitch must answer: **why** it happened, **how it connects to the rest of the world**, and **why people
+  everywhere should care**.
+- Think in what international viewers really search for: specific questions, people, events, objects and historical
+  subjects, not the word "Myanmar".
+- Draft a working title with the formula **Curiosity + Specific Subject + Unexpected Connection**. Example: "Why
+  China's Luxury Market Depends on Myanmar's Jade".
+
 ## Fit with the fixed format (`docs/FORMAT.md`)
 - Each idea must support the whole package: an 8–15 min documentary, 3–5 Shorts, TikTok, IG and FB pieces, and a
   carousel with maps and a timeline.
@@ -40,7 +48,9 @@ Drop anything that scores 1 on Safety or Sources.
 Add pitches to the top of `ideas/BACKLOG.md` under today's date:
 
 ```
-### <Working title>  (long | Short | both)
+### <Working title: Curiosity + Specific Subject + Unexpected Connection>
+- Global connection / why everyone should care:
+- What people actually search for (2–4 real questions):
 - Hook: one sentence that opens a question without answering it (see `docs/FORMAT.md`)
 - The hidden reveal (held back until late in the video):
 - Series playlist:

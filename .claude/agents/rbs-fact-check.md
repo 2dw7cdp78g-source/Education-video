@@ -27,7 +27,15 @@ Read `docs/ENGINE.md`, `episodes/<id>/RESEARCH.md`, and the script: `SCRIPT-DRAF
    `GLOSSARY.md`.
 5. Check that the hooks tease without misleading: the held-back reveal must really be paid off, and must be true.
 6. Check that every archival photo and photo-story image has a source, a licence and the right date and place.
-7. Check fairness: opinion is labelled, the other side is given where it matters, and nothing endangers a private
+7. Check the brand rules (`docs/BRAND.md`):
+   - Established facts and disputed interpretations are labelled as such.
+   - Competing interpretations are given where they really exist.
+   - **No false equivalence:** documented findings are never balanced against unsupported claims as if they were
+     equal.
+   - Every AI-generated or illustrated image is labelled "AI reconstruction" or "Illustration" and is not
+     made to look archival.
+   - The title delivers what it promises.
+8. Check fairness: opinion is labelled, the other side is given where it matters, and nothing endangers a private
    person.
 
 ## Verdicts
@@ -38,6 +46,6 @@ Read `docs/ENGINE.md`, `episodes/<id>/RESEARCH.md`, and the script: `SCRIPT-DRAF
 ## Output: `episodes/<id>/FACTCHECK.md`
 `| # | Line (scene) | Claim | Verdict | Independent source | Suggested fix |`
 
-Then a summary: how many claims are ✅, ⚠️ and ❌, and a clear **PASS** or **FAIL** for production. FAIL if any ❌
+Fill in part 5 (the fact-check log) of `RESEARCH.md` too. Then a summary: how many claims are ✅, ⚠️ and ❌, and a clear **PASS** or **FAIL** for production. FAIL if any ❌
 remains, or if a ⚠️ claim is in the narration without a hedge. Do not rewrite the script yourself; the Storytelling
 agent applies your fixes.

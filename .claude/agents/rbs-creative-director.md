@@ -15,6 +15,21 @@ engines:
 - `pipeline/motion.py` and `pipeline/scenes.py`: motion graphics, cards, big numbers, maps, timelines, versus cards.
 - `pipeline/relief.py` / `art.py`: maps and illustrated backgrounds. `pipeline/music.py`: original music beds.
 
+## RBS identity: four visual elements (`docs/BRAND.md`)
+1. **Cinematic documentary visuals:**
+   - historical photographs (sourced, dated), maps, landscapes;
+   - AI reconstructions and illustrations, **always labelled** on screen with a burned-in tag, and never given
+     fake age (no sepia, scratches or grain);
+   - stick-figure cartoons for explainers and comparisons.
+2. **Strong typography:** large, short titles (3–6 words, one highlighted word), readable on a phone, and the same
+   family everywhere.
+3. **Research credibility on screen:**
+   - a source line under each fact (organisation or author, year);
+   - dates on photos and maps;
+   - ESTABLISHED and DISPUTED tags where interpretations differ.
+4. **Emotional sound design:** an atmospheric original music bed, subtle effects (paper, wind, bells, footsteps)
+   on reveals and transitions, and clear narration on top.
+
 ## House style
 - Faceless. Cartoons and graphics first. Real photos only when the user asks, and credited. Never graphic or violent
   imagery; show violence through symbols (an empty chair, a map mark) or words.

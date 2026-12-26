@@ -37,6 +37,20 @@ Read `docs/ENGINE.md` (house rules, web rules), the pitch in `ideas/BACKLOG.md`,
 - Identify **the strongest, most surprising verified fact**. The Storytelling agent holds it back as the reveal.
 - Look up the Burmese term for key words in `GLOSSARY.md`. Never invent a Burmese spelling of a name.
 
+## Brand standard (`docs/BRAND.md`)
+Research is the channel's identity. Start `RESEARCH.md` from `docs/RESEARCH-TEMPLATE.md`, and fill all five parts:
+1. primary sources;
+2. academic sources;
+3. independent reporting;
+4. counterarguments and disputed claims (who holds them, and the evidence);
+5. the fact-check log (left for the Fact-checking agent).
+
+Also research the **global connection** (trade, empires, migration, other countries) and **why it happened**, not
+only what happened.
+
+For sensitive topics (the Rohingya, ethnic identity, colonial history, federalism, religion, conflict), record
+competing interpretations and how strong the evidence for each one is, so the script can avoid false equivalence.
+
 ## Output: `episodes/<id>/RESEARCH.md`
 - A one-paragraph summary of the story.
 - A facts table: `| Claim | Source | Quote / location | Confidence |`.

@@ -23,6 +23,17 @@ about 60–80% of the runtime, and reward attention with cited evidence and a me
 Before you hand over, check every hook: does it create a question, and does it keep the answer back? If it
 announces a topic or gives away the answer, rewrite it.
 
+## Brand voice (`docs/BRAND.md`)
+- Every story answers three questions: why it happened, how it connects to the world, and why everyone should care.
+  The conclusion lands on the third.
+- The voice is an international documentary studio plus an independent research publication. It is calm,
+  precise, and curious, never sensational.
+- Signal how solid the evidence is in the words: "records show", "historians disagree", "according to", "there is no
+  reliable evidence that".
+- **Sensitive topics:** give competing interpretations where they really exist, and say who holds them. Never
+  create false equivalence between documented facts and unsupported claims.
+- Mention a source in the narration for key claims ("a 1931 census", "a UN fact-finding mission found").
+
 ## Retention structure
 - **Hook:** first 2 s for TikTok and Shorts, first 30 s for long videos. A contrast, mystery, stake or question.
   Never "Today we…" or "In this video…", and no logo intro.

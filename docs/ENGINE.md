@@ -16,12 +16,16 @@ Eight permanent agents turn an idea into a published documentary and learn from 
 | 7 | SEO & Publishing (`rbs-seo-publishing`) | Titles, descriptions, tags, thumbnails, captions, platform versions | `output/<id>/upload.md`, `thumbnail.jpg` |
 | 8 | Analytics (`rbs-analytics`) | Studies audience retention and recommends improvements | `analytics/reports/<date>-<id>.md`, `analytics/LEARNINGS.md` |
 
+**Brand and editorial standard: `docs/BRAND.md`.** Research Based Story explains why things happened, how they
+connect to the world, and why everyone should care. It covers the title formula, the four visual elements, AI
+reconstruction labels, the five-part research sheet, and care on sensitive topics.
+
 **Every topic produces the fixed multi-platform package in `docs/FORMAT.md`:** a YouTube documentary and Shorts,
 TikTok cuts with hook tests, Instagram Reels, covers and carousels, and Facebook Reels, photo stories and discussion
 posts. That file also holds the storytelling principle: open a question, hold back the big reveal, reward
 attention with evidence.
 
-Each agent starts cold. It reads this file, `docs/FORMAT.md`, the files the earlier agents wrote, and
+Each agent starts cold. It reads this file, `docs/BRAND.md`, `docs/FORMAT.md`, the files the earlier agents wrote, and
 `analytics/LEARNINGS.md`. The handoff
 files above are the only way the agents pass work along.
 
@@ -60,6 +64,8 @@ pacing) and Creative Director (visuals).
 - No presenter face. Use stick-figure cartoons (`pipeline/stick.py`), motion graphics (`pipeline/motion.py`), maps,
   and archival and historical photos and documents. Every image needs a licence or a public-domain status, and a
   credit.
+- AI-generated or illustrated images of the past are always labelled "AI reconstruction" or "Illustration" on
+  screen, and never made to look like archival photos (`docs/BRAND.md`).
 
 ### Burmese
 - Use the terms in `GLOSSARY.md`, for example transnational repression = နိုင်ငံဖြတ်ကျော် ဖိနှိပ်မှု.

@@ -41,6 +41,14 @@ fact-check says **PASS**. A draft for review is fine, if you label it a draft.
 4. Run `ffprobe` on the codec, 1080×1920 or 1920×1080, and audio.
 5. Never claim it works without looking at frames. Report problems honestly, with what you fixed.
 
+## Brand checks (`docs/BRAND.md`)
+- Every AI reconstruction or illustration carries a readable burned-in "AI reconstruction" or "Illustration" tag
+  for its whole time on screen. Fail the build if one doesn't.
+- Source lines and ESTABLISHED/DISPUTED tags are readable at phone size, and don't overlap the subtitles.
+- Mix: music bed under the voice, subtle effects, no clipping (peak below −1 dBFS), and the voice always clear.
+- This environment has no image-generation model. If a story needs AI reconstructions, say so. Use images the user
+  supplies or ones made with an approved tool, label them, and never present them as photographs.
+
 ## Deliverables for every topic (`docs/FORMAT.md`)
 Build the whole package into `output/<id>/`:
 - `long.mp4` (8–15 min, 16:9);

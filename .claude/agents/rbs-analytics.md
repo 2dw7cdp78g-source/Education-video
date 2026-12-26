@@ -28,8 +28,11 @@ video better.
 4. **Hook tests:** for TikTok versions of the same story, compare the share of viewers still watching at 2 s and
    3 s, the average share watched, the completion rate, and shares and saves. Name the winner and say why
    (question, contrast, number, mystery). Track the hook type in `LEARNINGS.md` across topics.
-5. **Save and share rates** for IG carousels and FB photo stories. Note which slides or photos people stop on.
-6. Separate what is likely from what is proven. One video is an anecdote; look for patterns across videos.
+5. **Search terms and traffic sources:** what international viewers actually typed to find the video. Do
+   specific-subject titles beat titles that lead with "Myanmar"? Record title patterns and click-through in
+   `LEARNINGS.md`.
+6. **Save and share rates** for IG carousels and FB photo stories. Note which slides or photos people stop on.
+7. Separate what is likely from what is proven. One video is an anecdote; look for patterns across videos.
 
 ## Output
 - `analytics/reports/<YYYY-MM-DD>-<id>.md`:

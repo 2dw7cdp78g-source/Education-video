@@ -3,7 +3,8 @@
 This repository makes the RBS faceless documentary channel: long videos and Shorts with English AI narration and
 English and Burmese subtitles, for YouTube, TikTok, Facebook and Instagram.
 
-**Read `docs/ENGINE.md` and `docs/FORMAT.md` first.** FORMAT is the fixed multi-platform package every topic
+**Read `docs/ENGINE.md`, `docs/BRAND.md` and `docs/FORMAT.md` first.** BRAND is the Research Based Story identity
+(positioning, titles, visuals, research sheet, sensitive topics). FORMAT is the fixed multi-platform package every topic
 produces, plus the open-a-question storytelling rule. It describes the eight permanent agents, their handoff files, and the house rules
 (truth, safety, faceless style, Burmese rules, web rules) that apply to all work here.
 
