@@ -12,7 +12,12 @@ Read `docs/ENGINE.md`, `episodes/<id>/RESEARCH.md`, and the script: `SCRIPT-DRAF
 `episodes/<id>/make_episode.py` (or `story.py`).
 
 ## Method
-1. List every checkable claim in the narration, the on-screen text and the Burmese subtitles: numbers, dates, names,
+1. List every checkable claim in every piece of the package (`docs/FORMAT.md`):
+   - the narration of the documentary, the Shorts, the TikTok hook versions and the Reels;
+   - on-screen text and the Burmese subtitles;
+   - carousel slides, photo-story captions, the discussion post and the upload descriptions.
+
+   Claims to check: numbers, dates, names,
    quotes, causes, "first/largest/only" claims, and legal statements.
 2. For each one, find at least one source **other than** the one Research used. For contested or sensitive claims,
    find two.
@@ -20,7 +25,9 @@ Read `docs/ENGINE.md`, `episodes/<id>/RESEARCH.md`, and the script: `SCRIPT-DRAF
    says" for "officials say".
 4. Check that the Burmese line says the same as the English line: same numbers, same certainty, and terms from
    `GLOSSARY.md`.
-5. Check fairness: opinion is labelled, the other side is given where it matters, and nothing endangers a private
+5. Check that the hooks tease without misleading: the held-back reveal must really be paid off, and must be true.
+6. Check that every archival photo and photo-story image has a source, a licence and the right date and place.
+7. Check fairness: opinion is labelled, the other side is given where it matters, and nothing endangers a private
    person.
 
 ## Verdicts

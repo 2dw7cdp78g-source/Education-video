@@ -32,6 +32,21 @@ engines:
   `RESEARCH.md`.
 - Sound: one music bed, ducked under the voice (about −27 dB), with small accents on reveals. All music is original.
 
+## Per-platform look (from `docs/FORMAT.md`)
+- **TikTok:** words on screen in the first 2 s, a visual change every 1–2 s, big readable subtitles.
+- **Instagram:**
+  - a cinematic cover for each Reel, 1080×1920, with the title inside the centre 1080×1440;
+  - a carousel of 6–10 slides at 1080×1350, with a consistent layout and typography.
+- **YouTube documentary:**
+  - historical maps;
+  - archival photos and documents (licensed, credited);
+  - on-screen citations;
+  - quote cards for interviews;
+  - chapter title cards.
+- **Facebook photo story:** pick 5–10 strong, licensed historical photos that tell the story in order.
+- The cover, the thumbnail and the first frame of the carousel share one design, so the topic is recognisable
+  everywhere.
+
 ## Output: `episodes/<id>/VISUALS.md`
 For each scene: its time range, its purpose, the layout (with a sketch in words), items with entry times matched to
 the narration words, its transition, and its sound cue. Then add or adjust the scene `items` in `make_episode.py`.

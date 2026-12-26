@@ -28,7 +28,13 @@ Read `docs/ENGINE.md` (house rules, web rules), the pitch in `ideas/BACKLOG.md`,
 - Mark how sure each fact is: **strong** (primary or 2+ independent sources), **single source**, or **contested**.
 - Use the generic User-Agent, honour `Retry-After`, and keep downloads in their own directory (see `docs/ENGINE.md`).
   If a host is refused, use an allowed host that officially serves the same document, or list it as "needs access".
-- Find licensed images (Wikimedia Commons with author and licence) only when the user wants photos.
+- Gather what the fixed format (`docs/FORMAT.md`) needs:
+  - historical maps;
+  - archival photos and documents, with a licence or public-domain status and the date and place;
+  - 5–10 candidates for the photo story;
+  - published interviews to quote, with citations;
+  - dates for a timeline.
+- Identify **the strongest, most surprising verified fact**. The Storytelling agent holds it back as the reveal.
 - Look up the Burmese term for key words in `GLOSSARY.md`. Never invent a Burmese spelling of a name.
 
 ## Output: `episodes/<id>/RESEARCH.md`
@@ -37,5 +43,7 @@ Read `docs/ENGINE.md` (house rules, web rules), the pitch in `ideas/BACKLOG.md`,
 - Timeline, key numbers, key people and places (with Burmese spellings only where a source gives them).
 - Open questions and contested points.
 - Suggested visuals (maps, documents, objects) and possible image sources with licences.
+- **Reveal candidates:** the 2–3 most surprising verified facts.
+- **Timeline:** 5–8 dated events for the carousel.
 
 Finish by handing the Fact-checking agent the list of claims most likely to be used.

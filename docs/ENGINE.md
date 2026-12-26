@@ -16,7 +16,13 @@ Eight permanent agents turn an idea into a published documentary and learn from 
 | 7 | SEO & Publishing (`rbs-seo-publishing`) | Titles, descriptions, tags, thumbnails, captions, platform versions | `output/<id>/upload.md`, `thumbnail.jpg` |
 | 8 | Analytics (`rbs-analytics`) | Studies audience retention and recommends improvements | `analytics/reports/<date>-<id>.md`, `analytics/LEARNINGS.md` |
 
-Each agent starts cold. It reads this file, the files the earlier agents wrote, and `analytics/LEARNINGS.md`. The handoff
+**Every topic produces the fixed multi-platform package in `docs/FORMAT.md`:** a YouTube documentary and Shorts,
+TikTok cuts with hook tests, Instagram Reels, covers and carousels, and Facebook Reels, photo stories and discussion
+posts. That file also holds the storytelling principle: open a question, hold back the big reveal, reward
+attention with evidence.
+
+Each agent starts cold. It reads this file, `docs/FORMAT.md`, the files the earlier agents wrote, and
+`analytics/LEARNINGS.md`. The handoff
 files above are the only way the agents pass work along.
 
 Fact-checking is a gate. Nothing is scripted as fact until it has a ✅ in `FACTCHECK.md`. The script goes back to the
@@ -52,7 +58,8 @@ pacing) and Creative Director (visuals).
 
 ### Faceless
 - No presenter face. Use stick-figure cartoons (`pipeline/stick.py`), motion graphics (`pipeline/motion.py`), maps,
-  and properly licensed photos. Use photos only when the user asks for them; credit each one.
+  and archival and historical photos and documents. Every image needs a licence or a public-domain status, and a
+  credit.
 
 ### Burmese
 - Use the terms in `GLOSSARY.md`, for example transnational repression = နိုင်ငံဖြတ်ကျော် ဖိနှိပ်မှု.

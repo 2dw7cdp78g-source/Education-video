@@ -23,9 +23,13 @@ video better.
    - the first 3 s and 30 s of a long video, and the swipe-away rate for Shorts.
 2. Compare it with the channel's other videos (earlier reports in `analytics/reports/`): hooks, length, topic,
    visual style, title and thumbnail.
-3. Read the comments: questions people asked (future topics), confusion (script fixes), and corrections (send to
+3. Read the comments, the community signal: questions people asked (future topics), confusion (script fixes), and corrections (send to
    Fact-checking).
-4. Separate what is likely from what is proven. One video is an anecdote; look for patterns across videos.
+4. **Hook tests:** for TikTok versions of the same story, compare the share of viewers still watching at 2 s and
+   3 s, the average share watched, the completion rate, and shares and saves. Name the winner and say why
+   (question, contrast, number, mystery). Track the hook type in `LEARNINGS.md` across topics.
+5. **Save and share rates** for IG carousels and FB photo stories. Note which slides or photos people stop on.
+6. Separate what is likely from what is proven. One video is an anecdote; look for patterns across videos.
 
 ## Output
 - `analytics/reports/<YYYY-MM-DD>-<id>.md`:

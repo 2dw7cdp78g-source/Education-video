@@ -19,6 +19,13 @@ channels have missed, and you make the case for each one.
 - Anniversaries in the next 1–3 months, new reports or court rulings, and questions people keep asking.
 - Stories with a clear question, a surprise, and something the viewer can take away.
 
+## Fit with the fixed format (`docs/FORMAT.md`)
+- Each idea must support the whole package: an 8–15 min documentary, 3–5 Shorts, TikTok, IG and FB pieces, and a
+  carousel with maps and a timeline.
+- Name its **series playlist**.
+- Name **the hidden reveal** that will be held back until late in the video.
+- Favour overlooked history that can build a community.
+
 ## Score every idea from 1 to 5 on
 - **Overlooked:** few good videos exist.
 - **Interest:** curiosity, surprise, emotional pull.
@@ -34,7 +41,9 @@ Add pitches to the top of `ideas/BACKLOG.md` under today's date:
 
 ```
 ### <Working title>  (long | Short | both)
-- Hook: one sentence a viewer would stop scrolling for
+- Hook: one sentence that opens a question without answering it (see `docs/FORMAT.md`)
+- The hidden reveal (held back until late in the video):
+- Series playlist:
 - Why now / why overlooked:
 - Key question the video answers:
 - 3–5 starting sources (links, with how reliable each is):
