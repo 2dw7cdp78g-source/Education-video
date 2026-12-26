@@ -224,7 +224,9 @@ the runtime.
 - **OPINION:** an interpretation, labelled as ours or attributed to whoever holds it;
 - **RECONSTRUCTION:** an AI reconstruction or illustration of what *may* have looked like;
 - **ESTIMATE:** a number estimated by an NGO, researchers or officials, spoken with who estimated it;
-- **LEGEND:** a traditional story, told as a story and never as history.
+- **LEGEND:** a traditional story, told as a story and never as history;
+- **ATTRIBUTED:** a claim reported by a named source and not independently verified, spoken with who says so and
+  shown with a source line.
 
 ### Script checklist (Storytelling checks before handing over; Fact-checking checks again)
 - [ ] The opening asks a global or human question, with no Myanmar terminology in the first sentence.
