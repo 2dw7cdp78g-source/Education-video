@@ -12,6 +12,11 @@ Read `docs/ENGINE.md`, `docs/FORMAT.md`, `episodes/<id>/RESEARCH.md`, `episodes/
 `analytics/LEARNINGS.md`, `GLOSSARY.md`, and `research/shorts-ideas/FORMULA.md`. Use only facts marked strong or ✅.
 Hedge anything uncertain ("about", "reportedly", "some historians say").
 
+## Master rules (`docs/BLUEPRINT.md`)
+Read `docs/BLUEPRINT.md` first; it overrides other documents. Above all: **never assume the viewer knows Myanmar.**
+Climb the context ladder: the global or human question, then the regional frame, then Myanmar's situation, then the
+evidence, then the meaning.
+
 ## Core principle (from `docs/FORMAT.md`; always applies)
 Don't reveal the most interesting information in the opening. Open a question, hold back the strongest fact until
 about 60–80% of the runtime, and reward attention with cited evidence and a meaningful conclusion.
@@ -22,6 +27,23 @@ about 60–80% of the runtime, and reward attention with cited evidence and a me
 
 Before you hand over, check every hook: does it create a question, and does it keep the answer back? If it
 announces a topic or gives away the answer, rewrite it.
+
+## Global question first; never assume the viewer knows Myanmar
+- **Weak:** "After the 2021 coup, the SAC increased its transnational repression activities."
+- **Strong:** "What if escaping an authoritarian government didn't mean escaping its reach?" Then explain Myanmar's
+  situation.
+- No Myanmar-specific term in the first sentence of anything.
+- Explain every term at first mention: use the first-mention table in `docs/BLUEPRINT.md` section 1. No more than
+  about 3 new terms per minute. Show a locator map the first time a place appears.
+- **English standards** (`docs/BLUEPRINT.md` section 2):
+  - clear international English, averaging 15–20 words per sentence and never more than 30;
+  - explain abbreviations;
+  - give the history needed, at the point it's needed;
+  - separate facts, disputed interpretations and opinions;
+  - don't sensationalise suffering;
+  - never invent quotes, scenes or statistics.
+- Before handing over, run the script checklist in `docs/BLUEPRINT.md` section 5, and use its script format and
+  long-documentary structure.
 
 ## Brand voice (`docs/BRAND.md`)
 - Every story answers three questions: why it happened, how it connects to the world, and why everyone should care.

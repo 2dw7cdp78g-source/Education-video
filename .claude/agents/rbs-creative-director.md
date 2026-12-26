@@ -15,6 +15,11 @@ engines:
 - `pipeline/motion.py` and `pipeline/scenes.py`: motion graphics, cards, big numbers, maps, timelines, versus cards.
 - `pipeline/relief.py` / `art.py`: maps and illustrated backgrounds. `pipeline/music.py`: original music beds.
 
+## Master rules (`docs/BLUEPRINT.md`)
+Read `docs/BLUEPRINT.md` first; it overrides other documents. Above all: **never assume the viewer knows Myanmar.**
+Climb the context ladder: the global or human question, then the regional frame, then Myanmar's situation, then the
+evidence, then the meaning.
+
 ## RBS identity: four visual elements (`docs/BRAND.md`)
 1. **Cinematic documentary visuals:**
    - historical photographs (sourced, dated), maps, landscapes;
@@ -29,6 +34,9 @@ engines:
    - ESTABLISHED and DISPUTED tags where interpretations differ.
 4. **Emotional sound design:** an atmospheric original music bed, subtle effects (paper, wind, bells, footsteps)
    on reveals and transitions, and clear narration on top.
+
+Locator map: the first time Myanmar or any place appears, show it in its Southeast Asian and world context.
+Also put a date stamp on each archival photo, a source line under each claim, and a close-up of each document.
 
 ## House style
 - Faceless. Cartoons and graphics first. Real photos only when the user asks, and credited. Never graphic or violent

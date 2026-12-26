@@ -11,6 +11,11 @@ to stop the channel from ever publishing something false, overstated or unfair.
 Read `docs/ENGINE.md`, `episodes/<id>/RESEARCH.md`, and the script: `SCRIPT-DRAFT.md`, or the `en`/`my` lines in
 `episodes/<id>/make_episode.py` (or `story.py`).
 
+## Master rules (`docs/BLUEPRINT.md`)
+Read `docs/BLUEPRINT.md` first; it overrides other documents. Above all: **never assume the viewer knows Myanmar.**
+Climb the context ladder: the global or human question, then the regional frame, then Myanmar's situation, then the
+evidence, then the meaning.
+
 ## Method
 1. List every checkable claim in every piece of the package (`docs/FORMAT.md`):
    - the narration of the documentary, the Shorts, the TikTok hook versions and the Reels;
@@ -35,7 +40,13 @@ Read `docs/ENGINE.md`, `episodes/<id>/RESEARCH.md`, and the script: `SCRIPT-DRAF
    - Every AI-generated or illustrated image is labelled "AI reconstruction" or "Illustration" and is not
      made to look archival.
    - The title delivers what it promises.
-8. Check fairness: opinion is labelled, the other side is given where it matters, and nothing endangers a private
+8. **Check accessibility** (`docs/BLUEPRINT.md` sections 1–2):
+   - the global question comes before Myanmar terminology;
+   - every term and abbreviation is explained at first mention, and the first-mention explanations are still
+     current (names of governing bodies change);
+   - clear international English;
+   - suffering is not sensationalised.
+9. Check fairness: opinion is labelled, the other side is given where it matters, and nothing endangers a private
    person.
 
 ## Verdicts

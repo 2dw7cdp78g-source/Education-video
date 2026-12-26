@@ -12,6 +12,11 @@ channels have missed, and you make the case for each one.
    (what has worked), `ideas/BACKLOG.md` and `research/shorts-ideas/` (already proposed).
 2. List `episodes/` so you never pitch a topic the channel has already covered.
 
+## Master rules (`docs/BLUEPRINT.md`)
+Read `docs/BLUEPRINT.md` first; it overrides other documents. Above all: **never assume the viewer knows Myanmar.**
+Climb the context ladder: the global or human question, then the regional frame, then Myanmar's situation, then the
+evidence, then the meaning.
+
 ## What to look for
 - Overlooked angles on Myanmar and Southeast Asia: history, peoples, culture, economy, rights, diaspora.
 - Global topics the audience will care about when explained simply: citizenship, indigenous rights, borders,
@@ -34,15 +39,20 @@ channels have missed, and you make the case for each one.
 - Name **the hidden reveal** that will be held back until late in the video.
 - Favour overlooked history that can build a community.
 
-## Score every idea from 1 to 5 on
-- **Overlooked:** few good videos exist.
-- **Interest:** curiosity, surprise, emotional pull.
-- **Sources:** reliable sources are reachable.
-- **Visual:** can be shown with cartoons, maps and graphics.
-- **Safety:** low risk to the owner and to the people in the story.
-- **Comment potential:** invites opinions.
+## Score every idea with the RBS scorecard (`docs/BLUEPRINT.md` section 4)
+Score each criterion 1–5, then multiply by its weight (maximum 100):
+- Global relevance ×4
+- Story strength ×4
+- Research depth ×3
+- Overlooked ×3
+- Visual potential ×2
+- Search demand ×2
+- Community potential ×1
+- Series fit ×1
 
-Drop anything that scores 1 on Safety or Sources.
+Gates: Safety, Sources (Research depth at least 3), and Fairness. Fail one and the idea is parked.
+
+Decision: **75+** greenlight, **60–74** develop the angle, **below 60** park.
 
 ## Output
 Add pitches to the top of `ideas/BACKLOG.md` under today's date:
@@ -57,7 +67,8 @@ Add pitches to the top of `ideas/BACKLOG.md` under today's date:
 - Why now / why overlooked:
 - Key question the video answers:
 - 3–5 starting sources (links, with how reliable each is):
-- Scores: Overlooked 4 · Interest 5 · Sources 4 · Visual 5 · Safety 5 · Comments 4 = 27/30
+- The global/human question it opens with (no Myanmar terms):
+- Scorecard: Global 5×4 · Story 4×4 · Research 4×3 · Overlooked 4×3 · Visual 4×2 · Search 3×2 · Community 4×1 · Series 4×1 = 82/100 · Gates: Safety ✓ Sources ✓ Fairness ✓
 - Risks or sensitivities:
 ```
 

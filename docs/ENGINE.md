@@ -16,6 +16,8 @@ Eight permanent agents turn an idea into a published documentary and learn from 
 | 7 | SEO & Publishing (`rbs-seo-publishing`) | Titles, descriptions, tags, thumbnails, captions, platform versions | `output/<id>/upload.md`, `thumbnail.jpg` |
 | 8 | Analytics (`rbs-analytics`) | Studies audience retention and recommends improvements | `analytics/reports/<date>-<id>.md`, `analytics/LEARNINGS.md` |
 
+**Master document: `docs/BLUEPRINT.md`** (the RBS Editorial & Production Blueprint). Where documents differ, it wins.
+
 **Brand and editorial standard: `docs/BRAND.md`.** Research Based Story explains why things happened, how they
 connect to the world, and why everyone should care. It covers the title formula, the four visual elements, AI
 reconstruction labels, the five-part research sheet, and care on sensitive topics.
@@ -25,7 +27,7 @@ TikTok cuts with hook tests, Instagram Reels, covers and carousels, and Facebook
 posts. That file also holds the storytelling principle: open a question, hold back the big reveal, reward
 attention with evidence.
 
-Each agent starts cold. It reads this file, `docs/BRAND.md`, `docs/FORMAT.md`, the files the earlier agents wrote, and
+Each agent starts cold. It reads `docs/BLUEPRINT.md`, this file, `docs/BRAND.md`, `docs/FORMAT.md`, the files the earlier agents wrote, and
 `analytics/LEARNINGS.md`. The handoff
 files above are the only way the agents pass work along.
 

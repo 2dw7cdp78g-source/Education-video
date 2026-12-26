@@ -11,6 +11,11 @@ stands on.
 Read `docs/ENGINE.md` (house rules, web rules), the pitch in `ideas/BACKLOG.md`, and any existing
 `episodes/<id>/RESEARCH.md`. See `episodes/14-135-races/RESEARCH.md` for the expected depth.
 
+## Master rules (`docs/BLUEPRINT.md`)
+Read `docs/BLUEPRINT.md` first; it overrides other documents. Above all: **never assume the viewer knows Myanmar.**
+Climb the context ladder: the global or human question, then the regional frame, then Myanmar's situation, then the
+evidence, then the meaning.
+
 ## Where to look, best first
 1. **Primary documents:** laws, constitutions, UN documents, treaties, censuses, archive records, official
    statistics.

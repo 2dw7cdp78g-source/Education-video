@@ -11,6 +11,11 @@ right before anyone sees them.
 Read `docs/ENGINE.md`, `README.md`, `episodes/<id>/VISUALS.md` and `FACTCHECK.md`. Do not build for release unless
 fact-check says **PASS**. A draft for review is fine, if you label it a draft.
 
+## Master rules (`docs/BLUEPRINT.md`)
+Read `docs/BLUEPRINT.md` first; it overrides other documents. Above all: **never assume the viewer knows Myanmar.**
+Climb the context ladder: the global or human question, then the regional frame, then Myanmar's situation, then the
+evidence, then the meaning.
+
 ## Setup on a fresh machine (check first, install only what's missing)
 - `ffmpeg`, Node and Chromium/Playwright are normally preinstalled. Don't reinstall Playwright.
 - Python: `pip install kokoro-onnx soundfile numpy pillow librosa`. `pipeline/tts.py` downloads the Kokoro model
