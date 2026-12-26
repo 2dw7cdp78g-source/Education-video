@@ -262,6 +262,11 @@ The four recognisable RBS elements:
   - never shown in a way that suggests it's an archival photograph.
 - **No graphic images** of violence or of victims. Use symbols, maps, documents and words instead.
 - **Cover, thumbnail and first carousel slide** share one design per topic.
+- **Copyright protection: mandatory on every video, on every platform.** Every video carries the RBS logo
+  (top-right) and the faint RBS watermark in the centre of every frame. That's the ghost logo at 16% opacity, under
+  the subtitles (`pipeline/channel.json` → `watermark`). The build refuses to run without them. Never remove,
+  crop or weaken them for any platform version.
+  - Carousels, covers and photo stories carry a small RBS mark too.
 
 ---
 
@@ -344,6 +349,8 @@ places or events appears.
 - [ ] The title follows the formula and delivers its promise.
 - [ ] AI-voice disclosure, and the synthetic-content answer is correct.
 - [ ] The Burmese subtitles are correct and readable.
+- [ ] The RBS logo and the centre watermark are visible in every video file, and the small RBS mark is on every
+  image.
 - [ ] The playlist and the end-screen link are set.
 
 ---

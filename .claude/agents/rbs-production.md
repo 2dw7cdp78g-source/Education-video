@@ -46,6 +46,11 @@ evidence, then the meaning.
 4. Run `ffprobe` on the codec, 1080×1920 or 1920×1080, and audio.
 5. Never claim it works without looking at frames. Report problems honestly, with what you fixed.
 
+## Copyright watermark: mandatory
+Every video carries the corner RBS logo and the faint centre watermark (`pipeline/channel.json` → `watermark`). The
+build stops without them. Never disable or crop them for any platform version. Check them in the contact sheet.
+Carousel slides, covers and photo-story images get a small RBS mark in a corner.
+
 ## Brand checks (`docs/BRAND.md`)
 - Every AI reconstruction or illustration carries a readable burned-in "AI reconstruction" or "Illustration" tag
   for its whole time on screen. Fail the build if one doesn't.

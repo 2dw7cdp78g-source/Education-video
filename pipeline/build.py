@@ -519,6 +519,10 @@ def assemble(seg_files, audio, ass, out, fast, audio_filter=None):
     vf = f"ass={ass}:fontsdir={HERE / 'fonts'}"
     logo = CHANNEL.get("logo")
     wm = CHANNEL.get("watermark") or {}
+    # The RBS watermark is mandatory on every video (copyright protection against re-uploads): refuse to build without it
+    if not (wm.get("file") and (HERE / wm["file"]).exists() and logo and (HERE / logo).exists()):
+        raise SystemExit("RBS watermark or logo missing: every video must carry the corner logo and the centre watermark "
+                         "(pipeline/channel.json 'logo' and 'watermark', files in pipeline/assets/).")
     if logo and (HERE / logo).exists():
         # channel logo, small, top-right corner, on every frame
         vertical = "short" in out.name

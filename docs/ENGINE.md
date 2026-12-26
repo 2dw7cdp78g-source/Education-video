@@ -42,7 +42,8 @@ pacing) and Creative Director (visuals).
 - **Format:** faceless, narrated documentaries and Shorts. English AI narration, with English and Burmese subtitles.
   YouTube, TikTok, Facebook and Instagram.
 - **Byline:** Maung Yel Hkawng (Myanmar Community Researcher). The RBS logo goes top-right, and a faint RBS watermark
-  in the middle of every frame (`pipeline/channel.json` → `watermark`).
+  in the middle of every frame (`pipeline/channel.json` → `watermark`). The watermark is **mandatory on every video**,
+  to protect against re-uploads, and the build refuses to run without it.
 - **Tone:** calm, explanatory, fair. Strategy and safety checklist: `PLAN.md`. Burmese terms: `GLOSSARY.md`.
 
 ## House rules (every agent)
