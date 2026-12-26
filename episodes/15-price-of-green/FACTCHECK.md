@@ -640,3 +640,64 @@ or KDNG images are used ✅.
   Merchants" (search).
 - *Nature* news d41586-021-01740-2 (2021); Open Development Mekong repost (search).
 - Rapaport, TheValue, Tatler Asia: Christie's Hong Kong, 26 May 2026 jadeite necklace HK$200.2m (search).
+
+---
+
+# Re-check after the final-pass fixes
+
+Fact-checking agent · 26 Dec 2026 · input: `SCRIPT-DRAFT.md` at commit 4ef7fd9, its "Handoff… (re-check after the
+final pass)" table, and `git diff 3b41231 4ef7fd9`. Only the changed lines were checked, against §B and §E above.
+
+**Fixes B1–B17: all applied as specified ✅.** I read each changed line in the script itself, not only in the
+handoff table:
+- Documentary scenes 5, 12, 13, 33, 42, 49, 51, 64, 71, 78, 89, 92, 93a, 94 and 100: English, *say*, on-screen text,
+  tags and source lines.
+- Short 4 payoff; TikTok T3; hook C; alternate title 3; IG Reel line 11 (the narration block and its table); carousel
+  slide 5; FB photo 6.
+- No uses of "most valuable green stone" remain. The IG cover line also uses "world's finest jade" ✅.
+
+**The deliberate deviations are accepted:**
+- **Scene 83:** ထောက်ပံ့နိုင်ခဲ့မှာပါ ("would have been able to fund") keeps the hypothetical, closer to the English
+  than my suggestion ✅.
+- **Scene 13:** အများအပြားကို matches "much of it" better than my အများစုကို ✅.
+- **Scene 100:** the reordered Burmese ("told Global Witness that this trade is Myanmar's 'big state secret'") keeps
+  the speaker, the recipient and the phrase ✅.
+- **Phrase breaks in 18, 20, 33, 78, 89, 93a and T3:** meaning unchanged ✅.
+- **Scene 27:** "a market town on the road to China" (D2) ✅. Mogaung lies on the Hpakant–Bhamo–Yunnan route
+  (bearing 119°).
+- **The ATTRIBUTED tag (BLUEPRINT §5):** the definition is sound, and it is now used on scenes 49 and 89 ✅. The
+  BLUEPRINT §1 government row has the corrected wording too ✅.
+
+**Burmese flags E1–E5 and E7 are applied ✅:**
+- E1 (scene 20 now says jadeite);
+- E2 (scenes 30, 46 and 101: အများအပြား);
+- E3 (scene 18 keeps "help explain");
+- E4 (scene 83 hypothetical);
+- E5 (scenes 70 and 92 use reported speech, with no quotation marks);
+- E7 (ကုလသမဂ္ဂ လူ့အခွင့်အရေး အရာရှိတွေ; the owner still confirms the term).
+
+**Mechanical re-run** (`python3 -I`, 163 subtitle cells):
+- every ။ count equals the English sentence count;
+- no brackets and no dashes in any subtitle;
+- Latin letters appear only in the allowed names;
+- every number matches, apart from the intended unit conversions (1700s = ၁၈ ရာစု; ၄ သိန်း / ၃ သိန်း; "two percent"
+  written out in the English).
+
+The only bracket and dash hits are in the pronunciation and handoff tables, which are not subtitles.
+
+**One on-screen wording correction, not blocking.** The quote-card notes in scenes 70 and 92 say "translated from
+English report" on a card that shows the English quote, which reads oddly. Suggested:
+- **Scene 70:** "Reported remark, translated (English as published by The Irrawaddy and the BBC)". The minister
+  spoke Burmese, so the English quote is the translation.
+- **Scene 92:** "As reported in English by The Irrawaddy, 5 Apr 2022". The Burmese subtitle is a translation of this
+  English report.
+
+The Creative Director or Production can carry this into `VISUALS.md`. It is not a claim and not narration.
+
+**Still open (unchanged from §D3):**
+- re-check scenes 93 and 93a and the MGE sanctions status in the week of script lock;
+- the §H items left to the Creative Director and the owner (Hansard text verbatim, scene 54 source line, scene 69
+  citation).
+
+**Verdict: PASS.** No ❌ remains, and no ⚠️ claim is left in the narration without a hedge. The script can go into
+`make_episode.py`, subject to the script-lock re-check above.
