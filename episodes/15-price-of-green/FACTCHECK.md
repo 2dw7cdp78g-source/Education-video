@@ -252,3 +252,391 @@ Conditions:
 - Al Jazeera, The Star (AP), Anadolu, Outlook India (Mar–Apr 2026: parliament and president)
 - Wikipedia (`action=raw`) for coordinates and Mindon's reign: Hpakant, Mandalay, Myitkyina, Mogaung, Mindon Min
 - Global Witness 2015 local copy (Research's source; re-read to confirm quotes and page numbers)
+
+---
+
+# Final script pass (production gate)
+
+Fact-checking agent (`rbs-fact-check`) · 26 Dec 2026 · input: `SCRIPT-DRAFT.md` (English approved by the owner on
+26 Dec 2026, Burmese written). `VISUALS.md` does not exist yet, so the image check covers every file named in the
+script and in RESEARCH's visual table.
+
+**Scope.** Every line of the package:
+- the documentary narration, its on-screen text and evidence tags (scenes 1–104, including 93a);
+- Shorts 1–4, the TikTok hooks and body, the IG and FB Reels;
+- the carousel, the FB photo-story captions, the discussion post and the titles;
+- the Burmese for every narrated line.
+
+**Method.**
+- I re-read the earlier verdicts (§1–§5 above) and compared each script line with its script-safe wording.
+- New claims and new wordings were checked against sources independent of Research where reachable:
+  - en.wikipedia.org (`action=raw`) and the Commons API;
+  - the local Global Witness 2015 text and the Burma Library copy of The Irrawaddy (5 Apr 2022);
+  - web-search summaries, marked "(search)".
+- abc.net.au, hrw.org, un.org and state.gov could not be opened directly; those items rest on search summaries from
+  two or more unrelated outlets.
+- The Commons API returned HTTP 429 four times. Each time I waited for the Retry-After period, and every file was
+  then read.
+
+## A. Verdict
+
+**FAIL for production, as the draft stands.** The fixes need no new research: apply the exact replacements in §B,
+and the package passes.
+
+Why it fails:
+- **One ❌ remains (B1):** the Sentinel-2 image is dated "July 2020" on screen and in photo caption 6. Commons says it
+  was captured on **3 August 2020**.
+- **Eleven narrated lines carry an unhedged or overstated ⚠️:** scenes 33, 49, 51, 78, 89, 92, 93a and 100, the
+  Short 4 payoff, TikTok hook T3 and IG Reel line 11.
+- **Four more required fixes** are in on-screen text, a caption or the narration: the scene 12 specimen label,
+  scenes 13, 71 and 94, and carousel slide 5.
+
+**Re-check after the fixes.** The Storytelling agent applies the fixes in English and Burmese. Then I re-check only
+the changed lines (ENGINE: "fact-check again after any script change"). If they match §B, the verdict becomes PASS
+with no further full pass.
+
+## B. Required fixes (exact wording)
+
+Most of the Burmese in the right-hand column is suggested wording only. The owner should check it. The Storytelling
+agent must re-measure each phrase (≤ 2,000 px) and keep the sentence count (။) equal to the English.
+
+| # | Scene | Now | Replace with | Burmese (suggested; owner to check) | Why |
+|---|---|---|---|---|---|
+| B1 | 5, 42, 64 (on screen); FB photo 6 (caption) | "Sentinel-2 satellite image, July 2020"; "Sentinel-2 image, 2020"; photo 6 "…July 2020" | On screen: "Sentinel-2 satellite image, 3 August 2020 · Contains modified Copernicus Sentinel data 2020". Photo 6: "Satellite image of the landslide site near Hpakant, 3 August 2020, the first cloud-free view after the 2 July collapse (European Union, 'Contains modified Copernicus Sentinel data 2020')". | (on screen only) | ❌ Commons file description (ESA): "captured by one of the Copernicus Sentinel-2 satellites on 3 August". |
+| B2 | 12 (on screen) | St. John "chromian jade" specimen beside the narration about imperial jade, with the "Cr · chromium" tile | Use a polished green jadeite for scene 12, such as the Burke Museum cabochon already used in scene 1. If the St. John photo stays, caption it "Chromium-rich jade rock (maw sit sit), Kachin State · not imperial jade". | (on screen only) | ⚠️ The Commons description calls it "chromian jade (maw sit sit), a complex metamorphic rock". That is a different material from imperial jadeite, so the pairing would mislead. |
+| B3 | 13 | "…much of it carried from the far west of the country." | "…much of it carried from the far west of today's China." | ဒါပေမဲ့ တရုတ် သမိုင်းရဲ့ အများစုမှာ \| အမြတ်နိုးဆုံး ကျောက်က \| အဖြူရောင် nephrite ဖြစ်ပြီး \| အများစုကို ဒီနေ့ တရုတ်ရဲ့ \| အနောက်ဘက် အစွန်ကနေ \| သယ်လာခဲ့တာပါ။ | ⚠️ Khotan (Hotan) was not part of China for much of that history; jade came from it partly as tribute (F07). |
+| B4 | 33 (narration and on screen) | "…some jade sold for as much as 2.9 million dollars a kilo." On screen "up to US$2.9 million per kg". | "It found that at the government's 2014 sale, some jade sold for almost 2.9 million dollars a kilo." *say:* "…for almost two point nine million dollars a kilo." On screen: "up to US$2.89 million per kg". | အစိုးရရဲ့ ၂၀၁၄ ရောင်းပွဲမှာ \| ကျောက်စိမ်း တချို့ကို \| တစ်ကီလိုကို ဒေါ်လာ ၂.၉ သန်းနီးပါးအထိ \| ရောင်းခဲ့တယ်လို့ \| အဲဒီအဖွဲ့က တွေ့ရှိခဲ့ပါတယ်။ | ⚠️ GW p.26 says US$2.89m. "As much as 2.9" rounds a maximum up (BLUEPRINT §3: "No rounding up"). My own FC 5 wording was loose, and this corrects it. |
+| B5 | 49 | "…one jade market alone sold 1.6 billion yuan of jade through livestreams in 2018." | "…one jade market alone reported selling 1.6 billion yuan of jade through livestreams in 2018." Tag: ATTRIBUTED, not ESTABLISHED. Source line: "Xinhua, 17 Jan 2020, citing the market's manager". | …\| ကျောက်စိမ်းဈေး တစ်ခုတည်းကပဲ \| ၂၀၁၈ မှာ \| အွန်လိုင်း တိုက်ရိုက်ထုတ်လွှင့်ပြီး \| ယွမ် ၁.၆ ဘီလီယံဖိုး \| ရောင်းခဲ့တယ်လို့ ဆိုပါတယ်။ | ⚠️ Single source: the market manager, quoted by Xinhua. BLUEPRINT §3: "Single source: say who says so." |
+| B6 | 51 (and Short 4) | "The United States banned Burmese jade in 2008, even when it came through other countries, and lifted the ban in 2016." | "The United States banned imports from Burma in 2003, extended the ban in 2008 to Burmese jade that came through other countries, and lifted it in 2016." *say:* "…in two thousand three, … in two thousand eight … in twenty sixteen." On screen: add a first card "2003 · Burmese Freedom and Democracy Act: import ban". | အမေရိကန်က ၂၀၀၃ မှာ \| မြန်မာက ကုန်ပစ္စည်း တင်သွင်းမှုကို \| ပိတ်ပင်ခဲ့ပြီး \| ၂၀၀၈ မှာ တခြား နိုင်ငံတွေကနေ \| ဖြတ်လာတဲ့ မြန်မာ ကျောက်စိမ်းကိုပါ \| ပိတ်ပင်မှု တိုးချဲ့ခဲ့ကာ \| ၂၀၁၆ မှာ \| ရုပ်သိမ်းခဲ့ပါတယ်။ | ⚠️ The 2003 BFDA already banned Burmese goods, including gems shipped directly. The 2008 JADE Act closed the third-country loophole (HRW, "US: Burma gem ban strengthened", 29 Jul 2008; PBS *Antiques Roadshow*; GIA JADE Act FAQ (search); W-JADEACT: "via third party countries"). |
+| B7 | 71 | "Aung San Suu Kyi, then the head of the elected government, blamed unemployment." | "Aung San Suu Kyi, then the leader of the elected government, blamed unemployment." | (unchanged: the Burmese already says ခေါင်းဆောင်, "leader") | ⚠️ She was State Counsellor, the de facto leader (W-2020: "then de facto leader"). Constitutionally, the head of government was President Win Myint. |
+| B8 | 78 | "Some reports say most analysts think that figure is too high, while one of the Harvard researchers called it 'possible though not certain'." | "Global Witness itself says its figures are only estimates, and one of the Harvard researchers called this one 'possible though not certain'." Keep the DISPUTED tag. Source lines: "Global Witness 2015, p.26 ('All of these estimates are just that – estimates')" · "David Dapice, Harvard Ash Center, via AP, Oct 2015". | Global Witness ကိုယ်တိုင်က \| သူတို့ ကိန်းဂဏန်းတွေဟာ \| ခန့်မှန်းချက်တွေသာ ဖြစ်တယ်လို့ ဆိုပြီး \| ဟားဗတ် သုတေသီ တစ်ဦးကတော့ \| ဒီကိန်းဂဏန်းကို \| “ဖြစ်နိုင်ပေမဲ့ မသေချာဘူး” လို့ \| ပြောခဲ့ပါတယ်။ | ⚠️ "Most analysts" rests on one search summary (GIA News), with the analysts unnamed. W-JTM's "unsubstantiated" has no source. A fresh search (26 Dec) found no named critic. BLUEPRINT §2 avoids "some people say…" with no source. The range on screen (official US$3.5bn, Harvard US$8bn) still shows the dispute. |
+| B9 | 89 | "But the scale is not equal: for decades, companies linked to the military held most of the licensed mining." Tag ESTABLISHED. | "But the scale is not equal: Global Witness found that the state's gem company and military-owned companies held stakes in most of the large jade mines." Tag: ATTRIBUTED. Source line: "Global Witness 2015, p.27 · UN Fact-Finding Mission 2019". | ဒါပေမဲ့ အတိုင်းအတာချင်း မတူပါဘူး၊ \| ကြီးမားတဲ့ ကျောက်စိမ်းမိုင်း အများစုမှာ \| နိုင်ငံပိုင် ကျောက်မျက် ကုမ္ပဏီနဲ့ \| စစ်တပ်ပိုင် ကုမ္ပဏီတွေက \| အစုရှယ်ယာ ပါဝင်ခဲ့တယ်လို့ \| Global Witness က တွေ့ရှိခဲ့ပါတယ်။ | ⚠️ GW p.27 (re-read) says that MGE "and army companies like Myanma Economic Holdings Limited have stakes in the majority of large jade mines". That is a single NGO source, and narrower than "companies linked to the military held most of the licensed mining". The proportion point (C7) survives. |
+| B10 | 92 | "The Kachin army said the real aim was to cut off its income, and warned that the order 'will only hurt the people'." | "The Kachin army said the order was aimed at its funding, and warned that it 'will only hurt the people'." *say:* "The Kuh-chin army said the order was aimed at its funding, and warned that it will only hurt the people." On the quote card: "translated, if spoken in Burmese" only if production confirms the language; otherwise "The Irrawaddy, 5 Apr 2022". | KIA ကတော့ ဒီအမိန့်က \| သူတို့ ရန်ပုံငွေကို \| ပစ်မှတ်ထားတာပါလို့ ပြောပြီး \| ပြည်သူတွေကိုပဲ \| ထိခိုက်စေမှာပါလို့ \| သတိပေးခဲ့ပါတယ်။ | ⚠️ The Irrawaddy (re-read) says the order was issued "with the aim of putting pressure on the KIA, according to Colonel Naw Bu". Headline: "…Jade Mining Ban Targets Resistance Funding, KIA Says". "Cut the cash flow" was said by a *political analyst*, not the KIA. The quote fragment is verbatim ✅. My own FC 23 wording was looser than the source, and this corrects it. |
+| B11 | 93a | "…elections that the UN, Human Rights Watch and the US State Department had said would be neither free nor fair." | "In 2025 and 2026, the military held elections that UN human rights officials and Human Rights Watch had said beforehand could not be free or fair." The second sentence is unchanged. *say:* "…that U.N. human rights officials and Human Rights Watch had said beforehand could not be free or fair." Source line: "UN Special Rapporteur Tom Andrews · UN High Commissioner Volker Türk · Human Rights Watch, Oct–Nov 2025". | ၂၀၂၅ နဲ့ ၂၀၂၆ မှာ \| စစ်တပ်က ရွေးကောက်ပွဲ ကျင်းပခဲ့ပြီး \| အဲဒီ ရွေးကောက်ပွဲတွေဟာ \| လွတ်လပ်မှုလည်း ရှိနိုင်မှာ မဟုတ်၊ \| တရားမျှတမှုလည်း ရှိနိုင်မှာ မဟုတ်ဘူးလို့ \| ကုလသမဂ္ဂ လူ့အခွင့်အရေး \| အရာရှိတွေနဲ့ \| Human Rights Watch က \| ကြိုပြီး ပြောခဲ့ကြပါတယ်။ \| (second sentence unchanged) | ⚠️ See §D1. "Had said beforehand" is right. But the UN voices are its human rights officials, not "the UN" as a body. The only State Department statements found are from 2022–23 (a US official to AFP, Jun 2022; US and Germany, Mar 2023), and in Jan 2026 the department was "muted" (Reuters, search). HRW said it before the vote, in Oct and Nov 2025 ✅. |
+| B12 | 94 | "Even the source of that official figure is gone." | "Even the system that produced that official figure has stopped." | အဲဒီ တရားဝင် ကိန်းဂဏန်းကို \| ထုတ်ပေးခဲ့တဲ့ စနစ်တောင် \| ရပ်သွားပါပြီ။ | ⚠️ The MEITI reports still exist (EITI and NRGI host them). What ended is the reporting process (suspended in 2021, delisted in 2024). "Gone" invites a false reading. |
+| B13 | 100 | "Global Witness called the jade trade Myanmar's 'big state secret'." | "A jade businessman described the trade to Global Witness as Myanmar's 'big state secret'." On screen: "Report title: Jade: Myanmar's 'Big State Secret' (Global Witness, 2015)". The second sentence is unchanged and stays tagged OPINION. | ကျောက်စိမ်း စီးပွားရေးသမား တစ်ဦးက \| ဒီ ကုန်သွယ်မှုကို \| မြန်မာ့ “နိုင်ငံတော် လျှို့ဝှက်ချက်ကြီး” လို့ \| Global Witness ကို ပြောခဲ့ပါတယ်။ | ⚠️ GW2015 (re-read): "Described as Myanmar's 'big state secret'…"², where endnote 2 is "Global Witness interview with jade businessman; 2014". GW quoted the phrase; it did not coin it. |
+| B14 | Short 4 payoff | "Analysts point out that sanctions can hit the state company, but not stones that cross the border without a record." | "In our view, sanctions can hit the state company, but not stones that cross the border without a record." Tag: OPINION. | ကျွန်တော်တို့ အမြင်မှာတော့ \| ပိတ်ဆို့မှုတွေက \| နိုင်ငံပိုင် ကုမ္ပဏီကို \| ထိခိုက်နိုင်ပေမဲ့ \| မှတ်တမ်းမဲ့ နယ်စပ်ဖြတ်တဲ့ \| ကျောက်တွေကိုတော့ \| မထိနိုင်ပါဘူး။ | ⚠️ This is RESEARCH's own synthesis (C8). No named analyst says it in these words. Egreteau 2011 is about Chinese demand under the 2008 regime; JFM 2021 is about the missing US import ban. |
+| B15 | TikTok T3 (and hook C, if ever used) | "There's a place where mountains disappear in days." | "There's a place where, one jade businessman says, mountains disappear in days." Keep the source line. | ကျောက်စိမ်း စီးပွားရေးသမား တစ်ဦးရဲ့ \| ပြောစကားအရ \| တောင်တွေ ရက်ပိုင်းအတွင်း \| ပျောက်သွားတဲ့ \| နေရာ တစ်ခု ရှိပါတယ်။ | ⚠️ A single anonymous quote (FC 12b) is spoken as fact. The documentary attributes it (scene 41); the hook must too. |
+| B16 | IG Reel line 11 (and alternate title 3, if ever used) | "…the world's most valuable green stone?" | "So who really benefits from the world's finest jade?" Alternate title 3: "The World's Finest Jade, and Who Really Profits From It". | ဒါဆို ကမ္ဘာ့ အကောင်းဆုံး \| ကျောက်စိမ်းကနေ \| တကယ် အကျိုးခံစားရသူက \| ဘယ်သူလဲ။ | ⚠️ An unverified superlative. Green diamonds and top emeralds can be worth far more per carat, and no source ranks jadeite first among green stones. |
+| B17 | Carousel slide 5 | "**1885** Britain takes over the jade quarries · **1962** the army nationalises gem mining" | "**1885** Britain conquers upper Burma, then takes over the jade quarries · **1962** army coup; gem mining is later nationalised" | (not translated at this stage) | ⚠️ Hansard: the quarries were leased "when Britain first occupied", recorded in 1887. The year of nationalisation is not verified (FC 10c, 10e). |
+
+## C. Claims table (final script)
+
+"FC n" means the research-stage row above. "(search)" means a web-search summary. "Re-read" means I opened the local
+copy myself in this pass.
+
+| # | Line (scene) | Claim | Verdict | Independent source | Suggested fix |
+|---|---|---|---|---|---|
+| 1 | Doc 1 | China's luxury market wants this stone | ✅ | FC 18a, 25c (customs; Chinese state media) | — |
+| 2 | Doc 2 | Necklace, April 2014, Hong Kong, US$27.4m, world record for jade jewellery | ✅ | FC 4; record still standing: Christie's HK, 26 May 2026, a jadeite necklace at HK$200.2m < HK$214m (Rapaport, TheValue, Tatler Asia; search) | — |
+| 3 | Doc 2 (image) | Christie's HK preview, Nov 2018, captioned "not the 2014 sale" | ✅ | Commons: WiOOlcuielld, CC BY-SA 4.0, 26 Nov 2018 | Production: confirm the frame shows jadeite; credit the author (§F) |
+| 4 | Doc 3–4 | Pickers dig mine waste by hand for stones the machines missed | ✅ | FC 14b, 16a | — |
+| 5 | Doc 5 | Whole hills have been dug away | ✅ | FC 12a | — |
+| 6 | Doc 5, 42, 64; photo 6 | Sentinel-2 image dated "July 2020" | ❌ | Commons/ESA description: captured 3 Aug 2020 | B1 |
+| 7 | Doc 8 | One number from official records that experts still argue about | ✅ | FC 20a (MEITI; "under 2%" is disputed) | — |
+| 8 | Doc 9–11 | "Jade" is two stones; jadeite rarer and harder; the necklace is jadeite | ✅ | FC 1a, 4 | — |
+| 9 | Doc 12 | Imperial jade's green comes from chromium | ✅ | FC 2 | — |
+| 10 | Doc 12 (image) | Chromian specimen shown with the imperial-jade line | ⚠️ | Commons: "chromian jade (maw sit sit)" | B2 |
+| 11 | Doc 13 | Most prized jade was white nephrite, from "the far west of the country" | ⚠️ | F07 (Khotan tribute) | B3 |
+| 12 | Doc 14 | In the 1700s, from the south-west, from a neighbouring kingdom | ✅ | FC 3a | — |
+| 13 | Doc 15 | *fei cui* = kingfisher | ✅ | FC 3d | — |
+| 14 | Doc 16 | A fashion at the court of China's last imperial dynasty by the end of the 1700s | ✅ | FC 3a, 3b; arrow vase described on Commons as "jadeite, China, 1700s (Qing dynasty), British Museum" | — |
+| 15 | Doc 17 | Fashionable only about 250–300 years ago | ✅ | FC §4 (4) | — |
+| 16 | Doc 20 | Jadeite is found in a few places; most of the finest comes from northern Myanmar | ✅ | FC 1b | Burmese flag E1 |
+| 17 | Doc 21 | Myanmar / Burma first mention | ✅ | BLUEPRINT §1 | — |
+| 18 | Doc 22 | Kachin State is the northernmost region and borders China; the Kachin are related peoples, most of them Christian | ✅ | FC 6d; F84 | — |
+| 19 | Doc 23 | Hpakant in the western hills, heart of the industry; on screen "≈400 km" | ✅ | FC 6c; Hpakant 96.31°E against Myitkyina 97.4°E (computed) | — |
+| 20 | Doc 24 | Legend written down by a British official in 1888 | ✅ | FC 7 | — |
+| 21 | Doc 25–26 | Dealers' war-for-jade claim; historians find no evidence; 1760s war over the border states | ✅ | FC 9a | — |
+| 22 | Doc 27 | For centuries jade passed through a "market town nearby", where Burmese rulers taxed it | ✅ | FC 8a; Hansard 1887 (historic Hansard, search); distance 72 km, bearing 119° (computed) | §D2 (optional wording) |
+| 23 | Doc 28 | Mule caravans into China | ✅ | FC 8a; labelled AI reconstruction | — |
+| 24 | Doc 29 | After Britain conquered upper Burma in 1885, its officials took over the quarries and leased them | ✅ | Historic Hansard HC Deb 23 Aug 1887 cc1520-1: quarries in the Mogaung District "leased to two lessees for 60,000 rupees" when Britain first occupied (search) | Copy the on-screen line from the historic Hansard page; §H |
+| 25 | Doc 30 | After the 1962 coup, gem mining nationalised; much of the trade went underground | ✅ | FC 10c | — |
+| 26 | Doc 31 | State auctions since the mid-1960s | ✅ | FC 10d | — |
+| 27 | Doc 32 | Global Witness, a British research and campaign group | ✅ | FC §3 | — |
+| 28 | Doc 33 | "As much as 2.9 million dollars a kilo" | ⚠️ | GW2015 p.26: US$2.89m | B4 |
+| 29 | Doc 35–37 | KIA since 1961, fighting on and off; jade its main source of money | ✅ | FC 11a, 11b; Irrawaddy 2022 (re-read): "Jade is the main source of income for the KIA" | — |
+| 30 | Doc 38 | 1994 ceasefire; Global Witness believes losing the mines was a key reason | ✅ | FC 11c, 11d (attributed) | — |
+| 31 | Doc 39 | Concessions to companies, many linked to the military | ✅ | FC 11d; GW p.87 | — |
+| 32 | Doc 40–41 | Machines and waste heaps; "Now jade mountains disappear in just a few days" | ✅ | FC 12a, 12b | — |
+| 33 | Doc 42 | Craters, polluted lakes and streams, felled forests | ✅ | GW2015 p.9 (F109); NPR 2020 | Visual note §H |
+| 34 | Doc 43–44 | 21 Nov 2015: more than 100 killed, many more missing; not the deadliest | ✅ | FC 13a, 13b | — |
+| 35 | Doc 46 | Much of the demand comes from China | ✅ | FC 22d | Burmese flag E2 |
+| 36 | Doc 47 | Customs: about US$12bn of jade and gems, 2014 | ✅ | FC 18a | — |
+| 37 | Doc 48 | Chinese state media: about nine-tenths from Myanmar | ✅ (attributed) | FC 25c | Don't cut scene 48: it carries the title's "depends on" (§G) |
+| 38 | Doc 49 | One Ruili market sold 1.6bn yuan by livestream in 2018 | ⚠️ | Xinhua 2020 only (FC 25a) | B5 |
+| 39 | Doc 50 | Shoppers, traders, companies and the state play different roles | ✅ | C6 | — |
+| 40 | Doc 51 | US banned Burmese jade "in 2008" | ⚠️ | HRW 29 Jul 2008; PBS; GIA FAQ (search): ban since 2003, extended in 2008 | B6 |
+| 41 | Doc 51 | Ban lifted in 2016 | ✅ | FC 22b | — |
+| 42 | Doc 52 | Feb 2021 coup | ✅ | BLUEPRINT §1 | — |
+| 43 | Doc 53 | US, UK and EU sanctioned MGE within months | ✅ | FC 22c; UK FCDO release 17 May 2021 (re-read, Burma Library); W-MGE (2026 fetch) | — |
+| 44 | Doc 54 | China, the biggest buyer, never joined | ✅ | FC 22d | Add "Justice For Myanmar 2021" to the source line (§H) |
+| 45 | Doc 55–56 | China recorded under a third of Myanmar's declared weight (GW comparison) | ✅ (attributed) | FC 18b | — |
+| 46 | Doc 57 | Part of the gap may be storage; insiders: perhaps 50–80% smuggled | ✅ (attributed, DISPUTED) | FC 18b, 18c | — |
+| 47 | Doc 59 | Independent pickers "known locally as 'the unwashed'" | ✅ | FC 16b | — |
+| 48 | Doc 60 | Government up to 400,000; journalists about 300,000 | ✅ | FC 16a | — |
+| 49 | Doc 61 | Most are migrants from other parts of Myanmar | ✅ | F80; FC 14b | — |
+| 50 | Doc 62 | Heroin and methamphetamine widespread, "many reports say"; some link it to pain | ✅ | FC 17a | — |
+| 51 | Doc 63–65 | 2 Jul 2020, Wai Khar; at least 170 dead, most of them pickers | ✅ | FC 14a, 14b; ESA caption ("at least 162", first reports) | — |
+| 52 | Doc 66 | Heavy rain before; authorities warned the day before; early reports blamed rain | ✅ | W-2020 (BBC 2 Jul 2020: "The day before the landslide, authorities issued a warning"); Reuters; ESA caption ("triggered by heavy rain") | — |
+| 53 | Doc 67–68 | Satellite study: rain normal or lighter; walls too steep; slope moving for months | ✅ | FC 14c; citation confirmed: Lin et al., *ISPRS J. Photogramm. Remote Sens.* 177: 291–305 (1 Jul 2021), doi 10.1016/j.isprsjprs.2021.05.015 | — |
+| 54 | Doc 69 | *Nature* headline "…caused by poor planning, say data sleuths" | ✅ | Nature news d41586-021-01740-2; Open Development Mekong repost (search) | On screen: "Nature (news), 29 June 2021", not "Nature 595" (volume not seen) |
+| 55 | Doc 70 | Minister leading the inquiry: "because of their greed"; angered miners | ✅ | FC 15b; W-2020 (BBC) | Burmese flag E5 |
+| 56 | Doc 71 | Suu Kyi "then the head of the elected government" | ⚠️ | W-2020: "then de facto leader" | B7 |
+| 57 | Doc 72 | BBC: compensation only if a body was found | ✅ (attributed) | FC 15a | — |
+| 58 | Doc 75 | Official 2014 auction sales about US$3.5bn | ✅ | FC 19a | — |
+| 59 | Doc 76 | Harvard: about US$8bn in 2011 | ✅ | FC 19b | — |
+| 60 | Doc 77 | GW: up to US$31bn, a sum equal to almost half of official economic output | ✅ (DISPUTED) | FC 19d, 19e | — |
+| 61 | Doc 78 | "Some reports say most analysts think that figure is too high" | ⚠️ | Only a GIA News search summary; no named critic found (26 Dec search) | B8 |
+| 62 | Doc 78 | Harvard researcher: "possible though not certain" | ✅ | FC 19d (Fox/AP) | — |
+| 63 | Doc 79 | Hundreds of thousands make a living from jade; bans risk hurting the poorest (labelled OPINION) | ✅ | FC 16a; C4 (KIA 2022 quote; EU 2021 "avoid undue harm") | — |
+| 64 | Doc 80–82 | MEITI: a few hundred million dollars; under 2% of GW's estimate | ✅ | FC 20a; GW p.27 re-read (US$373.99m table) | — |
+| 65 | Doc 83 | GW: the top-priced kilo could have funded 147 clinics for a year | ✅ (attributed) | GW p.27 re-read: "would have generated enough revenue to fund 147 health clinics in Kachin State for one year" | — |
+| 66 | Doc 85 | UN fact-finding mission: military companies held many jade licences | ✅ | FC 21a (A/HRC/42/CRP.3) | — |
+| 67 | Doc 86 | GW: one of them held more than anyone else | ✅ (attributed) | FC 21a; W-MGE (2026 fetch): MEHL "becoming the country's largest licence holder" | — |
+| 68 | Doc 87 | GW: companies linked to military leaders' families and other powerful figures recorded hundreds of millions in 2014 sales | ✅ (attributed) | GW p.10 re-read: companies linked to Than Shwe, Ohn Myint (a former army commander, through his son), Wei Hsueh Kang and Aike Htwe; "around US$430 million in pre-tax sales" | — |
+| 69 | Doc 88 | GW and ICG: the warring sides also share jade profits | ✅ (attributed) | FC 21b; ABC News, 10 Nov 2026 (search): the two sides "cooperate to share jade profits" | — |
+| 70 | Doc 89 | "for decades, companies linked to the military held most of the licensed mining" (ESTABLISHED) | ⚠️ | GW p.27 re-read (narrower wording; single NGO source) | B9 |
+| 71 | Doc 90 | "The tree is in our garden…" (jade businessman, GW) | ✅ | FC 27 | — |
+| 72 | Doc 91 | 2022: the military government (then the SAC) announced a halt around Hpakant, citing safety and the environment | ✅ (attributed) | Irrawaddy 5 Apr 2022, re-read: MGE notice in the 31 Mar state papers, citing conservation, the environment and miners' safety | — |
+| 73 | Doc 92 | KIA: "the real aim was to cut off its income" | ⚠️ | Irrawaddy (re-read): "aim of putting pressure on the KIA"; headline "Targets Resistance Funding" | B10 |
+| 74 | Doc 92 | Quote "will only hurt the people" | ✅ | Irrawaddy (re-read), verbatim | — |
+| 75 | Doc 93 | 2024: KIA and allies captured positions and mines | ✅ | FC 24a; W-KIA (2026 fetch, citing Irrawaddy 16 Jun 2025) | — |
+| 76 | Doc 93 | As of Dec 2026, control is split and fought over | ✅ (date-stamped) | ABC News, 10 Nov 2026: mines "divided between" the KIO and the military, with a contested zone; Irrawaddy 2026: regime retook the Lone Khin tract, KIA holds Seikmu (search) | Re-check at script lock (§D3) |
+| 77 | Doc 93a | Elections held by the military in 2025 and 2026 | ✅ | W-election (2026 fetch): 28 Dec 2025, 11 Jan and 25 Jan 2026; Al Jazeera, Anadolu (search) | — |
+| 78 | Doc 93a | The UN, HRW and the US State Department had said they would be neither free nor fair | ⚠️ | HRW, 23 Oct and 16 Nov 2025 ✅; UN Special Rapporteur Andrews and High Commissioner Türk ✅ (Irrawaddy, Jurist, UN News; search); State Department only 2022–23 (AFP/France24, 11 Jun 2022; Irrawaddy, 30 Mar 2023) | B11 |
+| 79 | Doc 93a | In April 2026 the former coup leader, Min Aung Hlaing, became president | ✅ | W-Min Aung Hlaing (2026 fetch): elected 3 Apr (Al Jazeera), sworn in 10 Apr 2026 (The Nation, Thailand); his term as Commander-in-Chief ended 30 Mar 2026 | Optional §H |
+| 80 | Doc 94 | "Even the source of that official figure is gone" | ⚠️ | MEITI reports still published (EITI, NRGI) | B12 |
+| 81 | Doc 94–95 | EITI suspended Myanmar after the coup; delisted in 2024 | ✅ | FC 26a | — |
+| 82 | Doc 97–98 | Resource curse (OPINION, "In our view") | ✅ | Labelled opinion; GW p.95 uses the term | — |
+| 83 | Doc 99 | Auction houses, international machine makers, Western sanctions, livestream shoppers | ✅ | F13, F47 (Swedwatch via Reuters), GW p.56; FC 22c, 25a | — |
+| 84 | Doc 100 | "Global Witness called the jade trade Myanmar's 'big state secret'" | ⚠️ | GW2015 re-read: the phrase comes from a jade businessman (endnote 2) | B13 |
+| 85 | Doc 100 | A distant buyer can hardly know who was paid (OPINION) | ✅ | Labelled; FC 18c | — |
+| 86 | Doc 101 | Line to remember (OPINION) | ✅ | Labelled | — |
+| 87 | Doc 104 | Next: another mineral from Myanmar in new technology (Episode 12) | ✅ | `episodes/12-tin-and-ai/` exists | — |
+| 88 | Short 1 | "China's favourite green jade is a newcomer"; payoff | ✅ | FC 3a, §4 (4); paid off by scenes 14–17 | — |
+| 89 | Short 2 | Rain blamed; "a satellite study told a different story" | ✅ | FC 14c; paid off by scenes 66–69 | When used alone, scene 59 begins "In Hpakant", not "Back in Hpakant" |
+| 90 | Short 3 | "Nobody agrees" on the value | ✅ | Range US$3.5bn–31bn | B8 applies (scene 78) |
+| 91 | Short 4 | Hook "the West sanctions a gem…" | ✅ | B6 sources (US gem bans 2003/2008); FC 22c | B6 applies (scene 51) |
+| 92 | Short 4 payoff | "Analysts point out that sanctions can hit the state company, but not stones that cross…" | ⚠️ | C8 is RESEARCH's own synthesis | B14 |
+| 93 | TikTok T1, T2 | "Sells for millions"; "more than 27 million dollars" | ✅ | FC 4 (US$27.44m) | — |
+| 94 | TikTok T3 | "Mountains disappear in days" spoken as fact | ⚠️ | FC 12b (one anonymous quote) | B15 |
+| 95 | TikTok body | All ten sentences | ✅ | FC 4, 1b, 12a, 16a, 14a, 19a, 19d, 20a | — |
+| 96 | IG Reel 1–10 | All lines | ✅ | FC 3a, 3d, 4, 1b, 12a, 16a, 14a, 14c, 20a, 19d | — |
+| 97 | IG Reel 11 | "the world's most valuable green stone" | ⚠️ | Unverified superlative | B16 |
+| 98 | FB Reel 1–20 | All lines | ✅ | As the documentary rows | — |
+| 99 | Carousel 1–4, 6–8 | Text and sources | ✅ | As the documentary rows; ISPRS 177 confirmed | — |
+| 100 | Carousel 5 | "1885 Britain takes over the quarries"; "1962 the army nationalises gem mining" | ⚠️ | Hansard 1887; FC 10c, 10e | B17 |
+| 101 | Photo story 1–5 | Captions (vase 1700s; Cabbage "probably" 1889 dowry; Cixi "according to gem historians", c. 1903–05; Mandalay 2019; Hpakant 2018) | ✅ | Commons metadata (§F); FC 3c; F12 | — |
+| 102 | FB discussion post | Text | ✅ | FC 4, 1b, 16a, 14a, 19a, 19d, 20a | — |
+| 103 | Title (chosen) | "Why China's Luxury Market Depends on Myanmar's Jade" | ✅ (interpretive, delivered) | Delivered by scenes 2, 14–17, 46–49 | Keep scene 48 (§G) |
+| 104 | Alternate title 3 | "The World's Most Valuable Green Stone…" | ⚠️ | As row 97 | B16 (only if used) |
+
+**Count (104 claims): ✅ 86 · ⚠️ 17 · ❌ 1.**
+
+## D. The handoff questions
+
+### D1. Scene 93a, the current-government line
+- **Polling dates:** 28 Dec 2025, 11 Jan 2026 and 25 Jan 2026 (W-election infobox, fetched today). "In 2025 and 2026" ✅.
+- **Presidency:**
+  - Elected by parliament on 3 Apr 2026 (Al Jazeera) and sworn in on 10 Apr 2026 (The Nation, Thailand). Both are
+    cited in W-Min Aung Hlaing, fetched today ✅.
+  - His term as Commander-in-Chief ended on 30 Mar 2026 (successor: Ye Win Oo, per Wikipedia). So "former coup
+    leader" is accurate.
+- **"Neither free nor fair":**
+  - W-election's "Conduct" section says the election "is expected… to be neither free nor fair". The verb is
+    *expected*, so the claim is about what people said beforehand. The script's "had said would be" keeps that,
+    and the Burmese ကြိုပြီး ("beforehand") keeps it too ✅. Nobody is said to have judged it afterwards.
+  - The four citations behind that Wikipedia sentence are Crisis Group (2023), AP (UN expert, Jun 2022), AFP/France24
+    ("'No chance' Myanmar polls will be free and fair: US official", Jun 2022) and The Economist (Dec 2025). None is
+    from HRW.
+- **Per speaker:**
+  - **HRW, before the vote:** ✅ "ASEAN: Reject Myanmar Junta's Sham Elections" (23 Oct 2025) and "Myanmar Elections
+    a Fraudulent Claim for Credibility" (16 Nov 2025). Both say the polls would not be "free, fair, or inclusive"
+    (hrw.org via search; Jurist and The Irrawaddy report them).
+  - **UN, before the vote:** ✅, but from UN human rights officials:
+    - Special Rapporteur Tom Andrews: "You cannot have a free, fair or credible election when…";
+    - High Commissioner Volker Türk: "no space for free or meaningful participation" (UN News, The Irrawaddy, Jurist;
+      search).
+    - The UN country team only called for a "free, fair, inclusive and credible" process (The Star, Al Arabiya,
+      28 Dec 2025). So "the UN" as a body overstates it.
+  - **US State Department:** only 2022–23 statements were found (a US official, Jun 2022; the US and Germany, Mar
+    2023). In Jan 2026 a department spokesperson said only that it was "monitoring the situation closely" (Reuters,
+    search). "Had said" is not false, but it implies a current US position that the sources don't show.
+- **Post-vote statements exist** (Andrews: "By all measures, this is not a free, fair nor legitimate election"; Al
+  Jazeera: derided by "the United Nations, some Western countries and human rights groups"). The line doesn't need
+  them.
+- **Fix:** B11. **The owner should also update the BLUEPRINT §1 table** to the same wording ("which UN human rights
+  officials and Human Rights Watch said beforehand could not be free or fair"). Re-check before each use.
+
+### D2. Scene 27, "a market town nearby"
+- Mogaung is **72 km from Hpakant, bearing 119° (east-south-east)**, in a straight line (W-Mogaung 25°18′05″N
+  96°56′30″E; W-Hpakant 25°36′46″N 96°18′41″E).
+- For a mule route that ran on to Bhamo and Yunnan, hundreds of kilometres further, "nearby" is relative but **not
+  misleading**, and the map shows the real distance. ✅, not a required fix.
+- "Market town" fits FC 8a ("trading town") ✅. Mogaung was also the seat of a Shan principality (W-Mogaung), which
+  the line doesn't contradict.
+- **Optional, more precise:** "…passed through a market town on the road to China, where Burmese rulers taxed it."
+  Burmese: တရုတ်ပြည်ဘက် သွားတဲ့ လမ်းပေါ်က ဈေးမြို့ တစ်မြို့ (owner to check). It also prepares scene 28.
+
+### D3. Time-sensitive lines: status as of 26 Dec 2026 (re-check all at script lock)
+| Line | Status found today | Effect on the script |
+|---|---|---|
+| Scene 93: who controls Hpakant | **Split and contested.** ABC News (10 Nov 2026, search): the mines are divided between the KIO and the military, with a contested zone. The Irrawaddy (2026, search): the regime retook the Lone Khin village tract; the KIA and allies hold the Seikmu tract; earlier KIA gains on the Tanai road. DMG / Irrawaddy (Feb 2026, search): a regime blockade and fighting halted mining. | Wording holds. Keep the date stamp and the DISPUTED tag. W-KIA's "retaken… most of the jade mines" (cited to Jun 2025) is out of date; don't use it. |
+| Scene 53: MGE sanctions | No report of any US, UK or EU delisting of MGE found to Dec 2026 (search). One UK-list mirror marks the entry "historical", unverified. | The script states the 2021 designations only (historical) ✅. If any upload text says MGE "is" sanctioned, re-check OFAC, the UK list and the EU list first. |
+| Scene 91: the 2022 halt | Announced 31 Mar 2022 (re-read). Reported as widely ignored (Frontier / BHRRC, Oct 2022, FC 23). In 2026, fighting and a blockade halted mining (DMG, search). | The narration says "announced", which is historical ✅. Don't say the ban is or was "in force". |
+| Scene 93a: government | President Min Aung Hlaing since 10 Apr 2026 ✅ | B11 for the warnings. |
+| Scene 95: EITI | Delisted 29 Feb 2024 (FC 26a). No readmission searched for. | Historical ✅ |
+| Scene 2: auction record | Still standing (May 2026 sale lower) | ✅ |
+
+## E. Burmese review: owner flags
+
+**Mechanical checks (by script, `python3 -I`; 163 Burmese cells):**
+- every number and year matches the English (၄ သိန်း = 400,000, ၃ သိန်း = 300,000, ၁၈ ရာစု = 1700s);
+- the sentence count (။) equals the English sentence count in every line;
+- no brackets and no em- or en-dashes;
+- Latin letters appear only in names allowed by the script note (Global Witness, KIA after its first mention, EITI,
+  BBC, *Nature*, Wai Khar, Guatemala, Myanma Gems Enterprise, Human Rights Watch, International Crisis Group,
+  Research Based Story / RBS, *fei cui*, *nephrite*, *jadeite*);
+- GLOSSARY terms are used (ကျောက်စိမ်း; the pickers are described as ကိုယ်ပိုင် ကျောက်ရှာသူ; no *yemase* spelling).
+
+**Hedges and attributions kept:**
+- every Global Witness figure names Global Witness;
+- "many reports say" (62), "according to the BBC" (72), "in our view" (97), "often" (98), "risks" (79), "may" (57)
+  and "beforehand" (93a) all survive.
+
+I read Burmese but I am not a native reviewer. These are likely problems for the owner to decide:
+
+| # | Scene | Issue | Suggestion |
+|---|---|---|---|
+| E1 | 20 | ကျောက်စိမ်းကို … နေရာ အနည်းငယ်မှာ တွေ့ရ says "*jade* is found in only a few places". The English says *jadeite*. Nephrite (also ကျောက်စိမ်း) is found widely, so the Burmese is less accurate than the English. **Meaning issue; please fix.** | jadeite ကျောက်ကို Guatemala ကနေ \| ဂျပန်အထိ … (as in scenes 10–11) |
+| E2 | 30, 46, 101 | English "much of" → Burmese အများစု ("most of"), which is stronger. | အများအပြား ("a large part / much") |
+| E3 | 18 | "help explain" → ရှင်းပြပေးပါတယ် ("explain"); the "help" hedge is lost. | …ကို ရှင်းပြရာမှာ အထောက်အကူ ဖြစ်ပါတယ်။ |
+| E4 | 83 | "could have paid for" (past, hypothetical) → ထောက်ပံ့နိုင်ပါတယ် ("can fund"). | …ထောက်ပံ့နိုင်ခဲ့ပါတယ်။ |
+| E5 | 70, 92 (also 41, 69, 78, 90) | The Burmese quotes in “ ” are back-translations of English quotes. Scene 70 (Minister Ohn Win) was almost certainly said in Burmese. Scene 92 (Col. Naw Bu) may have been too; The Irrawaddy's Burmese edition may carry the original. The on-screen card for 70 says "translated"; the card for 92 does not. | For 70 and 92: use the sourced original Burmese wording, or drop the quotation marks and use reported speech (…လို့ ပြောခဲ့ပါတယ်), so a translation is not shown as the speaker's own Burmese words. For 41, 69, 78 and 90 the English source is the original; quotation marks are acceptable. |
+| E6 | 57 | "perhaps 50 to 80 percent" → ၅၀ ကနေ ၈၀ ရာခိုင်နှုန်းလောက် ("about"). Acceptable; ဖြစ်နိုင်ချေ would keep "perhaps" closer. | Optional |
+| E7 | 93a | The new line (B11) needs the owner's wording for "UN human rights officials". I suggest ကုလသမဂ္ဂ လူ့အခွင့်အရေး အရာရှိတွေ. | Owner to confirm |
+| E8 | B3–B16 | Every required English fix changes a Burmese line. The suggestions in §B are mine. Please check them, re-measure width and keep the ။ count. | — |
+| E9 | 12, 15, 21, 36, 62, 97 | Already on Storytelling's list (ဧကရာဇ် ကျောက်စိမ်း, ပိန်ညင်းငှက်, ဗမာပြည်, ရပ်လိုက် တိုက်လိုက်, စိတ်ကြွဆေး, သယံဇာတ ကျိန်စာ). These read correctly to me. | Owner to confirm |
+| E10 | 53 | The MGE Burmese name in W-MGE (fetched today) is မြန်မာ့ကျောက်မျက်ရတနာ ရောင်းဝယ်ရေး လုပ်ငန်း, the same as RESEARCH. English letters in the subtitle are acceptable. | — |
+| E11 | 59 | The Burmese leaves out "known locally as 'the unwashed'" (owner decision 3); the English nickname stays on screen. | Accepted |
+
+## F. Image licences (Commons API, 26 Dec 2026)
+
+All 18 files were checked. VISUALS.md does not exist yet: re-run this check on its list when it does.
+
+| Scene / use | File | Licence | Author / required credit | Date and place (verified) | Note |
+|---|---|---|---|---|---|
+| 1, 11, IG cover | Jadeite cabochon from Myanmar - Burke Museum.jpg | CC BY-SA 3.0 | "Joe Mabel, CC BY-SA 3.0" | 14 Dec 2019; Burke Museum, Seattle (acc. 10007) | ✅ |
+| 2, alt. photo | HK … Christie's Auction 預展 preview exhibit November 2018 SSG 08.jpg | CC BY-SA 4.0 | "WiOOlcuielld, CC BY-SA 4.0" (RESEARCH named no author) | 26 Nov 2018; HKCEC, Hong Kong | ✅. Check that it shows jadeite. Keep "not the 2014 sale". |
+| 3, 39, photo 5 | A large company Jade Mine in Hpakant 2018 January .jpg | CC BY-SA 3.0 | "Arezarni, CC BY-SA 3.0" | 13 Jan 2018; Hpakant | ✅ |
+| 23 | Hpakant City in January 2018.jpg | CC BY-SA 3.0 | "Arezarni, CC BY-SA 3.0" | 13 Jan 2018; Hpakant town centre | ✅ |
+| 4 | Jade Mine 2.jpg | CC BY-SA 3.0 | "Yin Min Tun, CC BY-SA 3.0" | 26 Mar 2018 (Exif); place not stated on Commons | Caption "Kachin State, 2018" only (RESEARCH). Blur faces. |
+| 40 | Jade Mine 4.jpg | CC BY-SA 3.0 | "Yin Min Tun, CC BY-SA 3.0" | 25 Mar 2018 (Exif); place not stated | As above |
+| (spare) | Jade Mine.jpg | CC BY-SA 3.0 | "Yin Min Tun, CC BY-SA 3.0" | 7 Apr 2018 (Exif) | As above |
+| 5, 42, 64, photo 6 | Deadly landslide in jade mine - Hpakant, Kachin State, Myanmar.jpg | Copernicus attribution | "Contains modified Copernicus Sentinel data 2020" (European Union, Copernicus Sentinel-2) | **Captured 3 Aug 2020** (uploaded 5 Aug) | ❌ The script says July: fix B1 |
+| 9 | Boulders of Jade (Nephrite and Jadeite) - British Museum.jpg | CC BY 2.0 | "Andres Rueda, CC BY 2.0" | 24 Mar 2012; British Museum | ✅ |
+| 10 | Large mutton fat jade displayed in Hotan Cultural Museum lobby.jpg | CC BY-SA 3.0 | "John Hill, CC BY-SA 3.0" | 17 Jun 2011; Hotan Museum | ✅ |
+| 11, alt. photo | Jadeite Sodium aluminum silicate Burma 3025.jpg | Public domain | "Dave Dyet, public domain" (courtesy credit) | 15 Apr 2007; specimen from northern Myanmar | ✅ Small (637×543): don't enlarge to full screen. |
+| 12 | Chromian jade (Hpakan-Tawmaw Jade Tract…) 3 (15063941889).jpg | CC BY 2.0 | "James St. John, CC BY 2.0" | Photo 15 Sep 2014; specimen attributed to Tawmaw, Kachin State | ⚠️ It is *maw sit sit*: fix B2 |
+| 7, 16, 102, photo 1 | British Museum China Jadeite 1700s Arrow vase 11022019 1669.jpg | CC0 | "Vassil, CC0" (courtesy) | Object: "jadeite, China, 1700s (Qing dynasty)", British Museum room 33b; photo 11 Feb 2019 | ✅ |
+| 16, photo 2 | Jadeite Cabbage, National Palace Museum.jpg | OGDL-Taiwan 1.0 (attribution required) | "National Palace Museum, Taipei (OGDL-Taiwan 1.0)" | Qing dynasty; NPM Open Data | ✅ |
+| alt. for 16 | Jade cabbage closeup.jpg | Public domain | "Peellden" (courtesy) | 19 Jan 2005; NPM | ✅ |
+| photo 3 | FS-FSA A.13 SC-GR-275 Empress Dowager Cixi … Renshoudian, Summer Palace, Beijing.jpg | Public domain | "Xunling (Yu Xunling); Freer Gallery of Art and Arthur M. Sackler Gallery Archives, Smithsonian" | "1903–1905", Summer Palace, Beijing | ✅ The caption "c. 1903–05" matches. |
+| 31, photo 4 | MandalayJadeInspection.jpg | CC BY-SA 4.0 | "Etan J. Tal, CC BY-SA 4.0" | 21 Feb 2019; Mandalay Jade Market | ✅ |
+| 42 | Txu-pclmaps-oclc-22834566 h-10c.jpg | Public domain (US government) | "US Defense Mapping Agency, 1990 (via UT Austin PCL)" | Tactical Pilotage Chart H-10C, compiled 1990 | ✅ Label it "map, 1990", not a photograph (§H). |
+
+**CC BY-SA files:** credit, licence and a link go in the description (`images/CREDITS.md`). A cropped or edited
+version that is published as an image (the carousel or photo story) must carry the same licence. No GW, Crisis Group
+or KDNG images are used ✅.
+
+## G. Blueprint checklists (§1–5)
+
+- [x] **Global question before Myanmar terminology:**
+  - The first Myanmar term comes at 2:14 (scene 20).
+  - All hooks open without one.
+  - Shorts 1–4 give context after the hook.
+- [x] **Terms explained at first mention, and still current:**
+  - Myanmar, Kachin, Hpakant, KIA, MGE, the 2021 coup, SAC ("then called"), the EITI, Global Witness, ICG, Ruili,
+    Wai Khar, Aung San Suu Kyi and Min Aung Hlaing are all explained.
+  - The BLUEPRINT §1 "current government" wording needs updating (B11).
+- [x] **Clear English:** average 15.3 words a sentence; every fix in §B stays under 30 words.
+- [ ] **Facts, disputed points and opinion separated:** yes, once B5, B8, B9, B13 and B14 are applied (attributions
+  and tags).
+- [ ] **No false equivalence on the KIA and military revenue:** the structure is right: scenes 85–87 (documented),
+  88 (both sides share), 89 (scale not equal). It holds once B9 attributes the proportion line correctly.
+- [x] **No sensationalised suffering:**
+  - no reconstructions of the disasters, no victims, no music under the casualty lines;
+  - drug use is in words only;
+  - private people stay anonymous; no accused person or company is named (owner decision 2).
+- [ ] **No invented quotes, scenes or statistics:**
+  - all quotes are verified ✅. The attribution of "big state secret" (B13) and the KIA paraphrase (B10) are fixed
+    in §B; the 2.89 rounding (B4) too.
+  - Reconstructions are labelled (scenes 15, 24, 28, 39, 68) ✅.
+  - The Hansard card must be copied from the primary page and must not look like a facsimile (§H).
+- [x] **The title delivers its promise:**
+  - The chosen title is interpretive but delivered: Qing demand (scenes 14–17), customs (47), state media (48),
+    livestreams (49).
+  - **Keep scene 48** even if the render runs long. It is the most direct support for "depends on", so make it the
+    last optional cut, not the first.
+
+## H. Recommended (not blocking)
+
+1. **Scene 27:** "a market town on the road to China" (§D2).
+2. **Scene 29:**
+   - Copy the highlighted line word for word from the historic Hansard page (HC Deb 23 Aug 1887 vol 319 cc1520-1). I
+     saw only a search summary of it.
+   - Typeset it as a plain RBS text card with the source line "Hansard, House of Commons, 23 Aug 1887 (text typeset by
+     RBS)". Don't style it as a facsimile (BLUEPRINT §7: never fake a document).
+3. **Scene 42:**
+   - The before/after pairs a 1990 *map* with a 2020 *satellite image*. They are different kinds of picture.
+   - Label them "map, 1990" and "satellite image, 3 Aug 2020", and don't imply a like-for-like photo comparison.
+4. **Scene 54:** add "Justice For Myanmar, 2021" to the source line. Egreteau 2011 predates the 2021 sanctions.
+5. **Scene 69:** on screen, "Nature (news), 29 June 2021".
+6. **Scene 93a:** "Min Aung Hlaing, the general who led the 2021 coup, became president" reads more clearly than
+   "former coup leader". Optional.
+7. **Short 2:** when scene 59 is used alone, say "In Hpakant", not "Back in Hpakant".
+8. **Scenes 81–82:** "only a few hundred million" gets its weight from the comparison in scene 82, because official
+   *sales* were about US$3.5bn and the state's share of those is set by the tax rates.
+   - Never use scene 81 without scene 82 in any cut.
+   - Never pair "only a few hundred million" directly with the US$3.5bn sales figure as if the state should get all
+     of it. (TikTok, IG and FB Reels and the FB post are acceptable as written.)
+
+## I. Summary
+
+**104 claims: ✅ 86 · ⚠️ 17 · ❌ 1. Production verdict: FAIL.**
+- To pass, apply B1–B17 in English, Burmese and on screen, and settle Burmese flag E1 (a meaning error).
+- E5 and the other Burmese flags are for the owner and do not block.
+- After the fixes I re-check the changed lines only. If they match §B, the verdict is **PASS**.
+- Re-check scenes 93 and 93a, and the sanctions status, in the week of script lock.
+
+## Sources used in this pass (independent of Research unless marked)
+
+- Wikipedia (`action=raw`, fetched 26 Dec 2026):
+  - "2025–26 Myanmar general election" (infobox dates; "Conduct" section and its four citations; ASEAN
+    non-recognition);
+  - "Min Aung Hlaing" (3 Apr election, 10 Apr 2026 oath, citing The Nation (Thailand) and Al Jazeera;
+    Commander-in-Chief term to 30 Mar 2026);
+  - "Kachin Independence Army"; "Hpakant"; "Myanma Gems Enterprise";
+  - local copies: "2020 Hpakant jade mine disaster" (BBC warning; Lin et al. citation), "Mogaung" and "Hpakant"
+    (coordinates), "Tom Lantos Block Burmese JADE Act of 2008".
+- Wikimedia Commons API, `extmetadata` for 18 files (licence, author, date, description), 26 Dec 2026.
+- Global Witness, *Jade: Myanmar's "Big State Secret"* (2015), local text re-read: p.10 (US$430m), p.26 ("just that –
+  estimates"; US$2.89m), p.27 (stakes in the majority of large mines; US$373.99m; 147 clinics), intro and endnote 2
+  ("big state secret", jade businessman). This is Research's source, re-read for exact wording.
+- The Irrawaddy, "Myanmar Junta's Jade Mining Ban Targets Resistance Funding, KIA Says", 5 Apr 2022 (Burma Library
+  repost, local); UK FCDO release on MGE, 17 May 2021 (Burma Library, local).
+- Human Rights Watch, "ASEAN: Reject Myanmar Junta's Sham Elections" (23 Oct 2025) and "Myanmar: Elections a
+  Fraudulent Claim for Credibility" (16 Nov 2025); Jurist; The Irrawaddy (search).
+- UN Special Rapporteur Tom Andrews and UN High Commissioner Volker Türk on the 2025–26 polls (UN News, The Irrawaddy,
+  Jurist; search); UN in Myanmar statement (The Star, Al Arabiya, 28 Dec 2025).
+- AFP/France24, "'No chance' Myanmar polls will be free and fair: US official", 11 Jun 2022; The Irrawaddy, 30 Mar 2023
+  (US and Germany); Reuters, Jan 2026 (State Department "monitoring") (search).
+- ABC News, "The world's largest jade mines are fuelling Myanmar's civil war", 10 Nov 2026; The Irrawaddy, Hpakant
+  reports 2026; Development Media Group, "Fighting in Hpakant halts jade mining" (search).
+- HRW, "US: Burma Gem Ban Strengthened", 29 Jul 2008; PBS *Antiques Roadshow*, "Burmese Gems: Updated Sanctions"; GIA
+  JADE Act FAQ (search).
+- Historic Hansard, HC Deb 23 Aug 1887 vol 319 cc1520-1, "Burmah – The Jade Workings – Concessions to Chinese
+  Merchants" (search).
+- *Nature* news d41586-021-01740-2 (2021); Open Development Mekong repost (search).
+- Rapaport, TheValue, Tatler Asia: Christie's Hong Kong, 26 May 2026 jadeite necklace HK$200.2m (search).

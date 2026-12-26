@@ -65,7 +65,7 @@ The Fact-checking agent must confirm these each time they're used, because names
 | The 2021 coup | "In February 2021, Myanmar's military seized power from the elected government" |
 | Tatmadaw | "Myanmar's armed forces, known as the Tatmadaw" |
 | SAC | "the military government, which called itself the State Administration Council" (Feb 2021 – July 2025. The council was dissolved on 31 July 2025, when the state of emergency ended. Use the name of the governing body at the time you are describing, and check the current one.) |
-| Current government (from April 2026) | "After elections held by the military in 2025–26, which the UN, Human Rights Watch and the US State Department said beforehand would be neither free nor fair, the former coup leader Min Aung Hlaing became president in April 2026" (sworn in 10 April 2026, per Wikipedia citing The Nation, Thailand. Re-check before each use.) |
+| Current government (from April 2026) | "After elections held by the military in 2025–26, which UN human rights officials and Human Rights Watch had said beforehand could not be free or fair, the former coup leader Min Aung Hlaing became president in April 2026" (polls 28 Dec 2025, 11 and 25 Jan 2026; elected president 3 Apr, sworn in 10 Apr 2026. The UN voices were the Special Rapporteur and the High Commissioner, not the UN as a body. Re-check before each use.) |
 | NUG | "the National Unity Government, formed by elected lawmakers and others opposed to the coup" |
 | PDF | "People's Defence Forces, armed groups formed to resist military rule" |
 | EAO | "ethnic armed organisations, armed groups representing some of Myanmar's ethnic minorities" |

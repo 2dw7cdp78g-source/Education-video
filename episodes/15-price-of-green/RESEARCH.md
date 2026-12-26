@@ -713,6 +713,27 @@ stage: **ready for scripting, with conditions** (FACTCHECK §7).*
 | 1964 first Emporium; 1969 state property (F34–35) | date | mdn.gov.mm, OBG (1964); US Bureau of Mines (1969 = "fifth annual" emporium) | ⚠️ "since the mid-1960s"; 1969 decree single-chain |
 | Current governing body (first-mention table) | name | Al Jazeera, AP, Anadolu (Mar–Apr 2026) | ⚠️ outdated: new parliament 16 Mar 2026; Min Aung Hlaing elected president 3 Apr, sworn in 10 Apr 2026. Use the name of the body at the time described |
 
+
+**Final script pass (26 Dec 2026).** The Fact-checking agent checked all 104 claims in `SCRIPT-DRAFT.md`: ✅ 86 · ⚠️ 17
+· ❌ 1. Production verdict: **FAIL until fixes B1–B17 in `FACTCHECK.md` are applied**, then PASS after a re-check of
+the changed lines. New log entries:
+
+| Item | Type | Verified against | Result |
+|---|---|---|---|
+| 2025–26 election dates; "neither free nor fair" (scene 93a) | date / attribution | W-election (fetched 26 Dec 2026): 28 Dec 2025, 11 and 25 Jan 2026; HRW (23 Oct and 16 Nov 2025); UN Special Rapporteur Andrews and High Commissioner Türk; State Department statements only from 2022–23 | ✅ dates; ⚠️ say "UN human rights officials and Human Rights Watch had said beforehand could not be free or fair" (B11) |
+| Min Aung Hlaing president (scene 93a) | name / date | W-Min Aung Hlaing: elected 3 Apr, sworn in 10 Apr 2026; Commander-in-Chief term ended 30 Mar 2026 | ✅ |
+| Hpakant–Mogaung distance (scene 27) | location | Coordinates: 72 km, bearing 119° (ESE) | ✅ "nearby" acceptable; "on the road to China" optional |
+| US jade ban "in 2008" (scene 51) | date | HRW 2008; PBS; GIA FAQ: import ban from 2003 (BFDA), extended to third countries in 2008 | ⚠️ fix B6 |
+| Sentinel-2 image date | date | Commons/ESA description: captured 3 Aug 2020 | ❌ the script says July (B1) |
+| "Chromian jade" specimen (scene 12) | identification | Commons: "chromian jade (maw sit sit)" | ⚠️ not imperial jade (B2) |
+| "Big state secret" (scene 100) | quote | GW2015 intro, endnote 2: interview with a jade businessman, 2014 | ⚠️ attribute to the businessman (B13) |
+| KIA on the 2022 halt (scene 92) | quote / paraphrase | The Irrawaddy, 5 Apr 2022 (re-read): "aim of putting pressure on the KIA"; quote verbatim | ⚠️ paraphrase fix (B10) |
+| Military-linked share of mining (scene 89) | figure / attribution | GW2015 p.27 (re-read): MGE and army companies "have stakes in the majority of large jade mines" | ⚠️ attribute (B9) |
+| "Most analysts think US$31bn too high" (scene 78) | attribution | Single search summary; no named critic found | ⚠️ replace (B8) |
+| Lin et al. 2021 citation | source | *ISPRS J. Photogramm. Remote Sens.* 177: 291–305 | ✅ |
+| Hutton-Mdivani still the record | figure | Christie's HK, May 2026: HK$200.2m < HK$214m | ✅ |
+| Hpakant control as of Dec 2026 | situation | ABC News 10 Nov 2026; Irrawaddy and DMG 2026 (search) | ✅ "split and fought over"; re-check at lock |
+| Image licences (18 Commons files) | licence | Commons API, 26 Dec 2026 | ✅ all usable with the credits in FACTCHECK §F |
 ---
 
 ## Claims most likely to be used (handoff to the Fact-checking agent)
