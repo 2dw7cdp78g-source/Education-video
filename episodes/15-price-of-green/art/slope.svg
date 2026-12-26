@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <!-- RBS illustration: schematic cross-section of the Wai Khar slope (after Lin et al. 2021). Not to scale. -->
+  <rect width="1200" height="760" fill="#F3EBDD"/>
+  <path d="M0 640 L0 250 L250 250 L420 610 L760 610 L760 640 Z" fill="#b9ab94" stroke="#22202a" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M760 610 L760 640 L1200 640 L1200 330 Q1030 300 960 380 Q880 470 760 610 Z" fill="#8f8577" stroke="#22202a" stroke-width="6" stroke-linejoin="round"/>
+  <path d="M430 610 L750 610 L725 560 L455 560 Z" fill="#5aa8c8" stroke="#22202a" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M0 640 H1200 V760 H0 Z" fill="#6e6457"/>
+  <g font-family="DejaVu Sans, sans-serif" font-weight="bold" fill="#22202a">
+    <text x="60" y="210" font-size="40">pit wall: too steep</text>
+    <path d="M300 222 L360 330" stroke="#22202a" stroke-width="5" fill="none"/>
+    <text x="900" y="270" font-size="40">waste heap</text>
+    <text x="500" y="540" font-size="38">lake</text>
+    <path d="M1060 400 Q990 470 920 520" stroke="#E5484D" stroke-width="12" fill="none" stroke-linecap="round"/>
+    <path d="M900 545 L925 495 L950 532 Z" fill="#E5484D"/>
+    <text x="820" y="720" font-size="34" fill="#F3EBDD">moving since early 2020</text>
+    <text x="40" y="720" font-size="28" fill="#F3EBDD">schematic · not to scale · after Lin et al. 2021</text>
+  </g>
+</svg>

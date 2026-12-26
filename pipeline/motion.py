@@ -60,7 +60,11 @@ def _shot_img(sh, v, idx, seed):
     pos = sh.get("pos", "center")
     kx, ky = rnd.choice([-1, 1]) * rnd.uniform(1.5, 4), rnd.choice([-1, 1]) * rnd.uniform(1, 3)
     z0, z1 = (1.04, 1.2) if rnd.random() < .5 else (1.2, 1.04)
+    if sh.get("zoom"):   # explicit Ken Burns: [from, to] scale
+        z0, z1 = sh["zoom"]
     kb = f"--kx:{kx:.1f}%;--ky:{ky:.1f}%;--z0:{z0};--z1:{z1}"
+    if sh.get("size"):   # a tighter crop: background-size (e.g. "220%") with background-position as the crop centre
+        kb += f";background-size:{sh['size']}"
     if sh.get("fit"):
         return (f"<div class='rfill' style=\"background-image:url('file://{src}')\"></div>"
                 f"<div class='rimg rfit' style=\"background-image:url('file://{src}');background-position:{pos};{kb}\"></div>")
@@ -84,12 +88,15 @@ def scene_reel(s, v, state):
     n = len(shots)
     wts = [float(sh.get("w", 1)) for sh in shots]   # optional per-shot weight: a shot with w=2 holds twice as long
     starts = [sd * sum(wts[:i]) / sum(wts) for i in range(n)]
+    if any("at" in sh for sh in shots):   # explicit cut times (seconds from the scene start, e.g. resolved "@word" cues)
+        starts = [float(sh.get("at", starts[i])) if i else 0.0 for i, sh in enumerate(shots)]
+    ends = starts[1:] + [sd]
     seed = s.get("seed", 3)
     W, H = (1080, 1920) if v else (1920, 1080)
     out = []
     for i, sh in enumerate(shots):
         a = starts[i]
-        seg = sd * wts[i] / sum(wts)
+        seg = ends[i] - a
         tr = sh.get("cut") or ("cut" if i == 0 and s.get("first_cut") == "none" else TRANS[(i + seed) % len(TRANS)])
         if i == 0 and not s.get("first_trans"):
             tr = "none"
@@ -109,6 +116,9 @@ def scene_reel(s, v, state):
             cred = f"<div class='rcred'>{e(sh.get('credit', ''))}</div>" if sh.get("credit") else ""
             body = _shot_img(sh, v, i, seed) + cred
         chip = _chip(sh.get("label", ""), sh.get("sub", ""))
+        if sh.get("caption"):   # photo caption chip (place · date · credit), bottom-left above the subtitles (G12)
+            import overlays as OV
+            chip += OV.caption_html(sh["caption"], v, "animation:ovin .5s ease calc(var(--a) + .3s) both")
         flash = "<div class='rflash'></div>" if tr == "flash" else ""
         edge = "<div class='redge'></div>" if tr == "wipe" else ""
         out.append(f"<div class='shot t-{tr}' style='{style}'>{body}{chip}{flash}{edge}</div>")
@@ -206,6 +216,9 @@ def scene_reel(s, v, state):
   background:{'linear-gradient(180deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(0,0,0,.6) 100%)' if v else
               'linear-gradient(90deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 45%), linear-gradient(0deg, rgba(0,0,0,.6) 0%, rgba(0,0,0,0) 30%)'}; }}
 </style>"""
+    if any(sh.get("caption") for sh in shots):
+        import overlays as OV
+        css += OV.css(v)
     return css + "".join(out) + "<div class='rshade'></div>" + title
 
 
@@ -281,7 +294,10 @@ def scene_terrain(s, v, state):
         at = L.get("at", .8) - t0
         inner = (f"<div class='lin {kind}' style='--at:{at:.2f}s;--c:{col}'><div class='lbox'><b>{e(L['text'])}</b>{my}</div>"
                  f"<div class='lstem'></div><div class='ldot'></div></div>")
-        labs.append(f"<div class='tlab' data-x='{x:.1f}' data-y='{y:.1f}' data-k='{L.get('k', 1)}'>{inner}</div>")
+        fade = (f" style='animation:tlout .4s ease {float(L['out']) - t0:.2f}s forwards'" if L.get("out") is not None else "")
+        labs.append(f"<div class='tlab' data-x='{x:.1f}' data-y='{y:.1f}' data-k='{L.get('k', 1)}'{fade}>{inner}</div>")
+    if any(L.get("out") is not None for L in s.get("labels", [])):   # a label can leave ("out"), e.g. before the camera moves on
+        labs.append("<style>@keyframes tlout { to { opacity:0; } }</style>")
     cams = [[*_mpx(meta, c[0], c[1]), c[2], c[3], c[4] if len(c) > 4 else 0] for c in s["cam"]]
     ct = s.get("cam_t") or [sd * i / max(1, len(cams) - 1) for i in range(len(cams))]
     W, H = (1080, 1920) if v else (1920, 1080)

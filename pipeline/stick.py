@@ -154,6 +154,38 @@ PROPS = {
 }
 
 
+# Episode 15 props (VISUALS G9): a pack mule with panniers, a jade boulder with a green glint, a phone with a LIVE badge.
+PROPS.update({
+    "mule": lambda it: _svg(260, 190,
+        "<g class='mlegs'><path d='M70 120l-8 60M92 122l6 58M180 120l-6 60M202 118l10 60' fill='none' stroke-width='8'/></g>"
+        f"<ellipse cx='136' cy='100' rx='86' ry='38' fill='{it.get('c', '#9a8f86')}'/>"
+        f"<path d='M206 86q22 -30 34 -46l18 6q-4 24 -22 52z' fill='{it.get('c', '#9a8f86')}'/>"
+        "<path d='M236 40l-6 -30l12 22M246 42l4 -30l6 26' fill='#9a8f86' stroke-width='5'/>"
+        "<circle cx='246' cy='56' r='3' fill='#22202a'/><path d='M52 92q-26 8 -34 40' fill='none' stroke-width='6'/>"
+        "<path d='M100 66h72v60h-72z' fill='#c98a4b'/><path d='M100 82h72M136 66v60' fill='none' stroke-width='3'/>"
+        + ("<circle class='mstone' cx='136' cy='60' r='16' fill='#34c38f'/>" if it.get("stone") else "")),
+    "stone": lambda it: _svg(150, 110,
+        "<path d='M14 98q-8 -40 22 -64q30 -24 66 -14q40 12 38 54q-2 22 -16 26z' fill='#b7b0a2'/>"
+        "<path class='glint' d='M70 46q14 -10 30 0q-6 18 -24 18q-10 -6 -6 -18z' fill='#34c38f' stroke-width='3'/>"
+        "<path d='M40 80q20 8 50 0' fill='none' stroke-width='3'/>"),
+    "phone": lambda it: _svg(150, 260,
+        "<rect x='10' y='6' width='130' height='248' rx='22' fill='#22202a'/><rect x='20' y='30' width='110' height='196' rx='8' fill='#fbf5ea'/>"
+        "<rect x='28' y='40' width='46' height='22' rx='6' fill='#ef4b5a' stroke='none'/>"
+        "<text x='51' y='57' text-anchor='middle' font-family='Lilita' font-size='17' fill='#fff' stroke='none'>LIVE</text>"
+        "<circle cx='75' cy='140' r='38' fill='none' stroke='#34c38f' stroke-width='12'/>"
+        "<circle cx='75' cy='140' r='38' fill='none' stroke='#22202a' stroke-width='3'/>"
+        "<path d='M34 206h50M34 194h80' fill='none' stroke-width='3' stroke='#cbbfa9'/>"),
+})
+
+# their animations, added to a stick scene only when it uses them (so older scenes render byte-identical)
+PROP_CSS = """<style>
+.glint, .mstone { animation: glint 1.6s ease-in-out infinite; animation-delay: calc(var(--t0) * -1s); }
+@keyframes glint { 50% { fill:#7ff0c4; filter:drop-shadow(0 0 6px #34c38f); } }
+.mlegs path { animation: mstep .5s ease-in-out infinite alternate; animation-delay: calc(var(--t0) * -1s); transform-box:fill-box; transform-origin:top; }
+@keyframes mstep { from { transform:rotate(-7deg); } to { transform:rotate(7deg); } }
+</style>"""
+
+
 def crowd(it, n):
     k = it.get("count", 5)
     cols = it.get("cols") or ["#3b7de0", "#ef4b5a", "#20a982", "#ffb21e", "#8a5cd6"]
@@ -318,6 +350,8 @@ def scene_stick(s, v, state):
 .shead i {{ display:block; font-style:normal; font-family:MMS,MM,serif; font-weight:900; font-size:32px; line-height:1.8; color:{INK}; }}
 @keyframes in-head {{ from {{ opacity:0; transform:translateY(-40px); }} }}
 </style>"""
+    if any(it.get("k") in ("mule", "stone", "phone") for it in s.get("items", [])):
+        css += PROP_CSS
     return (css + "<div class='stage2'><div class='paper'></div><div class='cam'>" + split + ground + "".join(out) + "</div>" + title + "</div>")
 
 

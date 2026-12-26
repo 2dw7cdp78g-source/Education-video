@@ -306,7 +306,12 @@ def page(orient, body, source="", hook="", brand=True, bg=None, seed=0, shade=No
             a, b = (0, 100) if rnd.random() < .5 else (100, 0)
             parts.append(f"<div class='bgimg bgpan' style=\"background-image:url('file://{src}');--pa:{a}%;--pb:{b}%\"></div>")
         else:
-            parts.append(f"<div class='bgimg{' bgclean' if bg.get('clean') else ''}' style=\"background-image:url('file://{src}');background-position:{bg.get('pos', 'center')};--kx:{kx:.1f}%;--ky:{ky:.1f}%\"></div>")
+            kbs = {"in": "animation-name:kbin", "none": "animation:none;transform:scale(1.02)", "out": ""}.get(bg.get("kb", "out"), "")
+            if bg.get("kb") == "in":   # slow push-in (only added when used, so older pages stay byte-identical)
+                parts.append("<style>@keyframes kbin { from { transform: scale(1.0) translate(0, 0); } "
+                             "to { transform: scale(1.12) translate(var(--kx), var(--ky)); } }</style>")
+            size = f"background-size:{bg['size']};" if bg.get("size") else ""
+            parts.append(f"<div class='bgimg{' bgclean' if bg.get('clean') else ''}' style=\"background-image:url('file://{src}');{size}background-position:{bg.get('pos', 'center')};--kx:{kx:.1f}%;--ky:{ky:.1f}%{';' + kbs if kbs else ''}\"></div>")
         dark = bg.get("dim", 0.5)
         if THEME[0] == "cinema":
             dark = min(0.9, dark + 0.14)
@@ -428,7 +433,8 @@ def map_svg(scene, w, h, focus=None):
         L = sum(math.dist(_q(x1, y1, mx, my, x2, y2, i / 40), _q(x1, y1, mx, my, x2, y2, (i + 1) / 40)) for i in range(40))
         d = f"M{x1:.0f},{y1:.0f} Q{mx:.0f},{my:.0f} {x2:.0f},{y2:.0f}"
         dl = r.get("delay", ri * .6)
-        out.append(f"<path d='{d}' fill='none' stroke='{COLORS["gold"]}' stroke-width='5' stroke-dasharray='14 12' stroke-linecap='round' opacity='.85' "
+        rc = COLORS.get(r.get("color", "gold"), r.get("color", COLORS["gold"]))
+        out.append(f"<path d='{d}' fill='none' stroke='{rc}' stroke-width='5' stroke-dasharray='14 12' stroke-linecap='round' opacity='.85' "
                    f"style='animation:dash 1s linear infinite;animation-delay:calc(var(--t0)*-1s)'/>")
         out.append(f"<path d='{d}' fill='none' stroke='#fff' stroke-width='16' stroke-linecap='round' stroke-dasharray='1 {L + 40:.0f}' "
                    f"style='--L:{L:.0f};animation:travel 3s cubic-bezier(.5,0,.5,1) infinite;animation-delay:calc(var(--t0)*-1s + {dl}s)'/>")
@@ -454,7 +460,15 @@ def legend(items, v):
 
 # ---------------------------------------------------------------- scene types
 def render_scene(scene, orient, state=None, hook="", ctx=None, seed=0):
-    """Return HTML for one scene. `state` = how many reveal items are visible."""
+    """Return HTML for one scene. `state` = how many reveal items are visible.
+    A scene may switch theme for itself ("theme": "doodle" for a paper-world illustration inside a dark film)."""
+    if scene.get("theme") and scene["theme"] != THEME[0]:
+        prev = THEME[0]
+        set_theme(scene["theme"])
+        try:
+            return render_scene({k: v_ for k, v_ in scene.items() if k != "theme"}, orient, state, hook, ctx, seed)
+        finally:
+            set_theme(prev)
     CTX.clear()
     CTX.update(ctx or {})
     v = orient == "v"
@@ -491,10 +505,25 @@ def render_scene(scene, orient, state=None, hook="", ctx=None, seed=0):
         if scene["type"] == "image":
             body += (f"<style>.stage.imgcap{{top:auto !important;bottom:{'900' if v else '230'}px !important;transform:none !important;"
                      f"right:{'70' if v else '700'}px !important}} .bgimg{{filter:grayscale({1 if THEME[0] == 'cinema' else 0}) brightness(.85) !important}}</style>")
-    return page(orient, body, source=scene.get("source", ""), hook=hook,
-                brand=scene.get("brand", True), bg=scene.get("bg"), seed=seed)
+    src = scene.get("source", "")
+    import overlays as OV
+    body += OV.overlays_html(scene, v, CTX)   # timed overlays and the photo caption chip (G1, G12)
+    bg_ = scene.get("bg")
+    if bg_ and scene.get("caption") and bg_.get("credit") and scene.get("type") not in OV.NATIVE_CAPTION:
+        bg_ = {k: v_ for k, v_ in bg_.items() if k != "credit"}   # the caption chip carries the credit
+    import evidence as EV
+    if EV.wants_rail(scene, EVIDENCE_STYLE):
+        # evidence tag + source line + reconstruction label, in the rail that keeps clear of subtitles, logo and watermark
+        sc = {k: v_ for k, v_ in scene.items() if not (k == "source" and CTX.get("own_source"))}
+        if not v and scene.get("type") == "stick" and scene.get("title") and not scene.get("evidence_top"):
+            sc["evidence_top"] = int(scene.get("title_y", 60)) + 150   # the centred stick title owns the top band
+        body += EV.rail_html(sc, v, CTX)
+        src = ""
+    return page(orient, body, source=src, hook=hook,
+                brand=scene.get("brand", True), bg=bg_, seed=seed)
 
 
+EVIDENCE_STYLE = False   # episode key "evidence_style": "rail" -> plain "source" lines use the evidence rail too
 READABLE = {"points", "timeline", "flow", "quote", "text", "image", "stat"}
 # image captions sit low on the frame (placed after the readable panel style)
 
@@ -671,7 +700,11 @@ def world_svg(s, W, H):
         (ax, ay), (bx, by) = P(*a["from"]), P(*a["to"])
         mx, my = (ax + bx) / 2, (ay + by) / 2 - abs(bx - ax) * .28 - 40
         col = pal.get(a.get("color", "gold"), C["gold"])
-        arcs.append(f"<path class='warc' style='--d:{.6 + i * .5:.2f}s' d='M{ax:.1f},{ay:.1f} Q{mx:.1f},{my:.1f} {bx:.1f},{by:.1f}' "
+        if "at" in a:   # timed arc: draws at "at" seconds from the scene start, in every segment (G6)
+            st_ = f"animation:wdraw 1.6s cubic-bezier(.5,0,.3,1) {float(a['at']) - CTX.get('t0', 0):.3f}s both"
+        else:
+            st_ = f"--d:{.6 + i * .5:.2f}s"
+        arcs.append(f"<path class='{'warct' if 'at' in a else 'warc'}' style='{st_}' d='M{ax:.1f},{ay:.1f} Q{mx:.1f},{my:.1f} {bx:.1f},{by:.1f}' "
                     f"fill='none' stroke='{col}' stroke-width='6' stroke-linecap='round' pathLength='1'/>")
     marks = []
     fs = 40 if W < H else 34
@@ -683,9 +716,22 @@ def world_svg(s, W, H):
         anchor = "end" if dx < 0 else "start"
         lab = (f"<text x='{x + dx:.1f}' y='{y + m.get('dy', 12):.1f}' text-anchor='{anchor}' class='wlab'>{e(m['label'])}</text>"
                if m.get("label") else "")
-        marks.append(f"<g class='wmk' style='--d:{.4 + i * s.get('mstagger', .25):.2f}s'><circle class='wpulse' cx='{x:.1f}' cy='{y:.1f}' r='{r}' "
+        if "at" in m:   # timed marker (G6)
+            mst = (f"animation:wmk .6s cubic-bezier(.2,.9,.3,1.4) {float(m['at']) - CTX.get('t0', 0):.3f}s both;"
+                   "transform-box:fill-box;transform-origin:center")
+            mcls = "wmkt"
+        else:
+            mst, mcls = f"--d:{.4 + i * s.get('mstagger', .25):.2f}s", "wmk"
+        marks.append(f"<g class='{mcls}' style='{mst}'><circle class='wpulse' cx='{x:.1f}' cy='{y:.1f}' r='{r}' "
                      f"fill='none' stroke='{col}' stroke-width='3'/><circle cx='{x:.1f}' cy='{y:.1f}' r='{r}' fill='{col}' "
                      f"stroke='#0b1520' stroke-width='3'/>{lab}</g>")
+    for lb in s.get("labels") or []:   # country or region names: text only (G6)
+        x, y = P(lb["lon"], lb["lat"])
+        col = pal.get(lb.get("color", "white"), lb.get("color", "#fff"))
+        st_ = f"fill:{col};font-size:{lb.get('size', fs)}px;letter-spacing:{lb.get('spacing', 0)}px"
+        if "at" in lb:
+            st_ += f";animation:wmk .6s ease {float(lb['at']) - CTX.get('t0', 0):.3f}s both;transform-box:fill-box;transform-origin:center"
+        marks.append(f"<text x='{x:.1f}' y='{y:.1f}' text-anchor='middle' class='wlab' style='{st_}'>{e(lb['text'])}</text>")
     return (f"<svg viewBox='0 0 {W} {H}' width='{W}' height='{H}' xmlns='http://www.w3.org/2000/svg'>"
             f"<style>.wlab{{font-family:Lilita,InterDisplay,Inter,sans-serif;font-size:{fs}px;fill:#fff;paint-order:stroke;"
             f"stroke:#0b1520;stroke-width:9px;stroke-linejoin:round}}</style>"
@@ -707,7 +753,7 @@ def scene_world(s, v, state):
 .whl {{ filter: drop-shadow(0 0 10px var(--c)); }}
 .go .whl {{ animation: whl .9s cubic-bezier(.2,.8,.2,1) both; animation-delay: var(--d); }}
 @keyframes whl {{ from {{ fill-opacity:0; filter:none; }} }}
-.warc {{ stroke-dasharray: 1; stroke-dashoffset: 0; filter: drop-shadow(0 0 8px rgba(255,210,63,.8)); }}
+.warc, .warct {{ stroke-dasharray: 1; stroke-dashoffset: 0; filter: drop-shadow(0 0 8px rgba(255,210,63,.8)); }}
 .go .warc {{ animation: wdraw 1.6s cubic-bezier(.5,0,.3,1) both; animation-delay: var(--d); }}
 @keyframes wdraw {{ from {{ stroke-dashoffset: 1; }} }}
 .go .wmk {{ animation: wmk .6s cubic-bezier(.2,.9,.3,1.4) both; animation-delay: var(--d); transform-box: fill-box; transform-origin: center; }}
@@ -1251,6 +1297,42 @@ h1, h2, .hook, .sbig, .cnt, .sval {{ font-family: Lilita, Fredoka, MM, sans-seri
 """
 
 
+THEMES["jade"] = dict(THEMES["punch"])
+THEMES["jade"]["colors"] = {
+    # Episode 15 (VISUALS §2.2): ink green-black; the accent key "gold" is JADE GREEN (the stone, Hpakant, title highlight);
+    # money is always "money" (gold), governments and official datasets "slate", unknowns "grey", warnings only "red".
+    "bg": "#0B1411", "panel": "#13201B", "land": "#2b3c34", "land_line": "#0B1411", "neighbour": "#16231e",
+    "neighbour_line": "#2a3a33", "muted": "#c9d3cd", "gold": "#34C38F", "red": "#E5484D", "teal": "#6B7A90",
+    "text": "#F4F1EA", "money": "#F2B52E", "slate": "#6B7A90", "grey": "#8C98A4", "ivory": "#E9E4D4", "white": "#F4F1EA",
+    "green": "#34C38F", "blue": "#6B7A90"}
+THEMES["jade"]["shade"] = "11,20,17"
+THEMES["jade"]["art"] = {"GOLD": "#34C38F", "NAVY": "#0B1411", "PANEL": "#13201B", "LAND": "#2b3c34", "LINE": "#2a3a33", "RED": "#E5484D"}
+THEMES["jade"]["css"] = THEMES["punch"]["css"] + """
+@font-face {{ font-family: Caveat; src: url('file://{fonts}/caveat-latin-700-normal.woff2'); font-weight: 700; }}
+/* Jade: Lilita titles, Fredoka labels, Caveat only for handwritten notes; no Anton, Playfair or Inter Display */
+body {{ background: #0B1411 !important; }}
+.amb {{ background: radial-gradient(circle at 78% 28%, rgba(52,195,143,.13), transparent 40%),
+        radial-gradient(circle at 18% 78%, rgba(242,181,46,.07), transparent 44%),
+        linear-gradient(160deg, #12201a 0%, #0B1411 60%, #101a16 100%) !important; }}
+.rhead, .rname, .bignum {{ font-family: Lilita, Fredoka, MM, sans-serif !important; text-transform: none !important; letter-spacing: .005em !important; }}
+.rkick {{ font-family: Fredoka, Inter, sans-serif !important; font-style: normal !important; font-weight: 700 !important; font-size: 40px !important; letter-spacing: .06em; text-transform: uppercase; text-shadow: 0 2px 4px rgba(0,0,0,.95), 0 3px 18px rgba(0,0,0,.9) !important; }}
+.bsub, .rchip b, .rchip i, .rlab {{ font-family: Fredoka, Inter, MM, sans-serif !important; font-style: normal !important; }}
+.rlab {{ text-transform: none !important; letter-spacing: .02em !important; }}
+.squote {{ font-family: Fredoka, Inter, MM, sans-serif !important; line-height: 1.18 !important; }}
+.qm {{ font-family: Lilita, Fredoka, sans-serif !important; }}
+.skick {{ display: block !important; font-family: Caveat, Fredoka, cursive !important; }}
+.ssmall {{ display: block !important; font-family: Fredoka, Inter, MM, sans-serif !important; }}
+.kicker {{ display: block !important; font-family: Fredoka, Inter, MM, sans-serif !important; font-size: 30px !important;
+  letter-spacing: .12em !important; text-transform: uppercase !important; color: #34C38F !important; }}
+.mk {{ color: #0B1411 !important; }}
+.hook span {{ background: #34C38F !important; color: #0B1411 !important; }}
+.lbox b, .thead {{ font-family: Lilita, Fredoka, sans-serif !important; text-transform: none !important; letter-spacing: .01em !important; }}
+.lin.town .lbox b {{ font-family: Fredoka, Inter, sans-serif !important; }}
+.tcam {{ background: radial-gradient(ellipse at 50% 30%, #17261f 0%, #0B1411 70%) !important; }}
+.tfog {{ background: linear-gradient(180deg, #0B1411 0%, rgba(11,20,17,.85) 28%, rgba(11,20,17,0) 100%) !important; }}
+"""
+
+
 # ---------------------------------------------------------------- story: full-bleed photo, one beat per narration line
 def _swords(text, d0=0.0, step=0.07):
     """Kinetic words for story beats; *word* gets a yellow marker stroke that draws in."""
@@ -1290,7 +1372,9 @@ def _beat(b, v, go):
     elif "value" in b:
         n = len(b["value"])  # long words shrink to fit the text column
         fs = b.get("vsize") or min(220 if v else 260, int((900 if v else 1240) / (0.5 * max(n, 1))))
-        body = (f"<div class='snum pp' style='font-size:{fs}px;color:{C.get(b.get('color', 'gold'), b.get('color'))}'>{e(b['value'])}</div>"
+        calm = b.get("calm")   # casualty figures: a plain fade, never a pop or a count-up
+        body = (f"<div class='snum{' fu' if calm else ' pp'}' style='font-size:{fs}px;color:{C.get(b.get('color', 'gold'), b.get('color'))}"
+                f"{';--d:.1s;animation-name:sfade' if calm else ''}'>{e(b['value'])}</div>"
                 f"<div class='slabel fu' style='--d:.4s'>{e(b.get('label', ''))}</div>")
         t_end = .6
     elif "dots" in b:
@@ -1403,7 +1487,8 @@ def _beat(b, v, go):
         ref = f"<div class='sref fu' style='--d:{t_end + .3:.2f}s'>{book}<span>{txt}</span></div>"
     if "@@REF@@" in body:  # picture cards keep their credit beside the picture, clear of the subtitles
         body, ref = body.replace("@@REF@@", ref), ""
-    return f"<div class='beat{' go' if go else ''}'>{kick}{body}{small}{ref}</div>"
+    hl = (f"<style>.beat .mk::before {{ background:{C.get(b['hl'], b['hl'])} !important; }}</style>" if b.get("hl") else "")
+    return f"{hl}<div class='beat{' go' if go else ''}'>{kick}{body}{small}{ref}</div>"
 
 
 SCRIPT_FONTS = {"NBrahmi": "noto-sans-brahmi-brahmi-400-normal.woff2", "NGrantha": "noto-sans-grantha-grantha-400-normal.woff2",
@@ -1545,6 +1630,7 @@ def scene_story(s, v, state):
 @keyframes swp {{ from {{ opacity:0; transform:translateY(.45em) scale(.8); }} }}
 @keyframes mkin {{ from {{ transform:skewX(-6deg) rotate(-1deg) scaleX(0); }} }}
 @keyframes sfu {{ from {{ opacity:0; transform:translateY(26px); }} }}
+@keyframes sfade {{ from {{ opacity:0; }} }}
 @keyframes dpop {{ 0% {{ opacity:0; transform:scale(0); }} 70% {{ transform:scale(1.25); }} }}
 </style>"""
     return css_ + tag + f"<div class='story'>{_beat(beats[i], v, go)}</div>"

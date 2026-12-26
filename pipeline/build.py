@@ -24,6 +24,8 @@ from pathlib import Path
 import scenes as S
 import motion  # noqa: F401  (registers the Ep14 scene types and the "loom" theme)
 import stick  # noqa: F401  (registers the stick-figure cartoon scene and the "doodle" theme)
+import bars  # noqa: F401  (registers the "bars" comparison scene)
+import evidence as EV
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
@@ -380,10 +382,101 @@ def _balance(items, min_d):
     return [tuple(x) for x in items]
 
 
-def _timed_my(a, b, l, limit, min_d=None, cap=None):
-    """Burmese phrases: each Burmese sentence follows its English sentence; inside it, phrases share its speaking time."""
+def _balance_cross(ev, min_d, max_shift):
+    """Like _balance, over the whole film: a Burmese event shorter than min_d takes time from a touching neighbour
+    (also across a line boundary) that has more than min_d, but no boundary moves more than max_shift seconds from where
+    the speech put it."""
+    ev = [list(x) for x in ev]
+    orig = [(x[0], x[1]) for x in ev]
+    for _ in range(6 * len(ev)):
+        moved = False
+        for i in sorted(range(len(ev)), key=lambda k: ev[k][1] - ev[k][0]):
+            need = min_d - (ev[i][1] - ev[i][0])
+            if need <= 0.01:
+                continue
+            for j in (i + 1, i - 1):
+                if not (0 <= j < len(ev)) or abs((ev[j][0] if j > i else ev[j][1]) - (ev[i][1] if j > i else ev[i][0])) > 0.05:
+                    continue   # only touching neighbours
+                spare = (ev[j][1] - ev[j][0]) - min_d
+                if j > i:
+                    room = orig[i][1] + max_shift - ev[i][1]
+                else:
+                    room = ev[i][0] - (orig[i][0] - max_shift)
+                give = min(need, spare, room)
+                if give > 0.02:
+                    if j > i:
+                        ev[i][1] += give; ev[j][0] += give
+                    else:
+                        ev[i][0] -= give; ev[j][1] -= give
+                    need -= give; moved = True
+                if need <= 0.01:
+                    break
+        if not moved:
+            break
+    return [tuple(x) for x in ev]
+
+
+_MY_FONT = {}
+
+
+def _my_width(text, px=77):
+    """Rendered width of one Burmese subtitle line in px (Noto Sans Myanmar at the subtitle size)."""
+    if px not in _MY_FONT:
+        from PIL import ImageFont
+        _MY_FONT[px] = ImageFont.truetype(str(HERE / "fonts" / "NotoSansMyanmar-Bold.ttf"), px)
+    return _MY_FONT[px].getlength(text)
+
+
+def _pack_lines(phrases, max_px, px):
+    """Greedy: put whole hand-broken phrases side by side on one line while the line fits in max_px."""
+    lines = []
+    for p in phrases:
+        if lines and _my_width(lines[-1] + " " + p, px) <= max_px:
+            lines[-1] += " " + p
+        else:
+            lines.append(p)
+    return lines
+
+
+def _hold_pack(items, min_d, max_px, px):
+    """Like _hold for hand-broken Burmese, but whole phrases may share a line (a phrase is never split), so one subtitle
+    can carry three or four short phrases in its two lines. Tries every grouping of the line's phrases and keeps the one
+    whose shortest subtitle is longest (up to min_d), then the one that crosses fewest sentence ends, then the finest."""
+    from functools import lru_cache
+    items = list(items)
+    n = len(items)
+    if n < 2:
+        return items
+    flat = [c.split("\n") for _x, _y, c in items]
+
+    @lru_cache(None)
+    def lines(i, j):   # phrases i..j-1 packed into lines, or None when more than two lines are needed
+        ls = _pack_lines([p for k in range(i, j) for p in flat[k]], max_px, px)
+        return ls if len(ls) <= 2 else None
+
+    best = None
+    for mask in range(1 << (n - 1)):
+        cuts = [0] + [k + 1 for k in range(n - 1) if mask >> k & 1] + [n]
+        groups = list(zip(cuts, cuts[1:]))
+        if any(lines(i, j) is None for i, j in groups):
+            continue
+        durs = [items[j - 1][1] - items[i][0] for i, j in groups]
+        cross = sum(1 for i, j in groups for k in range(i, j - 1) if items[k][2].rstrip().endswith("။"))
+        key = (round(min(min(durs), min_d), 2), -cross, len(groups), min(durs))
+        if best is None or key > best[0]:
+            best = (key, groups)
+    if best is None:
+        return items
+    return [(items[i][0], items[j - 1][1], "\n".join(lines(i, j))) for i, j in best[1]]
+
+
+def _timed_my(a, b, l, limit, min_d=None, cap=None, pack=None):
+    """Burmese phrases: each Burmese sentence follows its English sentence; inside it, phrases share its speaking time.
+    pack = (max line px, font px): episode key "subtitle_my_pack" lets short phrases share a line (off by default)."""
     import re
     out = _timed_my_raw(a, b, l, limit)
+    if l.get("my_split") and pack:
+        return _balance(_hold_pack(out, min_d or 2.0, *pack), min_d or 2.0)
     if l.get("my_split"):   # hand-broken phrases: each is one line; a subtitle shows at most two of them
         return _balance(_hold(out, min_d or 2.0, 0, sep="\n", max_lines=2), min_d or 2.0)
     return _balance(_hold(out, min_d, cap or round(limit * 2)), min_d) if min_d else out
@@ -408,8 +501,11 @@ def _timed_my_raw(a, b, l, limit):
 
 
 def write_ass(path, items, vertical, english, burmese=True, scale=1.0, my_scale=None, v_margins=None, my_bold=False,
-              chunk=None, en_chunk=None, pop=False, my_min=None, my_cap=None, my_top=None, my_pop=True, my_box=True):
-    """my_top (vertical only): hang the Burmese block from this many px below the top of the frame, so a phrase that
+              chunk=None, en_chunk=None, pop=False, my_min=None, my_cap=None, my_top=None, my_pop=True, my_box=True,
+              my_cross=None, my_pack=None, my_latin=None):
+    """my_cross (seconds): let a too-short Burmese phrase borrow reading time across a line boundary, moving no
+    boundary more than this far from the speech (episode key "subtitle_my_cross"; off by default).
+    my_top (vertical only): hang the Burmese block from this many px below the top of the frame, so a phrase that
     wraps to a third line grows down into free space instead of up into the English line."""
     my_scale = my_scale or scale
     if vertical:
@@ -440,6 +536,14 @@ Style: MY,{st[1][1]},{st[1][2]},&H0066E0FF,&H0066E0FF,&H00141B0E,&H50141B0E,{-1 
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     esc = lambda s: s.replace("{", "(").replace("}", ")").replace("\n", "\\N")
+    if my_latin:   # Latin words inside a Burmese line: drawn at the Burmese letters' visual size (they render much larger)
+        import re as _re
+        k = round(float(my_latin) * 100)
+        _lat = _re.compile(r"(?<![A-Za-z])[A-Za-z][A-Za-z0-9'’.\-]*(?:[ ,]+[A-Za-z0-9][A-Za-z0-9'’.\-]*)*")
+        my_esc = lambda s: "\\N".join(_lat.sub(lambda m: f"{{\\fscx{k}\\fscy{k}}}{m.group(0)}{{\\fscx100\\fscy100}}", esc(part))
+                                       for part in s.split("\n"))
+    else:
+        my_esc = esc
     with open(path, "w", encoding="utf-8") as f:
         f.write(hdr)
         if chunk:  # one short phrase at a time; English and Burmese each follow their own rhythm
@@ -451,6 +555,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 o = 118 if big else 110
                 tail = f"\\t({ms - 110},{ms},\\fscx70\\fscy70\\alpha&HFF&)" if ms > 400 else ""
                 return f"{{\\fscx45\\fscy45\\t(0,110,\\fscx{o}\\fscy{o})\\t(110,200,\\fscx100\\fscy100){tail}}}"
+            myev = []   # with my_cross: Burmese events are balanced across lines before writing
             for a, b, l in items:
                 env, myv = l.get("sub_v") or (0, 0)   # per-line subtitle height (0 = the style's), e.g. above a presenter
                 if english:
@@ -461,9 +566,17 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                         f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y - 0.04)},EN,,0,0,{env},,{zoom(x, y, False)}{esc(c)}\n")
                 if burmese and l.get("my"):
                     nowrap = "{\\q2}" if l.get("my_split") else ""   # hand-broken lines: never re-wrap them
-                    for x, y, c in _timed_my(a, b, l, chunk, my_min, my_cap):
+                    pk = (float(my_pack), round(48 * my_scale)) if my_pack and not vertical else (
+                        (float(my_pack), round(52 * my_scale)) if my_pack else None)
+                    for x, y, c in _timed_my(a, b, l, chunk, my_min, my_cap, pk):
+                        if my_cross:
+                            myev.append([x, y, c, myv, nowrap]); continue
                         y_end = y if not my_pop else y - 0.04   # still Burmese: no blank frame between phrases
-                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y_end)},MY,,0,0,{myv},,{zoom(x, y, True)}{nowrap}{esc(c)}\n")
+                        f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y_end)},MY,,0,0,{myv},,{zoom(x, y, True)}{nowrap}{my_esc(c)}\n")
+            if my_cross and myev:
+                for x, y, c, myv, nowrap in _balance_cross(myev, my_min or 2.0, float(my_cross)):
+                    y_end = y if not my_pop else y - 0.04
+                    f.write(f"Dialogue: 0,{ts_ass(x)},{ts_ass(y_end)},MY,,0,0,{myv},,{zoom(x, y, True)}{nowrap}{my_esc(c)}\n")
             return
         for a, b, l in items:
             if vertical and english and burmese and l.get("my"):
@@ -512,7 +625,7 @@ def render_pngs(jobs, work):
     run(["node", str(HERE / "render.js"), str(jf)], cwd=str(HERE))
 
 
-def assemble(seg_files, audio, ass, out, fast, audio_filter=None):
+def assemble(seg_files, audio, ass, out, fast, audio_filter=None, vertical=None):
     lst = out.with_suffix(".txt")
     lst.write_text("".join(f"file '{p}'\n" for p in seg_files))
     cmd = ["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-i", str(audio)]
@@ -525,7 +638,8 @@ def assemble(seg_files, audio, ass, out, fast, audio_filter=None):
                          "(pipeline/channel.json 'logo' and 'watermark', files in pipeline/assets/).")
     if logo and (HERE / logo).exists():
         # channel logo, small, top-right corner, on every frame
-        vertical = "short" in out.name
+        if vertical is None:
+            vertical = "short" in out.name
         size, margin = (96, 18) if vertical else (104, 22)
         cmd += ["-i", str(HERE / logo)]
         pre = ""
@@ -619,6 +733,53 @@ def overlay_presenter(raw, out, pres, ss, fade_in, fade_out_at, dur, W, H, fast)
     Path(raw).unlink(missing_ok=True)
 
 
+CUE_KEYS = ("at", "out", "shrink_at", "split_at", "cam_t", "draw_at")
+
+
+def _cue_time(cue, lines):
+    """"@phrase", "@phrase+0.4", "@#2" (start of the scene's third line), "@#2-0.3" -> seconds from the scene start.
+    lines: [(start, end, line)] of this scene, times relative to the scene start. A phrase is found in the spoken text
+    ("say") or the English line; its time is its character position spread over the voiced parts of that line."""
+    m = re.match(r"^@(.*?)([+-]\d+(?:\.\d+)?)?$", cue)
+    body, off = m.group(1), float(m.group(2) or 0)
+    if body.startswith("#"):
+        a, _b, _l = lines[int(body[1:])]
+        return round(a + off, 3)
+    for a, b, l in lines:
+        for txt in (l.get("say"), l["en"]):
+            if not txt:
+                continue
+            k = txt.lower().find(body.lower())
+            if k < 0:
+                continue
+            f = k / max(1, len(txt))
+            segs = [(a + x, a + y) for x, y in l.get("_segs") or []] or [(a, b)]
+            want = f * sum(y - x for x, y in segs)
+            for x, y in segs:
+                if want <= y - x:
+                    return round(x + want + off, 3)
+                want -= y - x
+            return round(segs[-1][1] + off, 3)
+    raise SystemExit(f"Cue {cue!r}: phrase not found in this scene's narration")
+
+
+def resolve_cues(obj, lines):
+    """Copy of a scene with every "@..." cue in CUE_KEYS replaced by seconds from the scene start."""
+    if isinstance(obj, dict):
+        def one(k, v):
+            if k == "lines":
+                return v
+            if k in CUE_KEYS and isinstance(v, str) and v.startswith("@"):
+                return _cue_time(v, lines)
+            if k in CUE_KEYS and isinstance(v, list):
+                return [_cue_time(x, lines) if isinstance(x, str) and x.startswith("@") else x for x in v]
+            return resolve_cues(v, lines)
+        return {k: one(k, v) for k, v in obj.items()}
+    if isinstance(obj, list):
+        return [resolve_cues(x, lines) for x in obj]
+    return obj
+
+
 def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fast, hook="", endcard=None,
                 audio_filter=None, english=None, presenter=None):
     """presenter: a cut-out presenter over the whole video (not the end card), its clip time = video time."""
@@ -632,10 +793,21 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
     W, H = (1080, 1920) if vertical else (1920, 1080)
     jobs, files, overlays = [], [], []
     ctxs = segment_context(segs)
+    line_starts = {}   # scene -> start time of each of its narration lines (for per-line evidence tags, bar timings)
+    for a_, _b, l_ in items:
+        line_starts.setdefault(l_["scene"], []).append(a_)
+    scene_lines = {}   # scene -> [(start, end, line)] relative to the scene start, for "@word" cues
+    for (si, stt, a, b, per), ctx in zip(segs, ctxs):
+        if si >= 0 and si not in scene_lines:
+            z = a - ctx["t0"]
+            scene_lines[si] = [(x - z, y - z, l_) for x, y, l_ in items if l_["scene"] == si]
     for i, ((si, stt, a, b, per), ctx) in enumerate(zip(segs, ctxs)):
         sc = ep["scenes"][si] if si >= 0 else endcard
+        if si >= 0 and "@" in json.dumps(sc, ensure_ascii=False):
+            sc = resolve_cues(sc, scene_lines[si])
         ctx["hook_enter"] = i == 0
         ctx["person"] = ep.get("people", {}).get(per) if per else None
+        ctx["line_t"] = [round(x - (a - ctx["t0"]), 3) for x in line_starts.get(si, [])] if si >= 0 else []
         frames = round(b * FPS) - round(a * FPS)
         key = f"{name}_{i:03d}"
         htmlp = work / f"{key}.html"
@@ -643,6 +815,14 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
                          encoding="utf-8")
         mp4 = work / f"{key}.mp4"
         html_text = htmlp.read_text(encoding="utf-8")
+        check = None
+        if si >= 0:
+            EV.check_scene_html(sc, html_text, f"{name}, scene {si} ({sc.get('type')})")   # a reconstruction must carry its label
+            wins = [(max(0.0, x - ctx["t0"]), min(frames / FPS, y - ctx["t0"]))
+                    for x, y in EV.recon_windows(sc, ctx["sd"], ctx["line_t"])]
+            wins = [w for w in wins if w[1] - w[0] > 0.02]
+            if wins:
+                check = {"sel": "[data-recon]", "windows": wins}
         # include every referenced file's size and mtime, so a replaced photo is re-rendered
         refs = sorted(set(re.findall(r"file://([^'\")]+)", html_text)))
         stamp = "|".join(f"{r}:{os.path.getsize(r)}:{os.path.getmtime(r)}" for r in refs if os.path.exists(r))
@@ -665,6 +845,8 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
             overlays.append((raw, mp4, pres, *po, frames / FPS))
         jobs.append({"html": str(htmlp), "mp4": str(raw), "w": W, "h": H, "dur": frames / FPS, "fps": FPS,
                      "preset": "ultrafast" if fast else "veryfast", "sig": str(sigf), "sigval": sig})
+        if check:
+            jobs[-1]["check"] = check
     print(f"  [{name}] rendering {len(jobs)} of {len(files)} animated segments (rest unchanged) ...", flush=True)
     render_parallel(jobs, work, name)
     for raw, mp4, pres, ss, fin, fout, dur in overlays:
@@ -679,11 +861,11 @@ def build_video(ep, segs, items, audio, total, out_dir, work, vertical, name, fa
     write_ass(ass, items, vertical, english=english, scale=sub.get("subtitle_scale", 1.0),
               my_scale=sub.get("subtitle_my_scale"), v_margins=sub.get("subtitle_v_margins"), my_bold=sub.get("subtitle_my_bold", False),
               chunk=sub.get("subtitle_chunk"), en_chunk=sub.get("subtitle_en_chunk"),
-              pop=sub.get("subtitle_pop", False), my_min=sub.get("subtitle_my_min"), my_cap=sub.get("subtitle_my_cap"),
+              pop=sub.get("subtitle_pop", False), my_min=sub.get("subtitle_my_min"), my_cap=sub.get("subtitle_my_cap"), my_cross=sub.get("subtitle_my_cross"), my_pack=sub.get("subtitle_my_pack"), my_latin=sub.get("subtitle_my_latin_scale"),
               my_top=sub.get("subtitle_my_top"), my_pop=sub.get("subtitle_my_pop", True),
               my_box=sub.get("subtitle_my_box", True))
     out = out_dir / f"{name}.mp4"
-    assemble(files, audio, ass, out, fast, audio_filter)
+    assemble(files, audio, ass, out, fast, audio_filter, vertical=vertical)
     return out
 
 
@@ -770,9 +952,13 @@ def apply_channel_defaults(ep):
         o["reveal"], o["reveal_at"] = True, [0, 1, 2]
         sc.append(o)
     ep.setdefault("short_cta", CHANNEL.get("short_cta", "Full video on YouTube"))
-    # Pronunciation rules: change only what the AI voice says, never the on-screen spelling.
+    apply_pronunciations(sc)
+
+
+def apply_pronunciations(scenes):
+    """Pronunciation rules: change only what the AI voice says, never the on-screen spelling."""
     pron = CHANNEL.get("pronunciations", {})
-    for s in sc:
+    for s in scenes:
         for l in s.get("lines", []):
             say = l.get("say", l["en"])
             for word, spoken in pron.items():
@@ -781,64 +967,68 @@ def apply_channel_defaults(ep):
                 l["say"] = say
 
 
-# ---------------------------------------------------------------- main
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("episode")
-    ap.add_argument("--only", choices=["long", "shorts", "thumb"])
-    ap.add_argument("--short", help="with --only shorts: build just the Short with this id (the others are left as they are)")
-    ap.add_argument("--fast", action="store_true", help="quicker, lower-quality encode for previews")
-    ap.add_argument("--silent", action="store_true", help="skip AI voice; silent draft with estimated timing")
-    args = ap.parse_args()
-
-    ep_dir = Path(args.episode).resolve()
-    ep = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
-    S.BRAND = ep.get("channel_html", S.BRAND)
-    S.set_theme(ep.get("theme", "default"))
-    apply_channel_defaults(ep)
-    for p in ep.get("people", {}).values():
-        p["photo"] = str((ep_dir / p["photo"]).resolve())
-    for sc in ep["scenes"]:
+def resolve_scene_paths(scenes, ep_dir):
+    """Image paths in scenes are relative to the episode folder: make them absolute (a missing photo is skipped)."""
+    for sc in scenes:
         if sc["type"] in ("shot", "book"):
             sc["src"] = str((ep_dir / sc["src"]).resolve())
-    for f in (ep.get("thumbnail") or {}).get("faces", []):
-        f["photo"] = str((ep_dir / f["photo"]).resolve())
-    if (ep.get("thumbnail") or {}).get("photo"):
-        ep["thumbnail"]["photo"] = str((ep_dir / ep["thumbnail"]["photo"]).resolve())
-    if ep.get("thumbnail", {}).get("tiles"):
-        ep["thumbnail"]["tiles"] = [str((ep_dir / p).resolve()) for p in ep["thumbnail"]["tiles"]]
-    for sc in ep["scenes"]:  # pictures inside story beats (maps etc.) are relative to the episode folder too
+    for sc in scenes:  # pictures inside story beats (maps etc.) are relative to the episode folder too
         for it in sc.get("items") or []:
             if isinstance(it, dict) and it.get("img") and not it["img"].startswith("/"):
                 it["img"] = str((ep_dir / it["img"]).resolve())
-    for sc in ep["scenes"] + [ep.get("thumbnail") or {}]:  # image paths are relative to the episode folder
+    for sc in scenes:   # reel shots and single photos given relative to the episode folder
+        for sh in sc.get("shots") or []:
+            for p in ([sh] + list(sh.get("pair", []))) if isinstance(sh, dict) else []:
+                if p.get("src") and not p["src"].startswith("/"):
+                    p["src"] = str((ep_dir / p["src"]).resolve())
+        if isinstance(sc.get("photo"), str) and sc["photo"] and not sc["photo"].startswith("/"):
+            sc["photo"] = str((ep_dir / sc["photo"]).resolve())
+    for sc in scenes:  # image paths are relative to the episode folder
         if sc.get("bg"):
             p = (ep_dir / sc["bg"]["src"]).resolve()
             if p.exists():
                 sc["bg"]["src"] = str(p)
             else:
+                if sc["bg"].get("reconstruction"):
+                    raise SystemExit(f"Reconstruction image missing: {sc['bg']['src']}")
                 print(f"  (photo missing, skipped: {sc['bg']['src']})")
                 del sc["bg"]
-    out_dir = ROOT / "output" / ep["id"]
-    work = out_dir / "_work"
-    work.mkdir(parents=True, exist_ok=True)
 
-    lines = [dict(l, scene=si) for si, sc in enumerate(ep["scenes"]) for l in sc["lines"]]
+
+# platform length limits in seconds (docs/FORMAT.md): (min, max)
+LIMITS = {"tiktok": (30, 75), "reel-ig": (30, 90), "reel-fb": (60, 120), "short": (0, 180)}
+
+
+def limits_for(name, declared=None):
+    if declared:
+        return tuple(declared)
+    for k, v in LIMITS.items():
+        if name.startswith(k):
+            return v
+    return None
+
+
+def narrate_timeline(ep, scenes, ep_dir, out_dir, work, args, prefix=""):
+    """Voice (recorded, AI or silent draft) and timing for a list of scenes, with the music bed mixed under it.
+    prefix "" is the episode's main timeline (files narration_ai.wav etc., exactly as before); a platform piece uses
+    its own prefix so its narration is cached separately. Returns (items, total, audio, lines, times, draft)."""
+    lines = [dict(l, scene=si) for si, sc in enumerate(scenes) for l in sc["lines"]]
     for l in lines:   # recorded clips are given relative to the episode folder
         if l.get("clip") and not os.path.isabs(l["clip"]):
             l["clip"] = str((ep_dir / l["clip"]).resolve())
-    found = find_audio(ep_dir)
+    found = find_audio(ep_dir) if not prefix else []   # recorded narration belongs to the main timeline only
     use_ai = not found and ep.get("ai_voice") and not args.silent
     draft = not found and not use_ai
     src = join_audio(found, work / "narration_joined.wav") if found else None
     if use_ai:
         import tts
-        print(f"Generating AI narration (voice: {ep['ai_voice'].get('blend') or ep['ai_voice'].get('voice')})")
-        audio = out_dir / "narration_ai.wav"
-        chapters = {i for i, sc in enumerate(ep["scenes"]) if sc["type"] == "chapter"}
+        print(f"Generating AI narration{' for ' + prefix.rstrip('_') if prefix else ''} "
+              f"(voice: {ep['ai_voice'].get('blend') or ep['ai_voice'].get('voice')})")
+        audio = out_dir / f"{prefix}narration_ai.wav"
+        chapters = {i for i, sc in enumerate(scenes) if sc["type"] == "chapter"}
         key = hashlib.sha1(json.dumps([[l.get("say", l["en"]), l["scene"], l.get("pause", 0),
                                          [l["clip"], os.path.getmtime(l["clip"]), l.get("clip_range")] if l.get("clip") else 0] for l in lines] + [ep["ai_voice"], sorted(chapters), "speech-segments-v1"]).encode()).hexdigest()
-        cache = out_dir / "narration_ai.json"
+        cache = out_dir / f"{prefix}narration_ai.json"
         if audio.exists() and cache.exists() and json.loads(cache.read_text()).get("key") == key:
             c = json.loads(cache.read_text())
             times, total, spsegs = [tuple(t) for t in c["times"]], c["total"], c.get("segs")
@@ -852,19 +1042,20 @@ def main():
     elif draft:
         print("No narration found in audio/: building a silent DRAFT with estimated timing.")
         times, total = estimate(lines)
-        audio = work / "silence.wav"
+        audio = work / f"{prefix}silence.wav"
         run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{total:.3f}", str(audio)])
     else:
         print(f"Cleaning narration: {src.name}")
         audio = out_dir / "narration_clean.wav"
         clean_audio(src, audio)
         times, total = align(lines, audio)
+    times = list(times)
     times[-1] = (times[-1][0], total)
     items = [(a, b, l) for (a, b), l in zip(times, lines)]
     if ep.get("music") and not draft:
         import music
-        bed = out_dir / "music_bed.wav"
-        mixed = out_dir / "narration_music.wav"
+        bed = out_dir / f"{prefix}music_bed.wav"
+        mixed = out_dir / f"{prefix}narration_music.wav"
         print("Composing background music and mixing it under the voice")
         if ep["music"].get("style") == "pulse":
             music.make_pulse_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -27))
@@ -872,8 +1063,146 @@ def main():
             music.make_sorrow_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -26))
         else:
             music.make_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -28))
+        outs = merge_windows([(a - 0.2, b + 0.3) for (a, b), l in zip(times, lines) if l.get("music_out")])
+        if outs:   # lines marked "music_out": the bed fades out under them (casualty lines, silences; G11)
+            g = "+".join(f"min(clip((t-{x - .8:.2f})/0.8,0,1),clip(({y + .8:.2f}-t)/0.8,0,1))" for x, y in outs)
+            quiet = bed.with_name(bed.stem + "_out.wav")
+            run(["ffmpeg", "-y", "-v", "error", "-i", str(bed), "-af", f"volume='max(0,1-({g}))':eval=frame", str(quiet)])
+            bed = quiet
         music.mix_under(audio, bed, mixed)
         audio = mixed
+    return items, total, audio, lines, times, draft
+
+
+def merge_windows(ws):
+    """Merge overlapping or near (< 1.6 s apart) windows so the bed doesn't bob up between them."""
+    out = []
+    for a, b in sorted(ws):
+        if out and a - out[-1][1] < 1.6:
+            out[-1][1] = max(out[-1][1], b)
+        else:
+            out.append([a, b])
+    return out
+
+
+def piece_versions(pc):
+    """A platform piece -> [(output name, scenes, hook)]. With "versions" (TikTok hook tests), every version is its own
+    hook scenes followed by the shared body scenes, and is written as <id>-<version>.mp4."""
+    body = pc.get("scenes", [])
+    if not pc.get("versions"):
+        return [(pc["id"], json.loads(json.dumps(body)), pc.get("hook", ""))]
+    out = []
+    for name, ver in pc["versions"].items():
+        hs = ver if isinstance(ver, list) else ver.get("scenes", [])
+        hook = pc.get("hook", "") if isinstance(ver, list) else ver.get("hook", pc.get("hook", ""))
+        out.append((f"{pc['id']}-{name}", json.loads(json.dumps(hs + body)), hook))
+    return out
+
+
+def build_piece(ep, pc, name, scenes, hook, ep_dir, out_dir, work, args):
+    """One vertical platform cut with its own narration and scenes (reel-ig, reel-fb, tiktok-<hook>).
+    It keeps the watermark, logo and the episode's vertical subtitle style (piece "subtitles" can override keys)."""
+    if not scenes or not all(sc.get("lines") for sc in scenes):
+        raise SystemExit(f"{name}: every scene of a piece needs its own narration lines.")
+    resolve_scene_paths(scenes, ep_dir)
+    apply_pronunciations(scenes)
+    pep = {**ep, **pc.get("subtitles", {}), "scenes": scenes}
+    items, total, audio, lines, times, draft = narrate_timeline(pep, scenes, ep_dir, out_dir, work, args, prefix=f"{name}_")
+    segs = plan_segments(pep, times)
+    end = pc.get("endcard", {})
+    end_len = 0.0 if end is False else float(pc.get("endcard_len", 3.0))
+    endcard = None
+    if end_len:
+        end = end or {}
+        endcard = {"type": "endcard", "title": end.get("title") or ep.get("short_endcard_title", ep["title"]),
+                   "cta": end.get("cta") or ep.get("short_cta", "Full video on YouTube")}
+        if end.get("kicker") or ep.get("short_endcard_kicker"):
+            endcard["kicker"] = end.get("kicker") or ep["short_endcard_kicker"]
+        segs.append([-1, None, total, total + end_len, None])
+    p_audio = work / f"{name}.wav"
+    run(["ffmpeg", "-y", "-i", str(audio), "-af", f"apad=pad_dur={end_len + 0.5:.2f}", "-t", f"{total + end_len:.3f}", str(p_audio)])
+    (out_dir / "subs").mkdir(exist_ok=True)
+    write_srt(out_dir / "subs" / f"{name}.en.srt", items, "en")
+    write_srt(out_dir / "subs" / f"{name}.my.srt", items, "my")
+    hk = S.e(hook).replace("*", "<span>", 1).replace("*", "</span>", 1)
+    p = build_video(pep, segs, items, p_audio, total + end_len, out_dir, work, True, name, args.fast, hook=hk, endcard=endcard)
+    print(f"Piece: {p} ({total + end_len:.1f}s)")
+    return total + end_len
+
+
+def length_report(rows, strict):
+    """rows: [(name, seconds, (min, max) or None)]. Prints the platform length check; --strict makes a miss fatal."""
+    if not rows:
+        return
+    print("Length check (docs/FORMAT.md limits):")
+    bad = []
+    for name, sec, lim in rows:
+        ok = lim is None or (lim[0] <= sec <= lim[1])
+        lims = f"{lim[0]}-{lim[1]} s" if lim else "no limit"
+        print(f"  {'OK  ' if ok else 'MISS'} {name}: {sec:.1f} s ({lims})")
+        if not ok:
+            bad.append(name)
+    if bad and strict:
+        raise SystemExit(f"Outside platform length limits: {', '.join(bad)}")
+
+
+# ---------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("episode")
+    ap.add_argument("--only", choices=["long", "shorts", "thumb", "pieces", "stills"],
+                    help="pieces = platform cuts (tiktok-*, reel-ig, reel-fb); stills = carousel, Reel cover, thumbnail, photo story")
+    ap.add_argument("--short", help="with --only shorts: build just the Short with this id (the others are left as they are)")
+    ap.add_argument("--piece", help="with --only pieces: build just this piece id (or one TikTok version, e.g. tiktok-contrast)")
+    ap.add_argument("--fast", action="store_true", help="quicker, lower-quality encode for previews")
+    ap.add_argument("--silent", action="store_true", help="skip AI voice; silent draft with estimated timing")
+    ap.add_argument("--out", help="output folder (default: output/<episode id>)")
+    ap.add_argument("--strict", action="store_true", help="fail if a video is outside its platform length limits")
+    args = ap.parse_args()
+
+    ep_dir = Path(args.episode).resolve()
+    ep = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
+    S.BRAND = ep.get("channel_html", S.BRAND)
+    S.set_theme(ep.get("theme", "default"))
+    S.EVIDENCE_STYLE = ep.get("evidence_style") == "rail"
+    apply_channel_defaults(ep)
+    for p in ep.get("people", {}).values():
+        p["photo"] = str((ep_dir / p["photo"]).resolve())
+    for f in (ep.get("thumbnail") or {}).get("faces", []):
+        f["photo"] = str((ep_dir / f["photo"]).resolve())
+    if (ep.get("thumbnail") or {}).get("photo"):
+        ep["thumbnail"]["photo"] = str((ep_dir / ep["thumbnail"]["photo"]).resolve())
+    if ep.get("thumbnail", {}).get("tiles"):
+        ep["thumbnail"]["tiles"] = [str((ep_dir / p).resolve()) for p in ep["thumbnail"]["tiles"]]
+    new_thumb = bool((ep.get("thumbnail") or {}).get("layout"))   # the new RBS thumbnail layout is built with the stills
+    if ep.get("thumbnail") and not new_thumb and ep["thumbnail"].get("bg"):
+        p = (ep_dir / ep["thumbnail"]["bg"]["src"]).resolve()
+        if p.exists():
+            ep["thumbnail"]["bg"]["src"] = str(p)
+        else:
+            print(f"  (photo missing, skipped: {ep['thumbnail']['bg']['src']})")
+            del ep["thumbnail"]["bg"]
+    resolve_scene_paths(ep["scenes"], ep_dir)
+    out_dir = Path(args.out).resolve() if args.out else ROOT / "output" / ep["id"]
+    work = out_dir / "_work"
+    work.mkdir(parents=True, exist_ok=True)
+    lengths = []
+
+    # still images need no narration: carousel, Reel cover, photo story, and the new-layout thumbnail
+    if args.only in (None, "stills") or (args.only == "thumb" and new_thumb):
+        import stills
+        made = stills.build_all(ep, ep_dir, out_dir, work, only_thumb=args.only == "thumb", render=render_pngs)
+        for m in made:
+            print(f"Still: {m}")
+        if args.only in ("stills", "thumb") and (args.only == "stills" or new_thumb):
+            return
+
+    if args.only == "pieces":
+        build_pieces(ep, ep_dir, out_dir, work, args, lengths)
+        length_report(lengths, args.strict)
+        return
+
+    items, total, audio, lines, times, draft = narrate_timeline(ep, ep["scenes"], ep_dir, out_dir, work, args)
     write_srt(out_dir / "en.srt", items, "en")
     write_srt(out_dir / "my.srt", items, "my")
     segs = plan_segments(ep, times)
@@ -881,7 +1210,7 @@ def main():
         [{"start": round(a, 2), "end": round(b, 2), "en": l["en"]} for a, b, l in items], indent=1, ensure_ascii=False))
     print(f"Runtime {fmt_clock(total)}, {len(lines)} lines, {len(segs)} visual segments")
 
-    if args.only in (None, "thumb") and ep.get("thumbnail"):
+    if args.only in (None, "thumb") and ep.get("thumbnail") and not new_thumb:
         th = work / "thumb.html"
         th.write_text(S.thumbnail(ep["thumbnail"]), encoding="utf-8")
         render_pngs([{"html": str(th), "png": str(out_dir / "thumbnail.png"), "w": 1920, "h": 1080, "scale": 1}], work)
@@ -891,6 +1220,8 @@ def main():
     if args.only in (None, "long"):
         p = build_video(ep, segs, items, audio, total, out_dir, work, False, "long", args.fast)
         print(f"Long video: {p}")
+        if ep.get("long_length"):
+            lengths.append(("long", total, tuple(ep["long_length"])))
 
     if args.only in (None, "shorts"):
         for sh in ep.get("shorts", []):
@@ -934,9 +1265,23 @@ def main():
             p = build_video(ep, sh_segs, sh_items, sh_audio, off + end_len, out_dir, work, True, sh["id"],
                             args.fast, hook=hook, endcard=endcard, presenter=sh.get("presenter"))
             print(f"Short: {p} ({off + end_len:.0f}s)")
+            lengths.append((sh["id"], off + end_len, limits_for(sh["id"], sh.get("length"))))
+
+    if args.only is None:
+        build_pieces(ep, ep_dir, out_dir, work, args, lengths)
 
     write_upload(ep, segs, total, out_dir, draft)
     print(f"Upload kit: {out_dir / 'upload.md'}")
+    length_report(lengths, args.strict)
+
+
+def build_pieces(ep, ep_dir, out_dir, work, args, lengths):
+    for pc in ep.get("pieces", []):
+        for name, scenes, hook in piece_versions(pc):
+            if args.piece and args.piece not in (pc["id"], name):
+                continue
+            sec = build_piece(ep, pc, name, scenes, hook, ep_dir, out_dir, work, args)
+            lengths.append((name, sec, limits_for(name, pc.get("length"))))
 
 
 if __name__ == "__main__":
