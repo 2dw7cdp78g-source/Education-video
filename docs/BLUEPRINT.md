@@ -218,7 +218,13 @@ the runtime.
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
 
-"Evidence label" is one of ESTABLISHED, DISPUTED, OPINION or RECONSTRUCTION, wherever it applies.
+"Evidence label" is one of these on-screen tags, wherever it applies:
+- **ESTABLISHED:** verified by a primary source or two or more independent sources;
+- **DISPUTED:** contested, or resting on a figure that others challenge; say who holds each view;
+- **OPINION:** an interpretation, labelled as ours or attributed to whoever holds it;
+- **RECONSTRUCTION:** an AI reconstruction or illustration of what *may* have looked like;
+- **ESTIMATE:** a number estimated by an NGO, researchers or officials, spoken with who estimated it;
+- **LEGEND:** a traditional story, told as a story and never as history.
 
 ### Script checklist (Storytelling checks before handing over; Fact-checking checks again)
 - [ ] The opening asks a global or human question, with no Myanmar terminology in the first sentence.

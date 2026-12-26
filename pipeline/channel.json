@@ -60,7 +60,13 @@
   "Min Aung Hlaing": "Min Aung Lai",
   "Aung San Suu Kyi": "Aung San Soo Chee",
   "Ne Win": "Nay Win",
-  "Win Myint": "Win Myin"
+  "Win Myint": "Win Myin",
+  "Hpakant": "Pah-kant",
+  "Kachin": "Kuh-chin",
+  "Mogaung": "Moh-gowng",
+  "fei cui": "fay tsway",
+  "Wai Khar": "Why Kah",
+  "Ruili": "Ray-lee"
  },
  "logo": "assets/logo.png",
  "watermark": {"file": "assets/watermark.png", "opacity": 0.16, "size_v": 460, "size_h": 380}

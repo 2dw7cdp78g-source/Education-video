@@ -3,26 +3,31 @@
 Storytelling agent (`rbs-storytelling`) · 26 Dec 2026 · inputs: `RESEARCH.md` and `FACTCHECK.md` (first pass, 26 Dec 2026),
 `docs/BLUEPRINT.md`, `docs/BRAND.md`, `docs/FORMAT.md`, `docs/ENGINE.md`, `analytics/LEARNINGS.md`.
 
-**Status: DRAFT FOR THE OWNER'S REVIEW.** Nothing here is produced yet.
-- Burmese lines are written **after** the owner approves the English, so the Burmese column reads "(after approval)".
-- After approval, the Fact-checking agent runs the final pass on every line here: narration, hooks, Shorts, carousel and captions.
+**Status: ENGLISH APPROVED BY THE OWNER (26 Dec 2026). Owner decisions applied; Burmese lines written.** Nothing here is produced yet.
+- The owner's decisions are listed in "Owner decisions" near the end, and applied throughout.
+- Next: the Fact-checking agent runs the final pass on every line here (narration, the new government line, hooks,
+  Shorts, Reels, carousel, captions, and the Burmese against the English). Then the lines go into `make_episode.py`.
 - `make_episode.py` is not written yet.
 
 | | |
 |---|---|
-| Documentary narration | **1,883 words** (target 1,650–1,950) |
-| Estimated runtime | **about 12:35** from written words at 2.5 words/s. **About 13:05** when numbers and years are counted as spoken (1,946 words), plus 4.5 s of planned silence. Production confirms the real length after the voice render (speed 1.1–1.16). Optional cuts are listed below. |
-| Sentences | 124; average **15.2 words**; longest 28 (limit 30) |
-| Main reveal | Scenes 80–82, at **9:34 (73%)** |
-| Second strong beat | Scene 67, at **7:58 (61%)** |
+| Documentary narration | **1,922 words** (target 1,650–1,950), including the restored government line (scene 93a, 39 words) |
+| Estimated runtime | **about 12:53** from written words at 2.5 words/s, plus 4.5 s of planned silence. **About 13:21** when numbers and years are counted as spoken (about 1,990 words). Production confirms the real length after the voice render (speed 1.1–1.16), and applies the optional cuts below only if the render runs over 13:00 (owner decision 7). |
+| Sentences | 126; average **15.3 words**; longest 28 (limit 30) |
+| Main reveal | Scenes 80–82, at **9:34 (74%)** |
+| Second strong beat | Scene 67, at **7:58 (62%)** |
 | First Myanmar term | Scene 20, at 2:14. The cold open and Chapter 1 use none. |
 | Series | Myanmar and the World. The end screen points to Episode 12, "The secret mineral behind the AI revolution". |
+| Burmese | Every narrated line: 105 documentary lines, the new Short lines, TikTok hooks and body, IG Reel, FB Reel. **834 subtitle phrases, 1,811 space-separated Burmese words; widest phrase 1,999 px** (limit 2,000). See the Burmese item in the Blueprint checklist, and "Burmese lines for the owner to check". |
+
+**Burmese in the tables.** Phrase breaks are written `\|` inside tables, because a bare `|` would end the Markdown
+cell. When the lines go into `make_episode.py`, copy them into `my_split` as plain `|`.
 
 **How to read the evidence labels.** These are the on-screen tags. BLUEPRINT §5 gives four: ESTABLISHED, DISPUTED,
 OPINION and RECONSTRUCTION. FACTCHECK adds **ESTIMATE** for NGO and official estimates; its condition 1 requires every
 Global Witness number to carry DISPUTED or ESTIMATE. This draft also uses **LEGEND**, for the 1888 legend (FC 7).
 **ATTRIBUTED** is a table note only: the claim is spoken with its source ("according to…") and a source line is shown,
-but no tag. The owner is asked to approve this tag set (open question 6).
+but no tag. **The owner approved ESTIMATE and LEGEND** (decision 6); they are now in the BLUEPRINT §5 tag list.
 
 **Source column.** "F##" refers to the facts table in `RESEARCH.md`, "C#" to its counterarguments, and "FC ##" to the
 row in `FACTCHECK.md` whose script-safe wording is used.
@@ -31,11 +36,13 @@ row in `FACTCHECK.md` whose script-safe wording is used.
 
 ## Title options (Curiosity + Specific Subject + Unexpected Connection)
 
-1. **Why China's Luxury Market Depends on Myanmar's Jade** (recommended; the owner's BACKLOG title).
+**Chosen by the owner (decision 1): option 1.** Options 2 and 3 stay as alternates (for A/B title tests or the Shorts).
+
+1. **Why China's Luxury Market Depends on Myanmar's Jade** (**CHOSEN**; the owner's BACKLOG title).
    - Promise delivered in Chapter 1 (the Qing court and the record), Chapter 4 (customs and state media) and Chapter 6 (who benefits).
-2. **How China's Love of Green Jade Reshaped Myanmar's Mountains.**
+2. *Alternate:* **How China's Love of Green Jade Reshaped Myanmar's Mountains.**
    - Strong image. The risk is that it reads as blaming "China", so the narration keeps shoppers, traders, companies and the state separate (C6).
-3. **The World's Most Valuable Green Stone, and Who Really Profits From It.**
+3. *Alternate:* **The World's Most Valuable Green Stone, and Who Really Profits From It.**
    - Leads with the global question. "Myanmar" moves to the description and tags.
 
 Search phrases go in the description and tags, not the title: what is jadeite, imperial jade, Hpakant jade mine,
@@ -56,7 +63,8 @@ revenue figure.
 
 **Why A.** It adapts the owner's model opening, keeps the record price as the hook's "stake", and asks the main
 question in the first 35 seconds, with no Myanmar term at all.
-- **One change to the owner's line:** "thousands of miles away" became "far from the auction rooms".
+- **One change to the owner's line:** "thousands of miles away" became "far from the auction rooms". **The owner
+  approved keeping it** (decision 10).
 - Hong Kong to Hpakant is about 1,850 km (about 1,150 miles) in a straight line, and Beijing to Hpakant about 2,450 km.
   "Thousands of miles" would be untrue.
 - Computed from the coordinates used in FACTCHECK D1.
@@ -71,7 +79,7 @@ question in the first 35 seconds, with no Myanmar term at all.
 
 ## The reveal: what it is, where it lands, and why
 
-**The reveal (scenes 80–82, at 9:34, 73% of runtime).** The narration uses FACTCHECK 20a word for word:
+**The reveal (scenes 80–82, at 9:34, 74% of runtime).** The narration uses FACTCHECK 20a word for word:
 > "Myanmar's own transparency reports show the government collected only a few hundred million dollars from jade and
 > gems. Against Global Witness's estimate, that is under two percent."
 
@@ -93,7 +101,7 @@ On screen, it appears in two parts:
    attributed evidence on who holds the licences: the UN fact-finding mission, Global Witness and Crisis Group. That
    answers "who benefits" without RBS asserting it.
 
-**Second strong beat (scene 67, at 7:58, 61%).** The fully verified finding of the peer-reviewed satellite study:
+**Second strong beat (scene 67, at 7:58, 62%).** The fully verified finding of the peer-reviewed satellite study:
 > "A satellite study later found the rain that year had been normal or lighter than usual. The pit walls were too steep, and the slope had been moving for months." (FC 14c)
 
 - The heavy rain in the days before, and the authorities' warning, are said first, as FACTCHECK asks.
@@ -116,35 +124,39 @@ On screen, it appears in two parts:
 | Cold open | 0:00–0:38 | — | Main loop: who really benefits? |
 | Promise | 0:38–0:59 | — | "One number at the end… experts argue about it" |
 | Ch. 1 A stone worth millions | 0:59–2:14 | 1. Why jade is valuable | Why so valuable? → rarity, colour, royal prestige |
-| Ch. 2 Where the green comes from | 2:14–4:03 | 2. How Myanmar became the source | Where from? → Hpakant, Mogaung, empires, the state auction |
+| Ch. 2 Where the green comes from | 2:14–4:03 | 2. How Myanmar became the source | Where from? → Hpakant, a nearby market town (Mogaung, map only), empires, the state auction |
 | Ch. 3 The mountains that disappear | 4:03–5:19 | 3. Hpakant and its landscape | What has demand done to the land? → machines, waste, the 2015 collapse ("not the deadliest") |
 | Ch. 4 The market across the border | 5:19–6:55 | 4. Chinese market and world demand | Who buys, can anyone stop it? → China, livestreams, sanctions miss the main buyer; paper-trail gap |
-| Ch. 5 The unwashed | 6:55–8:39 | 5. People and communities | Who is closest to the stone? → jade pickers, 2 July 2020, **the satellite study (61%)** |
-| Ch. 6 Who really benefits? | 8:39–11:41 | 6. Power, governance, environment; 7. Who benefits | **Turn** (estimates, livelihoods dilemma) → **REVEAL (73%)** → where the rest went → 2022–2026 |
-| Ch. 7 Why it matters | 11:41–12:37 | 7. (global meaning) | Why should anyone care? → the resource curse (OPINION), world links, line to remember |
-| Ending | 12:37–13:04 | — | Open question for the comments; next video |
+| Ch. 5 The unwashed | 6:55–8:39 | 5. People and communities | Who is closest to the stone? → jade pickers, 2 July 2020, **the satellite study (62%)** |
+| Ch. 6 Who really benefits? | 8:39–11:57 | 6. Power, governance, environment; 7. Who benefits | **Turn** (estimates, livelihoods dilemma) → **REVEAL (74%)** → where the rest went → 2022–2026, including today's government |
+| Ch. 7 Why it matters | 11:57–12:53 | 7. (global meaning) | Why should anyone care? → the resource curse (OPINION), world links, line to remember |
+| Ending | 12:53–13:20 | — | Open question for the comments; next video |
 
 ---
 
 ## Pronunciation (`say`) notes
 
-The AI voice reads the `say` form. Spelling on screen and in subtitles stays the same. Names marked "suggested" need
-the owner's confirmation before they go into `pipeline/channel.json` → `pronunciations`.
+The AI voice reads the `say` form. Spelling on screen and in subtitles stays the same. **The owner approved six
+pronunciations (decision 4); they are now in `pipeline/channel.json` → `pronunciations` and in `GLOSSARY.md`.** The
+build applies them to every line automatically, so the `say` forms below still work, and the plain spelling is safe
+too. Note that the rule for "Kachin" applies to every episode, not only this one.
 
 | Written | `say` | Status |
 |---|---|---|
-| Hpakant | "Pah-kant" | suggested (Burmese ဖားကန့်, aspirated *hp*) |
-| Kachin | "Kuh-chin" | suggested |
-| Mogaung | "Moh-gowng" | suggested |
-| fei cui (翡翠) | "fay tsway" | suggested |
-| Wai Khar | "Why Kah" | suggested |
-| Ruili | "Ray-lee" | suggested |
+| Hpakant | "Pah-kant" | ✅ approved, in `channel.json` (Burmese ဖားကန့်, aspirated *hp*) |
+| Kachin | "Kuh-chin" | ✅ approved, in `channel.json` |
+| Mogaung | "Moh-gowng" | ✅ approved, in `channel.json` (now map only; not narrated, decision 9) |
+| fei cui (翡翠) | "fay tsway" | ✅ approved, in `channel.json` |
+| Wai Khar | "Why Kah" | ✅ approved, in `channel.json` |
+| Ruili | "Ray-lee" | ✅ approved, in `channel.json` |
 | Uyu (Uru) River | "Oo-yoo" | **not used in narration** (FC 6b: name not settled); on-screen map label only, if sourced |
 | Yunnan | "Yoon-nahn" | map label only in this draft |
 | KIA | "K. I. A." | so the voice doesn't say the car brand "Kia" |
 | UN / EITI | "U.N." / "E. I. T. I." | — |
-| Myanma Gems Enterprise | "Myan-mah Gems Enterprise" | suggested ("Myanma" is the official spelling, not a typo) |
+| Myanma Gems Enterprise | "Myan-mah Gems Enterprise" | still suggested: not in the owner's approved list, so it stays in scene 53's `say` only ("Myanma" is the official spelling, not a typo) |
 | Aung San Suu Kyi | "Aung San Soo Chee" | already in `channel.json` |
+| Min Aung Hlaing | "Min Aung Lai" | already in `channel.json` (scene 93a) |
+| UN, US (scene 93a) | "U.N.", "U.S." | written into the `say` |
 | Years and numbers | "twenty fourteen", "seventeen hundreds", "nineteen sixty-two", "twenty-seven point four million U.S. dollars", "one hundred and seventy" | written into each line's `say` |
 
 ---
@@ -161,12 +173,12 @@ every 20–40 s. No image is held for more than 5 s. The logo sits top-right and
 
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
-| 1 | 0:00 | China's luxury market wants this green stone. | (after approval) | Macro push-in on polished jadeite (Burke Museum cabochon, Joe Mabel, CC BY-SA 3.0). No place names yet. Title type fades in: THE PRICE OF *GREEN*. | — | F61, F76 (demand from China) |
-| 2 | 0:03 | In April 2014, one necklace made of it sold at auction in Hong Kong for 27.4 million US dollars, a world record for jade jewellery.<br>*say:* "In April twenty fourteen, one necklace made of it sold at auction in Hong Kong for twenty-seven point four million U.S. dollars, a world record for jade jewellery." | (after approval) | Hong Kong auction-preview photo (Nov 2018, CC BY-SA 4.0), caption "Auction preview, Hong Kong, 2018 (not the 2014 sale)". Big number: US$27.4 MILLION. Source line: Sotheby's Hong Kong, April 2014 · Guinness World Records. | ESTABLISHED | F13 · FC 4 |
-| 3 | 0:14 | But far from the auction rooms, the people who search for this stone live in an entirely different reality. | (after approval) | Hard cut: wide photo of a company jade mine (Arezarni, Jan 2018, CC BY-SA 3.0). Date stamp "2018" only; the place is named in Chapter 2. Slow drift, nothing held over 5 s. | — | F53, F79 |
-| 4 | 0:22 | Some dig through mountains of mining waste by hand, hoping to find a piece the big machines missed. | (after approval) | Rubble-slope photo "Jade Mine 2" (Yin Min Tun, Mar 2018, CC BY-SA 3.0), date stamp. Crop or blur any identifiable face. | ESTABLISHED | F53, F79–F81 · FC 14b, 16a |
-| 5 | 0:29 | Around them, whole hills have been dug away. | (after approval) | Sentinel-2 satellite image, July 2020, credit "Contains modified Copernicus Sentinel data 2020". Slow zoom out. | ESTABLISHED | F48, F109 · FC 12a |
-| 6 | 0:32 | So when one stone can be worth millions, who really benefits from it? | (after approval) | Black frame. Large type: Who really *benefits*? One second of silence, then the theme enters. | — | (the question; paid off at the reveal) |
+| 1 | 0:00 | China's luxury market wants this green stone. | တရုတ်ရဲ့ ဇိမ်ခံပစ္စည်း ဈေးကွက်က \| ဒီ အစိမ်းရောင် ကျောက်ကို \| လိုချင်ပါတယ်။ | Macro push-in on polished jadeite (Burke Museum cabochon, Joe Mabel, CC BY-SA 3.0). No place names yet. Title type fades in: THE PRICE OF *GREEN*. | — | F61, F76 (demand from China) |
+| 2 | 0:03 | In April 2014, one necklace made of it sold at auction in Hong Kong for 27.4 million US dollars, a world record for jade jewellery.<br>*say:* "In April twenty fourteen, one necklace made of it sold at auction in Hong Kong for twenty-seven point four million U.S. dollars, a world record for jade jewellery." | ၂၀၁၄ ဧပြီလမှာ \| ဒီကျောက်နဲ့ လုပ်ထားတဲ့ \| ဆွဲကြိုး တစ်ကုံးဟာ \| ဟောင်ကောင် လေလံပွဲမှာ \| အမေရိကန်ဒေါ်လာ ၂၇.၄ သန်းနဲ့ \| ရောင်းရပြီး \| ကျောက်စိမ်း လက်ဝတ်ရတနာအတွက် \| ကမ္ဘာ့စံချိန် ဖြစ်ခဲ့ပါတယ်။ | Hong Kong auction-preview photo (Nov 2018, CC BY-SA 4.0), caption "Auction preview, Hong Kong, 2018 (not the 2014 sale)". Big number: US$27.4 MILLION. Source line: Sotheby's Hong Kong, April 2014 · Guinness World Records. | ESTABLISHED | F13 · FC 4 |
+| 3 | 0:14 | But far from the auction rooms, the people who search for this stone live in an entirely different reality. | ဒါပေမဲ့ လေလံခန်းမတွေနဲ့ \| ဝေးတဲ့နေရာမှာ \| ဒီကျောက်ကို ရှာဖွေနေသူတွေကတော့ \| လုံးဝ ကွဲပြားတဲ့ ဘဝ တစ်ခုမှာ \| နေထိုင်နေကြပါတယ်။ | Hard cut: wide photo of a company jade mine (Arezarni, Jan 2018, CC BY-SA 3.0). Date stamp "2018" only; the place is named in Chapter 2. Slow drift, nothing held over 5 s. | — | F53, F79 |
+| 4 | 0:22 | Some dig through mountains of mining waste by hand, hoping to find a piece the big machines missed. | တချို့က စက်ကြီးတွေ လွတ်သွားတဲ့ \| ကျောက်တစ်တုံး တွေ့မလားဆိုပြီး \| တောင်လို ပုံနေတဲ့ မိုင်းမြေစာတွေကို \| လက်နဲ့ တူးရှာကြပါတယ်။ | Rubble-slope photo "Jade Mine 2" (Yin Min Tun, Mar 2018, CC BY-SA 3.0), date stamp. Crop or blur any identifiable face. | ESTABLISHED | F53, F79–F81 · FC 14b, 16a |
+| 5 | 0:29 | Around them, whole hills have been dug away. | သူတို့ ပတ်ဝန်းကျင်မှာ \| တောင်ကုန်း တစ်ခုလုံးတွေ \| တူးဖော်ခံရလို့ ပျောက်ကုန်ပါပြီ။ | Sentinel-2 satellite image, July 2020, credit "Contains modified Copernicus Sentinel data 2020". Slow zoom out. | ESTABLISHED | F48, F109 · FC 12a |
+| 6 | 0:32 | So when one stone can be worth millions, who really benefits from it? | ဒါဆို ကျောက် တစ်တုံးက \| သန်းချီ တန်ဖိုးရှိနိုင်တဲ့အခါ \| တကယ် အကျိုးခံစားရသူက \| ဘယ်သူလဲ။ | Black frame. Large type: Who really *benefits*? One second of silence, then the theme enters. | — | (the question; paid off at the reveal) |
 
 ### Promise
 
@@ -174,8 +186,8 @@ every 20–40 s. No image is held for more than 5 s. The logo sits top-right and
 
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
-| 7 | 0:38 | To find out, we'll follow this stone from an emperor's palace, to a mining town caught in a war, to the phone screens where it sells today. | (after approval) | Three-panel strip builds with dates: Qing jadeite vase, 1700s → mine, 2018 → phone outline with a livestream icon (motion graphic). | — | F10 · F103 · F67 (FC 3a, 24a, 25a) |
-| 8 | 0:49 | At the end, we'll reach one number that answers the question. It comes from official records, and experts still argue about what it means. | (after approval) | Blurred number card "US$ ???" with tag COMING UP. Paper-rustle effect. | — | F92 · FC 20a (held back to the reveal) |
+| 7 | 0:38 | To find out, we'll follow this stone from an emperor's palace, to a mining town caught in a war, to the phone screens where it sells today. | အဖြေရှာဖို့ ကျွန်တော်တို့ ဒီကျောက်ကို \| ဧကရာဇ်ရဲ့ နန်းတော်ကနေ \| စစ်ပွဲကြားက မိုင်းမြို့ တစ်မြို့၊ \| ဒီနေ့ ရောင်းနေတဲ့ \| ဖုန်းမျက်နှာပြင်တွေအထိ \| လိုက်ကြည့်သွားပါမယ်။ | Three-panel strip builds with dates: Qing jadeite vase, 1700s → mine, 2018 → phone outline with a livestream icon (motion graphic). | — | F10 · F103 · F67 (FC 3a, 24a, 25a) |
+| 8 | 0:49 | At the end, we'll reach one number that answers the question. It comes from official records, and experts still argue about what it means. | နောက်ဆုံးမှာ \| ဒီမေးခွန်းကို ဖြေပေးမယ့် \| ဂဏန်း တစ်ခုဆီ ရောက်လာပါမယ်။ \| အဲဒီ ဂဏန်းက တရားဝင် \| မှတ်တမ်းတွေက လာပြီး \| ဘာကို ဆိုလိုသလဲဆိုတာ \| ကျွမ်းကျင်သူတွေ အခုထိ \| ငြင်းခုံနေကြဆဲပါ။ | Blurred number card "US$ ???" with tag COMING UP. Paper-rustle effect. | — | F92 · FC 20a (held back to the reveal) |
 
 ### Chapter 1: A stone worth millions (owner part 1: why is jade so valuable?)
 
@@ -183,17 +195,17 @@ every 20–40 s. No image is held for more than 5 s. The logo sits top-right and
 
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
-| 9 | 0:59 | The first surprise is that 'jade' is really two different stones. | (after approval) | Chapter card "1 · A stone worth *millions*". British Museum boulders of nephrite and jadeite (Andres Rueda, CC BY 2.0), caption "Two stones called jade". | ESTABLISHED | F01 · FC 1a |
-| 10 | 1:03 | One is nephrite, the stone Chinese artists carved for thousands of years. | (after approval) | "Mutton-fat" nephrite, Hotan Cultural Museum (John Hill, CC BY-SA 3.0). Label: NEPHRITE. | ESTABLISHED | F07 · FC §4 (4) |
-| 11 | 1:08 | The other is a rarer, harder stone called jadeite, and that is the stone in the record-breaking necklace. | (after approval) | Raw jadeite (Dave Dyet, public domain) beside the polished cabochon. Label: JADEITE · rarer · harder. | ESTABLISHED | F01, F03, F13 · FC 1a, 4 |
-| 12 | 1:15 | The most valuable kind, 'imperial' jade, gets its intense green from tiny traces of chromium. | (after approval) | Chromian jade specimen (James St. John, CC BY 2.0). Element tile "Cr · chromium" slides in. | ESTABLISHED | F04 · FC 2 |
-| 13 | 1:21 | Yet for most of China's history, the most prized jade was white nephrite, much of it carried from the far west of the country. | (after approval) | Map of China: arrow from Khotan (today Hotan, Xinjiang) east towards the capital. Timeline bar "thousands of years" (no start date on screen). | ESTABLISHED | F07 · FC §4 (4) |
-| 14 | 1:31 | Then, in the 1700s, a brighter green stone began to arrive from the south-west, from a neighbouring kingdom.<br>*say:* "Then, in the seventeen hundreds, a brighter green stone began to arrive from the south-west, from a neighbouring kingdom." | (after approval) | Same map: a second arrow enters Yunnan from the south-west. The country it comes from is shaded with a "?" (held until Chapter 2). | ESTABLISHED | F10 · FC 3a |
-| 15 | 1:38 | The Chinese called it fei cui, the word for kingfisher, after the bird's bright green-blue feathers.<br>*say:* "The Chinese called it fay tsway, the word for kingfisher, after the bird's bright green-blue feathers." | (after approval) | Big type 翡翠 *fei cui* = kingfisher. Kingfisher drawing labelled "Illustration". | ESTABLISHED | F10 · FC 3d |
-| 16 | 1:45 | By the end of that century, it had become a fashion at the court of China's last imperial dynasty. | (after approval) | Jadeite arrow vase, China, 1700s, British Museum (Vassil, CC0), on-screen text "Qing dynasty". Then the Jadeite Cabbage, National Palace Museum, Taipei (NPM, OGDL-Taiwan 1.0), caption only, not narrated. | ESTABLISHED | F10, F12 · FC 3a, 3b |
-| 17 | 1:52 | So the green jade many people now think of as deeply Chinese became fashionable in China only about 250 to 300 years ago.<br>*say:* "So the green jade many people now think of as deeply Chinese became fashionable in China only about two hundred and fifty to three hundred years ago." | (after approval) | Timeline: long grey bar "nephrite: thousands of years", short green bar "jadeite: about 250–300 years". | ESTABLISHED | F07, F10 · FC 3a, §4 (4) |
-| 18 | 2:03 | Rarity, colour and royal prestige help explain why a string of green beads can sell for millions. | (after approval) | Three words stack: RARITY · COLOUR · PRESTIGE. Back to the necklace number. | — | Summary of this chapter (F01, F04, F10, F13) |
-| 19 | 2:10 | But where does the world's finest jadeite actually come from? | (after approval) | The "?" country on the map pulses. | — | (loop to Chapter 2) |
+| 9 | 0:59 | The first surprise is that 'jade' is really two different stones. | ပထမ အံ့ဩစရာကတော့ \| ကျောက်စိမ်း လို့ ခေါ်တာဟာ \| တကယ်တော့ \| မတူတဲ့ ကျောက် နှစ်မျိုး \| ဖြစ်နေတာပါ။ | Chapter card "1 · A stone worth *millions*". British Museum boulders of nephrite and jadeite (Andres Rueda, CC BY 2.0), caption "Two stones called jade". | ESTABLISHED | F01 · FC 1a |
+| 10 | 1:03 | One is nephrite, the stone Chinese artists carved for thousands of years. | တစ်မျိုးက nephrite ဖြစ်ပြီး \| တရုတ် အနုပညာရှင်တွေ \| နှစ်ထောင်ချီ ထွင်းခဲ့တဲ့ ကျောက်ပါ။ | "Mutton-fat" nephrite, Hotan Cultural Museum (John Hill, CC BY-SA 3.0). Label: NEPHRITE. | ESTABLISHED | F07 · FC §4 (4) |
+| 11 | 1:08 | The other is a rarer, harder stone called jadeite, and that is the stone in the record-breaking necklace. | နောက်တစ်မျိုးကတော့ \| ပိုရှားပြီး ပိုမာတဲ့ \| jadeite ကျောက်ဖြစ်ပြီး \| စံချိန်တင် ဆွဲကြိုးက \| ဒီကျောက်ပါ။ | Raw jadeite (Dave Dyet, public domain) beside the polished cabochon. Label: JADEITE · rarer · harder. | ESTABLISHED | F01, F03, F13 · FC 1a, 4 |
+| 12 | 1:15 | The most valuable kind, 'imperial' jade, gets its intense green from tiny traces of chromium. | အဖိုးအတန်ဆုံး အမျိုးအစားဖြစ်တဲ့ \| ဧကရာဇ် ကျောက်စိမ်းက \| ခရိုမီယမ် အနည်းငယ် ပါလို့ \| စိမ်းရင့်တဲ့ အရောင် ရပါတယ်။ | Chromian jade specimen (James St. John, CC BY 2.0). Element tile "Cr · chromium" slides in. | ESTABLISHED | F04 · FC 2 |
+| 13 | 1:21 | Yet for most of China's history, the most prized jade was white nephrite, much of it carried from the far west of the country. | ဒါပေမဲ့ တရုတ် သမိုင်းရဲ့ အများစုမှာ \| အမြတ်နိုးဆုံး ကျောက်က \| အဖြူရောင် nephrite ဖြစ်ပြီး \| အများစုကို နိုင်ငံရဲ့ \| အနောက်ဘက် အစွန်ကနေ \| သယ်လာခဲ့တာပါ။ | Map of China: arrow from Khotan (today Hotan, Xinjiang) east towards the capital. Timeline bar "thousands of years" (no start date on screen). | ESTABLISHED | F07 · FC §4 (4) |
+| 14 | 1:31 | Then, in the 1700s, a brighter green stone began to arrive from the south-west, from a neighbouring kingdom.<br>*say:* "Then, in the seventeen hundreds, a brighter green stone began to arrive from the south-west, from a neighbouring kingdom." | ပြီးတော့ ၁၈ ရာစုမှာ \| ပိုတောက်တဲ့ အစိမ်းရောင် \| ကျောက်တစ်မျိုး \| အနောက်တောင်ဘက်က \| အိမ်နီးချင်း ဘုရင့်နိုင်ငံ တစ်ခုကနေ \| စရောက်လာပါတယ်။ | Same map: a second arrow enters Yunnan from the south-west. The country it comes from is shaded with a "?" (held until Chapter 2). | ESTABLISHED | F10 · FC 3a |
+| 15 | 1:38 | The Chinese called it fei cui, the word for kingfisher, after the bird's bright green-blue feathers.<br>*say:* "The Chinese called it fay tsway, the word for kingfisher, after the bird's bright green-blue feathers." | တရုတ်တွေက ဒါကို \| ပိန်ညင်းငှက် လို့ အဓိပ္ပာယ်ရတဲ့ \| fei cui လို့ ခေါ်ပြီး \| ဒီငှက်ရဲ့ တောက်ပတဲ့ \| အစိမ်းပြာရောင် အမွေးကို \| အစွဲပြုထားတာပါ။ | Big type 翡翠 *fei cui* = kingfisher. Kingfisher drawing labelled "Illustration". | ESTABLISHED | F10 · FC 3d |
+| 16 | 1:45 | By the end of that century, it had become a fashion at the court of China's last imperial dynasty. | အဲဒီ ရာစု ကုန်ခါနီးမှာ \| တရုတ်ရဲ့ နောက်ဆုံး \| ဧကရာဇ် မင်းဆက်ရဲ့ \| နန်းတွင်းမှာ \| ခေတ်စားလာခဲ့ပါတယ်။ | Jadeite arrow vase, China, 1700s, British Museum (Vassil, CC0), on-screen text "Qing dynasty". Then the Jadeite Cabbage, National Palace Museum, Taipei (NPM, OGDL-Taiwan 1.0), caption only, not narrated. | ESTABLISHED | F10, F12 · FC 3a, 3b |
+| 17 | 1:52 | So the green jade many people now think of as deeply Chinese became fashionable in China only about 250 to 300 years ago.<br>*say:* "So the green jade many people now think of as deeply Chinese became fashionable in China only about two hundred and fifty to three hundred years ago." | ဒါကြောင့် လူအများက \| အလွန် တရုတ်ဆန်တယ်လို့ ထင်ကြတဲ့ \| အစိမ်းရောင် ကျောက်စိမ်းဟာ \| တရုတ်မှာ ခေတ်စားလာတာ \| နှစ် ၂၅၀ ကနေ ၃၀၀ လောက်ပဲ \| ရှိသေးတာပါ။ | Timeline: long grey bar "nephrite: thousands of years", short green bar "jadeite: about 250–300 years". | ESTABLISHED | F07, F10 · FC 3a, §4 (4) |
+| 18 | 2:03 | Rarity, colour and royal prestige help explain why a string of green beads can sell for millions. | ရှားပါးမှု၊ အရောင်နဲ့ \| ဘုရင့် ဂုဏ်သိက္ခာက \| အစိမ်းရောင် ပုတီး တစ်ကုံး \| သန်းချီ ရောင်းရတာကို \| ရှင်းပြပေးပါတယ်။ | Three words stack: RARITY · COLOUR · PRESTIGE. Back to the necklace number. | — | Summary of this chapter (F01, F04, F10, F13) |
+| 19 | 2:10 | But where does the world's finest jadeite actually come from? | ဒါပေမဲ့ ကမ္ဘာ့ အကောင်းဆုံး \| ကျောက်စိမ်းက တကယ်တော့ \| ဘယ်ကလာတာလဲ။ | The "?" country on the map pulses. | — | (loop to Chapter 2) |
 
 ### Chapter 2: Where the green comes from (owner part 2: how Myanmar became the source)
 
@@ -201,21 +213,21 @@ every 20–40 s. No image is held for more than 5 s. The logo sits top-right and
 
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
-| 20 | 2:14 | Jadeite is found in a few places, from Guatemala to Japan, but most of the world's finest jadeite comes from northern Myanmar. | (after approval) | Chapter card "2 · Where the *green* comes from". World map with dots: Guatemala, California, Russia, Japan, Myanmar (redrawn by RBS; source line "GIA"). The Myanmar dot grows; the "?" from Chapter 1 resolves. No percentage (FC 1c). | ESTABLISHED | F05, F06 · FC 1b, 1c |
-| 21 | 2:23 | Myanmar, also called Burma, is a country in Southeast Asia, between India, China and Thailand. | (after approval) | LOCATOR MAP (first mention): Southeast Asia, Myanmar highlighted; India, China and Thailand labelled. | ESTABLISHED | BLUEPRINT §1 first mention |
-| 22 | 2:29 | Its northernmost region, Kachin State, borders China and is home to the Kachin, a group of related peoples, most of them Christian.<br>*say:* "Its northernmost region, Kuh-chin State, borders China and is home to the Kuh-chin, a group of related peoples, most of them Christian." | (after approval) | Map zooms to Kachin State; the China border is traced in a bright line. Label "Kachin: a group of related peoples". No photos of people. | ESTABLISHED | F84 · FC 6a, 6d, §3 |
-| 23 | 2:37 | In its western hills lies Hpakant, the mining town at the heart of Myanmar's jade industry.<br>*say:* "In its western hills lies Pah-kant, the mining town at the heart of Myanmar's jade industry." | (after approval) | Pin at Hpakant (≈25.61°N, 96.31°E, FC D1); Myitkyina and Mandalay labelled on the map only; scale note "≈400 km to Mandalay, straight line". Hpakant town photo, Jan 2018 (Arezarni, CC BY-SA 3.0). No river name (FC 6b). | ESTABLISHED | F19, F20 · FC 6a, 6c, 6d, D1 |
-| 24 | 2:44 | A legend, written down by a British official in 1888, says a trader from China picked up a stone to balance the load on his mule.<br>*say:* "A legend, written down by a British official in eighteen eighty-eight, says a trader from China picked up a stone to balance the load on his mule." | (after approval) | Stick-figure trader and mule, burned-in labels "Illustration" and "LEGEND". No date for the legend's events on screen. The illustration then folds away like paper (paper sound). | LEGEND · RECONSTRUCTION (illustration) | F22 · FC 7 |
-| 25 | 2:55 | Some jade dealers claim that China once went to war for this stone. | (after approval) | Claim card, tag DISPUTED: "Claim: China went to war for jade · Source: a gem dealer's book". | DISPUTED (unsupported) | F26, C2 · FC 9a |
-| 26 | 3:00 | Historians find no evidence of that. China did fight the Burmese kingdom in the 1760s, but over control of the border states.<br>*say:* "Historians find no evidence of that. China did fight the Burmese kingdom in the seventeen sixties, but over control of the border states." | (after approval) | War map with simple arrows (Bhamo, Ava), dates 1765–1769. Source line: Dai Yingcong, Modern Asian Studies, 2004. Tag ESTABLISHED. | ESTABLISHED | F25 · FC 9a |
-| 27 | 3:09 | What the records do show is a trade route. For centuries, the jade passed through Mogaung, a trading town where Burmese rulers taxed it.<br>*say:* "What the records do show is a trade route. For centuries, the jade passed through Moh-gowng, a trading town where Burmese rulers taxed it." | (after approval) | Animated route map: Hpakant → Mogaung (first-mention pin) → Bhamo → Yunnan. Source line: Hansard 1887; Chang 2004. | ESTABLISHED | F24 · FC 8a |
-| 28 | 3:19 | Then mule caravans carried it over the mountains into China. | (after approval) | Mule caravan in the hills, burned-in label "AI reconstruction" (no sepia, no fake age). The route line continues into China; map label "Yunnan, China" (on screen only, not narrated). | RECONSTRUCTION | F24 · FC 8a |
-| 29 | 3:23 | After Britain conquered upper Burma in 1885, its officials took over the jade quarries and leased them out.<br>*say:* "After Britain conquered upper Burma in eighteen eighty-five, its officials took over the jade quarries and leased them out." | (after approval) | Document close-up: Hansard, House of Commons, 23 Aug 1887, typeset by RBS, key line highlighted ("jade quarries … in the Mogaung District"). Date stamp. | ESTABLISHED | F31 · FC 10a |
-| 30 | 3:30 | After the country's army seized power in 1962, it nationalised gem mining, and much of the trade went underground.<br>*say:* "After the country's army seized power in nineteen sixty-two, it nationalised gem mining, and much of the trade went underground." | (after approval) | Timeline bar: 1885 British rule · 1962 army takes power. Map arrows go faint ("underground"). | ESTABLISHED | F34 · FC 10c |
-| 31 | 3:38 | The government has sold jade at its own auctions since the mid-1960s.<br>*say:* "The government has sold jade at its own auctions since the mid nineteen sixties." | (after approval) | Photo: inspecting jade, Mandalay, 21 Feb 2019 (Etan J. Tal, CC BY-SA 4.0); caption says it is a market, not the state auction. | ESTABLISHED | F35 · FC 10d |
-| 32 | 3:44 | Global Witness, a British research and campaign group, studied one of those sales. | (after approval) | Text card: "Global Witness (UK) · investigates natural-resource corruption · report, Oct 2015". No report photos (copyright). | — | GW2015 · FC §3 (first mention) |
-| 33 | 3:49 | It found that at the government's 2014 sale, some jade sold for as much as 2.9 million dollars a kilo.<br>*say:* "It found that at the government's twenty fourteen sale, some jade sold for as much as two point nine million dollars a kilo." | (after approval) | Number card "up to US$2.9 million per kg", tag ESTIMATE, source line "Global Witness 2015, p.26 · single source". Not called a record. | ESTIMATE (single source) | F14 · FC 5 |
-| 34 | 3:58 | So what has all this demand done to the land itself? | (after approval) | Map pulls back to the Hpakant pin; transition to landscape. | — | (closes Chapter 2; opens Chapter 3) |
+| 20 | 2:14 | Jadeite is found in a few places, from Guatemala to Japan, but most of the world's finest jadeite comes from northern Myanmar. | ကျောက်စိမ်းကို Guatemala ကနေ \| ဂျပန်အထိ နေရာ အနည်းငယ်မှာ \| တွေ့ရပေမဲ့ \| ကမ္ဘာ့ အကောင်းဆုံး ကျောက်စိမ်း \| အများစုက \| မြန်မာနိုင်ငံ မြောက်ပိုင်းက \| လာပါတယ်။ | Chapter card "2 · Where the *green* comes from". World map with dots: Guatemala, California, Russia, Japan, Myanmar (redrawn by RBS; source line "GIA"). The Myanmar dot grows; the "?" from Chapter 1 resolves. No percentage (FC 1c). | ESTABLISHED | F05, F06 · FC 1b, 1c |
+| 21 | 2:23 | Myanmar, also called Burma, is a country in Southeast Asia, between India, China and Thailand. | ဗမာပြည် လို့လည်း ခေါ်တဲ့ မြန်မာဟာ \| အိန္ဒိယ၊ တရုတ်နဲ့ ထိုင်းကြားက \| အရှေ့တောင်အာရှ နိုင်ငံ တစ်ခုပါ။ | LOCATOR MAP (first mention): Southeast Asia, Myanmar highlighted; India, China and Thailand labelled. | ESTABLISHED | BLUEPRINT §1 first mention |
+| 22 | 2:29 | Its northernmost region, Kachin State, borders China and is home to the Kachin, a group of related peoples, most of them Christian.<br>*say:* "Its northernmost region, Kuh-chin State, borders China and is home to the Kuh-chin, a group of related peoples, most of them Christian." | မြောက်ဘက် အစွန်ဆုံး ဒေသဖြစ်တဲ့ \| ကချင်ပြည်နယ်ဟာ \| တရုတ်နဲ့ နယ်ချင်း ထိစပ်နေပြီး \| အချင်းချင်း ဆက်နွယ်တဲ့ \| လူမျိုးစုတွေဖြစ်တဲ့ \| ကချင်လူမျိုးတွေ နေထိုင်ရာ ဖြစ်ပြီး \| သူတို့ အများစုက ခရစ်ယာန်တွေပါ။ | Map zooms to Kachin State; the China border is traced in a bright line. Label "Kachin: a group of related peoples". No photos of people. | ESTABLISHED | F84 · FC 6a, 6d, §3 |
+| 23 | 2:37 | In its western hills lies Hpakant, the mining town at the heart of Myanmar's jade industry.<br>*say:* "In its western hills lies Pah-kant, the mining town at the heart of Myanmar's jade industry." | ပြည်နယ်ရဲ့ အနောက်ဘက် \| တောင်တန်းတွေထဲမှာ \| မြန်မာ့ ကျောက်စိမ်း လုပ်ငန်းရဲ့ \| ဗဟိုချက်ဖြစ်တဲ့ \| ဖားကန့် မိုင်းမြို့ ရှိပါတယ်။ | Pin at Hpakant (≈25.61°N, 96.31°E, FC D1); Myitkyina and Mandalay labelled on the map only; scale note "≈400 km to Mandalay, straight line". Hpakant town photo, Jan 2018 (Arezarni, CC BY-SA 3.0). No river name (FC 6b). | ESTABLISHED | F19, F20 · FC 6a, 6c, 6d, D1 |
+| 24 | 2:44 | A legend, written down by a British official in 1888, says a trader from China picked up a stone to balance the load on his mule.<br>*say:* "A legend, written down by a British official in eighteen eighty-eight, says a trader from China picked up a stone to balance the load on his mule." | ၁၈၈၈ မှာ ဗြိတိသျှ အရာရှိ တစ်ဦး \| မှတ်တမ်းတင်ခဲ့တဲ့ ဒဏ္ဍာရီ တစ်ခုအရ \| တရုတ်က ကုန်သည် တစ်ဦးဟာ \| သူ့ လားပေါ်က ဝန်ကို ညီအောင် \| ကျောက်တစ်တုံး \| ကောက်ယူခဲ့တယ် ဆိုပါတယ်။ | Stick-figure trader and mule, burned-in labels "Illustration" and "LEGEND". No date for the legend's events on screen. The illustration then folds away like paper (paper sound). | LEGEND · RECONSTRUCTION (illustration) | F22 · FC 7 |
+| 25 | 2:55 | Some jade dealers claim that China once went to war for this stone. | ကျောက်စိမ်း ကုန်သည် တချို့က \| တရုတ်ဟာ ဒီကျောက်အတွက် \| တစ်ချိန်က စစ်ဖြစ်ခဲ့တယ်လို့ \| ဆိုကြပါတယ်။ | Claim card, tag DISPUTED: "Claim: China went to war for jade · Source: a gem dealer's book". | DISPUTED (unsupported) | F26, C2 · FC 9a |
+| 26 | 3:00 | Historians find no evidence of that. China did fight the Burmese kingdom in the 1760s, but over control of the border states.<br>*say:* "Historians find no evidence of that. China did fight the Burmese kingdom in the seventeen sixties, but over control of the border states." | သမိုင်းပညာရှင်တွေက \| အဲဒီအတွက် အထောက်အထား \| မတွေ့ပါဘူး။ \| တရုတ်က ၁၇၆၀ ပြည့်လွန်နှစ်တွေမှာ \| မြန်မာ ဘုရင့်နိုင်ငံနဲ့ \| တကယ် စစ်ဖြစ်ခဲ့ပေမဲ့ \| နယ်စပ်က ပြည်နယ်ငယ်တွေကို \| ထိန်းချုပ်ဖို့ ဖြစ်ပါတယ်။ | War map with simple arrows (Bhamo, Ava), dates 1765–1769. Source line: Dai Yingcong, Modern Asian Studies, 2004. Tag ESTABLISHED. | ESTABLISHED | F25 · FC 9a |
+| 27 | 3:09 | What the records do show is a trade route. For centuries, the jade passed through a market town nearby, where Burmese rulers taxed it. | မှတ်တမ်းတွေက \| တကယ် ပြတာကတော့ \| ကုန်သွယ်ရေး လမ်းကြောင်း တစ်ခုပါ။ \| ရာစုနှစ်ချီ ကျောက်စိမ်းဟာ \| အနီးက ဈေးမြို့ တစ်မြို့ကို \| ဖြတ်သွားပြီး \| အဲဒီမှာ မြန်မာ ဘုရင်တွေက \| အခွန် ကောက်ခဲ့ပါတယ်။ | Animated route map: Hpakant → **Mogaung (pin and label on the map only; not narrated, owner decision 9)** → Bhamo → Yunnan. Source line: Hansard 1887; Chang 2004. | ESTABLISHED | F24 · FC 8a |
+| 28 | 3:19 | Then mule caravans carried it over the mountains into China. | ပြီးတော့ လားကုန်သည် တန်းတွေက \| တောင်တန်းတွေကို ကျော်ပြီး \| တရုတ်ပြည်ထဲ \| သယ်ဆောင်သွားပါတယ်။ | Mule caravan in the hills, burned-in label "AI reconstruction" (no sepia, no fake age). The route line continues into China; map label "Yunnan, China" (on screen only, not narrated). | RECONSTRUCTION | F24 · FC 8a |
+| 29 | 3:23 | After Britain conquered upper Burma in 1885, its officials took over the jade quarries and leased them out.<br>*say:* "After Britain conquered upper Burma in eighteen eighty-five, its officials took over the jade quarries and leased them out." | ၁၈၈၅ မှာ ဗြိတိန်က \| အထက်မြန်မာပြည်ကို \| သိမ်းပိုက်ပြီးနောက် \| ဗြိတိသျှ အရာရှိတွေက \| ကျောက်စိမ်း တွင်းတွေကို \| ထိန်းချုပ်ပြီး \| ငှားရမ်းပေးခဲ့ပါတယ်။ | Document close-up: Hansard, House of Commons, 23 Aug 1887, typeset by RBS, key line highlighted ("jade quarries … in the Mogaung District"). Date stamp. | ESTABLISHED | F31 · FC 10a |
+| 30 | 3:30 | After the country's army seized power in 1962, it nationalised gem mining, and much of the trade went underground.<br>*say:* "After the country's army seized power in nineteen sixty-two, it nationalised gem mining, and much of the trade went underground." | ၁၉၆၂ မှာ နိုင်ငံရဲ့ စစ်တပ်က \| အာဏာသိမ်းပြီးနောက် \| ကျောက်မျက် တူးဖော်ရေးကို \| နိုင်ငံပိုင် သိမ်းယူခဲ့ပြီး \| ကုန်သွယ်မှု အများစုက \| မှောင်ခို ဖြစ်သွားပါတယ်။ | Timeline bar: 1885 British rule · 1962 army takes power. Map arrows go faint ("underground"). | ESTABLISHED | F34 · FC 10c |
+| 31 | 3:38 | The government has sold jade at its own auctions since the mid-1960s.<br>*say:* "The government has sold jade at its own auctions since the mid nineteen sixties." | အစိုးရက ၁၉၆၀ ပြည့်လွန်နှစ် \| အလယ်ပိုင်းကတည်းက \| ကိုယ်ပိုင် လေလံပွဲတွေမှာ \| ကျောက်စိမ်း ရောင်းချခဲ့ပါတယ်။ | Photo: inspecting jade, Mandalay, 21 Feb 2019 (Etan J. Tal, CC BY-SA 4.0); caption says it is a market, not the state auction. | ESTABLISHED | F35 · FC 10d |
+| 32 | 3:44 | Global Witness, a British research and campaign group, studied one of those sales. | ဗြိတိန် အခြေစိုက် သုတေသနနဲ့ \| လှုပ်ရှားမှု အဖွဲ့ဖြစ်တဲ့ \| Global Witness က \| အဲဒီ ရောင်းပွဲ တစ်ခုကို \| လေ့လာခဲ့ပါတယ်။ | Text card: "Global Witness (UK) · investigates natural-resource corruption · report, Oct 2015". No report photos (copyright). | — | GW2015 · FC §3 (first mention) |
+| 33 | 3:49 | It found that at the government's 2014 sale, some jade sold for as much as 2.9 million dollars a kilo.<br>*say:* "It found that at the government's twenty fourteen sale, some jade sold for as much as two point nine million dollars a kilo." | အစိုးရရဲ့ ၂၀၁၄ ရောင်းပွဲမှာ \| ကျောက်စိမ်း တချို့ကို \| တစ်ကီလိုကို ဒေါ်လာ ၂.၉ သန်းအထိ \| ရောင်းခဲ့တယ်လို့ \| အဲဒီအဖွဲ့က တွေ့ရှိခဲ့ပါတယ်။ | Number card "up to US$2.9 million per kg", tag ESTIMATE, source line "Global Witness 2015, p.26 · single source". Not called a record. **Kept by owner decision 5:** attributed in the narration ("It found…", i.e. Global Witness) and on screen. | ESTIMATE (single source) | F14 · FC 5 |
+| 34 | 3:58 | So what has all this demand done to the land itself? | ဒါဆို ဒီ ဝယ်လိုအားတွေက \| မြေကြီးကို ဘာတွေ ဖြစ်စေခဲ့သလဲ။ | Map pulls back to the Hpakant pin; transition to landscape. | — | (closes Chapter 2; opens Chapter 3) |
 
 ### Chapter 3: The mountains that disappear (owner part 3: Hpakant and its landscape)
 
@@ -223,17 +235,17 @@ every 20–40 s. No image is held for more than 5 s. The logo sits top-right and
 
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
-| 35 | 4:03 | In these hills, jade has also paid for a war. | (after approval) | Chapter card "3 · The mountains that *disappear*". | — | F39, F101 |
-| 36 | 4:07 | Since 1961, the Kachin Independence Army, or KIA, has fought Myanmar's military here on and off.<br>*say:* "Since nineteen sixty-one, the Kuh-chin Independence Army, or K. I. A., has fought Myanmar's military here on and off." | (after approval) | Map of Kachin State, label "Kachin Independence Army (KIA), formed 5 Feb 1961". | ESTABLISHED | F38 · FC 11a, §3 |
-| 37 | 4:14 | Jade has long been the Kachin army's main source of money.<br>*say:* "Jade has long been the Kuh-chin army's main source of money." | (after approval) | Source line: Global Witness 2015, p.14 · The Irrawaddy, 2022. | ESTABLISHED | F39, F101 · FC 11b |
-| 38 | 4:19 | The military pushed into the jade mines, and Global Witness believes losing them was a key reason the Kachin army signed a ceasefire in 1994.<br>*say:* "The military pushed into the jade mines, and Global Witness believes losing them was a key reason the Kuh-chin army signed a ceasefire in nineteen ninety-four." | (after approval) | Date card "Ceasefire · 24 Feb 1994" (ESTABLISHED). The motive line is tagged OPINION: "Global Witness's assessment". | ESTABLISHED (ceasefire) · OPINION (motive, Global Witness) | F39 · FC 11c, 11d |
-| 39 | 4:29 | After the ceasefire, the government handed mining concessions to companies, many of them linked to the military. | (after approval) | The mining tract fills with concession blocks (schematic, labelled "Illustration"). Photo: large company mine, Hpakant, Jan 2018 (Arezarni, CC BY-SA 3.0). | ESTABLISHED | F40 · FC 11d |
-| 40 | 4:36 | Giant machines dig the hills away, and the waste is piled into unstable mountains of rubble and mud. | (after approval) | Pan across rubble slopes ("Jade Mine 4", Yin Min Tun, 2018). Simple motion graphic of a waste heap rising. | ESTABLISHED | F46–F48 · FC 12a |
-| 41 | 4:43 | 'Now jade mountains disappear in just a few days,' a jade businessman told Global Witness in 2015.<br>*say:* "Now jade mountains disappear in just a few days, a jade businessman told Global Witness in twenty fifteen." | (after approval) | Quote card, word for word, source line "Jade businessman (anonymous), Global Witness 2015, p.6". | ESTABLISHED (quote verified) | F45 · FC 12b |
-| 42 | 4:50 | From above, the damage is plain: craters, polluted lakes and streams, and forests cut down. | (after approval) | Before/after: US Defense Mapping Agency chart, 1990 (public domain, label "US map, 1990") → Sentinel-2 image, 2020 (credit line). | ESTABLISHED | F59, F109 |
-| 43 | 4:56 | Some of those waste heaps have collapsed. On 21 November 2015, one gave way onto people living beside it, and more than 100 people were killed.<br>*say:* "Some of those waste heaps have collapsed. On the twenty-first of November, twenty fifteen, one gave way onto people living beside it, and more than one hundred people were killed." | (after approval) | Map pin and date card only. Music drops out. No images of victims or rescue. | ESTABLISHED | F49 · FC 13a, 13b |
-| 44 | 5:08 | Many more were missing. It would not be the deadliest collapse. | (after approval) | Silence for one beat, then the route line runs from Hpakant east to the Chinese border. | ESTABLISHED | F49 · FC 13b; tease of 2 July 2020 |
-| 45 | 5:14 | To see why the digging goes on, follow the stone to its buyers. | (after approval) | Route line reaches the border. | — | (loop to Chapter 4) |
+| 35 | 4:03 | In these hills, jade has also paid for a war. | ဒီ တောင်တန်းတွေမှာ \| ကျောက်စိမ်းက \| စစ်ပွဲ တစ်ခုအတွက်လည်း \| ငွေ ထောက်ပံ့ပေးခဲ့ပါတယ်။ | Chapter card "3 · The mountains that *disappear*". | — | F39, F101 |
+| 36 | 4:07 | Since 1961, the Kachin Independence Army, or KIA, has fought Myanmar's military here on and off.<br>*say:* "Since nineteen sixty-one, the Kuh-chin Independence Army, or K. I. A., has fought Myanmar's military here on and off." | ၁၉၆၁ ကတည်းက \| ကချင်လွတ်လပ်ရေးတပ်မတော်၊ \| ဒါမှမဟုတ် KIA က \| ဒီမှာ မြန်မာ့ စစ်တပ်နဲ့ \| ရပ်လိုက် တိုက်လိုက် \| ဖြစ်နေခဲ့ပါတယ်။ | Map of Kachin State, label "Kachin Independence Army (KIA), formed 5 Feb 1961". | ESTABLISHED | F38 · FC 11a, §3 |
+| 37 | 4:14 | Jade has long been the Kachin army's main source of money.<br>*say:* "Jade has long been the Kuh-chin army's main source of money." | ကျောက်စိမ်းဟာ ကာလ ကြာမြင့်စွာ \| KIA ရဲ့ အဓိက \| ငွေရင်းမြစ် ဖြစ်ခဲ့ပါတယ်။ | Source line: Global Witness 2015, p.14 · The Irrawaddy, 2022. | ESTABLISHED | F39, F101 · FC 11b |
+| 38 | 4:19 | The military pushed into the jade mines, and Global Witness believes losing them was a key reason the Kachin army signed a ceasefire in 1994.<br>*say:* "The military pushed into the jade mines, and Global Witness believes losing them was a key reason the Kuh-chin army signed a ceasefire in nineteen ninety-four." | စစ်တပ်က ကျောက်စိမ်း မိုင်းတွေထဲ \| ထိုးဖောက် ဝင်ရောက်ခဲ့ပြီး \| မိုင်းတွေ ဆုံးရှုံးသွားတာက \| ၁၉၉၄ မှာ KIA \| အပစ်အခတ်ရပ်စဲရေး \| လက်မှတ်ထိုးရတဲ့ \| အဓိက အကြောင်းရင်း ဖြစ်တယ်လို့ \| Global Witness က ယူဆပါတယ်။ | Date card "Ceasefire · 24 Feb 1994" (ESTABLISHED). The motive line is tagged OPINION: "Global Witness's assessment". | ESTABLISHED (ceasefire) · OPINION (motive, Global Witness) | F39 · FC 11c, 11d |
+| 39 | 4:29 | After the ceasefire, the government handed mining concessions to companies, many of them linked to the military. | အပစ်အခတ်ရပ်ပြီးနောက် \| အစိုးရက မိုင်းလုပ်ကွက်တွေကို \| ကုမ္ပဏီတွေဆီ ပေးခဲ့ပြီး \| အများအပြားက စစ်တပ်နဲ့ \| ဆက်စပ်နေပါတယ်။ | The mining tract fills with concession blocks (schematic, labelled "Illustration"). Photo: large company mine, Hpakant, Jan 2018 (Arezarni, CC BY-SA 3.0). | ESTABLISHED | F40 · FC 11d |
+| 40 | 4:36 | Giant machines dig the hills away, and the waste is piled into unstable mountains of rubble and mud. | စက်ကြီးတွေက တောင်ကုန်းတွေကို \| တူးဖျက်ပြီး \| မြေစာတွေကို \| မတည်ငြိမ်တဲ့ ကျောက်စရစ်နဲ့ ရွှံ့ \| တောင်ပုံကြီးတွေအဖြစ် \| ပုံထားပါတယ်။ | Pan across rubble slopes ("Jade Mine 4", Yin Min Tun, 2018). Simple motion graphic of a waste heap rising. | ESTABLISHED | F46–F48 · FC 12a |
+| 41 | 4:43 | 'Now jade mountains disappear in just a few days,' a jade businessman told Global Witness in 2015.<br>*say:* "Now jade mountains disappear in just a few days, a jade businessman told Global Witness in twenty fifteen." | “အခုဆို ကျောက်စိမ်း တောင်တွေဟာ \| ရက်အနည်းငယ်အတွင်း \| ပျောက်သွားပါတယ်” လို့ \| ကျောက်စိမ်း စီးပွားရေးသမား \| တစ်ဦးက ၂၀၁၅ မှာ \| Global Witness ကို \| ပြောခဲ့ပါတယ်။ | Quote card, word for word, source line "Jade businessman (anonymous), Global Witness 2015, p.6". | ESTABLISHED (quote verified) | F45 · FC 12b |
+| 42 | 4:50 | From above, the damage is plain: craters, polluted lakes and streams, and forests cut down. | အပေါ်စီးက ကြည့်ရင် \| ကျင်းကြီးတွေ၊ ညစ်ညမ်းတဲ့ \| ကန်နဲ့ ချောင်းတွေ၊ \| ခုတ်ထွင်ခံရတဲ့ သစ်တောတွေနဲ့ \| ပျက်စီးမှုကို ရှင်းရှင်း မြင်ရပါတယ်။ | Before/after: US Defense Mapping Agency chart, 1990 (public domain, label "US map, 1990") → Sentinel-2 image, 2020 (credit line). | ESTABLISHED | F59, F109 |
+| 43 | 4:56 | Some of those waste heaps have collapsed. On 21 November 2015, one gave way onto people living beside it, and more than 100 people were killed.<br>*say:* "Some of those waste heaps have collapsed. On the twenty-first of November, twenty fifteen, one gave way onto people living beside it, and more than one hundred people were killed." | အဲဒီ မြေစာပုံ တချို့ \| ပြိုကျခဲ့ပါတယ်။ \| ၂၀၁၅ နိုဝင်ဘာ ၂၁ ရက်မှာ \| မြေစာပုံ တစ်ခု \| ဘေးမှာ နေထိုင်သူတွေပေါ် ပြိုကျလို့ \| လူ ၁၀၀ ကျော် သေဆုံးခဲ့ပါတယ်။ | Map pin and date card only. Music drops out. No images of victims or rescue. | ESTABLISHED | F49 · FC 13a, 13b |
+| 44 | 5:08 | Many more were missing. It would not be the deadliest collapse. | နောက်ထပ် အများအပြား \| ပျောက်ဆုံးခဲ့ပါတယ်။ \| ဒါဟာ အသေအပျောက် အများဆုံး \| ပြိုကျမှု မဟုတ်သေးပါဘူး။ | Silence for one beat, then the route line runs from Hpakant east to the Chinese border. | ESTABLISHED | F49 · FC 13b; tease of 2 July 2020 |
+| 45 | 5:14 | To see why the digging goes on, follow the stone to its buyers. | တူးဖော်မှု ဘာကြောင့် ဆက်ဖြစ်နေလဲ \| သိချင်ရင် \| ကျောက်ကို ဝယ်သူတွေဆီ \| လိုက်ကြည့်ရအောင်။ | Route line reaches the border. | — | (loop to Chapter 4) |
 
 ### Chapter 4: The market across the border (owner part 4: Chinese luxury market and world demand)
 
@@ -241,19 +253,19 @@ every 20–40 s. No image is held for more than 5 s. The logo sits top-right and
 
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
-| 46 | 5:19 | Much of the demand for this jade comes from China. | (after approval) | Chapter card "4 · The market across the *border*". | ESTABLISHED | F76 · FC 22d |
-| 47 | 5:23 | China's own customs records show about 12 billion dollars of jade and other gems imported from Myanmar in 2014.<br>*say:* "China's own customs records show about twelve billion dollars of jade and other gems imported from Myanmar in twenty fourteen." | (after approval) | Number card "≈ US$12.3 billion · 2014". Source line: Chinese customs data, via Global Witness 2015. | ESTABLISHED (official data) | F61 · FC 18a |
-| 48 | 5:31 | Chinese state media say about nine-tenths of the jade sold in China comes from Myanmar. | (after approval) | Icon row: 9 of 10 stones green, source line "China Daily, 2016 and 2019 (attributed)". | ATTRIBUTED (source line) | F66 · FC 25c |
-| 49 | 5:37 | The way it is sold has changed, too. In Ruili, a Chinese town on the Myanmar border, one jade market alone sold 1.6 billion yuan of jade through livestreams in 2018.<br>*say:* "The way it is sold has changed, too. In Ray-lee, a Chinese town on the Myanmar border, one jade market alone sold one point six billion yuan of jade through livestreams in twenty eighteen." | (after approval) | Map pin: Ruili on the border. Phone-frame motion graphic (no real streamer). Source line: Xinhua, 17 Jan 2020. | ESTABLISHED (one market) | F67 · FC 25a |
-| 50 | 5:50 | Chinese shoppers, traders, companies and the Chinese state play very different roles in this story. | (after approval) | Four separate icons: shopper · trader · company · state. No national stereotypes. | — | C6 |
-| 51 | 5:56 | The United States banned Burmese jade in 2008, even when it came through other countries, and lifted the ban in 2016.<br>*say:* "The United States banned Burmese jade in two thousand eight, even when it came through other countries, and lifted the ban in twenty sixteen." | (after approval) | Document card "JADE Act, Public Law 110-286, 29 July 2008" → date card "7 Oct 2016 · ban lifted (Executive Order 13742)". | ESTABLISHED | F71, F72 · FC 22a, 22b (lifted, not repealed) |
-| 52 | 6:06 | Then, in February 2021, Myanmar's military seized power from the elected government.<br>*say:* "Then, in February twenty twenty-one, Myanmar's military seized power from the elected government." | (after approval) | Date card "1 February 2021 · coup". Map of Myanmar. | ESTABLISHED | BLUEPRINT §1 first mention |
-| 53 | 6:11 | Within months, the United States, Britain and the European Union sanctioned Myanma Gems Enterprise, the state company that controls and sells Myanmar's gems.<br>*say:* "Within months, the United States, Britain and the European Union sanctioned Myan-mah Gems Enterprise, the state company that controls and sells Myanmar's gems." | (after approval) | Three dated cards: US 8 Apr 2021 · UK 17 May 2021 · EU 21 Jun 2021. | ESTABLISHED | F73–F75 · FC 22c, D4 |
-| 54 | 6:20 | But analysts point out a problem: China, the biggest buyer, never joined these sanctions. | (after approval) | Map: sanction lines around the West; the route to China stays open. Source line: Egreteau 2011 (East-West Center). | ESTABLISHED (fact) · analysis attributed | F76 · FC 22d |
-| 55 | 6:26 | Global Witness also compared the two sets of official figures. | (after approval) | Two document icons: "China customs, 2014" and "Myanmar declared production, 2014". | — | F62 · FC 18b |
-| 56 | 6:30 | China recorded jade imports weighing less than a third of what Myanmar said it had mined that year. | (after approval) | Two weight bars: 5.4 million kg vs 16.7 million kg. Tag ESTIMATE · "Global Witness analysis of official data". | ESTIMATE (attributed) | F62 · FC 18b |
-| 57 | 6:37 | Part of the gap may be stones kept in storage. But industry insiders told Global Witness that most jade, perhaps 50 to 80 percent, is smuggled straight across the border.<br>*say:* "Part of the gap may be stones kept in storage. But industry insiders told Global Witness that most jade, perhaps fifty to eighty percent, is smuggled straight across the border." | (after approval) | The gap in the bar shades grey: "stored? smuggled?" Tag DISPUTED · "industry sources via Global Witness". Never "vanished". | DISPUTED | F62 · FC 18b, 18c |
-| 58 | 6:49 | So how much is this trade really worth, and where does the money go? | (after approval) | Main-loop card returns: Who really *benefits*? | — | (main loop restated) |
+| 46 | 5:19 | Much of the demand for this jade comes from China. | ဒီ ကျောက်စိမ်းအတွက် \| ဝယ်လိုအား အများစုက \| တရုတ်က လာပါတယ်။ | Chapter card "4 · The market across the *border*". | ESTABLISHED | F76 · FC 22d |
+| 47 | 5:23 | China's own customs records show about 12 billion dollars of jade and other gems imported from Myanmar in 2014.<br>*say:* "China's own customs records show about twelve billion dollars of jade and other gems imported from Myanmar in twenty fourteen." | ၂၀၁၄ မှာ မြန်မာကနေ \| ဒေါ်လာ ၁၂ ဘီလီယံလောက်ရှိတဲ့ \| ကျောက်စိမ်းနဲ့ တခြား \| ကျောက်မျက်တွေ \| တင်သွင်းခဲ့တယ်လို့ \| တရုတ်ရဲ့ ကိုယ်ပိုင် \| အကောက်ခွန် မှတ်တမ်းက \| ပြပါတယ်။ | Number card "≈ US$12.3 billion · 2014". Source line: Chinese customs data, via Global Witness 2015. | ESTABLISHED (official data) | F61 · FC 18a |
+| 48 | 5:31 | Chinese state media say about nine-tenths of the jade sold in China comes from Myanmar. | တရုတ်မှာ ရောင်းတဲ့ ကျောက်စိမ်းရဲ့ \| ဆယ်ပုံ ကိုးပုံလောက်က \| မြန်မာက လာတယ်လို့ \| တရုတ် နိုင်ငံပိုင် မီဒီယာက ဆိုပါတယ်။ | Icon row: 9 of 10 stones green, source line "China Daily, 2016 and 2019 (attributed)". | ATTRIBUTED (source line) | F66 · FC 25c |
+| 49 | 5:37 | The way it is sold has changed, too. In Ruili, a Chinese town on the Myanmar border, one jade market alone sold 1.6 billion yuan of jade through livestreams in 2018.<br>*say:* "The way it is sold has changed, too. In Ray-lee, a Chinese town on the Myanmar border, one jade market alone sold one point six billion yuan of jade through livestreams in twenty eighteen." | ရောင်းချပုံလည်း \| ပြောင်းလဲလာပါတယ်။ \| မြန်မာ နယ်စပ်က တရုတ်မြို့ ရွှေလီမှာ \| ကျောက်စိမ်းဈေး တစ်ခုတည်းကပဲ \| ၂၀၁၈ မှာ \| အွန်လိုင်း တိုက်ရိုက်ထုတ်လွှင့်ပြီး \| ယွမ် ၁.၆ ဘီလီယံဖိုး \| ရောင်းခဲ့ပါတယ်။ | Map pin: Ruili on the border. Phone-frame motion graphic (no real streamer). Source line: Xinhua, 17 Jan 2020. | ESTABLISHED (one market) | F67 · FC 25a |
+| 50 | 5:50 | Chinese shoppers, traders, companies and the Chinese state play very different roles in this story. | တရုတ် ဝယ်သူတွေ၊ ကုန်သည်တွေ၊ \| ကုမ္ပဏီတွေနဲ့ တရုတ် နိုင်ငံတော်ဟာ \| ဒီဇာတ်လမ်းမှာ \| အလွန် ကွဲပြားတဲ့ \| အခန်းကဏ္ဍတွေ ရှိပါတယ်။ | Four separate icons: shopper · trader · company · state. No national stereotypes. | — | C6 |
+| 51 | 5:56 | The United States banned Burmese jade in 2008, even when it came through other countries, and lifted the ban in 2016.<br>*say:* "The United States banned Burmese jade in two thousand eight, even when it came through other countries, and lifted the ban in twenty sixteen." | အမေရိကန်က ၂၀၀၈ မှာ \| တခြား နိုင်ငံတွေကနေ \| ဖြတ်လာတာ ပါမကျန် \| မြန်မာ ကျောက်စိမ်းကို ပိတ်ပင်ခဲ့ပြီး \| ၂၀၁၆ မှာ ပိတ်ပင်မှုကို \| ရုပ်သိမ်းခဲ့ပါတယ်။ | Document card "JADE Act, Public Law 110-286, 29 July 2008" → date card "7 Oct 2016 · ban lifted (Executive Order 13742)". | ESTABLISHED | F71, F72 · FC 22a, 22b (lifted, not repealed) |
+| 52 | 6:06 | Then, in February 2021, Myanmar's military seized power from the elected government.<br>*say:* "Then, in February twenty twenty-one, Myanmar's military seized power from the elected government." | ပြီးတော့ ၂၀၂၁ ဖေဖော်ဝါရီမှာ \| မြန်မာ့ စစ်တပ်က \| ရွေးကောက်တင်မြှောက်ခံ အစိုးရဆီက \| အာဏာ သိမ်းယူခဲ့ပါတယ်။ | Date card "1 February 2021 · coup". Map of Myanmar. | ESTABLISHED | BLUEPRINT §1 first mention |
+| 53 | 6:11 | Within months, the United States, Britain and the European Union sanctioned Myanma Gems Enterprise, the state company that controls and sells Myanmar's gems.<br>*say:* "Within months, the United States, Britain and the European Union sanctioned Myan-mah Gems Enterprise, the state company that controls and sells Myanmar's gems." | လ အနည်းငယ်အတွင်း \| အမေရိကန်၊ ဗြိတိန်နဲ့ ဥရောပ သမဂ္ဂက \| မြန်မာ့ ကျောက်မျက်တွေကို \| ထိန်းချုပ် ရောင်းချတဲ့ \| နိုင်ငံပိုင် ကုမ္ပဏီ \| Myanma Gems Enterprise ကို \| ပိတ်ဆို့ အရေးယူခဲ့ပါတယ်။ | Three dated cards: US 8 Apr 2021 · UK 17 May 2021 · EU 21 Jun 2021. | ESTABLISHED | F73–F75 · FC 22c, D4 |
+| 54 | 6:20 | But analysts point out a problem: China, the biggest buyer, never joined these sanctions. | ဒါပေမဲ့ အကြီးဆုံး ဝယ်သူ တရုတ်က \| ဒီ ပိတ်ဆို့မှုတွေမှာ \| ဘယ်တုန်းကမှ မပါဝင်ခဲ့ဘူး ဆိုတဲ့ \| ပြဿနာကို လေ့လာသူတွေက \| ထောက်ပြကြပါတယ်။ | Map: sanction lines around the West; the route to China stays open. Source line: Egreteau 2011 (East-West Center). | ESTABLISHED (fact) · analysis attributed | F76 · FC 22d |
+| 55 | 6:26 | Global Witness also compared the two sets of official figures. | Global Witness က \| တရားဝင် ကိန်းဂဏန်း နှစ်စုံကိုလည်း \| နှိုင်းယှဉ်ခဲ့ပါတယ်။ | Two document icons: "China customs, 2014" and "Myanmar declared production, 2014". | — | F62 · FC 18b |
+| 56 | 6:30 | China recorded jade imports weighing less than a third of what Myanmar said it had mined that year. | အဲဒီနှစ်မှာ တရုတ်က \| မှတ်တမ်းတင်ခဲ့တဲ့ \| ကျောက်စိမ်း တင်သွင်းမှု \| အလေးချိန်ဟာ \| မြန်မာက တူးဖော်ခဲ့တယ်လို့ ပြောတဲ့ \| ပမာဏရဲ့ သုံးပုံ တစ်ပုံတောင် \| မပြည့်ပါဘူး။ | Two weight bars: 5.4 million kg vs 16.7 million kg. Tag ESTIMATE · "Global Witness analysis of official data". | ESTIMATE (attributed) | F62 · FC 18b |
+| 57 | 6:37 | Part of the gap may be stones kept in storage. But industry insiders told Global Witness that most jade, perhaps 50 to 80 percent, is smuggled straight across the border.<br>*say:* "Part of the gap may be stones kept in storage. But industry insiders told Global Witness that most jade, perhaps fifty to eighty percent, is smuggled straight across the border." | ကွာဟချက် တစ်စိတ်တစ်ပိုင်းက \| သိုလှောင်ထားတဲ့ \| ကျောက်တွေ ဖြစ်နိုင်ပါတယ်။ \| ဒါပေမဲ့ ကျောက်စိမ်း အများစု၊ \| ၅၀ ကနေ ၈၀ ရာခိုင်နှုန်းလောက်ကို \| နယ်စပ်ဖြတ်ပြီး တိုက်ရိုက် \| မှောင်ခိုတင်ပို့တယ်လို့ \| လုပ်ငန်းတွင်း သိသူတွေက \| Global Witness ကို ပြောပါတယ်။ | The gap in the bar shades grey: "stored? smuggled?" Tag DISPUTED · "industry sources via Global Witness". Never "vanished". | DISPUTED | F62 · FC 18b, 18c |
+| 58 | 6:49 | So how much is this trade really worth, and where does the money go? | ဒါဆို ဒီ ကုန်သွယ်မှုက \| တကယ် ဘယ်လောက် တန်ဖိုးရှိပြီး \| ငွေတွေ ဘယ်ကို ရောက်သွားသလဲ။ | Main-loop card returns: Who really *benefits*? | — | (main loop restated) |
 
 ### Chapter 5: The unwashed (owner part 5: the people and communities)
 
@@ -261,21 +273,21 @@ every 20–40 s. No image is held for more than 5 s. The logo sits top-right and
 
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
-| 59 | 6:55 | Back in Hpakant, independent jade pickers, known locally as 'the unwashed', search the waste of the big mines for stones.<br>*say:* "Back in Pah-kant, independent jade pickers, known locally as the unwashed, search the waste of the big mines for stones." | (after approval) | Chapter card "5 · The *unwashed*". Wide landscape; people only as distant, unidentifiable figures. Type: "the unwashed" (English only; no Burmese spelling, FC 16b). | ESTABLISHED | F79, F81 · FC 16b |
-| 60 | 7:03 | Government estimates put the number of hand-pickers as high as 400,000; journalists' estimates are closer to 300,000.<br>*say:* "Government estimates put the number of hand-pickers as high as four hundred thousand; journalists' estimates are closer to three hundred thousand." | (after approval) | Range bar 300,000–400,000, tag ESTIMATE. Source line: Ministry estimate via IGC 2019 · TIME 2017, AFP. | ESTIMATE (range) | F79 · FC 16a |
-| 61 | 7:11 | Most of them are migrants from other parts of Myanmar. | (after approval) | Map of Myanmar: arrows from other regions converge on Hpakant (schematic). | ESTABLISHED | F80 · FC 14b, 16a |
-| 62 | 7:15 | In the mining camps, heroin and methamphetamine use is widespread, many reports say, and some link it to the pain of the work. | (after approval) | Text card only: no images of drug use or of identifiable people. Source lines: Global Witness 2015 · BBC 2019 · NBC News · VOA. No percentage (FC 17b). | ESTABLISHED (pattern) | F82 · FC 17a, 17b |
-| 63 | 7:24 | Then came the morning of 2 July 2020.<br>*say:* "Then came the morning of the second of July, twenty twenty." | (after approval) | Date card on black. Music out. Silence after the line. | ESTABLISHED | F51 · FC 14a |
-| 64 | 7:30 | At a site called Wai Khar, a huge heap of mining waste collapsed into a lake, and a wave of mud and water swept over the people below.<br>*say:* "At a site called Why Kah, a huge heap of mining waste collapsed into a lake, and a wave of mud and water swept over the people below." | (after approval) | Sentinel-2 satellite image, July 2020 (credit line). Map pin. No reconstruction of the disaster and no footage of victims (FC §6). | ESTABLISHED | F51 · FC 14a |
-| 65 | 7:41 | At least 170 people were killed, and most of them were independent jade pickers.<br>*say:* "At least one hundred and seventy people were killed, and most of them were independent jade pickers." | (after approval) | Type: "At least 170" ESTABLISHED. Small line: "Some estimates: up to 200 (DISPUTED)". | ESTABLISHED | F52, F53 · FC 14a, 14b |
-| 66 | 7:48 | Heavy rain had fallen in the days before, and the authorities had warned against mining there the day before. Early reports blamed the rain. | (after approval) | Calendar strip of the days before 2 July with rain icons. Source lines: BBC; Red Cross; Reuters ("heavy rains triggered the collapse"). | ESTABLISHED | F51 · FC 14c (note) |
-| 67 | 7:58 | But a satellite study later found the rain that year had been normal or lighter than usual. | (after approval) | Study card: Lin et al., ISPRS Journal of Photogrammetry and Remote Sensing, 2021 (peer-reviewed). Tag ESTABLISHED. No rainfall numbers (FC 14d). | ESTABLISHED | F54 · FC 14c |
-| 68 | 8:05 | The pit walls were too steep, and the slope had been moving for months. | (after approval) | Slope diagram labelled "Illustration"; arrow "moving since early 2020". | ESTABLISHED | F54 · FC 14c |
-| 69 | 8:10 | As the journal Nature put it in a headline, the disaster was 'caused by poor planning, say data sleuths'. | (after approval) | Headline card: "Deadly Myanmar mine disaster caused by poor planning, say data sleuths" · Nature 595, 2021. | ESTABLISHED | NATURE2021 · FC 14c |
-| 70 | 8:18 | The minister leading the government inquiry said the victims had died 'because of their greed', a remark that angered miners. | (after approval) | Quote card: "Reported remark, translated" · The Irrawaddy; BBC, 2020. Shown after the study, not beside it as an equal (FC §6, C5). | ATTRIBUTED (statement) | F57 · FC 15b |
-| 71 | 8:26 | Aung San Suu Kyi, then the head of the elected government, blamed unemployment. | (after approval) | Text card with source line: AP, 4 Jul 2020. No photo needed. | ATTRIBUTED (statement) | F57 · FC 15b |
-| 72 | 8:31 | And according to the BBC, families were paid compensation only if a body was found. | (after approval) | Text card, source line "BBC, 4 Aug 2020". No amount on screen. | ATTRIBUTED | F55 · FC 15a |
-| 73 | 8:37 | So who profits from these mines? | (after approval) | Main-loop card: Who really *benefits*? | — | (loop to Chapter 6) |
+| 59 | 6:55 | Back in Hpakant, independent jade pickers, known locally as 'the unwashed', search the waste of the big mines for stones.<br>*say:* "Back in Pah-kant, independent jade pickers, known locally as the unwashed, search the waste of the big mines for stones." | ဖားကန့်မှာတော့ \| ကိုယ်ပိုင် ကျောက်ရှာသူတွေက \| မိုင်းကြီးတွေရဲ့ မြေစာထဲမှာ \| ကျောက်စိမ်းကို လက်နဲ့ \| ရှာဖွေကြပါတယ်။ | Chapter card "5 · The *unwashed*". Wide landscape; people only as distant, unidentifiable figures. Type: "the unwashed" (English only; no Burmese spelling, FC 16b). | ESTABLISHED | F79, F81 · FC 16b |
+| 60 | 7:03 | Government estimates put the number of hand-pickers as high as 400,000; journalists' estimates are closer to 300,000.<br>*say:* "Government estimates put the number of hand-pickers as high as four hundred thousand; journalists' estimates are closer to three hundred thousand." | လက်နဲ့ ရှာသူ အရေအတွက်ကို \| အစိုးရက ၄ သိန်းအထိ ခန့်မှန်းပြီး \| သတင်းထောက်တွေရဲ့ \| ခန့်မှန်းချက်ကတော့ \| ၃ သိန်းနားမှာ ရှိပါတယ်။ | Range bar 300,000–400,000, tag ESTIMATE. Source line: Ministry estimate via IGC 2019 · TIME 2017, AFP. | ESTIMATE (range) | F79 · FC 16a |
+| 61 | 7:11 | Most of them are migrants from other parts of Myanmar. | သူတို့ အများစုက \| မြန်မာနိုင်ငံ တခြား ဒေသတွေကနေ \| ပြောင်းရွှေ့ လာသူတွေပါ။ | Map of Myanmar: arrows from other regions converge on Hpakant (schematic). | ESTABLISHED | F80 · FC 14b, 16a |
+| 62 | 7:15 | In the mining camps, heroin and methamphetamine use is widespread, many reports say, and some link it to the pain of the work. | မိုင်း စခန်းတွေမှာ \| ဘိန်းဖြူနဲ့ စိတ်ကြွဆေး သုံးစွဲမှု \| ကျယ်ကျယ်ပြန့်ပြန့် ရှိတယ်လို့ \| သတင်း အများအပြားက ဆိုပြီး \| တချို့က အလုပ်ရဲ့ နာကျင်မှုနဲ့ \| ဆက်စပ်ပြကြပါတယ်။ | Text card only: no images of drug use or of identifiable people. Source lines: Global Witness 2015 · BBC 2019 · NBC News · VOA. No percentage (FC 17b). | ESTABLISHED (pattern) | F82 · FC 17a, 17b |
+| 63 | 7:24 | Then came the morning of 2 July 2020.<br>*say:* "Then came the morning of the second of July, twenty twenty." | ပြီးတော့ ၂၀၂၀ ဇူလိုင် ၂ ရက် \| မနက်ခင်း ရောက်လာပါတယ်။ | Date card on black. Music out. Silence after the line. | ESTABLISHED | F51 · FC 14a |
+| 64 | 7:30 | At a site called Wai Khar, a huge heap of mining waste collapsed into a lake, and a wave of mud and water swept over the people below.<br>*say:* "At a site called Why Kah, a huge heap of mining waste collapsed into a lake, and a wave of mud and water swept over the people below." | Wai Khar လို့ ခေါ်တဲ့ နေရာမှာ \| မိုင်းမြေစာပုံ အကြီးကြီး တစ်ခု \| ကန်ထဲ ပြိုကျပြီး \| ရွှံ့နဲ့ ရေ လှိုင်းက \| အောက်က လူတွေကို \| ဖုံးလွှမ်း သွားပါတယ်။ | Sentinel-2 satellite image, July 2020 (credit line). Map pin. No reconstruction of the disaster and no footage of victims (FC §6). | ESTABLISHED | F51 · FC 14a |
+| 65 | 7:41 | At least 170 people were killed, and most of them were independent jade pickers.<br>*say:* "At least one hundred and seventy people were killed, and most of them were independent jade pickers." | အနည်းဆုံး လူ ၁၇၀ သေဆုံးခဲ့ပြီး \| အများစုက \| ကိုယ်ပိုင် ကျောက်ရှာသူတွေ \| ဖြစ်ပါတယ်။ | Type: "At least 170" ESTABLISHED. Small line: "Some estimates: up to 200 (DISPUTED)". | ESTABLISHED | F52, F53 · FC 14a, 14b |
+| 66 | 7:48 | Heavy rain had fallen in the days before, and the authorities had warned against mining there the day before. Early reports blamed the rain. | မတိုင်ခင် ရက်တွေမှာ \| မိုး သည်းထန်စွာ ရွာခဲ့ပြီး \| တစ်ရက် အလိုမှာ အာဏာပိုင်တွေက \| အဲဒီမှာ မတူးဖို့ သတိပေးခဲ့ပါတယ်။ \| အစောပိုင်း သတင်းတွေက \| မိုးကို အပြစ်ပုံခဲ့ကြပါတယ်။ | Calendar strip of the days before 2 July with rain icons. Source lines: BBC; Red Cross; Reuters ("heavy rains triggered the collapse"). | ESTABLISHED | F51 · FC 14c (note) |
+| 67 | 7:58 | But a satellite study later found the rain that year had been normal or lighter than usual. | ဒါပေမဲ့ နောက်ပိုင်း \| ဂြိုဟ်တု လေ့လာမှု တစ်ခုက \| အဲဒီနှစ်ရဲ့ မိုးရေချိန်ဟာ \| ပုံမှန် ဒါမှမဟုတ် \| ပုံမှန်ထက် နည်းခဲ့တာကို \| တွေ့ရှိခဲ့ပါတယ်။ | Study card: Lin et al., ISPRS Journal of Photogrammetry and Remote Sensing, 2021 (peer-reviewed). Tag ESTABLISHED. No rainfall numbers (FC 14d). | ESTABLISHED | F54 · FC 14c |
+| 68 | 8:05 | The pit walls were too steep, and the slope had been moving for months. | တွင်း နံရံတွေက \| မတ်လွန်းနေပြီး \| မြေစောင်းက လနဲ့ချီ \| ရွေ့နေခဲ့တာပါ။ | Slope diagram labelled "Illustration"; arrow "moving since early 2020". | ESTABLISHED | F54 · FC 14c |
+| 69 | 8:10 | As the journal Nature put it in a headline, the disaster was 'caused by poor planning, say data sleuths'. | Nature သိပ္ပံဂျာနယ်ရဲ့ \| ခေါင်းစဉ် တစ်ခုအရ \| ဒီ ဘေးအန္တရာယ်ဟာ \| “စီမံကိန်း ညံ့ဖျင်းမှုကြောင့် \| ဖြစ်တယ်လို့ \| ဒေတာ စုံစမ်းသူတွေ ဆိုပါတယ်”။ | Headline card: "Deadly Myanmar mine disaster caused by poor planning, say data sleuths" · Nature 595, 2021. | ESTABLISHED | NATURE2021 · FC 14c |
+| 70 | 8:18 | The minister leading the government inquiry said the victims had died 'because of their greed', a remark that angered miners. | အစိုးရ စုံစမ်းရေးကို \| ဦးဆောင်တဲ့ ဝန်ကြီးက \| သေဆုံးသူတွေဟာ \| “သူတို့ရဲ့ လောဘကြောင့်” \| သေတာလို့ ပြောခဲ့ပြီး \| ဒီစကားက မိုင်းလုပ်သားတွေကို \| ဒေါသထွက်စေခဲ့ပါတယ်။ | Quote card: "Reported remark, translated" · The Irrawaddy; BBC, 2020. Shown after the study, not beside it as an equal (FC §6, C5). | ATTRIBUTED (statement) | F57 · FC 15b |
+| 71 | 8:26 | Aung San Suu Kyi, then the head of the elected government, blamed unemployment. | အဲဒီတုန်းက \| ရွေးကောက်တင်မြှောက်ခံ အစိုးရရဲ့ \| ခေါင်းဆောင်ဖြစ်တဲ့ \| ဒေါ်အောင်ဆန်းစုကြည်ကတော့ \| အလုပ်လက်မဲ့ ဖြစ်မှုကို \| အကြောင်းရင်းအဖြစ် ပြောခဲ့ပါတယ်။ | Text card with source line: AP, 4 Jul 2020. No photo needed. | ATTRIBUTED (statement) | F57 · FC 15b |
+| 72 | 8:31 | And according to the BBC, families were paid compensation only if a body was found. | BBC ရဲ့ သတင်းအရ \| အလောင်း တွေ့မှသာ \| မိသားစုတွေကို \| လျော်ကြေး ပေးခဲ့ပါတယ်။ | Text card, source line "BBC, 4 Aug 2020". No amount on screen. | ATTRIBUTED | F55 · FC 15a |
+| 73 | 8:37 | So who profits from these mines? | ဒါဆို ဒီ မိုင်းတွေကနေ \| ဘယ်သူ အမြတ် ရနေလဲ။ | Main-loop card: Who really *benefits*? | — | (loop to Chapter 6) |
 
 ### Chapter 6: Who really benefits? (owner parts 6 and 7: political power, resource governance, and the question)
 
@@ -283,28 +295,29 @@ every 20–40 s. No image is held for more than 5 s. The logo sits top-right and
 
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
-| 74 | 8:39 | To answer that, start with the money. How much is all this jade worth? Here, the evidence divides. | (after approval) | Chapter card "6 · Who really *benefits*?". THE TURN. Empty range chart: "How much is Myanmar's jade worth?" | — | C1 |
-| 75 | 8:47 | Official sales at the government's 2014 auctions came to about 3.5 billion dollars.<br>*say:* "Official sales at the government's twenty fourteen auctions came to about three and a half billion dollars." | (after approval) | Bar 1: "Official auction sales, 2014: ≈ US$3.5bn" · ESTABLISHED (official) · MEITI; Global Witness table of official data. | ESTABLISHED (official) | F63 as corrected · FC 19a |
-| 76 | 8:53 | Harvard researchers estimated about 8 billion dollars in 2011.<br>*say:* "Harvard researchers estimated about eight billion dollars in twenty eleven." | (after approval) | Bar 2: "Harvard Ash Center, 2011: ≈ US$8bn" · ESTIMATE · Reuters 2013. | ESTIMATE | F96 · FC 19b |
-| 77 | 8:57 | And Global Witness estimated that the jade officially produced in 2014 was worth as much as 31 billion dollars. That is a sum equal to almost half of Myanmar's official economic output.<br>*say:* "And Global Witness estimated that the jade officially produced in twenty fourteen was worth as much as thirty-one billion dollars. That is a sum equal to almost half of Myanmar's official economic output." | (after approval) | Bar 3 grows tall: "Global Witness, 2014: up to US$31bn" · tag DISPUTED. Note under it: "≈ 48% of official GDP (a comparison, not a share of the economy)". | DISPUTED | F90 · FC 19d, 19e (never "half the economy") |
-| 78 | 9:11 | Some reports say most analysts think that figure is too high, while one of the Harvard researchers called it 'possible though not certain'. | (after approval) | Both views side by side under bar 3, each with a source line (press reports; Fox/AP 2015). | DISPUTED | C1b · FC 19d |
-| 79 | 9:20 | There is also a real dilemma. Hundreds of thousands of people make a living from jade, so any ban or sanction risks hurting the poorest first. | (after approval) | Scales graphic: "livelihoods" vs "safety and fairness". Tag: competing views. | OPINION (competing views, C4) | C4; F79, F102 |
-| 80 | 9:30 | But one figure comes from Myanmar's own records. | (after approval) | Music drops to a single low note. The blurred "US$ ???" card from the promise returns. | — | (reveal set-up) |
-| 81 | 9:34 | Myanmar's own transparency reports show the government collected only a few hundred million dollars from jade and gems. | (after approval) | **THE REVEAL.** The number unblurs: "≈ US$389 million" · government revenue from jade and gems, FY2014/15 · Myanmar EITI report (via NRGI) · small note "MEITI says the figure may be overstated" · tag ESTABLISHED (official). | ESTABLISHED (official) | F92 · FC 20a |
-| 82 | 9:41 | Against Global Witness's estimate, that is under two percent. | (after approval) | The US$31bn bar returns; a sliver at its base lights up: "under 2%". Tag DISPUTED · "depends on Global Witness's US$31bn estimate". Two seconds of silence. | DISPUTED | F92 · FC 20a |
-| 83 | 9:46 | By Global Witness's calculation, the most expensive kilo of jade sold at the 2014 auction could have paid for 147 health clinics in Kachin State for a year.<br>*say:* "By Global Witness's calculation, the most expensive kilo of jade sold at the twenty fourteen auction could have paid for one hundred and forty-seven health clinics in Kuh-chin State for a year." | (after approval) | 147 small clinic icons fill the frame. Tag ESTIMATE · Global Witness 2015, p.27 · clinic cost: Physicians for Human Rights. | ESTIMATE (attributed) | F94 · FC 20b |
-| 84 | 9:59 | So where did the rest of the money go? | (after approval) | The 31bn bar dims; arrows lead away from it, unlabelled for now. | — | (answers the main loop: who benefits) |
-| 85 | 10:03 | A UN fact-finding mission found that the military's own companies held many jade-mining licences.<br>*say:* "A U.N. fact-finding mission found that the military's own companies held many jade-mining licences." | (after approval) | Document close-up: UN Independent International Fact-Finding Mission on Myanmar, A/HRC/42/CRP.3, 5 Aug 2019, key line highlighted. | ESTABLISHED | FC 21a (UN FFM 2019) |
-| 86 | 10:08 | Global Witness found that one of them held more than anyone else. | (after approval) | Bar-chart icon, unnamed. **[NAMING SPOT A: the military conglomerate could be named here if the owner approves.]** Source line: Global Witness, Jade and Conflict, 2021. | ATTRIBUTED (single investigation) | F99 · FC 21a |
-| 87 | 10:13 | Global Witness also reported that companies linked to military leaders' families and other powerful figures recorded hundreds of millions of dollars in jade sales at the 2014 auction.<br>*say:* "Global Witness also reported that companies linked to military leaders' families and other powerful figures recorded hundreds of millions of dollars in jade sales at the twenty fourteen auction." | (after approval) | Text card, no names or logos. **[NAMING SPOT B: names from Global Witness 2015, p.10, only if the owner approves after legal review.]** Source line: Global Witness 2015. | ATTRIBUTED (allegation) | F97 · FC §5 |
-| 88 | 10:25 | Global Witness and the International Crisis Group, a conflict research organisation, report that the warring sides also share jade profits. | (after approval) | Two arrows from opposite sides meeting at one jade stone (motion graphic). Source lines: Global Witness 2021 · International Crisis Group. | ATTRIBUTED | F100, F102 · FC 21b |
-| 89 | 10:33 | But the scale is not equal: for decades, companies linked to the military held most of the licensed mining. | (after approval) | Proportion graphic: large block "military-linked licences", small block "armed-group taxes" (schematic, no numbers). | ESTABLISHED | C7; F40, F95, F99 · FC 21b (proportion note) |
-| 90 | 10:40 | As one jade businessman told Global Witness: 'The tree is in our garden, but we are not allowed to eat the fruit.' | (after approval) | Quote card, word for word. Source line: "Jade businessman, Global Witness 2015, p.74". Not called a proverb. | ATTRIBUTED (quote verified) | F85 · FC 27 |
-| 91 | 10:49 | Meanwhile, the mines themselves became a prize in the war. In 2022, the military government, then called the State Administration Council, announced a halt to jade mining around Hpakant, citing safety and the environment.<br>*say:* "Meanwhile, the mines themselves became a prize in the war. In twenty twenty-two, the military government, then called the State Administration Council, announced a halt to jade mining around Pah-kant, citing safety and the environment." | (after approval) | Date card "31 Mar 2022", label "military government (then the State Administration Council)". | ATTRIBUTED (announcement) | F102 · FC 23, §3 |
-| 92 | 11:03 | The Kachin army said the real aim was to cut off its income, and warned that the order 'will only hurt the people'.<br>*say:* "The Kuh-chin army said the real aim was to cut off its income, and warned that the order will only hurt the people." | (after approval) | Quote card: KIA spokesman, The Irrawaddy, 5 Apr 2022. | ATTRIBUTED | F102 · FC 23 |
-| 93 | 11:12 | In 2024, the Kachin army and its allies captured positions and mines around Hpakant. As of December 2026, control of the mines is split and fought over.<br>*say:* "In twenty twenty-four, the Kuh-chin army and its allies captured positions and mines around Pah-kant. As of December twenty twenty-six, control of the mines is split and fought over." | (after approval) | Map: KIA gains 2024 (hatched), then split and contested zones with date stamp "as of Dec 2026". **[RE-CHECK IN THE WEEK OF SCRIPT LOCK, FC 24b.]** | ESTABLISHED (2024) · DISPUTED (current control, date-stamped) | F103 · FC 24a, 24b |
-| 94 | 11:24 | Even the source of that official figure is gone. The EITI, an international scheme that asks countries to publish what they earn from mining, suspended Myanmar after the 2021 coup.<br>*say:* "Even the source of that official figure is gone. The E. I. T. I., an international scheme that asks countries to publish what they earn from mining, suspended Myanmar after the twenty twenty-one coup." | (after approval) | EITI text card (no logo unless licensed): "Suspended 2021". | ESTABLISHED | F108 · FC 26a, §3 |
-| 95 | 11:38 | In 2024, it removed Myanmar from its list.<br>*say:* "In twenty twenty-four, it removed Myanmar from its list." | (after approval) | Date card "29 Feb 2024 · delisted". | ESTABLISHED | F108 · FC 26a |
+| 74 | 8:39 | To answer that, start with the money. How much is all this jade worth? Here, the evidence divides. | အဲဒါကို ဖြေဖို့ \| ငွေကနေ စကြည့်ရအောင်။ \| ဒီ ကျောက်စိမ်း အားလုံးက \| ဘယ်လောက် တန်ဖိုးရှိလဲ။ \| ဒီနေရာမှာ အထောက်အထားတွေ \| ကွဲပြားသွားပါတယ်။ | Chapter card "6 · Who really *benefits*?". THE TURN. Empty range chart: "How much is Myanmar's jade worth?" | — | C1 |
+| 75 | 8:47 | Official sales at the government's 2014 auctions came to about 3.5 billion dollars.<br>*say:* "Official sales at the government's twenty fourteen auctions came to about three and a half billion dollars." | အစိုးရရဲ့ ၂၀၁၄ လေလံပွဲတွေမှာ \| တရားဝင် ရောင်းရငွေက \| ဒေါ်လာ ၃.၅ ဘီလီယံလောက် \| ရှိပါတယ်။ | Bar 1: "Official auction sales, 2014: ≈ US$3.5bn" · ESTABLISHED (official) · MEITI; Global Witness table of official data. | ESTABLISHED (official) | F63 as corrected · FC 19a |
+| 76 | 8:53 | Harvard researchers estimated about 8 billion dollars in 2011.<br>*say:* "Harvard researchers estimated about eight billion dollars in twenty eleven." | ဟားဗတ် သုတေသီတွေက \| ၂၀၁၁ မှာ \| ဒေါ်လာ ၈ ဘီလီယံလောက်လို့ \| ခန့်မှန်းခဲ့ပါတယ်။ | Bar 2: "Harvard Ash Center, 2011: ≈ US$8bn" · ESTIMATE · Reuters 2013. | ESTIMATE | F96 · FC 19b |
+| 77 | 8:57 | And Global Witness estimated that the jade officially produced in 2014 was worth as much as 31 billion dollars. That is a sum equal to almost half of Myanmar's official economic output.<br>*say:* "And Global Witness estimated that the jade officially produced in twenty fourteen was worth as much as thirty-one billion dollars. That is a sum equal to almost half of Myanmar's official economic output." | Global Witness ကတော့ \| ၂၀၁၄ မှာ တရားဝင် \| ထုတ်လုပ်ခဲ့တဲ့ ကျောက်စိမ်းဟာ \| ဒေါ်လာ ၃၁ ဘီလီယံအထိ \| တန်ဖိုးရှိတယ်လို့ ခန့်မှန်းခဲ့ပါတယ်။ \| ဒါဟာ မြန်မာ့ တရားဝင် \| စီးပွားရေး ထုတ်လုပ်မှုရဲ့ \| ထက်ဝက်နီးပါးနဲ့ ညီမျှတဲ့ \| ငွေပမာဏ ဖြစ်ပါတယ်။ | Bar 3 grows tall: "Global Witness, 2014: up to US$31bn" · tag DISPUTED. Note under it: "≈ 48% of official GDP (a comparison, not a share of the economy)". | DISPUTED | F90 · FC 19d, 19e (never "half the economy") |
+| 78 | 9:11 | Some reports say most analysts think that figure is too high, while one of the Harvard researchers called it 'possible though not certain'. | လေ့လာသူ အများစုက \| ဒီကိန်းဂဏန်း များလွန်းတယ်လို့ \| ထင်ကြတယ်လို့ \| သတင်း တချို့က ဆိုပေမဲ့ \| ဟားဗတ် သုတေသီ တစ်ဦးကတော့ \| “ဖြစ်နိုင်ပေမဲ့ မသေချာဘူး” လို့ \| ပြောခဲ့ပါတယ်။ | Both views side by side under bar 3, each with a source line (press reports; Fox/AP 2015). | DISPUTED | C1b · FC 19d |
+| 79 | 9:20 | There is also a real dilemma. Hundreds of thousands of people make a living from jade, so any ban or sanction risks hurting the poorest first. | တကယ့် အကျပ်အတည်း တစ်ခုလည်း \| ရှိပါတယ်။ \| လူ သိန်းချီက ကျောက်စိမ်းနဲ့ \| အသက်မွေးနေကြလို့ \| ပိတ်ပင်မှု ဒါမှမဟုတ် \| ပိတ်ဆို့မှု မှန်သမျှက \| အဆင်းရဲဆုံး လူတွေကို \| အရင်ဆုံး ထိခိုက်စေနိုင်ပါတယ်။ | Scales graphic: "livelihoods" vs "safety and fairness". Tag: competing views. | OPINION (competing views, C4) | C4; F79, F102 |
+| 80 | 9:30 | But one figure comes from Myanmar's own records. | ဒါပေမဲ့ ကိန်းဂဏန်း တစ်ခုကတော့ \| မြန်မာ့ ကိုယ်ပိုင် မှတ်တမ်းတွေက \| လာတာပါ။ | Music drops to a single low note. The blurred "US$ ???" card from the promise returns. | — | (reveal set-up) |
+| 81 | 9:34 | Myanmar's own transparency reports show the government collected only a few hundred million dollars from jade and gems. | မြန်မာ့ ကိုယ်ပိုင် \| ပွင့်လင်းမြင်သာမှု အစီရင်ခံစာအရ \| အစိုးရဟာ ကျောက်စိမ်းနဲ့ \| ကျောက်မျက်တွေကနေ \| ဒေါ်လာ သန်းရာချီလောက်ပဲ \| ကောက်ခံ ရရှိခဲ့ပါတယ်။ | **THE REVEAL.** The number unblurs: "≈ US$389 million" · government revenue from jade and gems, FY2014/15 · Myanmar EITI report (via NRGI) · small note "MEITI says the figure may be overstated" · tag ESTABLISHED (official). | ESTABLISHED (official) | F92 · FC 20a |
+| 82 | 9:41 | Against Global Witness's estimate, that is under two percent. | Global Witness ရဲ့ \| ခန့်မှန်းချက်နဲ့ ယှဉ်ရင် \| ဒါဟာ ၂ ရာခိုင်နှုန်းတောင် \| မပြည့်ပါဘူး။ | The US$31bn bar returns; a sliver at its base lights up: "under 2%". Tag DISPUTED · "depends on Global Witness's US$31bn estimate". Two seconds of silence. | DISPUTED | F92 · FC 20a |
+| 83 | 9:46 | By Global Witness's calculation, the most expensive kilo of jade sold at the 2014 auction could have paid for 147 health clinics in Kachin State for a year.<br>*say:* "By Global Witness's calculation, the most expensive kilo of jade sold at the twenty fourteen auction could have paid for one hundred and forty-seven health clinics in Kuh-chin State for a year." | Global Witness တွက်ချက်မှုအရ \| ၂၀၁၄ လေလံပွဲမှာ ရောင်းခဲ့တဲ့ \| အဈေးအကြီးဆုံး \| ကျောက်စိမ်း တစ်ကီလိုနဲ့ \| ကချင်ပြည်နယ်က \| ဆေးခန်း ၁၄၇ ခုကို \| တစ်နှစ်လုံး \| ငွေ ထောက်ပံ့နိုင်ပါတယ်။ | 147 small clinic icons fill the frame. Tag ESTIMATE · Global Witness 2015, p.27 · clinic cost: Physicians for Human Rights. **Kept by owner decision 5:** attributed in the narration and on screen. | ESTIMATE (attributed) | F94 · FC 20b |
+| 84 | 9:59 | So where did the rest of the money go? | ဒါဆို ကျန်တဲ့ ငွေတွေက \| ဘယ်ကို ရောက်သွားသလဲ။ | The 31bn bar dims; arrows lead away from it, unlabelled for now. | — | (answers the main loop: who benefits) |
+| 85 | 10:03 | A UN fact-finding mission found that the military's own companies held many jade-mining licences.<br>*say:* "A U.N. fact-finding mission found that the military's own companies held many jade-mining licences." | ကုလသမဂ္ဂရဲ့ \| အချက်အလက် ရှာဖွေရေး မစ်ရှင်က \| စစ်တပ်ရဲ့ ကိုယ်ပိုင် ကုမ္ပဏီတွေဟာ \| ကျောက်စိမ်း တူးဖော်ခွင့် လိုင်စင် \| အများအပြားကို ကိုင်ထားတာ \| တွေ့ရှိခဲ့ပါတယ်။ | Document close-up: UN Independent International Fact-Finding Mission on Myanmar, A/HRC/42/CRP.3, 5 Aug 2019, key line highlighted. | ESTABLISHED | FC 21a (UN FFM 2019) |
+| 86 | 10:08 | Global Witness found that one of them held more than anyone else. | အဲဒီထဲက ကုမ္ပဏီ တစ်ခုက \| ဘယ်သူ့ထက်မဆို \| ပိုများများ ကိုင်ထားတယ်လို့ \| Global Witness က \| တွေ့ရှိခဲ့ပါတယ်။ | Bar-chart icon, unnamed. **Not named, by owner decision 2.** Source line: Global Witness, Jade and Conflict, 2021. | ATTRIBUTED (single investigation) | F99 · FC 21a |
+| 87 | 10:13 | Global Witness also reported that companies linked to military leaders' families and other powerful figures recorded hundreds of millions of dollars in jade sales at the 2014 auction.<br>*say:* "Global Witness also reported that companies linked to military leaders' families and other powerful figures recorded hundreds of millions of dollars in jade sales at the twenty fourteen auction." | စစ်ခေါင်းဆောင်တွေရဲ့ မိသားစုတွေနဲ့ \| တခြား ဩဇာကြီးသူတွေနဲ့ \| ဆက်စပ်တဲ့ ကုမ္ပဏီတွေက \| ၂၀၁၄ လေလံပွဲမှာ \| ကျောက်စိမ်း ရောင်းရငွေ \| ဒေါ်လာ သန်းရာချီ \| မှတ်တမ်းတင်ခဲ့တယ်လို့ \| Global Witness က \| အစီရင်ခံခဲ့ပါတယ်။ | Text card, no names or logos. **Not named, by owner decision 2:** the attributed wording stays. Source line: Global Witness 2015. | ATTRIBUTED (allegation) | F97 · FC §5 |
+| 88 | 10:25 | Global Witness and the International Crisis Group, a conflict research organisation, report that the warring sides also share jade profits. | Global Witness နဲ့ \| ပဋိပက္ခ သုတေသန အဖွဲ့ \| International Crisis Group \| နှစ်ဖွဲ့လုံးက \| တိုက်ခိုက်နေတဲ့ နှစ်ဖက်စလုံး \| ကျောက်စိမ်း အမြတ်ကိုလည်း \| ခွဲဝေ ယူကြတယ်လို့ ဆိုပါတယ်။ | Two arrows from opposite sides meeting at one jade stone (motion graphic). Source lines: Global Witness 2021 · International Crisis Group. | ATTRIBUTED | F100, F102 · FC 21b |
+| 89 | 10:33 | But the scale is not equal: for decades, companies linked to the military held most of the licensed mining. | ဒါပေမဲ့ အတိုင်းအတာချင်း မတူတာက \| ဆယ်စုနှစ်ချီ \| လိုင်စင်ရ မိုင်းလုပ်ငန်း အများစုကို \| စစ်တပ်နဲ့ ဆက်စပ်တဲ့ ကုမ္ပဏီတွေက \| ကိုင်ထားခဲ့လို့ပါ။ | Proportion graphic: large block "military-linked licences", small block "armed-group taxes" (schematic, no numbers). | ESTABLISHED | C7; F40, F95, F99 · FC 21b (proportion note) |
+| 90 | 10:40 | As one jade businessman told Global Witness: 'The tree is in our garden, but we are not allowed to eat the fruit.' | ကျောက်စိမ်း စီးပွားရေးသမား \| တစ်ဦးက \| Global Witness ကို ပြောခဲ့သလိုပဲ၊ \| “သစ်ပင်က ကျွန်တော်တို့ \| ခြံထဲမှာ ရှိပေမဲ့ \| အသီးကို စားခွင့် မရှိပါဘူး”။ | Quote card, word for word. Source line: "Jade businessman, Global Witness 2015, p.74". Not called a proverb. | ATTRIBUTED (quote verified) | F85 · FC 27 |
+| 91 | 10:49 | Meanwhile, the mines themselves became a prize in the war. In 2022, the military government, then called the State Administration Council, announced a halt to jade mining around Hpakant, citing safety and the environment.<br>*say:* "Meanwhile, the mines themselves became a prize in the war. In twenty twenty-two, the military government, then called the State Administration Council, announced a halt to jade mining around Pah-kant, citing safety and the environment." | တစ်ချိန်တည်းမှာ \| မိုင်းတွေ ကိုယ်တိုင်က \| စစ်ပွဲမှာ လုယူကြတဲ့ \| ဆုလာဘ် ဖြစ်လာပါတယ်။ \| ၂၀၂၂ မှာ အဲဒီတုန်းက \| နိုင်ငံတော်စီမံအုပ်ချုပ်ရေးကောင်စီလို့ \| ခေါ်တဲ့ စစ်အစိုးရက \| လုံခြုံရေးနဲ့ သဘာဝပတ်ဝန်းကျင်ကို \| အကြောင်းပြပြီး \| ဖားကန့် တဝိုက် \| ကျောက်စိမ်း တူးဖော်မှုကို \| ရပ်ဆိုင်းကြောင်း ကြေညာခဲ့ပါတယ်။ | Date card "31 Mar 2022", label "military government (then the State Administration Council)". | ATTRIBUTED (announcement) | F102 · FC 23, §3 |
+| 92 | 11:03 | The Kachin army said the real aim was to cut off its income, and warned that the order 'will only hurt the people'.<br>*say:* "The Kuh-chin army said the real aim was to cut off its income, and warned that the order will only hurt the people." | KIA ကတော့ တကယ့် ရည်ရွယ်ချက်က \| သူတို့ ဝင်ငွေကို ဖြတ်ဖို့ပါလို့ ပြောပြီး \| ဒီအမိန့်က “ပြည်သူတွေကိုပဲ \| ထိခိုက်စေမှာပါ” လို့ \| သတိပေးခဲ့ပါတယ်။ | Quote card: KIA spokesman, The Irrawaddy, 5 Apr 2022. | ATTRIBUTED | F102 · FC 23 |
+| 93 | 11:12 | In 2024, the Kachin army and its allies captured positions and mines around Hpakant. As of December 2026, control of the mines is split and fought over.<br>*say:* "In twenty twenty-four, the Kuh-chin army and its allies captured positions and mines around Pah-kant. As of December twenty twenty-six, control of the mines is split and fought over." | ၂၀၂၄ မှာ KIA နဲ့ မဟာမိတ်တွေက \| ဖားကန့် တဝိုက်က \| စခန်းတွေနဲ့ မိုင်းတွေကို \| သိမ်းယူခဲ့ပါတယ်။ \| ၂၀၂၆ ဒီဇင်ဘာ အထိ \| မိုင်းတွေရဲ့ ထိန်းချုပ်မှုဟာ \| အပိုင်းပိုင်း ကွဲနေပြီး \| အပြန်အလှန် လုယူ \| တိုက်ခိုက်နေကြဆဲပါ။ | Map: KIA gains 2024 (hatched), then split and contested zones with date stamp "as of Dec 2026". **[RE-CHECK IN THE WEEK OF SCRIPT LOCK, FC 24b.]** | ESTABLISHED (2024) · DISPUTED (current control, date-stamped) | F103 · FC 24a, 24b |
+| 93a | 11:24 | In 2025 and 2026, the military held elections that the UN, Human Rights Watch and the US State Department had said would be neither free nor fair. In April 2026, the former coup leader, Min Aung Hlaing, became president.<br>*say:* "In twenty twenty-five and twenty twenty-six, the military held elections that the U.N., Human Rights Watch and the U.S. State Department had said would be neither free nor fair. In April twenty twenty-six, the former coup leader, Min Aung Hlaing, became president." | ၂၀၂၅ နဲ့ ၂၀၂၆ မှာ \| စစ်တပ်က ရွေးကောက်ပွဲ ကျင်းပခဲ့ပြီး \| အဲဒီ ရွေးကောက်ပွဲတွေဟာ \| လွတ်လပ်မှုလည်း ရှိမှာ မဟုတ်၊ \| တရားမျှတမှုလည်း ရှိမှာ မဟုတ်ဘူးလို့ \| ကုလသမဂ္ဂ၊ \| Human Rights Watch နဲ့ \| အမေရိကန် နိုင်ငံခြားရေးဌာနက \| ကြိုပြီး ပြောခဲ့ကြပါတယ်။ \| ၂၀၂၆ ဧပြီမှာ \| အာဏာသိမ်း ခေါင်းဆောင်ဟောင်း \| မင်းအောင်လှိုင်က \| သမ္မတ ဖြစ်လာပါတယ်။ | **Restored by owner decision 8 (BLUEPRINT §1 first-mention wording, shortened).** Text cards only: "2025–26 · elections held by the military" with a source line for the warnings beforehand (UN · Human Rights Watch · US State Department); then "April 2026 · Min Aung Hlaing, former coup leader, becomes president" (sworn in 10 Apr 2026; Al Jazeera, AP, Anadolu). No portrait needed. **[RE-CHECK AT SCRIPT LOCK, as BLUEPRINT §1 requires before each use.]** | ESTABLISHED (elections held; presidency) · ATTRIBUTED (the "neither free nor fair" warnings) | BLUEPRINT §1 (current government) · FC §3 (military government now) |
+| 94 | 11:40 | Even the source of that official figure is gone. The EITI, an international scheme that asks countries to publish what they earn from mining, suspended Myanmar after the 2021 coup.<br>*say:* "Even the source of that official figure is gone. The E. I. T. I., an international scheme that asks countries to publish what they earn from mining, suspended Myanmar after the twenty twenty-one coup." | အဲဒီ တရားဝင် ကိန်းဂဏန်းရဲ့ \| ရင်းမြစ်တောင် \| မရှိတော့ပါဘူး။ \| တူးဖော်ရေးကနေ ရတဲ့ ဝင်ငွေကို \| ထုတ်ပြန်ဖို့ နိုင်ငံတွေကို တောင်းဆိုတဲ့ \| နိုင်ငံတကာ အစီအစဉ်ဖြစ်တဲ့ EITI က \| ၂၀၂၁ အာဏာသိမ်းပြီးနောက် \| မြန်မာကို ဆိုင်းငံ့ခဲ့ပါတယ်။ | EITI text card (no logo unless licensed): "Suspended 2021". | ESTABLISHED | F108 · FC 26a, §3 |
+| 95 | 11:54 | In 2024, it removed Myanmar from its list.<br>*say:* "In twenty twenty-four, it removed Myanmar from its list." | ၂၀၂၄ မှာတော့ \| မြန်မာကို စာရင်းထဲက \| ပယ်ဖျက်လိုက်ပါတယ်။ | Date card "29 Feb 2024 · delisted". | ESTABLISHED | F108 · FC 26a |
 
 ### Chapter 7: Why it matters to the world
 
@@ -312,12 +325,12 @@ every 20–40 s. No image is held for more than 5 s. The logo sits top-right and
 
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
-| 96 | 11:41 | Why should this matter to someone who has never been to Myanmar? | (after approval) | Chapter card "7 · Why it *matters*". Globe slowly turning; Myanmar small. | — | BRAND positioning |
-| 97 | 11:46 | In our view, jade is one of the clearest examples of what economists call the 'resource curse'. | (after approval) | Type: RESOURCE CURSE, tag OPINION. | OPINION | GW2015 p.95 ("resource curse"); RESEARCH, Global connection |
-| 98 | 11:53 | It describes a pattern: when something precious is found in a poor, contested place, the people who live on top of it often pay the price. | (after approval) | Simple flow diagram: stone → border → showroom; the money arrow leaves the hills. | OPINION | RESEARCH, story in one paragraph; Global connection |
-| 99 | 12:03 | And this story runs through the whole world: auction houses in Hong Kong, heavy machines from international manufacturers, Western sanctions, and livestream shoppers. | (after approval) | Fast montage of earlier visuals, one per phrase (auction preview · company mine · sanction cards · phone frame). Source line for the machines: Swedwatch 2020, via Reuters. | ESTABLISHED | F13, F47, F71–F75, F67 |
-| 100 | 12:12 | Global Witness called the jade trade Myanmar's 'big state secret'. When so much jade crosses borders without records, a buyer far away has little way of knowing who was paid along the way. | (after approval) | Report title as text: Jade: Myanmar's "Big State Secret" (2015). Then a single green bead on white; the trail behind it fades. Tag OPINION on the second sentence. | ATTRIBUTED (title) · OPINION | GW2015 (title); F62 |
-| 101 | 12:26 | So the real price of green is not only what a buyer pays in a showroom. Much of it is paid in the hills where the stone is dug. | (after approval) | THE LINE TO REMEMBER, in large type over the Hpakant landscape. | OPINION | Summary of Chapters 3, 5 and 6 |
+| 96 | 11:57 | Why should this matter to someone who has never been to Myanmar? | မြန်မာကို တစ်ခါမှ မရောက်ဖူးသူ \| တစ်ယောက်အတွက် \| ဒါက ဘာကြောင့် \| အရေးပါသင့်သလဲ။ | Chapter card "7 · Why it *matters*". Globe slowly turning; Myanmar small. | — | BRAND positioning |
+| 97 | 12:02 | In our view, jade is one of the clearest examples of what economists call the 'resource curse'. | ကျွန်တော်တို့ အမြင်မှာတော့ \| ကျောက်စိမ်းဟာ \| စီးပွားရေး ပညာရှင်တွေ \| သယံဇာတ ကျိန်စာ လို့ ခေါ်တဲ့ အရာရဲ့ \| အထင်ရှားဆုံး ဥပမာတွေထဲက \| တစ်ခုပါ။ | Type: RESOURCE CURSE, tag OPINION. | OPINION | GW2015 p.95 ("resource curse"); RESEARCH, Global connection |
+| 98 | 12:09 | It describes a pattern: when something precious is found in a poor, contested place, the people who live on top of it often pay the price. | ဆင်းရဲပြီး အငြင်းပွားနေတဲ့ \| နေရာ တစ်ခုမှာ \| အဖိုးတန် တစ်ခုခု တွေ့တဲ့အခါ \| အဲဒီ မြေပေါ်မှာ နေတဲ့ လူတွေက \| မကြာခဏ ဒဏ်ခံရတတ်တယ် \| ဆိုတဲ့ ပုံစံကို ဖော်ပြတာပါ။ | Simple flow diagram: stone → border → showroom; the money arrow leaves the hills. | OPINION | RESEARCH, story in one paragraph; Global connection |
+| 99 | 12:19 | And this story runs through the whole world: auction houses in Hong Kong, heavy machines from international manufacturers, Western sanctions, and livestream shoppers. | ဟောင်ကောင်က လေလံအိမ်တွေ၊ \| နိုင်ငံတကာ ထုတ်လုပ်သူတွေရဲ့ \| စက်ကြီးတွေ၊ \| အနောက်နိုင်ငံ ပိတ်ဆို့မှုတွေနဲ့ \| အွန်လိုင်း တိုက်ရိုက် ဝယ်သူတွေအထိ \| ဒီဇာတ်လမ်းက ကမ္ဘာတစ်ဝှမ်းလုံးကို \| ဖြတ်သန်းနေပါတယ်။ | Fast montage of earlier visuals, one per phrase (auction preview · company mine · sanction cards · phone frame). Source line for the machines: Swedwatch 2020, via Reuters. | ESTABLISHED | F13, F47, F71–F75, F67 |
+| 100 | 12:28 | Global Witness called the jade trade Myanmar's 'big state secret'. When so much jade crosses borders without records, a buyer far away has little way of knowing who was paid along the way. | Global Witness က \| မြန်မာ့ ကျောက်စိမ်း ကုန်သွယ်မှုကို \| “နိုင်ငံတော် လျှို့ဝှက်ချက်ကြီး” လို့ \| ခေါ်ခဲ့ပါတယ်။ \| ကျောက်စိမ်း အများကြီး \| မှတ်တမ်းမဲ့ နယ်စပ်ဖြတ်နေတဲ့အခါ \| ဝေးလံတဲ့ ဝယ်သူ တစ်ယောက်အနေနဲ့ \| လမ်းတစ်လျှောက် ဘယ်သူ ငွေရခဲ့လဲ \| သိဖို့ ခက်ပါတယ်။ | Report title as text: Jade: Myanmar's "Big State Secret" (2015). Then a single green bead on white; the trail behind it fades. Tag OPINION on the second sentence. | ATTRIBUTED (title) · OPINION | GW2015 (title); F62 |
+| 101 | 12:42 | So the real price of green is not only what a buyer pays in a showroom. Much of it is paid in the hills where the stone is dug. | ဒါကြောင့် အစိမ်းရောင်အတွက် \| တကယ် ပေးရတဲ့ တန်ဖိုးဟာ \| အရောင်းဆိုင်မှာ ဝယ်သူ ပေးတဲ့ \| ဈေးနှုန်း တစ်ခုတည်း မဟုတ်ပါဘူး။ \| အများစုကို ကျောက်တူးတဲ့ \| တောင်တန်းတွေမှာ \| ပေးဆပ်နေရတာပါ။ | THE LINE TO REMEMBER, in large type over the Hpakant landscape. | OPINION | Summary of Chapters 3, 5 and 6 |
 
 ### Ending
 
@@ -325,11 +338,14 @@ every 20–40 s. No image is held for more than 5 s. The logo sits top-right and
 
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
 |---|---|---|---|---|---|---|
-| 102 | 12:37 | Jade has been treasured for centuries, but the question it leaves is hard. | (after approval) | The jadeite arrow vase returns, then fades to the landscape. | — | F10 |
-| 103 | 12:42 | When a country's natural wealth is worth billions, who should benefit first? The state, the people who live on the land, or the miners who dig it? | (after approval) | Three options appear as a comment prompt. | — | (open question) |
-| 104 | 12:53 | Tell us what you think in the comments. Next, see how another mineral from Myanmar ends up inside the world's newest technology. This is Research Based Story. | (after approval) | End screen: Episode 12, "The secret mineral behind the AI revolution" · playlist "Myanmar and the World" · RBS logo. | — | Series link (episodes/12-tin-and-ai) |
+| 102 | 12:53 | Jade has been treasured for centuries, but the question it leaves is hard. | ကျောက်စိမ်းကို ရာစုနှစ်ချီ \| အမြတ်တနိုး ထားခဲ့ကြပေမဲ့ \| သူ ချန်ထားခဲ့တဲ့ မေးခွန်းကတော့ \| ခက်ခဲပါတယ်။ | The jadeite arrow vase returns, then fades to the landscape. | — | F10 |
+| 103 | 12:58 | When a country's natural wealth is worth billions, who should benefit first? The state, the people who live on the land, or the miners who dig it? | နိုင်ငံ တစ်ခုရဲ့ သဘာဝ ကြွယ်ဝမှုက \| ဘီလီယံချီ တန်တဲ့အခါ \| ဘယ်သူ အရင် \| အကျိုးခံစားသင့်သလဲ။ \| နိုင်ငံတော်လား၊ \| အဲဒီ မြေပေါ်မှာ နေသူတွေလား၊ \| ဒါမှမဟုတ် တူးဖော်တဲ့ \| မိုင်းလုပ်သားတွေလား။ | Three options appear as a comment prompt. | — | (open question) |
+| 104 | 13:09 | Tell us what you think in the comments. Next, see how another mineral from Myanmar ends up inside the world's newest technology. This is Research Based Story. | သင့် အမြင်ကို \| မှတ်ချက်မှာ ပြောပြပေးပါ။ \| နောက်တစ်ပုဒ်မှာ မြန်မာက \| နောက်ထပ် သတ္တု တစ်မျိုး \| ကမ္ဘာ့ နောက်ဆုံးပေါ် နည်းပညာထဲ \| ဘယ်လို ရောက်သွားလဲ ကြည့်ပါ။ \| ဒါက Research Based Story ပါ။ | End screen: Episode 12, "The secret mineral behind the AI revolution" · playlist "Myanmar and the World" · RBS logo. | — | Series link (episodes/12-tin-and-ai) |
 
 ### Optional cuts, if the rendered voice runs over 13:00
+
+**Owner decision 7:** production applies these only if the rendered voice runs over 13:00, in the order listed,
+and stops as soon as the film is under 13:00. The restored government line (scene 93a) is not a cut candidate.
 
 | Cut | Saves | Cost |
 |---|---|---|
@@ -361,6 +377,16 @@ Release Shorts 3 and 4 after the documentary, because they use the reveal.
 | Payoff (new) | "A stone from a neighbouring kingdom became a symbol of Chinese luxury." |
 | Ending question (new) | "Which 'traditional' things in your culture actually came from somewhere else? Full story on RBS." |
 
+**Burmese for Short 1's new lines** (the documentary scenes use their Burmese from the tables above):
+
+| Line | English | Burmese subtitle (`\|` = phrase break) |
+|---|---|---|
+| Hook | China's favourite green jade is a newcomer. | တရုတ်ရဲ့ အကြိုက်ဆုံး \| အစိမ်းရောင် ကျောက်စိမ်းဟာ \| ရောက်လာတာ \| မကြာသေးတဲ့ ကျောက်ပါ။ |
+| Bridge | So where did the green one come from? | ဒါဆို အစိမ်းရောင် ကျောက်က \| ဘယ်က လာတာလဲ။ |
+| Context | Myanmar is a country in Southeast Asia, between India, China and Thailand. | မြန်မာဟာ အိန္ဒိယ၊ \| တရုတ်နဲ့ ထိုင်းကြားက \| အရှေ့တောင်အာရှ နိုင်ငံ တစ်ခုပါ။ |
+| Payoff | A stone from a neighbouring kingdom became a symbol of Chinese luxury. | အိမ်နီးချင်း ဘုရင့်နိုင်ငံက \| ကျောက်တစ်မျိုးဟာ \| တရုတ် ဇိမ်ခံမှုရဲ့ \| သင်္ကေတ ဖြစ်လာခဲ့ပါတယ်။ |
+| Ending | Which 'traditional' things in your culture actually came from somewhere else? Full story on RBS. | သင့် ယဉ်ကျေးမှုထဲက \| ရိုးရာလို့ ထင်ရတဲ့ ဘယ်အရာတွေက \| တကယ်တော့ \| တခြားနေရာက လာတာလဲ။ \| ဇာတ်လမ်း အပြည့်အစုံကို \| RBS မှာ ကြည့်ပါ။ |
+
 ### Short 2: "What the satellites saw" (about 70 s)
 **Dignity rules.**
 - No music under the casualty lines.
@@ -377,6 +403,14 @@ Release Shorts 3 and 4 after the documentary, because they use the reveal.
 | What researchers know / payoff | Scene 69 (the *Nature* headline) |
 | Ending question (new) | "When a disaster comes from how a mine is run, who should answer for it? Full story on RBS." |
 
+**Burmese for Short 2's new lines:**
+
+| Line | English | Burmese subtitle (`\|` = phrase break) |
+|---|---|---|
+| Hook | Heavy rain was blamed for a mine collapse that killed at least 170 people. A satellite study told a different story. | အနည်းဆုံး လူ ၁၇၀ သေဆုံးခဲ့တဲ့ \| မိုင်း ပြိုကျမှုအတွက် \| မိုးသည်းထန်မှုကို \| အပြစ်ပုံခဲ့ကြပါတယ်။ \| ဂြိုဟ်တု လေ့လာမှု တစ်ခုကတော့ \| တခြား ဇာတ်လမ်းကို \| ပြောပြပါတယ်။ |
+| Context | It happened near Hpakant, a jade-mining town in northern Myanmar, in Southeast Asia. | ဒါဟာ အရှေ့တောင်အာရှ၊ \| မြန်မာနိုင်ငံ မြောက်ပိုင်းက \| ကျောက်စိမ်း မိုင်းမြို့ ဖားကန့် အနီးမှာ \| ဖြစ်ခဲ့တာပါ။ |
+| Ending | When a disaster comes from how a mine is run, who should answer for it? Full story on RBS. | ဘေးအန္တရာယ် တစ်ခုက \| မိုင်း လည်ပတ်ပုံကြောင့် ဖြစ်လာရင် \| ဘယ်သူ တာဝန်ယူသင့်သလဲ။ \| ဇာတ်လမ်း အပြည့်အစုံကို \| RBS မှာ ကြည့်ပါ။ |
+
 ### Short 3: "The number nobody agrees on" (about 65 s; after the documentary)
 | Section | Content |
 |---|---|
@@ -385,6 +419,13 @@ Release Shorts 3 and 4 after the documentary, because they use the reveal.
 | Evidence | Scenes 75, 76, 77, 78, with every tag on screen (ESTABLISHED / ESTIMATE / DISPUTED) |
 | Payoff | Scenes 80, 81, 82, then scene 90 (the tree quote) |
 | Ending question (new) | "Who should benefit first from a country's natural wealth: the state, the people on the land, or the miners? Full story on RBS." |
+
+**Burmese for Short 3's new lines** (the locator-map line is Short 1's "Context" line):
+
+| Line | English | Burmese subtitle (`\|` = phrase break) |
+|---|---|---|
+| Hook | How much is a country's jade worth? Nobody agrees. | နိုင်ငံ တစ်ခုရဲ့ ကျောက်စိမ်းက \| ဘယ်လောက် တန်ဖိုးရှိလဲ။ \| ဘယ်သူမှ သဘောမတူကြပါဘူး။ |
+| Ending | Who should benefit first from a country's natural wealth: the state, the people on the land, or the miners? Full story on RBS. | နိုင်ငံ တစ်ခုရဲ့ သဘာဝ ကြွယ်ဝမှုကနေ \| နိုင်ငံတော်၊ မြေပေါ်က လူတွေ၊ \| ဒါမှမဟုတ် မိုင်းလုပ်သားတွေထဲက \| ဘယ်သူ အရင် \| အကျိုးခံစားသင့်သလဲ။ \| ဇာတ်လမ်း အပြည့်အစုံကို \| RBS မှာ ကြည့်ပါ။ |
 
 ### Short 4: "The sanctions gap" (about 55 s; after the documentary)
 | Section | Content |
@@ -395,6 +436,14 @@ Release Shorts 3 and 4 after the documentary, because they use the reveal.
 | What researchers know | Scenes 55, 56, 57 (ESTIMATE / DISPUTED tags) |
 | Payoff (new, attributed) | "Analysts point out that sanctions can hit the state company, but not stones that cross the border without a record." (C8) |
 | Ending question (new) | "Can sanctions work if the biggest buyer stays out? Full story on RBS." |
+
+**Burmese for Short 4's new lines** (the locator-map line is Short 1's "Context" line):
+
+| Line | English | Burmese subtitle (`\|` = phrase break) |
+|---|---|---|
+| Hook | What happens when the West sanctions a gem, but its biggest buyer doesn't? | အနောက်နိုင်ငံတွေက \| ကျောက်မျက် တစ်မျိုးကို \| ပိတ်ဆို့ပေမဲ့ \| အကြီးဆုံး ဝယ်သူက မပိတ်ဆို့ရင် \| ဘာဖြစ်မလဲ။ |
+| Payoff | Analysts point out that sanctions can hit the state company, but not stones that cross the border without a record. | ပိတ်ဆို့မှုတွေက နိုင်ငံပိုင် ကုမ္ပဏီကို \| ထိခိုက်နိုင်ပေမဲ့ \| မှတ်တမ်းမဲ့ နယ်စပ်ဖြတ်တဲ့ \| ကျောက်တွေကိုတော့ \| မထိနိုင်ဘူးလို့ \| လေ့လာသူတွေက \| ထောက်ပြကြပါတယ်။ |
+| Ending | Can sanctions work if the biggest buyer stays out? Full story on RBS. | အကြီးဆုံး ဝယ်သူက မပါရင် \| ပိတ်ဆို့မှုတွေ အလုပ်ဖြစ်နိုင်သလား။ \| ဇာတ်လမ်း အပြည့်အစုံကို \| RBS မှာ ကြည့်ပါ။ |
 
 ---
 
@@ -409,6 +458,14 @@ Post one version a day, Days 1–3, and record the winner in `analytics/LEARNING
 | **T2, number** | "Why would anyone pay more than 27 million dollars for green beads?" | US$27.4 *million*? |
 | **T3, mystery** | "There's a place where mountains disappear in days." | Mountains that *disappear*. Source line: "a jade businessman, Global Witness 2015" |
 
+**Burmese for the hooks:**
+
+| Line | English | Burmese subtitle (`\|` = phrase break) |
+|---|---|---|
+| T1 | This green stone sells for millions. So who gets the money? | ဒီ အစိမ်းရောင် ကျောက်က \| သန်းချီ ရောင်းရပါတယ်။ \| ဒါဆို ငွေကို ဘယ်သူ ရလဲ။ |
+| T2 | Why would anyone pay more than 27 million dollars for green beads? | အစိမ်းရောင် ပုတီးတွေအတွက် \| ဒေါ်လာ ၂၇ သန်းကျော် \| ဘာကြောင့် ပေးကြမှာလဲ။ |
+| T3 | There's a place where mountains disappear in days. | တောင်တွေ ရက်ပိုင်းအတွင်း \| ပျောက်သွားတဲ့ \| နေရာ တစ်ခု ရှိပါတယ်။ |
+
 **Body (130 words, about 52 s; with the hook about 56 s):**
 > A necklace of this green stone, jadeite, sold in Hong Kong in 2014 for 27.4 million US dollars. Most of the
 > world's finest jadeite comes from northern Myanmar, a country in Southeast Asia. There, around a mining town called
@@ -419,6 +476,21 @@ Post one version a day, Days 1–3, and record the winner in `analytics/LEARNING
 > a few hundred million dollars from jade and gems. So who gets the rest? Full story on RBS.
 
 Sources: FC 4, 1b, 12a, 16a, 14a, 19a, 19d, 20a.
+
+**Burmese for the body, sentence by sentence:**
+
+| # | English | Burmese subtitle (`\|` = phrase break) |
+|---|---|---|
+| 1 | A necklace of this green stone, jadeite, sold in Hong Kong in 2014 for 27.4 million US dollars. | ဒီ အစိမ်းရောင် ကျောက်စိမ်းနဲ့ လုပ်တဲ့ \| ဆွဲကြိုး တစ်ကုံးကို \| ၂၀၁၄ မှာ ဟောင်ကောင်မှာ \| အမေရိကန်ဒေါ်လာ ၂၇.၄ သန်းနဲ့ \| ရောင်းခဲ့ပါတယ်။ |
+| 2 | Most of the world's finest jadeite comes from northern Myanmar, a country in Southeast Asia. | ကမ္ဘာ့ အကောင်းဆုံး ကျောက်စိမ်း \| အများစုက \| အရှေ့တောင်အာရှ နိုင်ငံ တစ်ခုဖြစ်တဲ့ \| မြန်မာ့ မြောက်ပိုင်းက လာပါတယ်။ |
+| 3 | There, around a mining town called Hpakant, giant machines dig whole hills away. | အဲဒီမှာ ဖားကန့် လို့ ခေါ်တဲ့ \| မိုင်းမြို့ တဝိုက်မှာ \| စက်ကြီးတွေက \| တောင်ကုန်း တစ်ခုလုံးတွေကို \| တူးဖျက်ပစ်ပါတယ်။ |
+| 4 | Hundreds of thousands of people search the waste by hand. | လူ သိန်းချီက \| မြေစာထဲမှာ \| လက်နဲ့ ရှာဖွေကြပါတယ်။ |
+| 5 | In 2020, one waste heap collapsed, and at least 170 people were killed. | ၂၀၂၀ မှာ မြေစာပုံ တစ်ခု ပြိုကျပြီး \| အနည်းဆုံး လူ ၁၇၀ \| သေဆုံးခဲ့ပါတယ်။ |
+| 6 | Official auction sales in 2014 came to about 3.5 billion dollars. | ၂၀၁၄ မှာ \| တရားဝင် လေလံ ရောင်းရငွေက \| ဒေါ်လာ ၃.၅ ဘီလီယံလောက် \| ရှိပါတယ်။ |
+| 7 | Global Witness, a British campaign group, estimated the jade officially produced that year was worth up to 31 billion, a disputed figure. | ဗြိတိန် လှုပ်ရှားမှု အဖွဲ့ \| Global Witness ကတော့ \| အဲဒီနှစ် တရားဝင် \| ထုတ်လုပ်တဲ့ ကျောက်စိမ်းဟာ \| ဒေါ်လာ ၃၁ ဘီလီယံအထိ တန်တယ်လို့ \| ခန့်မှန်းခဲ့ပေမဲ့ \| ဒီကိန်းဂဏန်းက အငြင်းပွားဆဲပါ။ |
+| 8 | But Myanmar's own transparency reports show the government collected only a few hundred million dollars from jade and gems. | ဒါပေမဲ့ မြန်မာ့ ကိုယ်ပိုင် \| ပွင့်လင်းမြင်သာမှု အစီရင်ခံစာအရ \| အစိုးရဟာ ကျောက်စိမ်းနဲ့ \| ကျောက်မျက်တွေကနေ \| ဒေါ်လာ သန်းရာချီလောက်ပဲ \| ကောက်ခံ ရရှိခဲ့ပါတယ်။ |
+| 9 | So who gets the rest? | ဒါဆို ကျန်တာကို \| ဘယ်သူ ရလဲ။ |
+| 10 | Full story on RBS. | ဇာတ်လမ်း အပြည့်အစုံကို \| RBS မှာ ကြည့်ပါ။ |
 
 On-screen tags:
 - ESTABLISHED: 170 and 3.5bn;
@@ -449,6 +521,22 @@ On-screen tags:
 
 Sources: FC 3a, 3d, 4, 1b, 12a, 16a, 14a, 14c, 20a, 19d. Tags on screen as in the documentary.
 
+**Burmese, sentence by sentence:**
+
+| # | English | Burmese subtitle (`\|` = phrase break) |
+|---|---|---|
+| 1 | In the 1700s, a bright green stone began arriving in China from a neighbouring kingdom. | ၁၈ ရာစုမှာ တောက်ပတဲ့ \| အစိမ်းရောင် ကျောက်တစ်မျိုး \| အိမ်နီးချင်း ဘုရင့်နိုင်ငံ တစ်ခုကနေ \| တရုတ်ကို စရောက်လာပါတယ်။ |
+| 2 | The Chinese called it fei cui, kingfisher, and by the end of that century it was the fashion at the imperial court. | တရုတ်တွေက ဒါကို \| ပိန်ညင်းငှက် လို့ အဓိပ္ပာယ်ရတဲ့ \| fei cui လို့ ခေါ်ပြီး \| အဲဒီ ရာစု ကုန်ခါနီးမှာ \| ဧကရာဇ် နန်းတွင်းမှာ \| ခေတ်စားနေပါပြီ။ |
+| 3 | In 2014, one necklace of it sold in Hong Kong for 27.4 million US dollars. | ၂၀၁၄ မှာ \| ဒီကျောက်နဲ့ လုပ်တဲ့ \| ဆွဲကြိုး တစ်ကုံးကို \| ဟောင်ကောင်မှာ \| အမေရိကန်ဒေါ်လာ ၂၇.၄ သန်းနဲ့ \| ရောင်းခဲ့ပါတယ်။ |
+| 4 | Most of the world's finest jadeite comes from northern Myanmar, a country in Southeast Asia. | ကမ္ဘာ့ အကောင်းဆုံး ကျောက်စိမ်း \| အများစုက \| အရှေ့တောင်အာရှ နိုင်ငံ တစ်ခုဖြစ်တဲ့ \| မြန်မာ့ မြောက်ပိုင်းက လာပါတယ်။ |
+| 5 | Around the mining town of Hpakant, giant machines dig whole hills away, and hundreds of thousands of people search the waste by hand. | ဖားကန့် မိုင်းမြို့ တဝိုက်မှာ \| စက်ကြီးတွေက \| တောင်ကုန်း တစ်ခုလုံးတွေကို \| တူးဖျက်ပြီး \| လူ သိန်းချီက \| မြေစာထဲမှာ လက်နဲ့ ရှာဖွေကြပါတယ်။ |
+| 6 | In July 2020, a waste heap collapsed into a lake, and at least 170 people were killed. | ၂၀၂၀ ဇူလိုင်မှာ \| မြေစာပုံ တစ်ခု ကန်ထဲ ပြိုကျပြီး \| အနည်းဆုံး လူ ၁၇၀ \| သေဆုံးခဲ့ပါတယ်။ |
+| 7 | A satellite study later found the rain that year had been normal or lighter than usual. | နောက်ပိုင်း \| ဂြိုဟ်တု လေ့လာမှု တစ်ခုက \| အဲဒီနှစ်ရဲ့ မိုးရေချိန်ဟာ \| ပုံမှန် ဒါမှမဟုတ် \| ပုံမှန်ထက် နည်းခဲ့တာကို \| တွေ့ရှိခဲ့ပါတယ်။ |
+| 8 | The pit walls were too steep. | တွင်း နံရံတွေက \| မတ်လွန်းနေခဲ့ပါတယ်။ |
+| 9 | Myanmar's own transparency reports show the government collected only a few hundred million dollars from jade and gems. | မြန်မာ့ ကိုယ်ပိုင် \| ပွင့်လင်းမြင်သာမှု အစီရင်ခံစာအရ \| အစိုးရဟာ ကျောက်စိမ်းနဲ့ \| ကျောက်မျက်တွေကနေ \| ဒေါ်လာ သန်းရာချီလောက်ပဲ \| ကောက်ခံ ရရှိခဲ့ပါတယ်။ |
+| 10 | Against a Global Witness estimate of up to 31 billion dollars, a disputed figure, that is under two percent. | ဒေါ်လာ ၃၁ ဘီလီယံအထိ ဆိုတဲ့ \| Global Witness ရဲ့ အငြင်းပွားဖွယ် \| ခန့်မှန်းချက်နဲ့ ယှဉ်ရင် \| ဒါဟာ ၂ ရာခိုင်နှုန်းတောင် \| မပြည့်ပါဘူး။ |
+| 11 | So who really benefits from the world's most valuable green stone? | ဒါဆို ကမ္ဘာ့ အဖိုးအတန်ဆုံး \| အစိမ်းရောင် ကျောက်ကနေ \| တကယ် အကျိုးခံစားရသူက \| ဘယ်သူလဲ။ |
+
 ---
 
 ## Facebook Reel (about 115 s)
@@ -471,6 +559,31 @@ Sources: FC 3a, 3d, 4, 1b, 12a, 16a, 14a, 14c, 20a, 19d. Tags on screen as in th
 > Full documentary on RBS.
 
 Sources: FC 1a, 4, 3a, §4 (4), 1b, 12a, 16a, 14a, 14b, 14c, 19a, 19d, 20a; C4.
+
+**Burmese, sentence by sentence:**
+
+| # | English | Burmese subtitle (`\|` = phrase break) |
+|---|---|---|
+| 1 | China's luxury market wants this green stone. | တရုတ်ရဲ့ ဇိမ်ခံပစ္စည်း ဈေးကွက်က \| ဒီ အစိမ်းရောင် ကျောက်ကို \| လိုချင်ပါတယ်။ |
+| 2 | But far from the auction rooms, the people who search for it live in an entirely different reality. | ဒါပေမဲ့ လေလံခန်းမတွေနဲ့ \| ဝေးတဲ့နေရာမှာ \| ဒီကျောက်ကို ရှာဖွေနေသူတွေကတော့ \| လုံးဝ ကွဲပြားတဲ့ ဘဝ တစ်ခုမှာ \| နေထိုင်နေကြပါတယ်။ |
+| 3 | The stone is jadeite, the rarer of the two minerals we call jade. | ဒီကျောက်က \| ကျွန်တော်တို့ ကျောက်စိမ်း လို့ ခေါ်တဲ့ \| သတ္တုဓာတ် နှစ်မျိုးထဲက \| ပိုရှားတဲ့ jadeite ပါ။ |
+| 4 | In 2014, one necklace of it sold in Hong Kong for 27.4 million US dollars. | ၂၀၁၄ မှာ \| ဒီကျောက်နဲ့ လုပ်တဲ့ \| ဆွဲကြိုး တစ်ကုံးကို \| ဟောင်ကောင်မှာ \| အမေရိကန်ဒေါ်လာ ၂၇.၄ သန်းနဲ့ \| ရောင်းခဲ့ပါတယ်။ |
+| 5 | For most of China's history, the prized jade was white nephrite. | တရုတ် သမိုင်းရဲ့ အများစုမှာ \| အမြတ်နိုးတဲ့ ကျောက်က \| အဖြူရောင် nephrite ပါ။ |
+| 6 | Burmese jadeite began to reach China in the 1700s, and by the end of that century it was a fashion at the court of China's last imperial dynasty. | မြန်မာ ကျောက်စိမ်းဟာ ၁၈ ရာစုမှာ \| တရုတ်ကို စရောက်လာပြီး \| အဲဒီ ရာစု ကုန်ခါနီးမှာ \| တရုတ်ရဲ့ နောက်ဆုံး \| ဧကရာဇ် မင်းဆက်ရဲ့ \| နန်းတွင်းမှာ ခေတ်စားနေပါပြီ။ |
+| 7 | Today, most of the world's finest jadeite comes from northern Myanmar, also called Burma, a country in Southeast Asia. | ဒီနေ့ ကမ္ဘာ့ အကောင်းဆုံး ကျောက်စိမ်း \| အများစုက \| ဗမာပြည် လို့လည်း ခေါ်တဲ့ \| အရှေ့တောင်အာရှ နိုင်ငံ \| မြန်မာ့ မြောက်ပိုင်းက လာပါတယ်။ |
+| 8 | Around Hpakant, a mining town in the far north, giant machines dig the hills away. | မြောက်ဘက် အစွန်က မိုင်းမြို့ \| ဖားကန့် တဝိုက်မှာ \| စက်ကြီးတွေက \| တောင်ကုန်းတွေကို \| တူးဖျက်ပစ်ပါတယ်။ |
+| 9 | Government estimates put the number of hand-pickers searching the waste as high as 400,000; journalists' estimates are closer to 300,000. | မြေစာထဲမှာ လက်နဲ့ \| ရှာသူ အရေအတွက်ကို \| အစိုးရက ၄ သိန်းအထိ ခန့်မှန်းပြီး \| သတင်းထောက်တွေရဲ့ \| ခန့်မှန်းချက်ကတော့ \| ၃ သိန်းနားမှာ ရှိပါတယ်။ |
+| 10 | On 2 July 2020, a waste heap collapsed into a lake, and at least 170 people were killed, most of them independent jade pickers. | ၂၀၂၀ ဇူလိုင် ၂ ရက်မှာ \| မြေစာပုံ တစ်ခု ကန်ထဲ ပြိုကျပြီး \| အနည်းဆုံး လူ ၁၇၀ သေဆုံးခဲ့ရာ \| အများစုက \| ကိုယ်ပိုင် ကျောက်ရှာသူတွေပါ။ |
+| 11 | A satellite study later found the rain that year had been normal or lighter than usual. | နောက်ပိုင်း \| ဂြိုဟ်တု လေ့လာမှု တစ်ခုက \| အဲဒီနှစ်ရဲ့ မိုးရေချိန်ဟာ \| ပုံမှန် ဒါမှမဟုတ် \| ပုံမှန်ထက် နည်းခဲ့တာကို \| တွေ့ရှိခဲ့ပါတယ်။ |
+| 12 | The pit walls were too steep. | တွင်း နံရံတွေက \| မတ်လွန်းနေခဲ့ပါတယ်။ |
+| 13 | So who benefits? | ဒါဆို ဘယ်သူ အကျိုးခံစားရလဲ။ |
+| 14 | Official auction sales in 2014 came to about 3.5 billion dollars. | ၂၀၁၄ မှာ \| တရားဝင် လေလံ ရောင်းရငွေက \| ဒေါ်လာ ၃.၅ ဘီလီယံလောက် \| ရှိပါတယ်။ |
+| 15 | The British campaign group Global Witness estimated the jade officially produced that year was worth up to 31 billion, a disputed figure. | ဗြိတိန် လှုပ်ရှားမှု အဖွဲ့ \| Global Witness ကတော့ \| အဲဒီနှစ် တရားဝင် \| ထုတ်လုပ်တဲ့ ကျောက်စိမ်းဟာ \| ဒေါ်လာ ၃၁ ဘီလီယံအထိ တန်တယ်လို့ \| ခန့်မှန်းခဲ့ပေမဲ့ \| ဒီကိန်းဂဏန်းက အငြင်းပွားဆဲပါ။ |
+| 16 | But Myanmar's own transparency reports show the government collected only a few hundred million dollars from jade and gems. | ဒါပေမဲ့ မြန်မာ့ ကိုယ်ပိုင် \| ပွင့်လင်းမြင်သာမှု အစီရင်ခံစာအရ \| အစိုးရဟာ ကျောက်စိမ်းနဲ့ \| ကျောက်မျက်တွေကနေ \| ဒေါ်လာ သန်းရာချီလောက်ပဲ \| ကောက်ခံ ရရှိခဲ့ပါတယ်။ |
+| 17 | There is a real dilemma, too: hundreds of thousands of people depend on this work. | လူ သိန်းချီက ဒီအလုပ်ကို \| မှီခိုနေကြတာမို့ \| တကယ့် အကျပ်အတည်း \| တစ်ခုလည်း ရှိပါတယ်။ |
+| 18 | When a country's natural wealth is worth billions, who should benefit first? | နိုင်ငံ တစ်ခုရဲ့ သဘာဝ ကြွယ်ဝမှုက \| ဘီလီယံချီ တန်တဲ့အခါ \| ဘယ်သူ အရင် \| အကျိုးခံစားသင့်သလဲ။ |
+| 19 | Tell us in the comments. | မှတ်ချက်မှာ ပြောပြပေးပါ။ |
+| 20 | Full documentary on RBS. | မှတ်တမ်းရုပ်ရှင် အပြည့်အစုံကို \| RBS မှာ ကြည့်ပါ။ |
 
 ---
 
@@ -532,22 +645,26 @@ Alternates: raw jadeite from northern Myanmar (Dave Dyet, public domain); Hong K
   - The first sentence is "China's luxury market wants this green stone."
   - The first Myanmar term ("Myanmar, also called Burma…") comes at 2:14, after Chapter 1's global history.
   - All three hook options, all four Short hooks and all three TikTok hooks open without Myanmar terms.
-- [ ] **Every Myanmar term is explained at first mention, and there are no more than about 3 new terms per minute.**
-  - *Mostly.* Every term has its plain first mention:
-    - Myanmar, Kachin State and the Kachin, Hpakant, Mogaung, the KIA;
+- [x] **Every Myanmar term is explained at first mention, and there are no more than about 3 new terms per minute.**
+  - Every term has its plain first mention:
+    - Myanmar, Kachin State and the Kachin, Hpakant, the KIA;
     - Myanma Gems Enterprise, the 2021 coup, "the unwashed";
-    - the State Administration Council, the EITI, Global Witness, the International Crisis Group.
-  - **One dense stretch:** 2:23–3:09 brings in Myanmar/Burma, Kachin, Hpakant and Mogaung (4 terms in about 45 s).
-    Each has its own map step.
-  - To ease it, Yunnan was moved to the map only, and the legend and the myth were placed between Hpakant and Mogaung.
-  - The owner may want Mogaung kept on the map only as well (open question 9).
+    - the State Administration Council, Min Aung Hlaing ("the former coup leader"), the EITI, Global Witness, the
+      International Crisis Group.
+  - **Chapter 2 is no longer dense.** By owner decision 9, Mogaung is shown on the map only, and the narration says
+    "a market town nearby". 2:23–3:09 now brings in three terms (Myanmar/Burma, Kachin, Hpakant) in about 45 s, each
+    with its own map step. Yunnan was already map-only.
+  - **One stretch to watch, 11:12–11:54:** the restored government line (scene 93a) adds Human Rights Watch, the US
+    State Department and Min Aung Hlaing just before the EITI (scene 94). Only Min Aung Hlaing is Myanmar-specific,
+    and he is described in plain words ("the former coup leader"); the others are well-known international bodies
+    named as sources. If the render runs long, this is still not a cut candidate (owner decision 8).
 - [x] **Clear international English, averaging 15–20 words per sentence.**
-  - Average 15.2 words; longest 28.
+  - Average 15.3 words; longest 28 (scene 93a's first sentence is 27).
   - Plain words; abbreviations are spelled out (KIA, UN, EITI).
 - [x] **The strongest fact is held back and paid off, and the title's promise is delivered.**
-  - The reveal lands at 73%; the promise teases it ("one number… experts argue"); scene 84 turns it into the answer
+  - The reveal lands at 74%; the promise teases it ("one number… experts argue"); scene 84 turns it into the answer
     to "who benefits".
-  - Titles 1–3 are all delivered in Chapters 1, 4 and 6.
+  - The chosen title (option 1) and both alternates are delivered in Chapters 1, 4 and 6.
 - [x] **Facts, disputed interpretations and opinions are separated in the words.**
   - Global Witness figures are always spoken with "Global Witness estimated / found / reported" and tagged ESTIMATE
     or DISPUTED.
@@ -573,8 +690,29 @@ Alternates: raw jadeite from northern Myanmar (Dave Dyet, public domain); Hong K
 - [x] **The ending explains why it matters globally and asks an open question.**
   - The resource curse (labelled OPINION), the world links and the line to remember come first.
   - Then "who should benefit first?", with no side taken.
-- [ ] **The Burmese lines match the English, following the rules in `ENGINE.md`.**
-  - *Not yet.* By the owner's instruction, the Burmese is written after the English is approved.
+- [x] **The Burmese lines match the English, following the rules in `ENGINE.md`.** (Written; a person still reviews
+  meaning and spelling, BLUEPRINT §7.)
+  - Every narrated line has Burmese: the documentary (105 lines, including 93a), the new lines of Shorts 1–4, the
+    three TikTok hooks and body, the IG Reel and the FB Reel. The carousel, photo story and FB post are not translated
+    at this stage (owner's instruction).
+  - **Same number of sentences (။) as the English in every line**, checked by script. The build relies on this to
+    time each Burmese sentence to its English sentence.
+  - Natural spoken Burmese (ပါတယ် register); ကျွန်တော် / ကျွန်တော်တို့ for first person ("we", "in our view").
+  - No English words in brackets, no em-dashes, no brackets of any kind (checked by script). English letters are used
+    only for names with no sourced Burmese spelling (Global Witness, International Crisis Group, Human Rights Watch,
+    EITI, BBC, *Nature*, Wai Khar, Guatemala, Myanma Gems Enterprise, Research Based Story, RBS), the
+    abbreviation KIA after its Burmese first mention, *fei cui*, and the mineral names *nephrite* and *jadeite*.
+  - GLOSSARY terms: ကျောက်စိမ်း (jade, ✅). "The unwashed" has no Burmese name: the subtitles describe the pickers
+    (ကိုယ်ပိုင် ကျောက်ရှာသူ, "self-employed stone searchers", searching the mine waste by hand), as the owner decided.
+  - Sourced Burmese spellings only (RESEARCH, "Key people and places"): ဖားကန့်, ကချင်ပြည်နယ်, ကချင်လူမျိုး,
+    ကချင်လွတ်လပ်ရေးတပ်မတော်, ရွှေလီ. Mogaung is not narrated, so it needs none. Wai Khar has no sourced spelling and
+    stays in English letters. Standard Burmese country names are used (တရုတ်, အိန္ဒိယ, ထိုင်း, ဂျပန်, ဟောင်ကောင်,
+    အမေရိကန်, ဗြိတိန်, ဥရောပ သမဂ္ဂ), as in earlier episodes.
+  - Years and numbers in Burmese digits (၂၀၁၄, ၁၇၀, ဒေါ်လာ ၃.၅ ဘီလီယံ; ၄ သိန်း for 400,000).
+  - **Every phrase measured:** 834 phrases, each ≤ 2,000 px with PIL (`font.getlength`, Noto Sans Myanmar Bold,
+    size 125); widest 1,999 px. No break inside a term. The font is `pipeline/fonts/NotoSansMyanmar-Bold.ttf` (the
+    `/usr/share/fonts/...` copy is not installed here; same font).
+  - Lines the owner should look at are listed in "Burmese lines for the owner to check".
 
 **FACTCHECK conditions applied.**
 - Every ⚠️ wording follows FC §1 and §5. Nothing on the drop list is used:
@@ -595,49 +733,111 @@ Alternates: raw jadeite from northern Myanmar (Dave Dyet, public domain); Hong K
   - no "repealed".
 - The governing body is named for the time described: "then called the State Administration Council" (2022).
 - Hpakant's control is date-stamped and flagged for re-check.
+- Today's government uses the BLUEPRINT §1 first-mention wording (scene 93a), shortened, and is flagged for re-check
+  at script lock.
 
 ---
 
-## Open questions for the owner
+## Owner decisions (26 Dec 2026), applied in this draft
 
-1. **Naming (scenes 86–87).**
-   - Spot A: the military conglomerate that Global Witness found to be the biggest permit holder (MEHL).
-   - Spot B: the people and companies named in Global Witness 2015, p.10.
-   - The draft names neither. Should either be named, and after what legal review?
-   - The machinery brands from the Swedwatch report (scene 99) are also left unnamed.
-2. **Who controls Hpakant now (scene 93).**
-   - The script says "As of December 2026, control of the mines is split and fought over."
-   - The Fact-checking agent must re-check this in the week of script lock (FC 24b).
-3. **The current government.**
-   - FACTCHECK §3 suggests "a military-backed government, led since April 2026 by the former coup leader as
-     president". I cut that line to keep the runtime down.
-   - Should it go back in, after scene 93? It adds about 7 s.
-   - Please also confirm whether BLUEPRINT §1's government entry should be updated.
-4. **The owner's model hook.** "Thousands of miles away" became "far from the auction rooms", because Hong Kong to
-   Hpakant is about 1,150 miles. Is that acceptable?
-5. **Pronunciations.** Please confirm "Pah-kant", "Kuh-chin", "Moh-gowng", "fay tsway", "Why Kah", "Ray-lee" and
-   "Myan-mah". Once confirmed, they go into `pipeline/channel.json`.
-6. **The on-screen tag set.** Do you approve ESTIMATE and LEGEND alongside ESTABLISHED, DISPUTED, OPINION and
-   RECONSTRUCTION?
-7. **Single-source Global Witness beats.** Keep or cut:
-   - the 2.9 million dollars a kilo (scene 33);
-   - the 147 clinics (scene 83)?
+1. **Title:** option 1, "Why China's Luxury Market Depends on Myanmar's Jade". Options 2 and 3 stay as alternates.
+2. **Naming:** no accused individuals or companies are named. The attributed wording stays ("companies linked to
+   military leaders' families…, according to Global Witness"). Scenes 86–87 are marked "Not named, by owner
+   decision"; the Swedwatch machinery brands (scene 99) also stay unnamed.
+3. **Burmese for "jade": ကျောက်စိမ်း**, added to `GLOSSARY.md` as ✅.
+   - "The unwashed" (*yemase*) gets no Burmese spelling: the subtitles describe the pickers in plain Burmese (also
+     recorded in `GLOSSARY.md`).
+   - Place names are in Burmese only where RESEARCH gives a sourced spelling; otherwise English letters or a
+     description.
+4. **Pronunciations approved:** Hpakant "Pah-kant", Kachin "Kuh-chin", Mogaung "Moh-gowng", fei cui "fay tsway",
+   Wai Khar "Why Kah", Ruili "Ray-lee". Added to `pipeline/channel.json` → `pronunciations` and to `GLOSSARY.md`.
+   ("Myan-mah" for Myanma Gems Enterprise was not in the approved list, so it stays in scene 53's `say` only.)
+5. **Both single-source Global Witness beats are kept** (US$2.9m a kilo, scene 33; 147 clinics, scene 83), attributed
+   in the narration and on screen, tagged ESTIMATE.
+6. **ESTIMATE and LEGEND tags approved**, alongside ESTABLISHED, DISPUTED, OPINION and RECONSTRUCTION. Added to the
+   tag list in `docs/BLUEPRINT.md` §5 (Script format).
+7. **Optional cuts:** production applies them only if the rendered voice runs over 13:00. They stay listed.
+8. **The current-government line is back** (scene 93a), in the BLUEPRINT §1 first-mention wording, shortened.
+   Marked to re-check at script lock. It adds about 16 s; later scene times have moved by 16 s.
+9. **Mogaung is on the map only.** The narration (scene 27) now says "a market town nearby". The term-density
+   checklist item is updated.
+10. **"Far from the auction rooms"** stays in the cold open.
 
-   Both are attributed and tagged ESTIMATE.
-8. **Runtime.** It is about 12:35–13:05 before the render. Should production apply any of the optional cuts if the
-   render runs over 13:00?
-9. **Term density in Chapter 2.** Keep Mogaung named in the narration, or show it on the map only?
-10. **Burmese, before the Burmese pass.**
-    - Is ကျောက်စိမ်း approved for "jade" in `GLOSSARY.md`?
-    - Should "the unwashed" stay English-only in the Burmese subtitles (FACTCHECK open question 2)?
-11. **Title.** Option 1 (recommended), 2 or 3?
+### Still open (not decisions for now)
+- **Who controls Hpakant now (scene 93):** the Fact-checking agent re-checks this in the week of script lock (FC 24b).
+- **The government line (scene 93a):** re-check before use, as BLUEPRINT §1 requires.
+
+## Burmese lines for the owner to check
+
+I'm confident of the meaning of every line, but these choices are mine, not from a glossary or a source. Please
+check them, or tell me the term you prefer.
+
+1. **Scene 53, Myanma Gems Enterprise.** RESEARCH's sourced Burmese name (မြန်မာ့ကျောက်မျက်ရတနာ ရောင်းဝယ်ရေး
+   လုပ်ငန်း, from Wikipedia) is about 2,800 px wide, too wide for one subtitle line, and can't be broken without
+   splitting the name. The subtitle therefore uses the English letters "Myanma Gems Enterprise", after the Burmese
+   description "the state company that controls and sells Myanmar's gems". If you prefer the Burmese name across two
+   lines, say so. Please also confirm the Burmese name itself: I could not check that it matches the enterprise's own
+   usage.
+2. **Scenes 10, 11, 13 and FB Reel lines 3 and 5: *nephrite* and *jadeite*** are left in English letters, because
+   Burmese has no glossary word that separates the two minerals (ကျောက်စိမ်း covers both). Elsewhere, "jadeite" is
+   simply ကျောက်စိမ်း.
+3. **Scene 12, "imperial" jade → ဧကရာဇ် ကျောက်စိမ်း** (a literal translation). If Burmese jade traders use another
+   name for the top grade, it may read better, but only with a source.
+4. **Scenes 59 and 65, "independent jade pickers" → ကိုယ်ပိုင် ကျောက်ရှာသူ.** Scene 59 drops "known locally as 'the
+   unwashed'" from the Burmese, as decided; the English nickname is still on screen.
+5. **Translated quotes (scenes 41, 69, 70, 78, 90, 92).** The Burmese quotes are translations of the English, not
+   the speakers' own words. Scene 70 (the minister) and scene 92 (the KIA) were probably said in Burmese first: if a
+   source gives the original Burmese wording, it should replace my translation.
+6. **Scene 15, kingfisher → ပိန်ညင်းငှက်**; **scene 62, methamphetamine → စိတ်ကြွဆေး** (the general word for
+   stimulants, often used for methamphetamine); **scene 97, "resource curse" → သယံဇာတ ကျိန်စာ** (common in Burmese
+   writing; it could go into `GLOSSARY.md` if you approve).
+7. **Scene 21, "also called Burma" → ဗမာပြည် လို့လည်း ခေါ်တဲ့.**
+8. **Scene 93a, "neither free nor fair" → လွတ်လပ်မှုလည်း ရှိမှာ မဟုတ်၊ တရားမျှတမှုလည်း ရှိမှာ မဟုတ်ဘူး.**
+9. **Scene 100, "Myanmar's 'big state secret'".** To fit the line, "Myanmar's" moved onto "jade trade"
+   (မြန်မာ့ ကျောက်စိမ်း ကုန်သွယ်မှုကို … “နိုင်ငံတော် လျှို့ဝှက်ချက်ကြီး”). The meaning is unchanged.
+10. **Scene 36, "on and off" → ရပ်လိုက် တိုက်လိုက်.**
+11. **Names not in RESEARCH's table, written as in earlier RBS episodes:** ဒေါ်အောင်ဆန်းစုကြည် (scene 71),
+    မင်းအောင်လှိုင် (scene 93a), နိုင်ငံတော်စီမံအုပ်ချုပ်ရေးကောင်စီ (scene 91), and ဟားဗတ် for Harvard. Guatemala stays in
+    English letters.
 
 ---
 
 ## Handoff to the Fact-checking agent (final pass)
 
-Check every line above, including the hooks, Shorts, TikTok, Reels, carousel, captions and post. Beyond the ✅/⚠️ rows
-already cited, these wordings rest on rows outside FACTCHECK's 27 groups, or are new phrasings:
+Check every line above, including the hooks, Shorts, TikTok, Reels, carousel, captions and post, and the Burmese
+subtitles against the English.
+
+### New and changed since the owner's approval (check these first)
+- **Scene 93a (new; owner decision 8): today's government.**
+  - "In 2025 and 2026, the military held elections that the UN, Human Rights Watch and the US State Department had
+    said would be neither free nor fair. In April 2026, the former coup leader, Min Aung Hlaing, became president."
+  - Source: BLUEPRINT §1 first-mention table. FACTCHECK §3 confirms the presidency (elected by parliament 3 Apr, sworn
+    in 10 Apr 2026: Al Jazeera, AP via The Star, Anadolu), but **does not yet cite the three warnings made before the
+    vote**: please find a source for each of the UN, Human Rights Watch and the US State Department.
+  - Check that "2025 and 2026" matches the polling dates, and re-check the current status at script lock.
+- **Scene 27 (changed; owner decision 9):** "For centuries, the jade passed through **a market town nearby**, where
+  Burmese rulers taxed it." Mogaung is now on the map only. Please check "market town" against FC 8a ("trading town")
+  and "nearby": Mogaung is roughly 70 km from Hpakant in a straight line (my estimate from the FC D1 and Wikipedia
+  coordinates).
+- **Scenes 86–87:** wording unchanged; the naming spots are removed (owner decision 2). No accused person or company is named
+  anywhere in the package.
+- **Scene times from 94 on** moved by 16 s. The reveal (9:34) and the second beat (7:58) did not move.
+- **The Burmese lines (all new).** Please check each against its English for meaning, numbers, dates, attribution
+  and hedges. Points to look at:
+  - **Numbers:** 400,000 and 300,000 are written in Burmese units (၄ သိန်း, ၃ သိန်း); "nine-tenths" = ဆယ်ပုံ ကိုးပုံ;
+    "less than a third" = သုံးပုံ တစ်ပုံတောင် မပြည့်; "a few hundred million" = သန်းရာချီ; "almost half" =
+    ထက်ဝက်နီးပါး (scene 77: a comparison with economic output, not a share of the economy, as in the English).
+  - **Attribution and hedges kept:** every Global Witness figure names Global Witness (scene 33 says "the group",
+    after scene 32 names it); "a disputed figure" in TikTok line 7 and FB Reel line 15 becomes a clause, "…but this
+    figure is still disputed"; IG Reel line 10 says "Global Witness's disputed estimate".
+  - **Restructured to fit the subtitle width (same meaning):** scenes 54, 89, 98, 100 (see "Burmese lines for the
+    owner to check", item 9).
+  - **Translated quotes:** scenes 41, 69, 70, 78, 90 and 92 are translations of the English quotes, not the
+    speakers' original Burmese words.
+  - **Scene 59** leaves out "known locally as 'the unwashed'" (owner decision 3); the English nickname stays on screen.
+  - **Scene 53** uses the English letters "Myanma Gems Enterprise" (the sourced Burmese name is too wide for one line).
+
+### Rows outside FACTCHECK's 27 groups, or new phrasings (from the first draft)
 
 - **Scene 13:** white nephrite, much of it carried from the far west (F07, strong).
 - **Scene 16:** the Jadeite Cabbage caption (F12, strong).
