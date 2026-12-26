@@ -7,3 +7,6 @@ pipeline/cache/
 
 # the narrator's own face video (cut-out presenter clips): kept out of git
 episodes/*/presenter/
+# channel analytics exports stay local (reports and LEARNINGS.md are committed)
+analytics/data/*
+!analytics/data/.gitkeep
