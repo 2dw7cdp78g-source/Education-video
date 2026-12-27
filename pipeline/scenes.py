@@ -1441,7 +1441,12 @@ def _beat(b, v, go):
         # a framed picture (e.g. a historical map) with its title and era beside it
         yrs = f"<div class='syears fu' style='--d:.35s'>{e(b['years'])}</div>" if b.get("years") else ""
         ttl = f"<div class='sbig' style='font-size:{b.get('size', 70 if v else 76)}px'>{_swords(b['title'], .15)[0]}</div>" if b.get("title") else ""
-        body = (f"<div class='simg'><div class='simgf pp'><img src=\"file://{b['img']}\"></div>"
+        cs = ""
+        if b.get("crop"):   # optional crop: {"w", "h", "pos"} -> the picture is cut to this box (object-fit: cover)
+            c_ = b["crop"]
+            cs = (f" style='width:{c_['w']}px;height:{c_['h']}px;max-width:none;max-height:none;object-fit:cover;"
+                  f"object-position:{c_.get('pos', 'center')}'")
+        body = (f"<div class='simg'><div class='simgf pp'><img src=\"file://{b['img']}\"{cs}></div>"
                 f"<div class='simgt'>{yrs}{ttl}@@REF@@</div></div>")
         t_end = .8
     elif "state" in b:

@@ -124,6 +124,7 @@ Other keys added for this:
 | `kb` | `bg` | `"in"`, `"out"` (default) or `"none"` |
 | `at` | `world` markers and arcs | e.g. `"@far west"` |
 | `labels` | `world` | `[{"text", "lon", "lat", "size", "color", "at"}]` (text-only country names) |
+| `crop` | `story` img beat | `{"w": 470, "h": 470, "pos": "62% 50%"}` cuts the framed picture to a box (object-fit: cover) |
 | `subtitle_my_latin_scale` | episode | scale Latin words inside Burmese lines to the Burmese letter size (ep15: 0.64); off by default |
 | `subtitle_my_pack` | episode | max Burmese line width in px (measured with Noto Sans Myanmar Bold at the subtitle size; ep15: 1600): whole hand-broken phrases may share a line, at most 2 lines, grouping chosen so the shortest subtitle is longest; off by default |
 | `subtitle_my_cross` | episode | seconds (ep15: 0.7): a Burmese subtitle under `subtitle_my_min` may borrow time from a touching neighbour across a line boundary, never moving a boundary further than this from the speech; off by default |

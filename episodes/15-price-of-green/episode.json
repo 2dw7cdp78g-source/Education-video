@@ -150,14 +150,14 @@
    "first_trans": false,
    "shots": [
     {
-     "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_mine1.jpg",
-     "pos": "center 30%",
-     "size": "115%",
+     "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_mine2.jpg",
+     "pos": "50% 0%",
+     "size": "140%",
      "zoom": [
       1.1,
       1.0
      ],
-     "caption": "2018 · Photo: Yin Min Tun / CC BY-SA 3.0 (Wikimedia Commons)"
+     "caption": "Jade mining, Kachin State, 2018 · Photo: Yin Min Tun / CC BY-SA 3.0 (Wikimedia Commons)"
     }
    ],
    "lines": [
@@ -325,10 +325,10 @@
    "type": "story",
    "items": [
     {
-     "img": "/home/user/Education-video/episodes/15-price-of-green/images/c_dyet.jpg",
+     "img": "/home/user/Education-video/episodes/15-price-of-green/images/c_cabochon_sq.jpg",
      "years": "Jade no. 2",
      "title": "*Jadeite*",
-     "ref": "Photo: Dave Dyet / public domain (Wikimedia Commons)"
+     "ref": "Polished jadeite · Burke Museum, Seattle · Photo: Joe Mabel / CC BY-SA 3.0 (Wikimedia Commons)"
     }
    ],
    "lines": [
@@ -346,16 +346,16 @@
      "kind": "chip",
      "text": "rarer · harder",
      "at": "@rarer",
-     "x": 1340,
-     "y": 650,
+     "x": 680,
+     "y": 660,
      "size": 34
     },
     {
      "kind": "chip",
      "text": "the stone of the record necklace",
      "at": "@record-breaking",
-     "x": 1340,
-     "y": 715,
+     "x": 965,
+     "y": 662,
      "size": 30
     }
    ]
@@ -601,11 +601,11 @@
      "caption": "Christie's auction preview, Hong Kong, Nov 2018 · Photo: WiOOlcuielld / CC BY-SA 4.0 (Wikimedia Commons)"
     },
     {
-     "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_cabbage.jpg",
+     "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_cixi.jpg",
      "at": "@royal prestige",
      "fit": true,
      "label": "PRESTIGE",
-     "caption": "Jadeite Cabbage · Qing dynasty · National Palace Museum, Taipei (OGDL-Taiwan 1.0)"
+     "caption": "Empress Dowager Cixi (ruled China in the late 1800s) · Summer Palace, Beijing, c. 1903–05 · Photo: Xunling, Freer|Sackler Archives / public domain (Wikimedia Commons)"
     }
    ],
    "overlays": [
@@ -1676,15 +1676,15 @@
      "caption": "Company jade mine, Hpakant · 13 Jan 2018 · Photo: Arezarni / CC BY-SA 3.0 (Wikimedia Commons)"
     },
     {
-     "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_mine1.jpg",
+     "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_mine4.jpg",
      "at": "@waste",
-     "size": "125%",
-     "pos": "center 85%",
+     "size": "250%",
+     "pos": "0% 45%",
      "zoom": [
       1.08,
       1.0
      ],
-     "caption": "Jade mining, Kachin State · 7 Apr 2018 · Photo: Yin Min Tun / CC BY-SA 3.0 (Wikimedia Commons)"
+     "caption": "Jade mining, Kachin State, 2018 · Photo: Yin Min Tun / CC BY-SA 3.0 (Wikimedia Commons)"
     }
    ],
    "overlays": [
@@ -2404,7 +2404,7 @@
       1.14,
       1.0
      ],
-     "caption": "Jade mining, Kachin State · 7 Apr 2018 · Photo: Yin Min Tun / CC BY-SA 3.0 (Wikimedia Commons)"
+     "caption": "Jade mining, Kachin State, 2018 · Photo: Yin Min Tun / CC BY-SA 3.0 (Wikimedia Commons)"
     }
    ],
    "lines": [
