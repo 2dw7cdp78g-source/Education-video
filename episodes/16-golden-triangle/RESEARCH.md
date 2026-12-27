@@ -1092,11 +1092,44 @@ The three strongest, most surprising **verified** facts. Hold them back to 60–
 ---
 
 ## 5. Fact-check log
-*To be filled in by the Fact-checking agent (`rbs-fact-check`). The full table goes in `FACTCHECK.md`.*
+*Filled in by the Fact-checking agent (`rbs-fact-check`), first pass, 27 Dec 2026. The full table (124 rows: 59 ✅,
+58 ⚠️, 7 ❌) and the numbered fix list are in `FACTCHECK.md`. Research-stage verdict: **FAIL** until fixes 1–8 are
+applied.*
 
 | Item | Type (name / date / figure / location / quote) | Verified against | Result |
 |---|---|---|---|
-| | | | |
+| UN Res. 707 (VII) (K11) | date / figure | UN Digital Library 669592 vote record; FRUS 1952–54 XII doc. 68 (search) | ✅ 23 Apr 1953, 59–0–1, the Republic of China abstaining. Lintner's "22 April" is wrong. |
+| Li Mi's announcement (K13) | date | FRUS doc. 165 telegram ("statement on May 29") vs W-KMT (30 May) | ⚠️ Say "end of May 1954", or "29 May, per a US cable". |
+| CPB headquarters stormed (P03) | date | Lintner 2000 p.16; UWSA and Wa State sources (search) | ✅ 17 April 1989; narrate "April 1989". |
+| Khun Sa released (D01) | date | Lintner pp.12–13 (gives both 1973 and 1974); accounts giving 7 Sep 1974, Mandalay (search) | ✅ 1974 |
+| Khun Sa indicted (D02) | date | AP, Mar 1990 (search) | ❌ Brooklyn grand jury, Dec 1989; made public Mar 1990 |
+| Name first used (G03–G04) | date / name | Chouvy 2010 (JSTOR excerpt); Lintner GIJN and APMS (search); House hearing index, 9 Jul 1971 | ✅ credited to Marshall Green, July 1971; ⚠️ day unresolved (24 Jul FEER is Lintner's only; 12 Jul not found) |
+| Gold-bar origin (G06) | quote | Lintner 2000 p.11 (re-read); GIJN 2022 wording (search) | ✅ as DISPUTED; same author revised himself |
+| Region's size (G02) | figure | Lintner only; SAGE and others give far larger areas | ⚠️ attribute or drop |
+| Régie share (H07) | figure | *Bulletin SEI* budget figures via Cambodge Mag; entreprises-coloniales.fr | ❌ about a quarter of the budget in 1902–05, not "more than half" by 1900 |
+| Siam's franchise (H02) | date | Tarling, *JSS* 1962 (1851 regulations; 1855 Bowring Treaty) | ⚠️ "early 1850s" |
+| CIA supply (K05–K06) | claim / citation | P.D. Scott, *APJ* "Operation Paper"; Kaufman 2001 | ✅; the Kaufman citation is *The China Quarterly* 166, not *Diplomatic History* ❌ |
+| Duan Xiwen quote (K09) | quote | Lintner p.7 fn 27 (re-read); McCoy 1972 | ✅ attributed; original not seen |
+| KKY (K23) | claim | Lintner; *The Irrawaddy*; Mannheim PGMD (search) | ✅ |
+| Ban Khwan = GTSEZ (K26) | location | McCoy via W-1967 ("20 miles NW of Ban Houei Sai"); Laungaramsri 2017 (Ban Kwan relocated) | ⚠️ circumstantial only; not for narration |
+| CIA/Air America (K27–K28) | quotes | W-AIRAM (McCoy 2003 p.385; Leary in *Studies in Intelligence*); Hersh, NYT, 21 Jul 1972; CIA IG memo (search) | ✅ as DISPUTED |
+| 10–15% heroin use (K29) | figure | 1971 Steele–Murphy report; later critiques (search) | ⚠️ questioned estimate |
+| UWSA 2003 designation (P10) | name | OFAC/Treasury; GlobalSecurity (search) | ❌ Kingpin Act designation, not DEA |
+| 1990 share (P02) | figure | UNODC release ("Southeast Asia >50%") | ⚠️ not "Myanmar alone" |
+| Myanmar 2014 peak (M01) | figure | *The Irrawaddy*; UN News (2013 = 57,800; 2014 = 57,600) | ⚠️ "2013–14" |
+| Myanmar 2022–25 (M02, M04–M06) | figures | UNODC releases via UN News, Al Jazeera, AA, *The Diplomat*, Fides, RFA | ✅; the 2025 price conflicts (US$365 vs 329) ⚠️ |
+| Myanmar 2026 (M07) | figures | *Nation Thailand*; *The Star* (AFP); *The Edge*; UCA News | ✅ 58,100 ha, +9%, Shan 89%; ❌ 976 t (reported about 980 t / ~1,000 t); ❌ 19%→61% is households, one outlet |
+| WDR 2026 "largest 2023–2025" (M08) | quote | data.unodc.org/wdr2026 (search) | ✅ |
+| Afghanistan 2026 (M09) | figures | UNIS Vienna; UN News; Dawn; APP | ✅ >43,000 ha, ~1,466 t; ⚠️ range and "overlap" not found; no UNODC 2026 ranking |
+| Meth and ketamine seizures (M13) | figures | UNODC 12 Jun 2026 release; AsiaNews; VOA/RFA (2021) | ✅ 349 t (+48%), 236 t, 171.5 t, ketamine 52.5 t; ⚠️ Thailand 159 t and "5×" not found |
+| Meth prices (M14) | figures | AsiaNews only | ⚠️ |
+| 2020 seizure (M16) | date | UNODC; *The Diplomat*; Taipei Times | ❌ 20 Feb–9 Apr 2020, announced May |
+| Treasury 2018 (L05) | quote | Free Beacon; Federal Register; RFA (denial) | ✅ an official allegation |
+| Mekong 2011 and patrols (L07–L09) | dates | Reuters; *Bangkok Post*; China Daily; ECNS (172nd patrol, 23 Dec 2026) | ✅ |
+| Royal Project; Doi Tung (L02–L03) | dates / figures | rmaward.asia; *Bangkok Post*; UN DESA SDG page | ✅ |
+| Lo Hsing Han (D04) | dates | Al Jazeera, CBS, *The Irrawaddy*, *Bangkok Post* | ✅ 1973, 1980, d. 6 Jul 2013; ⚠️ birth year conflicts |
+| 70–80% addiction (U02) | figure | Lintner fn: one Red Lahu village | ⚠️ drop |
+| Images | licence | Commons API metadata, 27 Dec 2026 (rationales not read; HTTP 429) | Khun Sa 1974, the 1954 Hmong family photo, Young MTA Recruits, the "Mot Dang" file and the latex close-up ❌; the 1954 Burmese troops photo ⚠️ conditional; key panorama, maps and lithographs ✅ |
 
 ---
 
