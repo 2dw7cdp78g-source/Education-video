@@ -452,7 +452,7 @@ the subtitle lines if the owner wants it.
 | militia (government) | **ပြည်သူ့စစ်** | Everyday word | Ka Kwe Ye is on screen only, in English. Its Burmese original is ကာကွယ်ရေး ("defence"); I have not used it, because the subtitle should say what the militias were, not their acronym. |
 | Shan princes | **စော်ဘွား** | Standard term | |
 | Kuomintang | **Kuomintang** (Latin letters) | No sourced Burmese spelling in the repo | Older Burmese texts often say **တရုတ်ဖြူ** ("White Chinese") for these troops. I did not use it without a source; the owner may choose it. |
-| Siam | **ဆီယမ်** | Transliteration | The traditional Burmese name is **ယိုးဒယား**. Owner to choose. |
+| Siam | **ဆီယမ်** | Transliteration | **Owner approved ဆီယမ် (27 Dec 2026).** |
 
 ---
 
