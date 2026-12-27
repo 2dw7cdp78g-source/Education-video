@@ -71,6 +71,8 @@ def _rich(t):
 
 
 def scene_bars(s, v, state):
+    if s.get("panels"):   # episode 16 (G8): independent bar groups side by side, each with its own unit and scale
+        return _panels(s, v)
     C = S.COLORS
     t0, sd = _t()
     bars = s["bars"]
@@ -238,6 +240,65 @@ def scene_bars(s, v, state):
 @keyframes cring {{ 0% {{ transform:scale(.6); opacity:1; }} 100% {{ transform:scale(2.6); opacity:0; }} }}
 </style>"""
     return css + "<div class='bbg'></div>" + title + gridh + "".join(rows) + callout + scale_note
+
+
+def _panels(s, v):
+    """s["panels"]: [{title, unit, at, bars: [{label, value, display, color, tag, at}], note}]. 16:9: two columns left and
+    right of the centre watermark; 9:16: stacked. Each panel is to scale on its own (its longest bar fills the track)."""
+    C = S.COLORS
+    t0, sd = _t()
+    P = s["panels"]
+    out = []
+    for k, p in enumerate(P):
+        bars = p["bars"]
+        vmax = max(float(b["value"]) for b in bars)
+        pa = float(p.get("at", bars[0].get("at", .4) if bars else .4)) - t0
+        if v:
+            x, y, w = 60, int(s.get("rows_top", 520)) + k * 300, 960
+        else:
+            x, y, w = (110 if k == 0 else 1180), 300, 640
+        rows = []
+        for i, b in enumerate(bars):
+            at = float(b.get("at", .4 + i * .6)) - t0
+            frac = max(float(b["value"]) / vmax, .02)
+            col = _col(C, b.get("color", "money"))
+            tag = EV.tag_html(b["tag"], cls="evtag btag", style=f"--at:{at + .6:.2f}s;") if b.get("tag") else ""
+            rows.append(f"<div class='prow'><div class='plab' style='--at:{at:.2f}s'>{e(b.get('label', ''))}{tag}</div>"
+                        f"<div class='ptrack'><div class='pfill' style='--w:{frac * 100:.1f}%;--c:{col};--at:{at:.2f}s'></div>"
+                        f"<span class='pval' style='--at:{at + .5:.2f}s'>{e(b.get('display', b['value']))}</span></div></div>")
+        note = f"<div class='pnote' style='--at:{pa + .3:.2f}s'>{e(p['note'])}</div>" if p.get("note") else ""
+        out.append(f"<div class='panel' style='left:{x}px;top:{y}px;width:{w}px;--pa:{pa:.2f}s'><div class='ptl'>{_rich(p.get('title', ''))}</div>"
+                   f"{''.join(rows)}{note}</div>")
+    title = ""
+    if s.get("title"):
+        kick = f"<div class='bkick'>{e(s['kicker'])}</div>" if s.get("kicker") else ""
+        title = f"<div class='btitle'>{kick}<div class='bhd'>{_rich(s['title'])}</div></div>"
+    css = f"""<style>{EV.fonts_css()}{EV.css(v)}
+.bbg {{ position:absolute; inset:0; background:radial-gradient(ellipse at 50% 35%, rgba(255,255,255,.05), transparent 60%); }}
+.btitle {{ position:absolute; z-index:5; {'left:50px;right:50px;top:230px;text-align:center' if v else 'left:110px;top:104px;max-width:1300px'}; }}
+.bkick {{ font-family:Playfair,serif; font-style:italic; font-weight:700; font-size:{40 if v else 34}px; color:{C['gold']}; }}
+.bhd {{ font-family:Anton,InterDisplay,Inter,sans-serif; font-size:{s.get('size', 84 if v else 70)}px; line-height:1.02; color:{C['text']}; text-shadow:0 6px 30px rgba(0,0,0,.6); }}
+.bhd b {{ font-weight:400; color:{C['gold']}; }}
+.panel {{ position:absolute; animation: pin .6s cubic-bezier(.2,.9,.3,1.2) var(--pa) both; }}
+@keyframes pin {{ from {{ opacity:0; transform:translateY(30px); }} }}
+.ptl {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{36 if v else 34}px; color:{C['gold']}; margin-bottom:14px; }}
+.ptl b {{ color:#fff; }}
+.prow {{ margin-bottom:{16 if v else 18}px; }}
+.plab {{ display:flex; align-items:center; gap:14px; font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{32 if v else 30}px; color:{C['text']};
+  margin-bottom:8px; animation: bfade .45s ease-out var(--at) both; }}
+.plab .evtag {{ font-size:20px !important; padding:6px 12px 6px 10px !important; }}
+.ptrack {{ position:relative; height:{58 if v else 54}px; background:rgba(255,255,255,.07); border-radius:8px; }}
+.pfill {{ position:absolute; left:0; top:0; bottom:0; width:calc(var(--w) * .72); border-radius:8px;
+  background:linear-gradient(90deg, color-mix(in srgb, var(--c) 70%, #000), var(--c)); animation: bgrow2 1s cubic-bezier(.2,.8,.2,1) var(--at) both; }}
+@keyframes bgrow2 {{ from {{ width:0; }} }}
+.pval {{ position:absolute; top:50%; transform:translateY(-50%); left:calc(var(--w) * .72 + 14px); white-space:nowrap; font-family:Lilita,Inter,sans-serif;
+  font-size:{44 if v else 40}px; color:#fff; text-shadow:0 3px 14px rgba(0,0,0,.8); animation: bfade .45s ease-out var(--at) both; }}
+.pnote {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{24 if v else 22}px; letter-spacing:.06em; text-transform:uppercase; color:{C['muted']};
+  margin-top:4px; animation: bfade .45s ease-out var(--at) both; }}
+.btag {{ animation: bfade .45s ease-out var(--at) both; }}
+@keyframes bfade {{ from {{ opacity:0; }} }}
+</style>"""
+    return css + "<div class='bbg'></div>" + title + "".join(out)
 
 
 S.scene_bars = scene_bars

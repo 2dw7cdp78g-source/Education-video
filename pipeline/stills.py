@@ -135,10 +135,39 @@ def _split_photos(d, W, H, vertical_cut, at):
     return out + _seam(W, H, vertical_cut, at)
 
 
+def _icon(d, size=70):
+    """Opt-in lockup icon above the title (episode 16: "triangle", three gold lines, not drawn on the landscape)."""
+    if d.get("icon") != "triangle":
+        return ""
+    g = S.COLORS["gold"]
+    return (f"<svg width='{size}' height='{size * .9:.0f}' viewBox='0 0 100 90' style='display:block;filter:drop-shadow(0 4px 14px rgba(0,0,0,.7))'>"
+            f"<path d='M50 8 L92 82 L8 82 Z' fill='none' stroke='{g}' stroke-width='9' stroke-linejoin='round'/></svg>")
+
+
 def key_art(d, W, H, n=None):
     C = S.COLORS
     title = _rich(d.get("title", ""))
-    kick = f"<div class='st-pill'>{e(d['kicker'])}</div>" if d.get("kicker") else ""
+    if d.get("icon"):
+        kick = _icon(d, 64 if W == 1280 else 84) + (f"<div class='st-pill'>{e(d['kicker'])}</div>" if d.get("kicker") else "")
+        if W == 1280 and d.get("side") == "right":   # title right over a dark band (episode 16 thumbnail B)
+            grad = "linear-gradient(270deg, rgba(14,18,24,.94) 0%, rgba(14,18,24,.8) 36%, rgba(14,18,24,0) 66%)"
+            ph = _photo(d["photo"], (0, 0, W, H), d.get("pos", "center"), d.get("fit"), d.get("dim", 0), d.get("bgsize"))
+            body = (ph + f"<div style='position:absolute;inset:0;background:{grad}'></div>"
+                    f"<div style='position:absolute;right:60px;top:0;bottom:120px;width:640px;display:flex;flex-direction:column;justify-content:center;"
+                    f"align-items:flex-end;text-align:right;gap:22px'>{kick}<div class='st-h' style='font-size:{d.get('size', 124)}px'>{title}</div></div>"
+                    + (f"<div class='st-cred' style='position:absolute;left:16px;bottom:12px;font-size:15px;background:rgba(14,18,24,.72);"
+                       f"padding:3px 8px;border-radius:4px'>{e(d['credit'])}</div>" if d.get("credit") else ""))
+            return _doc(W, H, body, mark=(22, 22, 70))
+        if W == 1280:   # title left, credit tiny bottom-left, bottom-right left clear for YouTube's duration
+            grad = "linear-gradient(90deg, rgba(14,18,24,.94) 0%, rgba(14,18,24,.78) 38%, rgba(14,18,24,0) 68%)"
+            ph = _photo(d["photo"], (0, 0, W, H), d.get("pos", "center"), d.get("fit"), d.get("dim", 0), d.get("bgsize"))
+            body = (ph + f"<div style='position:absolute;inset:0;background:{grad}'></div>"
+                    f"<div style='position:absolute;left:60px;top:0;bottom:60px;width:720px;display:flex;flex-direction:column;justify-content:center;gap:22px'>"
+                    f"{kick}<div class='st-h' style='font-size:{d.get('size', 130)}px'>{title}</div></div>"
+                    + (f"<div class='st-cred' style='position:absolute;left:22px;bottom:14px;font-size:15px'>{e(d['credit'])}</div>" if d.get("credit") else ""))
+            return _doc(W, H, body, mark=(22, 22, 70))
+    else:
+        kick = f"<div class='st-pill'>{e(d['kicker'])}</div>" if d.get("kicker") else ""
     line = d.get("line", "")
     cred = f"<div class='st-cred'>{e(d['credit'])}</div>" if d.get("credit") else ""
     ph = _photo(d["photo"], (0, 0, W, H), d.get("pos", "center"), d.get("fit"), d.get("dim", 0)) if d.get("photo") else "<div class='st-amb'></div>"

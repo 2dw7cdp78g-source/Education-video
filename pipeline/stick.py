@@ -63,6 +63,11 @@ def man(it, n):
             acc += f"<circle cx='60' cy='76' r='7' fill='{c}' stroke='{INK}' stroke-width='3'/>"
         if a == "hat":
             acc += f"<path d='M26 18 h48 M34 18 q16 -26 32 0' fill='{c}' stroke='{INK}' stroke-width='5' stroke-linecap='round'/>"
+        if a == "cap":   # a peaked cap (episode 16: the Nationalist soldiers, KMT blue)
+            acc += (f"<path d='M31 16 Q50 -6 69 16 Z' fill='{c}' stroke='{INK}' stroke-width='4' stroke-linejoin='round'/>"
+                    f"<path d='M28 16 H82' stroke='{INK}' stroke-width='6' stroke-linecap='round'/>")
+        if a == "pack":   # a pack on the back
+            acc += f"<rect x='18' y='58' width='22' height='40' rx='6' fill='#b09a74' stroke='{INK}' stroke-width='3'/>"
         if a == "band":
             acc += f"<path d='M33 20 Q50 12 67 20' fill='none' stroke='{c}' stroke-width='8' stroke-linecap='round'/>"
     mouth = {"sad": "M42 42 Q50 36 58 42", "think": "M43 40 h12"}.get(pose, "M41 37 Q50 46 59 37")
@@ -175,6 +180,21 @@ PROPS.update({
         "<circle cx='75' cy='140' r='38' fill='none' stroke='#34c38f' stroke-width='12'/>"
         "<circle cx='75' cy='140' r='38' fill='none' stroke='#22202a' stroke-width='3'/>"
         "<path d='M34 206h50M34 194h80' fill='none' stroke-width='3' stroke='#cbbfa9'/>"),
+})
+
+# Episode 16 props (VISUALS G9): a poppy plant with its flower and a whole seed capsule (no cuts, no sap), drawn as a
+# botanical doodle; it grows from the ground ("grow" animation).
+PROPS.update({
+    "poppy": lambda it: _svg(120, 220,
+        "<g class='pgrow'><path d='M60 216 Q56 150 62 84' fill='none' stroke='#5f8f4e' stroke-width='6'/>"
+        "<path d='M60 170 Q30 150 22 120 Q48 132 60 160Z' fill='#8fbf6e' stroke-width='4'/>"
+        "<path d='M62 140 Q92 122 100 96 Q74 108 62 132Z' fill='#8fbf6e' stroke-width='4'/>"
+        + (f"<ellipse cx='62' cy='70' rx='15' ry='18' fill='#a9c48f' stroke-width='4'/><path d='M50 54 h24' stroke-width='5'/>"
+           if it.get("capsule") else
+           f"<g class='pflower'><path d='M62 78 Q20 70 28 38 Q48 28 62 58Z' fill='{it.get('c', '#E8875B')}' stroke-width='4'/>"
+           f"<path d='M62 78 Q104 70 96 38 Q76 28 62 58Z' fill='{it.get('c', '#E8875B')}' stroke-width='4'/>"
+           f"<path d='M62 66 Q40 30 62 14 Q84 30 62 66Z' fill='{it.get('c', '#E8875B')}' stroke-width='4' opacity='.92'/>"
+           "<circle cx='62' cy='60' r='9' fill='#3a3346' stroke-width='3'/></g>") + "</g>"),
 })
 
 # their animations, added to a stick scene only when it uses them (so older scenes render byte-identical)
@@ -352,6 +372,14 @@ def scene_stick(s, v, state):
 </style>"""
     if any(it.get("k") in ("mule", "stone", "phone") for it in s.get("items", [])):
         css += PROP_CSS
+    if any(it.get("k") == "poppy" for it in s.get("items", [])):
+        css += ("<style>.pgrow { transform-origin:60px 216px; animation: pgrow 1.2s cubic-bezier(.2,.8,.2,1) var(--at) both; }"
+                "@keyframes pgrow { from { transform:scaleY(.05); } } .pflower { transform-origin:62px 60px; animation: psway 3s ease-in-out infinite;"
+                f" animation-delay:{-(t0 % 6):.3f}s; }} @keyframes psway {{ 50% {{ transform:rotate(5deg); }} }}</style>")
+    if s.get("paper"):   # G13 paper fold: the doodle world opens from cream paper and folds back to it at the end
+        css += (f"<style>.fade {{ background:#FBF5EA !important; }} .pexit {{ position:absolute; inset:0; z-index:79; background:#FBF5EA; "
+                f"opacity:0; animation: pexit .45s ease-in {sd - .45 - t0:.3f}s both; }} @keyframes pexit {{ from {{ opacity:0; }} to {{ opacity:1; }} }}</style>"
+                "<div class='pexit'></div>")
     return (css + "<div class='stage2'><div class='paper'></div><div class='cam'>" + split + ground + "".join(out) + "</div>" + title + "</div>")
 
 

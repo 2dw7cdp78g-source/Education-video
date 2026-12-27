@@ -142,6 +142,15 @@ def overlays_html(scene, v, ctx):
             cls = "ov"
             style = _timing(o, t0) + f";left:{o['x'] - r}px;top:{o['y'] - r}px;width:{2 * r}px;height:{2 * r}px"
             inner = "<div class='ovring' style='width:100%;height:100%;box-sizing:border-box'></div>"
+        elif kind == "black":   # full-frame black from "at" (G7: cut to black); later overlays sit on top of it
+            fade = o.get("fade", .25)
+            out.append(f"<div style='position:absolute;inset:0;z-index:69;background:#000;opacity:0;"
+                       f"animation:ovblk {fade}s linear {float(o.get('at', 0) or 0) - t0:.3f}s forwards'></div>"
+                       "<style>@keyframes ovblk { to { opacity:1; } }</style>")
+            continue
+        elif kind == "img" and o.get("frame") is False:   # a bare picture or icon (svg), no paper frame
+            inner = (f"<img src=\"file://{o['src']}\" style='display:block;width:{o.get('w', 200)}px;"
+                     f"height:{str(o['h']) + 'px' if o.get('h') else 'auto'};object-fit:contain'>")
         elif kind == "img":   # a framed inset photo (src absolute path), w px wide; optional caption under it
             capn = f"<div class='ovnote' style='font-size:{22 if not v else 26}px;margin-top:8px'>{e(o['caption'])}</div>" if o.get("caption") else ""
             inner = (f"<div style='background:#f4f1ea;padding:10px;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6);transform:rotate({o.get('rot', -1.5)}deg)'>"
@@ -152,5 +161,11 @@ def overlays_html(scene, v, ctx):
         else:  # chip
             size = o.get("size", 38 if v else 32)
             inner = f"<div class='ovchip' style='font-size:{size}px;max-width:{w}px'>{rich(o['text'])}</div>"
+        if o.get("strike"):   # a red line drawn through the text (G7), at "strike_at" (default 0.5 s after it appears)
+            sa = float(o.get("strike_at", float(o.get("at", 0) or 0) + .5)) - t0
+            inner = (f"<div style='position:relative;display:inline-block'>{inner}<i style='position:absolute;left:-2%;right:-2%;top:52%;height:7px;"
+                     f"margin-top:-3px;border-radius:4px;background:{S.COLORS.get('red', '#E5484D')};box-shadow:0 2px 8px rgba(0,0,0,.6);"
+                     f"transform-origin:left;transform:rotate(-3deg);animation:ovstk .45s cubic-bezier(.5,0,.3,1) {sa:.3f}s both'></i></div>"
+                     "<style>@keyframes ovstk { from { transform:rotate(-3deg) scaleX(0); } }</style>")
         out.append(f"<div class='{cls}' style='{style}'>{inner}</div>")
     return "".join(out)

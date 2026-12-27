@@ -284,6 +284,8 @@ def scene_terrain(s, v, state):
         svg.append(f"<path class='tfill' style='--at:{at:.2f}s' d='{paths[name]}' fill='{col}' fill-opacity='.30'/>"
                    f"<path class='tglow' style='--at:{at:.2f}s' pathLength='1' d='{paths[name]}' fill='none' stroke='{col}' stroke-width='22' stroke-opacity='.35' stroke-linejoin='round'/>"
                    f"<path class='tline' style='--at:{at:.2f}s' pathLength='1' d='{paths[name]}' fill='none' stroke='{col}' stroke-width='7' stroke-linejoin='round'/>")
+    if any(s.get(k) for k in ("countries", "rivers", "routes", "outline", "areas")):
+        svg.append(_terrain_extras(s, meta, t0))   # G2: country fills, traced rivers, routes, "approximate" areas, outline
     svg.append("</svg>")
     labs = []
     for L in s.get("labels", []):
@@ -295,6 +297,10 @@ def scene_terrain(s, v, state):
         inner = (f"<div class='lin {kind}' style='--at:{at:.2f}s;--c:{col}'><div class='lbox'><b>{e(L['text'])}</b>{my}</div>"
                  f"<div class='lstem'></div><div class='ldot'></div></div>")
         fade = (f" style='animation:tlout .4s ease {float(L['out']) - t0:.2f}s forwards'" if L.get("out") is not None else "")
+        if fade and s.get("tilt_safe_out"):
+            # an opacity animation on the preserve-3d .tlab flattens it, so a tilted camera hides the label: fade a flat
+            # inner wrapper instead (opt-in, episode 16; older scenes keep their HTML)
+            inner, fade = f"<div style='position:absolute;left:0;top:0;width:0;height:0;{fade[8:-1]}'>{inner}</div>", ""
         labs.append(f"<div class='tlab' data-x='{x:.1f}' data-y='{y:.1f}' data-k='{L.get('k', 1)}'{fade}>{inner}</div>")
     if any(L.get("out") is not None for L in s.get("labels", [])):   # a label can leave ("out"), e.g. before the camera moves on
         labs.append("<style>@keyframes tlout { to { opacity:0; } }</style>")
@@ -378,8 +384,78 @@ window.__frame(0);
         f = 2 ** (meta["zoom"] - c["zoom"])
         ctx = (f"<img class='tctx' src='file://{mdir}/context.jpg' style='left:{c['origin'][0] * f - meta['origin'][0]}px;"
                f"top:{c['origin'][1] * f - meta['origin'][1]}px;width:{c['size'][0] * f}px;height:{c['size'][1] * f}px'>")
+    if s.get("tilt_safe_out"):
+        # episode 16 (opt-in): labels stand in a flat layer over the map, placed every frame on the projected screen
+        # position of an invisible anchor in the tilted world. Labels inside the 3D world sink into the map when the
+        # camera tilts at high zoom.
+        anc = "".join(f"<i class='tanc' style='position:absolute;left:{ax:.1f}px;top:{ay:.1f}px;width:1px;height:1px'></i>"
+                      for ax, ay in (_mpx(meta, L_["lon"], L_["lat"]) for L_ in s.get("labels", [])))
+        js = js.replace("labs=[...document.querySelectorAll('.tlab')];",
+                        "labs=[...document.querySelectorAll('.tlab')], ancs=[...document.querySelectorAll('.tanc')];")
+        js = js.replace("for(const l of labs){", "labs.forEach((l,i)=>{const a=ancs[i].getBoundingClientRect(); "
+                        "l.style.transform=`translate(${a.left}px,${a.top}px) scale(${+l.dataset.k*(s.get_k_mul)})`;}); if(0) for(const l of labs){")
+        js = js.replace("(s.get_k_mul)", str(s.get("label_scale", 1.0)))
+        return (css + "<style>.tflat {{ position:absolute; inset:0; z-index:35; pointer-events:none; }} .tflat .tlab {{ transform-style:flat; }}</style>"
+                .replace("{{", "{").replace("}}", "}")
+                + f"<div class='tcam'><div class='tworld'>{ctx}<img class='tmain' src='file://{mdir}/relief.jpg'>{''.join(svg)}{anc}</div></div>"
+                + f"<div class='tflat'>{''.join(labs)}</div>" + "<div class='tfog'></div><div class='tvig'></div>" + title + js)
     return (css + f"<div class='tcam'><div class='tworld'>{ctx}<img class='tmain' src='file://{mdir}/relief.jpg'>{''.join(svg)}{''.join(labs)}</div></div>"
             + "<div class='tfog'></div><div class='tvig'></div>" + title + js)
+
+
+def _terrain_extras(s, meta, t0):
+    """Episode 16 (G2), in relief pixels: countries {name: colour} from neighbours.geojson; rivers [{name, at, color}] from
+    pipeline/data/rivers.geojson, drawn on at "at"; routes [{coords, color, dash, at, arrow}]; areas [{center, r_km,
+    color, at}] (dashed halos, "approximate"); outline {coords, at, color} (a loose dashed shape, e.g. the Golden
+    Triangle's unfixed border)."""
+    C = S.COLORS
+    P = lambda lon, lat: _mpx(meta, lon, lat)
+
+    def poly_d(geom):
+        polys = geom["coordinates"] if geom["type"] == "MultiPolygon" else [geom["coordinates"]]
+        return "".join("M" + "L".join("%.1f,%.1f" % P(*c) for c in ring) + "Z" for poly in polys for ring in poly)
+
+    def line_d(coords):
+        return "M" + "L".join("%.1f,%.1f" % P(*c) for c in coords)
+
+    def drawn(at, dur=1.4):
+        return f"stroke-dasharray:1;animation:td {dur}s cubic-bezier(.5,0,.2,1) {float(at) - t0:.2f}s both"
+
+    out = ["<style>@keyframes tapp { from { opacity:0; } }</style>"]
+    if s.get("countries"):
+        nb = {f["properties"]["name"]: f["geometry"] for f in json.load(open(HERE / "data" / "neighbours.geojson"))["features"]}
+        for name, col in s["countries"].items():
+            col = C.get(col, col)
+            at = float(s.get("countries_at", 0)) - t0
+            out.append(f"<path d='{poly_d(nb[name])}' fill='{col}' fill-opacity='{s.get('country_opacity', .30)}' stroke='{col}' stroke-width='5' "
+                       f"stroke-opacity='.8' stroke-linejoin='round' style='animation:tapp .8s ease-out {at:.2f}s both'/>")
+    if s.get("rivers"):
+        rv = {f["properties"]["name"]: f["geometry"]["coordinates"] for f in json.load(open(HERE / "data" / "rivers.geojson"))["features"]}
+        for r in s["rivers"]:
+            col = C.get(r.get("color", "river"), r.get("color", "#8FD8FF"))
+            for k, ln in enumerate(rv.get(r["name"], [])):
+                out.append(f"<path d='{line_d(ln)}' pathLength='1' fill='none' stroke='{col}' stroke-width='{r.get('width', 8)}' stroke-linecap='round' "
+                           f"stroke-linejoin='round' style='filter:drop-shadow(0 0 6px {col});{drawn(r.get('at', 0), 2.2)}'/>")
+    for a in s.get("areas") or []:
+        x, y = P(*a["center"])
+        rr = a.get("r_km", 40) * 256 * 2 ** meta["zoom"] / (40075 * math.cos(math.radians(a["center"][1])))
+        col = C.get(a.get("color", "gold"), a.get("color", C["gold"]))
+        out.append(f"<circle cx='{x:.0f}' cy='{y:.0f}' r='{rr:.0f}' fill='{col}' fill-opacity='.22' stroke='{col}' stroke-width='6' stroke-dasharray='18 12' "
+                   f"style='animation:tapp .8s ease-out {float(a.get('at', 0)) - t0:.2f}s both'/>")
+    for r in s.get("routes") or []:
+        col = C.get(r.get("color", "gold"), r.get("color", C["gold"]))
+        d = line_d(r["coords"])
+        dash = " stroke-dasharray='22 16'" if r.get("dash") else ""
+        out.append(f"<mask id='trm{id(r) % 99991}' maskUnits='userSpaceOnUse'><path d='{d}' pathLength='1' fill='none' stroke='#fff' stroke-width='40' "
+                   f"style='{drawn(r.get('at', 0), r.get('dur', 1.6))}'/></mask>"
+                   f"<path d='{d}' fill='none' stroke='{col}' stroke-width='{r.get('width', 9)}' stroke-linecap='round' stroke-linejoin='round'{dash} "
+                   f"mask='url(#trm{id(r) % 99991})'/>")
+    if s.get("outline"):
+        o = s["outline"]
+        col = C.get(o.get("color", "gold"), o.get("color", C["gold"]))
+        out.append(f"<path d='{line_d(o['coords'])}Z' fill='{col}' fill-opacity='.10' stroke='{col}' stroke-width='{o.get('width', 7)}' "
+                   f"stroke-dasharray='20 14' stroke-linejoin='round' style='animation:tapp 1s ease-out {float(o.get('at', 0)) - t0:.2f}s both'/>")
+    return "".join(out)
 
 
 # ---------------------------------------------------------------- 135 dots -> eight national races
@@ -527,6 +603,8 @@ def scene_versus(s, v, state):
     """One row of a comparison. s["topic"] (Latin heading), s["topic_my"] (Burmese heading), s["num"], s["of"] (progress),
     s["left"] / s["right"]: {head, my, text, mark: "yes" | "no" | "warn"}, s["at"]: [left card, right card] (scene seconds),
     s["photo"] (blurred, darkened background) and s["credit"]."""
+    if s.get("vs") is False:   # episode 16 (G6): two equal cards, no VS badge, no tick or cross
+        return _versus_plain(s, v)
     C = S.COLORS
     t0, sd = _t()
     at = s.get("at") or [1.2, 3.5]
@@ -584,6 +662,81 @@ def scene_versus(s, v, state):
 </style>"""
     return (css + bg + "<div class='vshade'></div>" + prog + f"<div class='vtop'><div class='vtl'>{topic}</div>{my}</div>"
             + "".join(cards) + "<div class='vvs'>VS</div>" + cred)
+
+
+def _versus_plain(s, v):
+    """Two cards of the same size and style side by side (stacked in 9:16): for two views (fair, no winner), or two
+    charge sheets. s["left"] / s["right"]: {head, sub, text, quote (bool), foot, strike: {text, at}}; s["at"]: [left, right]
+    entry times; s["head_colors"]; s["topic"] (title); s["badge"]: {text, at} lands on both cards; s["dim_at"] dims both;
+    s["question"]: {text, at} across the middle."""
+    C = S.COLORS
+    t0, sd = _t()
+    at = s.get("at") or [0.4, 1.0]
+    hc = s.get("head_colors") or [C.get("slate", "#8E9AAF")] * 2
+    ch = s.get("card_h", 600 if v else 430)
+    cards = []
+    for j, side in enumerate(("left", "right")):
+        c = s[side]
+        txt = e(c.get("text", ""))
+        txt = "".join(f"<b>{w}</b>" if k % 2 else w for k, w in enumerate(txt.split("*")))
+        if c.get("quote"):
+            txt = f"<span class='vq'>“</span>{txt}<span class='vq'>”</span>"
+        sub = f"<div class='vsb'>{e(c['sub'])}</div>" if c.get("sub") else ""
+        stk = ""
+        if c.get("strike"):
+            sa = float(c["strike"].get("at", at[j] + 1)) - t0
+            stk = (f"<div class='vsk' style='--sa:{sa:.3f}s'><span>{e(c['strike']['text'])}<i></i></span></div>")
+        foot = f"<div class='vft'>{e(c['foot'])}</div>" if c.get("foot") else ""
+        badge = ""
+        if s.get("badge"):
+            ba = float(s["badge"].get("at", 2)) - t0
+            badge = f"<div class='vbd' style='--ba:{ba:.3f}s'>{e(s['badge']['text'])}</div>"
+        cards.append(f"<div class='vp vp{j}' style='--at:{float(at[j]) - t0:.3f}s;--hc:{S.COLORS.get(hc[j], hc[j])}'>"
+                     f"<div class='vph'>{e(c['head'])}</div>{sub}<div class='vpt'{f" style='font-size:{c['text_size']}px'" if c.get('text_size') else ''}>{txt}</div>"
+                     f"{stk}{foot}{badge}</div>")
+    topic = "".join(f"<b>{e(w)}</b>" if k % 2 else e(w) for k, w in enumerate(s.get("topic", "").split("*")))
+    q = ""
+    if s.get("question"):
+        qa = float(s["question"].get("at", 2)) - t0
+        qt = "".join(f"<b>{e(w)}</b>" if k % 2 else e(w) for k, w in enumerate(s["question"]["text"].split("*")))
+        q = f"<div class='vqq' style='--qa:{qa:.3f}s'>{qt}</div>"
+    dim = f".vp {{ animation: vin .6s cubic-bezier(.2,.9,.3,1.2) var(--at) both, vdim .6s ease {float(s['dim_at']) - t0:.3f}s forwards; }}" if s.get("dim_at") is not None else ""
+    top = s.get("card_top", 560 if v else 250)
+    css = f"""<style>
+.vtop2 {{ position:absolute; left:{60 if v else 110}px; right:{60 if v else 200}px; top:{300 if v else 104}px; {'text-align:center;' if v else ''}
+  font-family:Lilita,Fredoka,MM,sans-serif; font-size:{s.get('size', 84 if v else 66)}px; line-height:1.02; color:#fff; text-shadow:0 8px 34px rgba(0,0,0,.75);
+  animation: tin2 .6s cubic-bezier(.2,.9,.2,1) {-t0:.2f}s both; }}
+.vtop2 b {{ font-weight:400; color:{C['gold']}; }}
+@keyframes tin2 {{ from {{ opacity:0; transform:translateY(30px); }} }}
+.vp {{ position:absolute; {'left:50px;right:50px' if v else 'width:790px'}; top:{top}px; height:{ch}px; border-radius:24px; background:rgba({S.SHADE},.92);
+  border:2px solid rgba(255,255,255,.12); box-shadow:0 30px 80px rgba(0,0,0,.55); overflow:hidden; display:flex; flex-direction:column;
+  animation: vin .6s cubic-bezier(.2,.9,.3,1.2) var(--at) both; }}
+{'.vp0 { top:' + str(top - 0) + 'px; height:' + str(ch // 2 - 14) + 'px; } .vp1 { top:' + str(top + ch // 2 + 14) + 'px; height:' + str(ch // 2 - 14) + 'px; }' if v else '.vp0 { left:110px; } .vp1 { left:1010px; }'}
+@keyframes vin {{ from {{ opacity:0; transform:translateY(80px) scale(.92); }} }}
+@keyframes vdim {{ to {{ opacity:.4; }} }}
+{dim}
+.vph {{ background:var(--hc); color:#0e1218; font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{34 if v else 32}px; padding:12px 26px 12px; line-height:1.15; }}
+.vsb {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{32 if v else 30}px; color:{C['gold']}; padding:16px 28px 0; line-height:1.2; }}
+.vpt {{ font-family:Fredoka,Inter,MM,sans-serif; font-weight:700; font-size:{s.get('text_size', 40 if v else 38)}px; line-height:1.22; color:#fbf6ee; padding:16px 28px 0; }}
+.vpt b {{ color:{C['gold']}; font-weight:700; }}
+.vq {{ font-family:Lilita,sans-serif; color:{C['gold']}; font-size:1.2em; }}
+.vft {{ margin-top:auto; padding:0 28px 18px; font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{26 if v else 24}px; color:{C['muted']}; line-height:1.2; }}
+.vsk {{ padding:18px 28px 0; font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{44 if v else 42}px; color:#fbf6ee; }}
+.vsk span {{ position:relative; display:inline-block; }}
+.vsk i {{ position:absolute; left:-3%; right:-3%; top:50%; height:7px; margin-top:-3px; border-radius:4px; background:{C.get('red', '#E5484D')};
+  transform:rotate(-3deg); transform-origin:left; animation: vstk .45s cubic-bezier(.5,0,.3,1) var(--sa) both; box-shadow:0 2px 8px rgba(0,0,0,.6); }}
+@keyframes vstk {{ from {{ transform:rotate(-3deg) scaleX(0); }} }}
+.vbd {{ position:absolute; right:22px; bottom:20px; font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{30 if v else 28}px; color:#0e1218;
+  background:{C.get('slate', '#8E9AAF')}; border:3px solid #fff; border-radius:12px; padding:8px 18px; transform:rotate(-4deg); white-space:nowrap;
+  box-shadow:0 10px 30px rgba(0,0,0,.5); animation: vbd .5s cubic-bezier(.2,.9,.3,1.6) var(--ba) both; }}
+@keyframes vbd {{ from {{ opacity:0; transform:rotate(-12deg) scale(2.2); }} }}
+.vqq {{ position:absolute; left:0; right:0; top:{900 if v else 380}px; text-align:center; z-index:10; font-family:Lilita,Fredoka,sans-serif;
+  font-size:{120 if v else 130}px; color:#fff; text-shadow:0 10px 40px rgba(0,0,0,.9), 0 3px 0 rgba(0,0,0,.5);
+  animation: vqq .6s cubic-bezier(.2,.9,.3,1.3) var(--qa) both; }}
+.vqq b {{ font-weight:400; color:{C['gold']}; }}
+@keyframes vqq {{ from {{ opacity:0; transform:scale(.6); }} }}
+</style>"""
+    return css + f"<div class='vtop2'>{topic}</div>" + "".join(cards) + q
 
 
 for _n, _f in list(globals().items()):

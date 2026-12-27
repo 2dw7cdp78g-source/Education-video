@@ -1,0 +1,1513 @@
+{
+ "id": "shorts-11-golden-triangle",
+ "title": "Shorts pack 11: The Golden Triangle",
+ "channel_html": "Research Based Story <b>· RBS</b>",
+ "theme": "triangle",
+ "evidence_style": "rail",
+ "author_intro": false,
+ "standard_outro": false,
+ "short_endcard_kicker": "Full story on RBS",
+ "short_cta": "Full documentary on YouTube",
+ "short_endcard_len": 2.0,
+ "music": {
+  "style": "default",
+  "level_lufs": -29
+ },
+ "subtitle_pop": true,
+ "subtitle_my_bold": true,
+ "subtitle_my_pop": false,
+ "subtitle_my_box": false,
+ "subtitle_chunk": 22,
+ "subtitle_en_chunk": 30,
+ "subtitle_my_min": 2.0,
+ "subtitle_my_cap": 50,
+ "subtitle_my_latin_scale": 0.64,
+ "subtitle_my_pack": 950,
+ "subtitle_my_cross": 0.7,
+ "subtitle_scale": 1.25,
+ "subtitle_my_scale": 2.3,
+ "subtitle_v_margins": [
+  606,
+  400
+ ],
+ "subtitle_my_top": 1338,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.22,
+  "gap_scale": 0.5,
+  "lead": 0.2,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/16-golden-triangle/images/c_pano.jpg",
+    "size": "auto 100%",
+    "pan": [
+     "10% 50%",
+     "60% 50%"
+    ]
+   },
+   "caption": "Sop Ruak, Thailand · 30 Dec 2014 · Photo: Douglas Perkins / CC BY 4.0 (Wikimedia Commons)",
+   "lines": [
+    {
+     "en": "Why is a drug region named after gold?",
+     "my": "မူးယစ်ဆေး ဒေသ တစ်ခုကို ဘာကြောင့် ရွှေ နာမည် ပေးထားတာလဲ။",
+     "my_split": "မူးယစ်ဆေး ဒေသ တစ်ခုကို | ဘာကြောင့် | ရွှေ နာမည် ပေးထားတာလဲ။"
+    }
+   ]
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map",
+   "cam": [
+    [
+     100.3,
+     18.0,
+     0.32,
+     0,
+     0
+    ],
+    [
+     100.08,
+     20.35,
+     0.95,
+     38,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "This is the Golden Triangle, where Myanmar, Laos and Thailand meet, in Southeast Asia.",
+     "my": "ဒါက အရှေ့တောင်အာရှမှာ မြန်မာ၊ လာအိုနဲ့ ထိုင်း ဆုံကြတဲ့ ရွှေတြိဂံ ပါ။",
+     "my_split": "ဒါက အရှေ့တောင်အာရှမှာ | မြန်မာ၊ လာအိုနဲ့ ထိုင်း | ဆုံကြတဲ့ | ရွှေတြိဂံ ပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "Tourism Authority of Thailand · Sen 1991 · Map: RBS"
+    }
+   ],
+   "tilt_safe_out": true,
+   "cam_t": [
+    0,
+    "@meet"
+   ],
+   "dim": 0.3,
+   "dim_others": false,
+   "states": {
+    "Shan": "#3FB8AF"
+   },
+   "draw_at": "@Myanmar",
+   "rivers": [
+    {
+     "name": "Mekong",
+     "at": "@Myanmar",
+     "width": 7
+    }
+   ],
+   "countries": {
+    "Laos": "#A991F2",
+    "Thailand": "#E58FB0"
+   },
+   "countries_at": "@Myanmar",
+   "country_opacity": 0.18,
+   "label_scale": 1.5,
+   "labels": [
+    {
+     "lon": 99.6,
+     "lat": 20.9,
+     "text": "Myanmar",
+     "at": "@Myanmar",
+     "kind": "town",
+     "k": 0.9
+    },
+    {
+     "lon": 100.75,
+     "lat": 20.85,
+     "text": "Laos",
+     "at": "@Laos",
+     "kind": "town",
+     "k": 0.9
+    },
+    {
+     "lon": 99.9,
+     "lat": 19.85,
+     "text": "Thailand",
+     "at": "@Thailand",
+     "kind": "town",
+     "k": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "Southeast Asia",
+     "at": "@Southeast Asia",
+     "y": 250,
+     "size": 40
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/16-golden-triangle/images/c_ciamap.jpg",
+    "size": "auto 220%",
+    "pos": "77% 55%",
+    "kb": "in"
+   },
+   "caption": "Opium areas and routes · US Central Intelligence Agency, Library of Congress / public domain",
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "Opium, for *decades*",
+     "at": 0.2,
+     "pos": "title",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "For decades, it was one of the world's biggest sources of opium.",
+     "my": "ဆယ်စုနှစ်ချီ ဒီဒေသဟာ ကမ္ဘာ့ အဓိက ဘိန်း ရင်းမြစ်တွေထဲက တစ်ခု ဖြစ်ခဲ့ပါတယ်။",
+     "my_split": "ဆယ်စုနှစ်ချီ | ဒီဒေသဟာ | ကမ္ဘာ့ အဓိက | ဘိန်း ရင်းမြစ်တွေထဲက | တစ်ခု ဖြစ်ခဲ့ပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "UNODC · Lintner 2000"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Paid in *gold*?",
+     "kick": "The popular answer",
+     "size": 130
+    }
+   ],
+   "lines": [
+    {
+     "en": "The popular answer: opium here was paid for in gold.",
+     "my": "လူသိများတဲ့ အဖြေကတော့ ဒီမှာ ဘိန်းဖိုးကို ရွှေနဲ့ ပေးချေခဲ့ကြလို့ ဆိုတာပါ။",
+     "my_split": "လူသိများတဲ့ အဖြေကတော့ | ဒီမှာ ဘိန်းဖိုးကို | ရွှေနဲ့ ပေးချေခဲ့ကြလို့ | ဆိုတာပါ။",
+     "evidence": "DISPUTED",
+     "source": "a popular explanation"
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "quote": "…for bars of pure gold, hence the area's *nickname*",
+     "who": "Bertil Lintner, journalist · The Golden Triangle Opium Trade (2000), p.11"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In 2000, the journalist Bertil Lintner wrote that the opium was exchanged 'for bars of pure gold, hence the area's nickname'.",
+     "my": "၂၀၀၀ ခုနှစ်မှာ သတင်းစာဆရာ Bertil Lintner က ဘိန်းကို “ရွှေချောင်း အစစ်တွေနဲ့ လဲလှယ်ခဲ့လို့ ဒီဒေသရဲ့ နာမည်ပြောင် ဖြစ်လာတာ” လို့ ရေးခဲ့ပါတယ်။",
+     "my_split": "၂၀၀၀ ခုနှစ်မှာ | သတင်းစာဆရာ | Bertil Lintner က | ဘိန်းကို “ရွှေချောင်း အစစ်တွေနဲ့ | လဲလှယ်ခဲ့လို့ | ဒီဒေသရဲ့ နာမည်ပြောင် | ဖြစ်လာတာ” လို့ | ရေးခဲ့ပါတယ်။",
+     "say": "In two thousand, the journalist Bertil Lint-ner wrote that the opium was exchanged for bars of pure gold, hence the area's nickname.",
+     "evidence": "ATTRIBUTED",
+     "source": "Lintner 2000, p.11"
+    }
+   ],
+   "qsize": 70,
+   "evidence_top": 1000
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "img": "/home/user/Education-video/episodes/16-golden-triangle/images/c_green.jpg",
+     "years": "‘Golden Triangle’ comes into use",
+     "title": "July *1971*",
+     "ref": "Marshall Green, senior US diplomat for East Asia · US Government / public domain"
+    }
+   ],
+   "lines": [
+    {
+     "en": "But the name came into use in July 1971, and it is credited to Marshall Green, a senior US diplomat for East Asia.",
+     "my": "ဒါပေမဲ့ ဒီနာမည်ဟာ ၁၉၇၁ ဇူလိုင်မှာ စတင် သုံးစွဲလာခဲ့ပြီး အရှေ့အာရှဆိုင်ရာ အမေရိကန် အကြီးတန်း သံတမန် Marshall Green က ပေးခဲ့တဲ့ နာမည်လို့ ယူဆကြပါတယ်။",
+     "my_split": "ဒါပေမဲ့ ဒီနာမည်ဟာ | ၁၉၇၁ ဇူလိုင်မှာ | စတင် သုံးစွဲလာခဲ့ပြီး | အရှေ့အာရှဆိုင်ရာ | အမေရိကန် အကြီးတန်း သံတမန် | Marshall Green က | ပေးခဲ့တဲ့ နာမည်လို့ | ယူဆကြပါတယ်။",
+     "say": "But the name came into use in July nineteen seventy-one, and it is credited to Marshall Green, a senior U.S. diplomat for East Asia.",
+     "evidence": "ESTABLISHED",
+     "source": "Lintner, GIJN, 2022"
+    }
+   ],
+   "img_h": 350,
+   "evidence_top": 1000
+  },
+  {
+   "type": "map",
+   "focus": [
+    93,
+    16,
+    106,
+    27
+   ],
+   "labels": false,
+   "country_hl": {
+    "Laos": "#A991F2",
+    "Thailand": "#E58FB0",
+    "China": "#2a3038"
+   },
+   "heading": "Not grown in China",
+   "caption": "the area the name described · schematic",
+   "routes": [
+    {
+     "from": [
+      97.8,
+      21.8
+     ],
+     "to": [
+      102.0,
+      21.0
+     ],
+     "color": "gold",
+     "bend": 0,
+     "at": "@pointing out",
+     "arrow": false,
+     "travel": false
+    },
+    {
+     "from": [
+      102.0,
+      21.0
+     ],
+     "to": [
+      100.0,
+      18.6
+     ],
+     "color": "gold",
+     "bend": 0,
+     "at": "@pointing out+0.6",
+     "arrow": false,
+     "travel": false
+    },
+    {
+     "from": [
+      100.0,
+      18.6
+     ],
+     "to": [
+      97.8,
+      21.8
+     ],
+     "color": "gold",
+     "bend": 0,
+     "at": "@pointing out+1.2",
+     "arrow": false,
+     "travel": false
+    }
+   ],
+   "lines": [
+    {
+     "en": "According to Lintner, Green was pointing out that most of the region's opium was not grown in China.",
+     "my": "Lintner ရဲ့ အဆိုအရ Green က ဒီဒေသရဲ့ ဘိန်း အများစုဟာ တရုတ်မှာ စိုက်တာ မဟုတ်ဘူး ဆိုတာကို ထောက်ပြနေတာပါ။",
+     "my_split": "Lintner ရဲ့ အဆိုအရ | Green က | ဒီဒေသရဲ့ ဘိန်း အများစုဟာ | တရုတ်မှာ စိုက်တာ မဟုတ်ဘူး | ဆိုတာကို ထောက်ပြနေတာပါ။",
+     "say": "According to Lint-ner, Green was pointing out that most of the region's opium was not grown in China.",
+     "evidence": "ATTRIBUTED",
+     "source": "Lintner, GIJN, 2022"
+    }
+   ]
+  },
+  {
+   "type": "versus",
+   "vs": false,
+   "topic": "The same author, *twice*",
+   "at": [
+    0.2,
+    "@corrected"
+   ],
+   "card_h": 640,
+   "head_colors": [
+    "#8C98A4",
+    "#8C98A4"
+   ],
+   "left": {
+    "head": "2000 · Bertil Lintner",
+    "text": "‘…hence the area's *nickname*’",
+    "text_size": 50
+   },
+   "right": {
+    "head": "2022 · the same author",
+    "text": "‘that was *not* how and why the area got its name’",
+    "text_size": 50
+   },
+   "lines": [
+    {
+     "en": "In 2022, Lintner corrected his own story: gold was used to pay for opium, but it 'was not how and why the area got its name'.",
+     "my": "၂၀၂၂ မှာ Lintner က သူ့ ကိုယ်ပိုင် ဇာတ်လမ်းကို ပြင်ဆင်ခဲ့ပါတယ်၊ ဘိန်းဖိုးကို ရွှေနဲ့ ပေးခဲ့ပေမဲ့ အဲဒါဟာ “ဒီဒေသ နာမည်ရလာတဲ့ ပုံနဲ့ အကြောင်းရင်း မဟုတ်ဘူး” လို့ ဆိုပါတယ်။",
+     "my_split": "၂၀၂၂ မှာ Lintner က | သူ့ ကိုယ်ပိုင် ဇာတ်လမ်းကို | ပြင်ဆင်ခဲ့ပါတယ်၊ | ဘိန်းဖိုးကို ရွှေနဲ့ ပေးခဲ့ပေမဲ့ | အဲဒါဟာ “ဒီဒေသ နာမည်ရလာတဲ့ | ပုံနဲ့ အကြောင်းရင်း မဟုတ်ဘူး” | လို့ ဆိုပါတယ်။",
+     "say": "In twenty twenty-two, Lint-ner corrected his own story: gold was used to pay for opium, but it was not how and why the area got its name.",
+     "evidence": "DISPUTED",
+     "source": "Lintner 2000, p.11 · Lintner, GIJN, 2022"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 410,
+   "card_top": 520
+  },
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/16-golden-triangle/images/c_ciamap.jpg",
+    "size": "auto 220%",
+    "pos": "77% 55%",
+    "kb": "in",
+    "dim": 0.45
+   },
+   "title": "A Cold War *name*",
+   "caption": "Opium areas and routes · US Central Intelligence Agency, Library of Congress / public domain",
+   "lines": [
+    {
+     "en": "In our view, it was a Cold War name for a problem the Cold War helped to build.",
+     "my": "ကျွန်တော်တို့ အမြင်မှာတော့ ဒါဟာ စစ်အေးခေတ်က တည်ဆောက်ပေးခဲ့တဲ့ ပြဿနာ တစ်ခုအတွက် စစ်အေးခေတ် နာမည် တစ်ခုပါ။",
+     "my_split": "ကျွန်တော်တို့ အမြင်မှာတော့ | ဒါဟာ စစ်အေးခေတ်က | တည်ဆောက်ပေးခဲ့တဲ့ | ပြဿနာ တစ်ခုအတွက် | စစ်အေးခေတ် နာမည် တစ်ခုပါ။",
+     "evidence": "OPINION",
+     "source": "our reading of Lintner 2000 and 2022"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Which place name surprised *you*?",
+     "small": "Full story on RBS",
+     "size": 80
+    }
+   ],
+   "lines": [
+    {
+     "en": "Which famous place name has a surprising origin? Full story on RBS.",
+     "my": "ဘယ် နာမည်ကြီး နေရာ အမည်မှာ အံ့ဩစရာ မူလ ဇာစ်မြစ် ရှိသလဲ။ ဇာတ်လမ်း အပြည့်အစုံကို RBS မှာ ကြည့်ပါ။",
+     "my_split": "ဘယ် နာမည်ကြီး နေရာ အမည်မှာ | အံ့ဩစရာ မူလ ဇာစ်မြစ် | ရှိသလဲ။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။",
+     "pause": 0.3,
+     "say": "Which famous place name has a surprising origin? Full story on R B S."
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "world",
+   "focus": [
+    88,
+    8,
+    128,
+    42
+   ],
+   "zoom": 1.0,
+   "highlight": {
+    "China": "#7D8796",
+    "Taiwan": "#5B8DEF",
+    "Myanmar": "#3FB8AF"
+   },
+   "hex": true,
+   "arcs": [
+    {
+     "from": [
+      121.56,
+      25.03
+     ],
+     "to": [
+      100.5,
+      13.75
+     ],
+     "color": "#F3EFE6",
+     "at": 0.4
+    },
+    {
+     "from": [
+      100.5,
+      13.75
+     ],
+     "to": [
+      99.26,
+      20.53
+     ],
+     "color": "#F3EFE6",
+     "at": 1.4
+    }
+   ],
+   "lines": [
+    {
+     "en": "What happens when a superpower's secret war arrives in someone else's hills?",
+     "my": "စူပါပါဝါ တစ်ခုရဲ့ လျှို့ဝှက် စစ်ပွဲက တခြားသူရဲ့ တောင်တန်းတွေထဲ ရောက်လာရင် ဘာဖြစ်မလဲ။",
+     "my_split": "စူပါပါဝါ တစ်ခုရဲ့ | လျှို့ဝှက် စစ်ပွဲက | တခြားသူရဲ့ တောင်တန်းတွေထဲ | ရောက်လာရင် ဘာဖြစ်မလဲ။"
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "map",
+   "focus": [
+    97,
+    19,
+    102.6,
+    24.5
+   ],
+   "highlight": {
+    "Shan": "#3FB8AF"
+   },
+   "labels": [
+    "Shan"
+   ],
+   "country_hl": {
+    "Thailand": "#E58FB0",
+    "Laos": "#A991F2",
+    "China": "#7D8796"
+   },
+   "rivers": [
+    "Mekong"
+   ],
+   "markers": [
+    {
+     "lon": 99.61,
+     "lat": 21.29,
+     "name": "Kengtung",
+     "color": "white",
+     "at": "@crossed"
+    },
+    {
+     "lon": 99.88,
+     "lat": 20.45,
+     "name": "Tachileik",
+     "color": "#5B8DEF",
+     "at": "@Shan State"
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      100.3,
+      22.6
+     ],
+     "to": [
+      99.61,
+      21.29
+     ],
+     "color": "#5B8DEF",
+     "bend": 0.15,
+     "at": "@crossed",
+     "arrow": true
+    },
+    {
+     "from": [
+      99.61,
+      21.29
+     ],
+     "to": [
+      99.88,
+      20.45
+     ],
+     "color": "#5B8DEF",
+     "bend": 0.15,
+     "at": "@Shan State",
+     "arrow": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "around the start of 1950",
+     "at": 0.3,
+     "y": 250,
+     "size": 36
+    },
+    {
+     "kind": "chip",
+     "text": "Shan State · eastern Myanmar",
+     "at": "@Shan State",
+     "y": 320,
+     "size": 36
+    },
+    {
+     "kind": "chip",
+     "text": "Southeast Asia",
+     "at": "@Southeast Asia",
+     "y": 390,
+     "size": 36
+    },
+    {
+     "kind": "note",
+     "text": "directions only, not exact routes",
+     "at": 0.6,
+     "y": 1480,
+     "size": 28
+    }
+   ],
+   "lines": [
+    {
+     "en": "Around the start of 1950, Chinese Nationalist soldiers who had just lost China's civil war crossed into Shan State, in eastern Myanmar, in Southeast Asia.",
+     "my": "၁၉၅၀ အစပိုင်းလောက်မှာ တရုတ် ပြည်တွင်းစစ်မှာ ရှုံးနိမ့်ခဲ့တဲ့ တရုတ် အမျိုးသားရေးဝါဒီ စစ်သားတွေဟာ အရှေ့တောင်အာရှ၊ မြန်မာ့ အရှေ့ပိုင်းက ရှမ်းပြည်နယ်ထဲ ဖြတ်ဝင်လာခဲ့ကြပါတယ်။",
+     "my_split": "၁၉၅၀ အစပိုင်းလောက်မှာ | တရုတ် ပြည်တွင်းစစ်မှာ | ရှုံးနိမ့်ခဲ့တဲ့ | တရုတ် အမျိုးသားရေးဝါဒီ | စစ်သားတွေဟာ | အရှေ့တောင်အာရှ၊ | မြန်မာ့ အရှေ့ပိုင်းက | ရှမ်းပြည်နယ်ထဲ | ဖြတ်ဝင်လာခဲ့ကြပါတယ်။",
+     "say": "Around the start of nineteen fifty, Chinese Nationalist soldiers who had just lost China's civil war crossed into Shan State, in eastern Myanmar, in Southeast Asia.",
+     "evidence": "ESTABLISHED",
+     "source": "Lintner 2000, p.7 · Young 1970"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    96.5,
+    13,
+    104,
+    23
+   ],
+   "highlight": {
+    "Shan": "#3FB8AF"
+   },
+   "labels": false,
+   "country_hl": {
+    "Thailand": "#E58FB0",
+    "Laos": "#A991F2"
+   },
+   "markers": [
+    {
+     "lon": 100.5,
+     "lat": 13.75,
+     "name": "Bangkok",
+     "color": "white"
+    },
+    {
+     "lon": 99.26,
+     "lat": 20.53,
+     "name": "Mong Hsat",
+     "color": "#5B8DEF",
+     "dx": -1
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      100.5,
+      13.75
+     ],
+     "to": [
+      99.26,
+      20.53
+     ],
+     "color": "#F3EFE6",
+     "bend": 0.12,
+     "at": "@flew in",
+     "dash": true
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "img",
+     "text": "",
+     "at": "@flew in+1",
+     "src": "/home/user/Education-video/episodes/16-golden-triangle/art/parachute.svg",
+     "x": 760,
+     "y": 420,
+     "w": 200,
+     "frame": false
+    },
+    {
+     "kind": "chip",
+     "text": "a secret airlift, from 1951",
+     "at": 0.3,
+     "y": 250,
+     "size": 36
+    },
+    {
+     "kind": "chip",
+     "text": "Korean War, 1950–53",
+     "at": "@Korean War",
+     "y": 320,
+     "size": 36
+    }
+   ],
+   "lines": [
+    {
+     "en": "The United States supplied them in secret. The CIA flew in weapons through Thailand, hoping they would draw Chinese troops away from the Korean War.",
+     "my": "အမေရိကန်က သူတို့ကို လျှို့ဝှက်စွာ ထောက်ပံ့ခဲ့ပါတယ်။ CIA က ထိုင်းကနေတစ်ဆင့် လက်နက်တွေ လေကြောင်းနဲ့ ပို့ပေးပြီး တရုတ် တပ်တွေကို ကိုရီးယား စစ်ပွဲကနေ လွှဲထုတ်ပေးဖို့ မျှော်လင့်ခဲ့ပါတယ်။",
+     "my_split": "အမေရိကန်က သူတို့ကို | လျှို့ဝှက်စွာ ထောက်ပံ့ခဲ့ပါတယ်။ | CIA က ထိုင်းကနေတစ်ဆင့် | လက်နက်တွေ | လေကြောင်းနဲ့ ပို့ပေးပြီး | တရုတ် တပ်တွေကို | ကိုရီးယား စစ်ပွဲကနေ | လွှဲထုတ်ပေးဖို့ | မျှော်လင့်ခဲ့ပါတယ်။",
+     "say": "The United States supplied them in secret. The C.I.A. flew in weapons through Thailand, hoping they would draw Chinese troops away from the Korean War.",
+     "evidence": "ESTABLISHED",
+     "source": "Kaufman, The China Quarterly 166, 2001 · P.D. Scott"
+    }
+   ]
+  },
+  {
+   "type": "stick",
+   "theme": "doodle",
+   "title": "Paid in *opium*",
+   "sky": "paper",
+   "paper": true,
+   "reconstruction": "illustration",
+   "items": [
+    {
+     "k": "hill",
+     "x": 760,
+     "y": 1110,
+     "s": 1.1,
+     "at": 0,
+     "z": 1
+    },
+    {
+     "k": "hill",
+     "x": 260,
+     "y": 1110,
+     "s": 0.9,
+     "at": 0,
+     "z": 1,
+     "c": "#cfe3b3"
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 420,
+     "y": 1110,
+     "at": 0.2,
+     "c": "#5B8DEF",
+     "acc": [
+      "cap",
+      "pack"
+     ],
+     "s": 0.8
+    },
+    {
+     "k": "sign",
+     "text": "tax",
+     "x": 540,
+     "y": 1110,
+     "at": "@taxed opium",
+     "fs": 40
+    },
+    {
+     "k": "mule",
+     "x": -300,
+     "y": 1110,
+     "to": [
+      200,
+      1110
+     ],
+     "dur": 2.5,
+     "at": "@taxed opium",
+     "s": 0.7
+    },
+    {
+     "k": "poppy",
+     "x": 700,
+     "y": 1110,
+     "at": "@several-fold+0.00",
+     "s": 0.8,
+     "z": 2
+    },
+    {
+     "k": "poppy",
+     "x": 850,
+     "y": 1110,
+     "at": "@several-fold+0.25",
+     "s": 0.8,
+     "z": 2
+    },
+    {
+     "k": "poppy",
+     "x": 1000,
+     "y": 1110,
+     "at": "@several-fold+0.50",
+     "s": 0.8,
+     "z": 2
+    },
+    {
+     "k": "chip",
+     "text": "several-fold · estimates differ",
+     "x": 540,
+     "y": 760,
+     "at": "@several-fold",
+     "c": "#ffffff"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "tag",
+     "text": "",
+     "at": "@several-fold",
+     "tag": "DISPUTED",
+     "x": 400,
+     "y": 560,
+     "size": 28
+    }
+   ],
+   "lines": [
+    {
+     "en": "Historians say they taxed opium, and production rose several-fold.",
+     "my": "သူတို့ဟာ ဘိန်းကို အခွန်ကောက်ခဲ့ပြီး ထုတ်လုပ်မှုဟာ အဆများစွာ တိုးလာခဲ့တယ်လို့ သမိုင်းပညာရှင်တွေက ဆိုပါတယ်။",
+     "my_split": "သူတို့ဟာ ဘိန်းကို | အခွန်ကောက်ခဲ့ပြီး | ထုတ်လုပ်မှုဟာ | အဆများစွာ တိုးလာခဲ့တယ်လို့ | သမိုင်းပညာရှင်တွေက ဆိုပါတယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "McCoy 1972 · Lintner 2000"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "quote": "In these mountains, the only money is *opium*.",
+     "small": "“…to buy guns you must have money.”",
+     "who": "Gen. Duan Xiwen, KMT 5th Army, to the Weekend Telegraph (London), 10 Mar 1967"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In 1967, one of their generals told a British newspaper that 'to buy guns you must have money. In these mountains, the only money is opium.'",
+     "my": "၁၉၆၇ မှာ သူတို့ရဲ့ ဗိုလ်ချုပ် တစ်ဦးက ဗြိတိသျှ သတင်းစာ တစ်စောင်ကို “သေနတ် ဝယ်ဖို့ ငွေ ရှိရမယ်။ ဒီ တောင်တန်းတွေမှာ တစ်ခုတည်းသော ငွေက ဘိန်းပဲ” လို့ ပြောခဲ့ပါတယ်။",
+     "my_split": "၁၉၆၇ မှာ သူတို့ရဲ့ | ဗိုလ်ချုပ် တစ်ဦးက | ဗြိတိသျှ သတင်းစာ တစ်စောင်ကို | “သေနတ် ဝယ်ဖို့ ငွေ ရှိရမယ်။ | ဒီ တောင်တန်းတွေမှာ | တစ်ခုတည်းသော ငွေက | ဘိန်းပဲ” လို့ ပြောခဲ့ပါတယ်။",
+     "say": "In nineteen sixty-seven, one of their generals told a British newspaper that to buy guns you must have money. In these mountains, the only money is opium.",
+     "evidence": "ESTABLISHED (quote verified)",
+     "source": "Weekend Telegraph, 10 Mar 1967, via Lintner 2000 and McCoy 1972"
+    }
+   ],
+   "qsize": 70,
+   "evidence_top": 1000
+  },
+  {
+   "type": "bars",
+   "kicker": "UN General Assembly · 23 April 1953",
+   "title": "*59* – 0 – 1",
+   "bars": [
+    {
+     "label": "In favour",
+     "value": 59,
+     "display": "59",
+     "color": "#8E9AAF",
+     "at": "@fifty-nine"
+    },
+    {
+     "label": "Against",
+     "value": 0,
+     "display": "0",
+     "color": "#8E9AAF",
+     "at": "@to nothing"
+    },
+    {
+     "label": "Abstained",
+     "value": 1,
+     "display": "1",
+     "color": "#8E9AAF",
+     "at": "@to nothing+0.6"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "note",
+     "text": "foreign forces: disarmed and interned, or leave",
+     "at": "@disarmed",
+     "y": 1480,
+     "size": 30
+    }
+   ],
+   "lines": [
+    {
+     "en": "In 1953, Burma took the problem to the United Nations, which voted 59 to 0 that the foreign forces must be disarmed and interned, or leave.",
+     "my": "၁၉၅၃ မှာ မြန်မာက ဒီပြဿနာကို ကုလသမဂ္ဂဆီ တင်ပြခဲ့ပြီး ကုလသမဂ္ဂက ထောက်ခံ ၅၉ မဲ၊ ကန့်ကွက် ၀ မဲနဲ့ နိုင်ငံခြား တပ်တွေကို လက်နက်သိမ်းပြီး ထိန်းသိမ်းထားရမယ်၊ ဒါမှမဟုတ် ထွက်ခွာရမယ်လို့ ဆုံးဖြတ်ခဲ့ပါတယ်။",
+     "my_split": "၁၉၅၃ မှာ | မြန်မာက ဒီပြဿနာကို | ကုလသမဂ္ဂဆီ တင်ပြခဲ့ပြီး | ကုလသမဂ္ဂက | ထောက်ခံ ၅၉ မဲ၊ ကန့်ကွက် ၀ မဲနဲ့ | နိုင်ငံခြား တပ်တွေကို | လက်နက်သိမ်းပြီး | ထိန်းသိမ်းထားရမယ်၊ | ဒါမှမဟုတ် ထွက်ခွာရမယ်လို့ | ဆုံးဖြတ်ခဲ့ပါတယ်။",
+     "say": "In nineteen fifty-three, Burma took the problem to the United Nations, which voted fifty-nine to nothing that the foreign forces must be disarmed and interned, or leave.",
+     "evidence": "ESTABLISHED",
+     "source": "UN Digital Library, record 669592 (vote of 23 Apr 1953)"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "rows_top": 520
+  },
+  {
+   "type": "world",
+   "focus": [
+    92,
+    8,
+    126,
+    34
+   ],
+   "zoom": 1.0,
+   "highlight": {
+    "Taiwan": "#5B8DEF"
+   },
+   "hex": true,
+   "arcs": [
+    {
+     "from": [
+      99.26,
+      20.53
+     ],
+     "to": [
+      121.56,
+      25.03
+     ],
+     "color": "#5B8DEF",
+     "at": "@flown out"
+    }
+   ],
+   "markers": [
+    {
+     "lon": 121.56,
+     "lat": 25.03,
+     "label": "Taiwan",
+     "color": "#5B8DEF",
+     "at": "@flown out+1"
+    },
+    {
+     "lon": 99.26,
+     "lat": 20.53,
+     "label": "thousands stayed",
+     "color": "#5B8DEF",
+     "dx": 18,
+     "at": "@thousands more"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Thousands of soldiers were flown out to Taiwan in 1953 and 1954. But thousands more stayed.",
+     "my": "၁၉၅၃ နဲ့ ၁၉၅၄ မှာ စစ်သား ထောင်ချီကို ထိုင်ဝမ်ကို လေကြောင်းနဲ့ ပြန်ပို့ခဲ့ပါတယ်။ ဒါပေမဲ့ နောက်ထပ် ထောင်ချီက ကျန်ခဲ့ကြပါတယ်။",
+     "my_split": "၁၉၅၃ နဲ့ ၁၉၅၄ မှာ | စစ်သား ထောင်ချီကို | ထိုင်ဝမ်ကို လေကြောင်းနဲ့ | ပြန်ပို့ခဲ့ပါတယ်။ | ဒါပေမဲ့ နောက်ထပ် ထောင်ချီက | ကျန်ခဲ့ကြပါတယ်။",
+     "say": "Thousands of soldiers were flown out to Taiwan in nineteen fifty-three and nineteen fifty-four. But thousands more stayed.",
+     "evidence": "ESTABLISHED",
+     "source": "FRUS 1952–54 · Lintner 2000"
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "A *foreign* army",
+     "small": "Alfred McCoy and other historians",
+     "size": 120
+    }
+   ],
+   "lines": [
+    {
+     "en": "Historians such as Alfred McCoy link the first big expansion of opium here to that foreign army.",
+     "my": "ဒီဒေသမှာ ဘိန်း ပထမဆုံး အကြီးအကျယ် တိုးချဲ့လာတာကို အဲဒီ နိုင်ငံခြား တပ်နဲ့ Alfred McCoy လို သမိုင်းပညာရှင်တွေက ဆက်စပ်ပြကြပါတယ်။",
+     "my_split": "ဒီဒေသမှာ ဘိန်း ပထမဆုံး | အကြီးအကျယ် တိုးချဲ့လာတာကို | အဲဒီ နိုင်ငံခြား တပ်နဲ့ | Alfred McCoy လို | သမိုင်းပညာရှင်တွေက | ဆက်စပ်ပြကြပါတယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "McCoy 1972 · Lintner 2000"
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Criminals, or the *Cold War*?",
+     "small": "Full story on RBS",
+     "size": 80
+    }
+   ],
+   "lines": [
+    {
+     "en": "So who really built the Golden Triangle: criminals, or the Cold War? Full story on RBS.",
+     "my": "ဒါဆို ရွှေတြိဂံကို တကယ် တည်ဆောက်ခဲ့တာ ရာဇဝတ်သားတွေလား၊ စစ်အေးလား။ ဇာတ်လမ်း အပြည့်အစုံကို RBS မှာ ကြည့်ပါ။",
+     "my_split": "ဒါဆို ရွှေတြိဂံကို | တကယ် တည်ဆောက်ခဲ့တာ | ရာဇဝတ်သားတွေလား၊ | စစ်အေးလား။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။",
+     "pause": 0.3,
+     "say": "So who really built the Golden Triangle: criminals, or the Cold War? Full story on R B S."
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/16-golden-triangle/images/c_pano.jpg",
+    "size": "auto 100%",
+    "pan": [
+     "15% 50%",
+     "55% 50%"
+    ]
+   },
+   "caption": "Sop Ruak, Thailand · 30 Dec 2014 · Photo: Douglas Perkins / CC BY 4.0 (Wikimedia Commons)",
+   "lines": [
+    {
+     "en": "Three countries share this river bend. They took very different paths.",
+     "my": "နိုင်ငံ သုံးနိုင်ငံက ဒီ မြစ်ကွေ့ကို မျှဝေထားကြပါတယ်။ သူတို့ ရွေးခဲ့တဲ့ လမ်းတွေကတော့ အရမ်း ကွာခြားပါတယ်။",
+     "my_split": "နိုင်ငံ သုံးနိုင်ငံက | ဒီ မြစ်ကွေ့ကို | မျှဝေထားကြပါတယ်။ | သူတို့ ရွေးခဲ့တဲ့ လမ်းတွေကတော့ | အရမ်း ကွာခြားပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map",
+   "cam": [
+    [
+     100.3,
+     18.0,
+     0.32,
+     0,
+     0
+    ],
+    [
+     100.08,
+     20.35,
+     0.95,
+     38,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "This is the Golden Triangle, where Myanmar, Laos and Thailand meet on the Mekong, in Southeast Asia, in hills long known for opium.",
+     "my": "ဒါက အရှေ့တောင်အာရှမှာ မြန်မာ၊ လာအိုနဲ့ ထိုင်း မဲခေါင်မြစ်ပေါ်မှာ ဆုံကြတဲ့ ဘိန်းနဲ့ နာမည်ကြီးခဲ့တဲ့ တောင်တန်းဒေသ ရွှေတြိဂံ ပါ။",
+     "my_split": "ဒါက အရှေ့တောင်အာရှမှာ | မြန်မာ၊ လာအိုနဲ့ ထိုင်း | မဲခေါင်မြစ်ပေါ်မှာ ဆုံကြတဲ့ | ဘိန်းနဲ့ နာမည်ကြီးခဲ့တဲ့ | တောင်တန်းဒေသ | ရွှေတြိဂံ ပါ။",
+     "say": "This is the Golden Triangle, where Myanmar, Laos and Thailand meet on the May-kong, in Southeast Asia, in hills long known for opium.",
+     "evidence": "ESTABLISHED",
+     "source": "Tourism Authority of Thailand · Sen 1991 · Map: RBS"
+    }
+   ],
+   "tilt_safe_out": true,
+   "cam_t": [
+    0,
+    "@meet"
+   ],
+   "dim": 0.3,
+   "dim_others": false,
+   "states": {
+    "Shan": "#3FB8AF"
+   },
+   "draw_at": "@Myanmar",
+   "rivers": [
+    {
+     "name": "Mekong",
+     "at": "@Myanmar",
+     "width": 7
+    }
+   ],
+   "countries": {
+    "Laos": "#A991F2",
+    "Thailand": "#E58FB0"
+   },
+   "countries_at": "@Myanmar",
+   "country_opacity": 0.18,
+   "label_scale": 1.5,
+   "labels": [
+    {
+     "lon": 99.6,
+     "lat": 20.9,
+     "text": "Myanmar",
+     "at": "@Myanmar",
+     "kind": "town",
+     "k": 0.9
+    },
+    {
+     "lon": 100.75,
+     "lat": 20.85,
+     "text": "Laos",
+     "at": "@Laos",
+     "kind": "town",
+     "k": 0.9
+    },
+    {
+     "lon": 99.9,
+     "lat": 19.85,
+     "text": "Thailand",
+     "at": "@Thailand",
+     "kind": "town",
+     "k": 0.9
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "Southeast Asia",
+     "at": "@Southeast Asia",
+     "y": 250,
+     "size": 40
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "stick",
+   "theme": "doodle",
+   "title": "Thailand",
+   "sky": "paper",
+   "paper": true,
+   "reconstruction": "illustration",
+   "items": [
+    {
+     "k": "hill",
+     "x": 760,
+     "y": 1110,
+     "s": 1.1,
+     "at": 0,
+     "z": 1
+    },
+    {
+     "k": "hill",
+     "x": 300,
+     "y": 1110,
+     "s": 0.9,
+     "at": 0,
+     "z": 1,
+     "c": "#cfe3b3"
+    },
+    {
+     "k": "poppy",
+     "x": 300,
+     "y": 1110,
+     "at": 0.2,
+     "out": "@crop-replacement",
+     "s": 0.7,
+     "z": 2
+    },
+    {
+     "k": "poppy",
+     "x": 540,
+     "y": 1110,
+     "at": 0.4,
+     "out": "@crop-replacement",
+     "s": 0.7,
+     "z": 2
+    },
+    {
+     "k": "poppy",
+     "x": 780,
+     "y": 1110,
+     "at": 0.6000000000000001,
+     "out": "@crop-replacement",
+     "s": 0.7,
+     "z": 2
+    },
+    {
+     "k": "tree",
+     "x": 180,
+     "y": 1110,
+     "at": "@crop-replacement+0.00",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "tree",
+     "x": 360,
+     "y": 1110,
+     "at": "@crop-replacement+0.25",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "tree",
+     "x": 540,
+     "y": 1110,
+     "at": "@crop-replacement+0.50",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "tree",
+     "x": 720,
+     "y": 1110,
+     "at": "@crop-replacement+0.75",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "tree",
+     "x": 900,
+     "y": 1110,
+     "at": "@crop-replacement+1.00",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "chip",
+     "text": "coffee",
+     "x": 330,
+     "y": 860,
+     "at": "@crop-replacement+0.4",
+     "c": "#ffffff"
+    },
+    {
+     "k": "chip",
+     "text": "tea",
+     "x": 750,
+     "y": 860,
+     "at": "@crop-replacement+0.8",
+     "c": "#ffffff"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "1958: opium smoking banned",
+     "at": "@nineteen fifty-eight",
+     "y": 520,
+     "size": 36
+    },
+    {
+     "kind": "chip",
+     "text": "very little poppy today (UN surveys)",
+     "at": "@surveys",
+     "y": 590,
+     "size": 36
+    }
+   ],
+   "lines": [
+    {
+     "en": "Thailand banned opium smoking in 1958. Today, after crop-replacement projects, enforcement and economic growth, UN surveys find very little poppy there.",
+     "my": "ထိုင်းက ၁၉၅၈ မှာ ဘိန်းသောက်မှုကို ပိတ်ပင်ခဲ့ပါတယ်။ အစားထိုး သီးနှံ စီမံကိန်းတွေ၊ ဥပဒေ စိုးမိုးရေးနဲ့ စီးပွားရေး တိုးတက်မှုတွေ ပြီးနောက် ဒီနေ့ ကုလသမဂ္ဂ စစ်တမ်းတွေက အဲဒီမှာ ဘိန်းပင် အလွန်နည်းနည်းပဲ တွေ့ပါတယ်။",
+     "my_split": "ထိုင်းက ၁၉၅၈ မှာ | ဘိန်းသောက်မှုကို | ပိတ်ပင်ခဲ့ပါတယ်။ | အစားထိုး သီးနှံ စီမံကိန်းတွေ၊ | ဥပဒေ စိုးမိုးရေးနဲ့ | စီးပွားရေး တိုးတက်မှုတွေ ပြီးနောက် | ဒီနေ့ ကုလသမဂ္ဂ စစ်တမ်းတွေက | အဲဒီမှာ ဘိန်းပင် | အလွန်နည်းနည်းပဲ တွေ့ပါတယ်။",
+     "say": "Thailand banned opium smoking in nineteen fifty-eight. Today, after crop-replacement projects, enforcement and economic growth, U.N. surveys find very little poppy there.",
+     "evidence": "ESTABLISHED",
+     "source": "UNODC surveys · Thai proclamation, 9 Dec 1958"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "focus": [
+    92,
+    6,
+    116,
+    28
+   ],
+   "zoom": 1.0,
+   "hex": true,
+   "highlight": {
+    "Vietnam": "#5e5a7d",
+    "Cambodia": "#5e5a7d",
+    "Laos": "#A991F2"
+   },
+   "title": "Laos",
+   "evidence_top": 840,
+   "labels": [
+    {
+     "lon": 106.5,
+     "lat": 14.0,
+     "text": "French Indochina",
+     "size": 34,
+     "at": "@French Indochina"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "about *¼*",
+     "at": "@quarter",
+     "y": 330,
+     "size": 150,
+     "color": "#E8875B"
+    },
+    {
+     "kind": "note",
+     "text": "of the colony's budget · early 1900s",
+     "at": "@quarter+0.5",
+     "y": 510,
+     "size": 34
+    }
+   ],
+   "lines": [
+    {
+     "en": "Laos was once part of French Indochina, where opium supplied about a quarter of the colony's budget in the early 1900s.",
+     "my": "လာအိုဟာ တစ်ချိန်က ပြင်သစ် အင်ဒိုချိုင်းနားရဲ့ အစိတ်အပိုင်း ဖြစ်ခဲ့ပြီး ၂၀ ရာစု အစောပိုင်းမှာ ကိုလိုနီ ဘတ်ဂျက်ရဲ့ လေးပုံ တစ်ပုံလောက်ကို ဘိန်းက ရှာပေးခဲ့ပါတယ်။",
+     "my_split": "လာအိုဟာ တစ်ချိန်က | ပြင်သစ် အင်ဒိုချိုင်းနားရဲ့ | အစိတ်အပိုင်း ဖြစ်ခဲ့ပြီး | ၂၀ ရာစု အစောပိုင်းမှာ | ကိုလိုနီ ဘတ်ဂျက်ရဲ့ | လေးပုံ တစ်ပုံလောက်ကို | ဘိန်းက ရှာပေးခဲ့ပါတယ်။",
+     "say": "Laos was once part of French Indochina, where opium supplied about a quarter of the colony's budget in the early nineteen hundreds.",
+     "evidence": "ESTABLISHED",
+     "source": "Bulletin de la Société des Études Indochinoises (budgets, 1902–05)"
+    }
+   ]
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/16-golden-triangle/images/c_sez.jpg",
+     "size": "auto 100%",
+     "pos": "60% 50%",
+     "caption": "Golden Triangle Special Economic Zone, Laos · 2019 · Photo: Slleong / CC0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/16-golden-triangle/images/c_kapok.jpg",
+     "at": "@#0+1.5",
+     "size": "auto 100%",
+     "caption": "Kapok Star Hotel, Golden Triangle SEZ, Laos · 2024 · Photo: Millethills / CC0 (Wikimedia Commons)"
+    },
+    {
+     "src": "/home/user/Education-video/output/16-golden-triangle/_redacted/c_signs.jpg",
+     "at": "@#0+3",
+     "size": "auto 100%",
+     "caption": "Street signs, Golden Triangle SEZ, Laos · 2019 · Photo: Slleong / CC0 (Wikimedia Commons)"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "leased to a Hong Kong-registered company",
+     "at": "@leased",
+     "y": 250,
+     "size": 32,
+     "w": 960,
+     "out": "@sanctioned"
+    },
+    {
+     "kind": "chip",
+     "text": "2018 · sanctioned by the US Treasury · alleged drug, human and wildlife trafficking",
+     "at": "@sanctioned",
+     "y": 250,
+     "size": 32,
+     "w": 960
+    },
+    {
+     "kind": "chip",
+     "text": "the company rejected the allegations",
+     "at": "@rejected",
+     "y": 360,
+     "size": 32,
+     "w": 960
+    }
+   ],
+   "lines": [
+    {
+     "en": "Today, a casino zone on its riverbank is leased to a Hong Kong-registered company. In 2018, the US Treasury sanctioned it over alleged drug, human and wildlife trafficking. The company has rejected the allegations.",
+     "my": "ဒီနေ့ သူ့ မြစ်ကမ်းပေါ်က ကာစီနို ဇုန် တစ်ခုကို ဟောင်ကောင်မှာ မှတ်ပုံတင်ထားတဲ့ ကုမ္ပဏီ တစ်ခုကို ငှားရမ်းထားပါတယ်။ အဲဒီ ကုမ္ပဏီကို အမေရိကန် ဘဏ္ဍာရေး ဌာနက ၂၀၁၈ မှာ မူးယစ်ဆေး၊ လူကုန်ကူးမှုနဲ့ တောရိုင်းတိရစ္ဆာန် ကုန်ကူးမှု စွပ်စွဲချက်တွေနဲ့ ပိတ်ဆို့ အရေးယူခဲ့ပါတယ်။ ကုမ္ပဏီကတော့ စွပ်စွဲချက်တွေကို ငြင်းပယ်ခဲ့ပါတယ်။",
+     "my_split": "ဒီနေ့ သူ့ မြစ်ကမ်းပေါ်က | ကာစီနို ဇုန် တစ်ခုကို | ဟောင်ကောင်မှာ | မှတ်ပုံတင်ထားတဲ့ | ကုမ္ပဏီ တစ်ခုကို | ငှားရမ်းထားပါတယ်။ | အဲဒီ ကုမ္ပဏီကို | အမေရိကန် ဘဏ္ဍာရေး ဌာနက | ၂၀၁၈ မှာ | မူးယစ်ဆေး၊ လူကုန်ကူးမှုနဲ့ | တောရိုင်းတိရစ္ဆာန် ကုန်ကူးမှု | စွပ်စွဲချက်တွေနဲ့ | ပိတ်ဆို့ အရေးယူခဲ့ပါတယ်။ | ကုမ္ပဏီကတော့ | စွပ်စွဲချက်တွေကို | ငြင်းပယ်ခဲ့ပါတယ်။",
+     "say": "Today, a casino zone on its riverbank is leased to a Hong Kong-registered company. In twenty eighteen, the U.S. Treasury sanctioned it over alleged drug, human and wildlife trafficking. The company has rejected the allegations.",
+     "evidence": "ATTRIBUTED",
+     "source": "US Treasury press release sm0272, 30 Jan 2018 · RFA, 5 Feb 2018"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "highlight": {
+    "Shan": "#E8875B"
+   },
+   "labels": [
+    "Shan"
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "Myanmar",
+     "at": 0.1,
+     "y": 200,
+     "size": 84
+    },
+    {
+     "kind": "chip",
+     "text": "fighting spread after the 2021 military takeover",
+     "at": "@fighting",
+     "y": 320,
+     "size": 34
+    },
+    {
+     "kind": "chip",
+     "text": "58,100 ha · the most in 20+ years (2026)",
+     "at": "@largest area",
+     "y": 390,
+     "size": 34
+    }
+   ],
+   "lines": [
+    {
+     "en": "In Myanmar, where fighting has spread since the military seized power in 2021, the UN found the largest area of poppy in more than twenty years in 2026.",
+     "my": "၂၀၂၁ မှာ စစ်တပ်က အာဏာသိမ်းပြီးနောက် တိုက်ပွဲတွေ ပြန့်ပွားလာတဲ့ မြန်မာမှာတော့ ၂၀၂၆ မှာ နှစ် နှစ်ဆယ်ကျော်အတွင်း အကျယ်ဆုံး ဘိန်းစိုက်မြေကို ကုလသမဂ္ဂက တွေ့ရှိခဲ့ပါတယ်။",
+     "my_split": "၂၀၂၁ မှာ | စစ်တပ်က အာဏာသိမ်းပြီးနောက် | တိုက်ပွဲတွေ ပြန့်ပွားလာတဲ့ | မြန်မာမှာတော့ | ၂၀၂၆ မှာ | နှစ် နှစ်ဆယ်ကျော်အတွင်း | အကျယ်ဆုံး ဘိန်းစိုက်မြေကို | ကုလသမဂ္ဂက | တွေ့ရှိခဲ့ပါတယ်။",
+     "say": "In Myanmar, where fighting has spread since the military seized power in twenty twenty-one, the U.N. found the largest area of poppy in more than twenty years in twenty twenty-six.",
+     "evidence": "ESTIMATE",
+     "source": "Data: UNODC Myanmar Opium Survey 2026"
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    97.5,
+    18.5,
+    103.5,
+    24.5
+   ],
+   "labels": false,
+   "highlight": {
+    "Shan": "#3FB8AF"
+   },
+   "country_hl": {
+    "China": "#7D8796",
+    "Laos": "#A991F2",
+    "Thailand": "#E58FB0"
+   },
+   "rivers": [
+    "Mekong"
+   ],
+   "markers": [
+    {
+     "lon": 100.083,
+     "lat": 20.354,
+     "name": "Golden Triangle",
+     "color": "gold",
+     "at": 0.3
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "China · 5 Oct 2011",
+     "at": "@In twenty eleven",
+     "y": 200,
+     "size": 76
+    },
+    {
+     "kind": "chip",
+     "text": "13 Chinese sailors killed",
+     "at": "@thirteen",
+     "y": 320,
+     "size": 40
+    },
+    {
+     "kind": "chip",
+     "text": "since Dec 2011: joint patrols · China · Laos · Myanmar · Thailand",
+     "at": "@Since then",
+     "y": 400,
+     "size": 32,
+     "w": 960
+    }
+   ],
+   "lines": [
+    {
+     "en": "And China has a stake. In 2011, thirteen Chinese sailors were killed on this river. Since then, four countries have patrolled it together.",
+     "my": "တရုတ်မှာလည်း အကျိုးစီးပွား ရှိပါတယ်။ ၂၀၁၁ မှာ ဒီ မြစ်ပေါ်မှာ တရုတ် သင်္ဘောသား ၁၃ ဦး အသတ်ခံခဲ့ရပါတယ်။ အဲဒီကတည်းက နိုင်ငံ လေးနိုင်ငံက မြစ်ကို ပူးတွဲ ကင်းလှည့်လာကြပါတယ်။",
+     "my_split": "တရုတ်မှာလည်း | အကျိုးစီးပွား ရှိပါတယ်။ | ၂၀၁၁ မှာ | ဒီ မြစ်ပေါ်မှာ | တရုတ် သင်္ဘောသား ၁၃ ဦး | အသတ်ခံခဲ့ရပါတယ်။ | အဲဒီကတည်းက | နိုင်ငံ လေးနိုင်ငံက | မြစ်ကို ပူးတွဲ | ကင်းလှည့်လာကြပါတယ်။",
+     "say": "And China has a stake. In twenty eleven, thirteen Chinese sailors were killed on this river. Since then, four countries have patrolled it together.",
+     "evidence": "ESTABLISHED",
+     "source": "Reuters · Bangkok Post (Oct–Dec 2011)",
+     "music_out": true
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Can one country *fix* it?",
+     "small": "Thailand · Laos · Myanmar · China · Full story on RBS",
+     "size": 96
+    }
+   ],
+   "lines": [
+    {
+     "en": "One river, four governments, one trade. Can any one country fix it alone? Full story on RBS.",
+     "my": "မြစ် တစ်စင်း၊ အစိုးရ လေးရပ်၊ ကုန်သွယ်မှု တစ်ခု။ ဘယ်နိုင်ငံမဆို တစ်နိုင်ငံတည်း ဖြေရှင်းနိုင်ပါ့မလား။ ဇာတ်လမ်း အပြည့်အစုံကို RBS မှာ ကြည့်ပါ။",
+     "my_split": "မြစ် တစ်စင်း၊ | အစိုးရ လေးရပ်၊ | ကုန်သွယ်မှု တစ်ခု။ | ဘယ်နိုင်ငံမဆို | တစ်နိုင်ငံတည်း | ဖြေရှင်းနိုင်ပါ့မလား။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။",
+     "pause": 0.3,
+     "say": "One river, four governments, one trade. Can any one country fix it alone? Full story on R B S."
+    }
+   ],
+   "evidence_top": 1000
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-golden-name",
+   "title": "Why Is It Called the Golden Triangle?",
+   "hook": "Named after *gold*?",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "caption": "Why is a drug region called the Golden Triangle? The popular answer is gold. The real story is a Cold War name. #GoldenTriangle #History #Myanmar",
+   "hashtags": [
+    "#GoldenTriangle",
+    "#Myanmar",
+    "#Documentary",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Golden Triangle"
+  },
+  {
+   "id": "short-cold-war",
+   "title": "How the Cold War Changed Myanmar's Borderlands",
+   "hook": "A *secret* war",
+   "scenes": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "caption": "In 1950 a defeated Chinese army crossed into Myanmar's hills, supplied in secret by the CIA. What happened next? #ColdWar #History #Myanmar",
+   "hashtags": [
+    "#GoldenTriangle",
+    "#Myanmar",
+    "#Documentary",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Golden Triangle"
+  },
+  {
+   "id": "short-three-countries",
+   "title": "Three Countries, One Complicated Border",
+   "hook": "*3* countries · 1 river",
+   "scenes": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "caption": "Myanmar, Laos and Thailand meet on one river bend. They took very different paths. #GoldenTriangle #Mekong #Myanmar",
+   "hashtags": [
+    "#GoldenTriangle",
+    "#Myanmar",
+    "#Documentary",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Golden Triangle"
+  }
+ ],
+ "sources": [
+  "Every claim and its source: episodes/16-golden-triangle/FACTCHECK.md (SH1-SH3) and RESEARCH.md.",
+  "Photos: Wikimedia Commons, each with its author and licence (episodes/16-golden-triangle/images/credits.json)."
+ ],
+ "upload": {
+  "titles": [
+   "The Golden Triangle: three Shorts"
+  ],
+  "description": "Three standalone Shorts. See the Shorts section for each caption.",
+  "footer": "Narration: AI voice. Music: original. Photos: Wikimedia Commons, each with its author and licence. Drawings: RBS.",
+  "tags": [
+   "Golden Triangle",
+   "Myanmar",
+   "Laos",
+   "Thailand",
+   "Mekong",
+   "opium",
+   "Cold War",
+   "documentary"
+  ],
+  "hashtags": [
+   "#GoldenTriangle",
+   "#Myanmar",
+   "#Documentary"
+  ]
+ }
+}

@@ -1,0 +1,6 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 300' width='240' height='300'>
+<path d='M20 110 Q120 -30 220 110 Q195 92 170 110 Q145 92 120 110 Q95 92 70 110 Q45 92 20 110Z' fill='#F3EFE6' stroke='#0E1218' stroke-width='5'/>
+<path d='M24 110 L108 222 M70 110 L112 222 M120 110 L120 222 M170 110 L128 222 M216 110 L132 222' stroke='#F3EFE6' stroke-width='3'/>
+<rect x='92' y='220' width='56' height='48' rx='6' fill='#b09a74' stroke='#0E1218' stroke-width='5'/>
+<path d='M92 244 H148' stroke='#0E1218' stroke-width='3'/>
+</svg>

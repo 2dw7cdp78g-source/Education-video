@@ -302,6 +302,10 @@ def page(orient, body, source="", hook="", brand=True, bg=None, seed=0, shade=No
         if bg.get("fit"):  # photo shape far from the frame: show all of it, with a blurred copy filling the sides
             parts.append(f"<div class='bgfill' style=\"background-image:url('file://{src}')\"></div>"
                          f"<div class='bgimg bgfit' style=\"background-image:url('file://{src}');--kx:{kx / 3:.1f}%;--ky:{ky / 3:.1f}%\"></div>")
+        elif isinstance(bg.get("pan"), list):  # explicit pan (G7): ["0% 50%", "100% 50%"], optional size ("auto 112%")
+            a, b = (str(x).split()[0].rstrip("%") for x in bg["pan"])
+            size = f"background-size:{bg['size']};" if bg.get("size") else ""
+            parts.append(f"<div class='bgimg bgpan' style=\"background-image:url('file://{src}');{size}--pa:{a}%;--pb:{b}%\"></div>")
         elif bg.get("pan"):  # wide photo in a tall frame: pan across the whole view
             a, b = (0, 100) if rnd.random() < .5 else (100, 0)
             parts.append(f"<div class='bgimg bgpan' style=\"background-image:url('file://{src}');--pa:{a}%;--pb:{b}%\"></div>")
@@ -427,7 +431,20 @@ def map_svg(scene, w, h, focus=None):
             x, y = P(lo, la)
             on = name in hl
             out.append(f"<text x='{x:.0f}' y='{y:.0f}' fill='{'#fff' if on else '#b7c2cc'}' font-size='{fs*(1.12 if on else 1):.0f}' font-weight='{700 if on else 600}' text-anchor='middle' paint-order='stroke' stroke='rgba(14,20,27,.7)' stroke-width='4'>{e(name)}</text>")
+    if scene.get("rivers"):   # named rivers (G3): pipeline/data/rivers.geojson (Natural Earth), thin pale cyan
+        out.append(_rivers_svg(scene["rivers"], P, scene.get("river_color")))
+    for ar in scene.get("areas") or []:   # "approximate, not a boundary" halos (G3)
+        x, y = P(*ar["center"])
+        rr = ar.get("r_km", 40) / 111.0 * s
+        col = COLORS.get(ar.get("color", "gold"), ar.get("color", COLORS["gold"]))
+        out.append(f"<g style='{_at_style(ar)}'><circle cx='{x:.0f}' cy='{y:.0f}' r='{rr:.0f}' fill='{col}' fill-opacity='.22' stroke='{col}' "
+                   f"stroke-width='3' stroke-dasharray='10 8'/>"
+                   + (f"<text x='{x:.0f}' y='{y - rr - 10:.0f}' fill='#fff' font-size='{ar.get('size', 26)}' font-weight='800' text-anchor='middle' "
+                      f"paint-order='stroke' stroke='#0e141b' stroke-width='6'>{e(ar['label'])}</text>" if ar.get("label") else "") + "</g>")
     for ri, r in enumerate(scene.get("routes", [])):
+        if "at" in r:   # cue-timed route (G3): draws on at "at", optional arrowhead, dashed ("dash") and travelling dot
+            out.append(_route_timed(r, ri, P))
+            continue
         (x1, y1), (x2, y2) = P(*r["from"]), P(*r["to"])
         mx, my = (x1 + x2) / 2, (y1 + y2) / 2 - abs(x2 - x1) * r.get("bend", .35)
         L = sum(math.dist(_q(x1, y1, mx, my, x2, y2, i / 40), _q(x1, y1, mx, my, x2, y2, (i + 1) / 40)) for i in range(40))
@@ -441,14 +458,78 @@ def map_svg(scene, w, h, focus=None):
     for m in scene.get("markers", []):
         x, y = P(m["lon"], m["lat"])
         col = COLORS.get(m.get("color", "gold"), m.get("color"))
+        if "at" in m or m.get("icon"):   # cue-timed marker, optional small icon beside it (G3)
+            out.append(f"<g style='{_at_style(m)}'>")
         r = m.get("r") or min(13, max(9, s * 0.14))
         out.append(f"<circle class='ring' cx='{x:.0f}' cy='{y:.0f}' r='{r:.0f}' fill='none' stroke='{col}' stroke-width='3'/>")
         out.append(f"<circle cx='{x:.0f}' cy='{y:.0f}' r='{r:.0f}' fill='{col}' stroke='#0e141b' stroke-width='4'/>")
         dx = m.get("dx", 1)
         if m.get("name"):
           out.append(f"<text x='{x + dx*min(24, max(18, s*0.25)):.0f}' y='{y + 9:.0f}' fill='#fff' font-size='{min(38, max(22, s*0.34)):.0f}' font-weight='800' text-anchor='{'start' if dx > 0 else 'end'}' paint-order='stroke' stroke='#0e141b' stroke-width='6'>{e(m['name'])}</text>")
+        if "at" in m or m.get("icon"):
+            if m.get("icon"):
+                iw = m.get("icon_w", 150)
+                out.append(f"<image href='file://{m['icon']}' x='{x - iw / 2 + m.get('icon_dx', 0):.0f}' y='{y + m.get('icon_dy', 24):.0f}' width='{iw}' height='{iw * .6:.0f}'/>")
+            out.append("</g>")
+    if any("at" in x for x in scene.get("markers", []) + scene.get("routes", []) + (scene.get("areas") or [])):
+        out.append("<style>@keyframes mkin { from { opacity:0; transform:scale(.3); } } @keyframes rdraw { from { stroke-dashoffset:1; } } "
+                   "@keyframes rshow { from { opacity:0; } } @keyframes mkout { to { opacity:0; } }</style>")
     out.append("</svg>")
     return "".join(out)
+
+
+_RIVERS = None
+
+
+def _rivers_svg(names, P, color=None):
+    """Named rivers from pipeline/data/rivers.geojson (Natural Earth, public domain): Mekong, Salween, Irrawaddy."""
+    global _RIVERS
+    if _RIVERS is None:
+        _RIVERS = {f["properties"]["name"]: f["geometry"]["coordinates"] for f in json.load(open(HERE / "data" / "rivers.geojson"))["features"]}
+    col = color or COLORS.get("river", "#8FD8FF")
+    d = "".join("M" + "L".join("%.1f,%.1f" % P(*c) for c in line) for n in names for line in _RIVERS.get(n, []))
+    return (f"<path d='{d}' fill='none' stroke='#0e141b' stroke-opacity='.55' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'/>"
+            f"<path d='{d}' fill='none' stroke='{col}' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round' opacity='.95'/>")
+
+
+def _at_style(o):
+    """Inline animation for a map element that appears at o["at"] (seconds from the scene start, cues resolved)."""
+    if "at" not in o:
+        return ""
+    out = f", mkout .4s ease {float(o['out']) - CTX.get('t0', 0):.3f}s forwards" if o.get("out") is not None else ""
+    return (f"animation:mkin .55s cubic-bezier(.2,.9,.3,1.4) {float(o['at']) - CTX.get('t0', 0):.3f}s both{out};"
+            "transform-box:fill-box;transform-origin:center")
+
+
+def _route_timed(r, ri, P):
+    """A route that draws on at r["at"] (G3): solid or dashed (r["dash"]), with an arrowhead (r["arrow"]) and the
+    travelling dot (r["travel"], default on)."""
+    (x1, y1), (x2, y2) = P(*r["from"]), P(*r["to"])
+    mx, my = (x1 + x2) / 2, (y1 + y2) / 2 - abs(x2 - x1) * r.get("bend", .35)
+    L = sum(math.dist(_q(x1, y1, mx, my, x2, y2, i / 40), _q(x1, y1, mx, my, x2, y2, (i + 1) / 40)) for i in range(40))
+    d = f"M{x1:.0f},{y1:.0f} Q{mx:.0f},{my:.0f} {x2:.0f},{y2:.0f}"
+    rc = COLORS.get(r.get("color", "gold"), r.get("color", COLORS["gold"]))
+    a = float(r["at"]) - CTX.get("t0", 0)
+    dur = r.get("dur", 1.2)
+    w = r.get("width", 6)
+    o = [f"<defs><mask id='rm{ri}' maskUnits='userSpaceOnUse'><path d='{d}' fill='none' stroke='#fff' stroke-width='{w * 4}' "
+         f"stroke-linecap='round' pathLength='1' stroke-dasharray='1' style='animation:rdraw {dur}s cubic-bezier(.5,0,.3,1) {a:.3f}s both'/></mask></defs>",
+         f"<path d='{d}' fill='none' stroke='#0e141b' stroke-opacity='.6' stroke-width='{w + 5}' stroke-linecap='round' mask='url(#rm{ri})'/>",
+         f"<path d='{d}' fill='none' stroke='{rc}' stroke-width='{w}' stroke-linecap='round' mask='url(#rm{ri})'"
+         + (" stroke-dasharray='16 12'" if r.get("dash") else "") + "/>"]
+    if r.get("arrow", True):
+        tx, ty = x2 - mx, y2 - my
+        n = math.hypot(tx, ty) or 1
+        ux, uy = tx / n, ty / n
+        hs = w * 3.2
+        pts = [(x2 + ux * hs * .4, y2 + uy * hs * .4), (x2 - ux * hs + uy * hs * .7, y2 - uy * hs - ux * hs * .7),
+               (x2 - ux * hs - uy * hs * .7, y2 - uy * hs + ux * hs * .7)]
+        o.append(f"<polygon points='{' '.join(f'{px:.1f},{py:.1f}' for px, py in pts)}' fill='{rc}' stroke='#0e141b' stroke-width='2' "
+                 f"style='animation:rshow .25s ease-out {a + dur * .9:.3f}s both'/>")
+    if r.get("travel", True):
+        o.append(f"<path d='{d}' fill='none' stroke='#fff' stroke-width='{w + 8}' stroke-linecap='round' stroke-dasharray='1 {L + 40:.0f}' "
+                 f"style='--L:{L:.0f};animation:travel 3s cubic-bezier(.5,0,.5,1) {a + dur:.3f}s infinite both'/>")
+    return "".join(o)
 
 
 def legend(items, v):
@@ -710,7 +791,7 @@ def world_svg(s, W, H):
     for i, a in enumerate(s.get("arcs", [])):
         (ax, ay), (bx, by) = P(*a["from"]), P(*a["to"])
         mx, my = (ax + bx) / 2, (ay + by) / 2 - abs(bx - ax) * .28 - 40
-        col = pal.get(a.get("color", "gold"), C["gold"])
+        col = pal.get(a.get("color", "gold"), a.get("color") if s.get("hex") else C["gold"])   # "hex": any CSS colour (G4)
         if "at" in a:   # timed arc: draws at "at" seconds from the scene start, in every segment (G6)
             st_ = f"animation:wdraw 1.6s cubic-bezier(.5,0,.3,1) {float(a['at']) - CTX.get('t0', 0):.3f}s both"
         else:
@@ -721,7 +802,7 @@ def world_svg(s, W, H):
     fs = 40 if W < H else 34
     for i, m in enumerate(s.get("markers", [])):
         x, y = P(m["lon"], m["lat"])
-        col = pal.get(m.get("color", "gold"), C["gold"])
+        col = pal.get(m.get("color", "gold"), m.get("color") if s.get("hex") else C["gold"])
         r = m.get("r", 11)
         dx = m.get("dx", 18)
         anchor = "end" if dx < 0 else "start"
@@ -743,6 +824,16 @@ def world_svg(s, W, H):
         if "at" in lb:
             st_ += f";animation:wmk .6s ease {float(lb['at']) - CTX.get('t0', 0):.3f}s both;transform-box:fill-box;transform-origin:center"
         marks.append(f"<text x='{x:.1f}' y='{y:.1f}' text-anchor='middle' class='wlab' style='{st_}'>{e(lb['text'])}</text>")
+    for st in s.get("stamps") or []:   # small chips on the map, e.g. "opium monopoly" (G4)
+        x, y = P(st["lon"], st["lat"])
+        fs_ = st.get("size", 24)
+        w_ = len(st["text"]) * fs_ * .56 + 28
+        sst = (f"animation:wmk .6s cubic-bezier(.2,.9,.3,1.4) {float(st.get('at', .5)) - CTX.get('t0', 0):.3f}s both;"
+               "transform-box:fill-box;transform-origin:center")
+        marks.append(f"<g style='{sst}'><rect x='{x - w_ / 2:.1f}' y='{y - fs_ * .9:.1f}' width='{w_:.1f}' height='{fs_ * 1.5:.1f}' rx='{fs_ * .5:.0f}' "
+                     f"fill='rgba(14,18,24,.88)' stroke='{pal.get(st.get('color', 'gold'), st.get('color', C['gold']))}' stroke-width='2.5'/>"
+                     f"<text x='{x:.1f}' y='{y + fs_ * .28:.1f}' text-anchor='middle' style='font-family:Fredoka,Inter,sans-serif;font-weight:700;"
+                     f"font-size:{fs_}px;fill:#fff'>{e(st['text'])}</text></g>")
     return (f"<svg viewBox='0 0 {W} {H}' width='{W}' height='{H}' xmlns='http://www.w3.org/2000/svg'>"
             f"<style>.wlab{{font-family:Lilita,InterDisplay,Inter,sans-serif;font-size:{fs}px;fill:#fff;paint-order:stroke;"
             f"stroke:#0b1520;stroke-width:9px;stroke-linejoin:round}}</style>"
@@ -807,10 +898,64 @@ def scene_image(s, v, state):
 
 
 def scene_endcard(s, v, state):
+    if s.get("slots") and not v:   # G14: empty framed areas for YouTube's end-screen elements (video, playlist)
+        return _endcard_slots(s)
     return f"""<div class='stage' style='display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center'>
       <div class='kicker'>{e(s.get('kicker', 'Watch the full story'))}</div>
       <h1 style='font-size:{96 if v else 108}px;margin-top:30px;max-width:1300px'>{e(s.get('title', ''))}</h1>
       <div style='margin-top:50px;font-size:{40 if v else 38}px;font-weight:800;color:#111;background:{COLORS['gold']};padding:18px 40px;border-radius:60px'>{e(s.get('cta', 'Full video on YouTube'))}</div></div>"""
+
+
+def _endcard_slots(s):
+    C = COLORS
+    title = "".join(f"<b>{e(w)}</b>" if i % 2 else e(w) for i, w in enumerate(s.get("title", "").split("*")))
+    sl = s.get("slots") if isinstance(s.get("slots"), dict) else {}
+    tag = s.get("tag")
+    tagh = ""
+    if tag:
+        import evidence as EV
+        tagh = f"<div class='ectag'>{EV.tag_html(tag['tag'])}<span>{e(tag.get('text', ''))}</span></div>"
+    return f"""<style>
+.ecl {{ position:absolute; left:110px; top:180px; width:820px; display:flex; flex-direction:column; gap:26px; }}
+.eck {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:30px; letter-spacing:.12em; text-transform:uppercase; color:{C['gold']}; }}
+.ect {{ font-family:Lilita,Fredoka,MM,sans-serif; font-size:96px; line-height:1.02; color:#fff; text-shadow:0 6px 30px rgba(0,0,0,.6); }}
+.ect b {{ font-weight:400; color:{C['gold']}; }}
+.ecc {{ align-self:flex-start; font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:34px; color:#111; background:{C['gold']};
+  padding:14px 34px; border-radius:60px; }}
+.ectag {{ display:flex; align-items:center; gap:14px; font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:28px; color:#e8ece9; }}
+.ectag .evtag {{ display:inline-flex; align-items:center; gap:10px; background:var(--c); color:var(--k); font-family:Inter,sans-serif; font-weight:800;
+  font-size:24px; letter-spacing:.07em; padding:8px 16px 8px 12px; border-radius:40px; }}
+.ectag .evtag i {{ width:10px; height:10px; border-radius:50%; background:var(--k); }}
+.ecs {{ position:absolute; border:4px dashed rgba(255,255,255,.55); border-radius:18px; background:rgba(255,255,255,.04); display:flex; align-items:flex-end;
+  padding:14px 20px; font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:26px; color:rgba(255,255,255,.75); }}
+.ecs b {{ color:{C['gold']}; font-weight:700; margin-right:10px; }}
+.go .ecl > * {{ animation:sfu2 .7s cubic-bezier(.2,.8,.2,1) both; }} .go .ecl > *:nth-child(2) {{ animation-delay:.12s; }}
+.go .ecl > *:nth-child(3) {{ animation-delay:.24s; }} .go .ecl > *:nth-child(4) {{ animation-delay:.36s; }}
+.go .ecs {{ animation:sfu2 .7s .4s cubic-bezier(.2,.8,.2,1) both; }}
+@keyframes sfu2 {{ from {{ opacity:0; transform:translateY(26px); }} }}
+</style><div class='{"go" if CTX.get("enter") else ""}'><div class='ecl'><div class='eck'>{e(s.get('kicker', ''))}</div><div class='ect'>{title}</div>
+{tagh}<div class='ecc'>{e(s.get('cta', ''))}</div></div>
+<div class='ecs' style='left:1100px;top:170px;width:700px;height:394px'><span><b>▶</b>{e(sl.get('video', 'Next video'))}</span></div>
+<div class='ecs' style='left:1100px;top:590px;width:700px;height:130px'><span><b>☰</b>{e(sl.get('playlist', 'Playlist'))}</span></div></div>"""
+
+
+def _blocks_html(b, v):
+    """G16: unscaled schematic blocks, e.g. a small 'formal economy' beside a much larger 'methamphetamine business'."""
+    C = COLORS
+    cells = []
+    for i, k in enumerate(b["blocks"]):
+        w, h = k.get("w", 160), k.get("h", 120)
+        col = C.get(k.get("color", "grey"), k.get("color", "#8C98A4"))
+        cells.append(f"<div class='sblk fu' style='--d:{.3 + i * .6:.2f}s'><div style='width:{w}px;height:{h}px;background:{col};border-radius:10px;"
+                     f"box-shadow:0 14px 40px rgba(0,0,0,.45), inset 0 0 0 3px rgba(255,255,255,.18)'></div>"
+                     f"<div class='sblkl'>{e(k['label'])}</div></div>")
+    note = f"<div class='sblkn fu' style='--d:{.4 + len(cells) * .6:.2f}s'>{e(b.get('note', 'schematic · not to scale'))}</div>"
+    return (f"<style>.sblks {{ display:flex; align-items:flex-end; gap:{40 if v else 60}px; margin-top:{24 if v else 30}px; }}"
+            f".sblk {{ display:flex; flex-direction:column; align-items:center; gap:12px; }}"
+            f".sblkl {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{30 if v else 30}px; color:#eef1f4; text-align:center; max-width:420px; "
+            f"text-shadow:0 3px 12px rgba(0,0,0,.85); line-height:1.15; }}"
+            f".sblkn {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{26 if v else 24}px; letter-spacing:.08em; text-transform:uppercase; "
+            f"color:{C['muted']}; margin-top:14px; }}</style><div class='sblks'>{''.join(cells)}</div>{note}")
 
 
 def scene_phone(s, v, state):
@@ -1344,6 +1489,38 @@ body {{ background: #0B1411 !important; }}
 """
 
 
+# Episode 16 (VISUALS §2.2, gap G1): "triangle" is a colour variant of "jade": ink blue-black (night river), the accent
+# key "gold" is GOLD #E9B949 (the place and the highlighted word, never money or drugs). Fixed meaning colours for maps,
+# bars and doodles: opium terracotta, meth silver, kmt blue, us white (dashed routes), state slate, armed khaki, river
+# cyan, jade green (scene 94 only), grey "the rest"; red only for "no" marks. Lilita/Fredoka replace Anton everywhere.
+THEMES["triangle"] = dict(THEMES["jade"])
+THEMES["triangle"]["colors"] = {
+    "bg": "#0E1218", "panel": "#171D26", "land": "#2a3340", "land_line": "#0E1218", "neighbour": "#151b24",
+    "neighbour_line": "#2a3340", "muted": "#c9d0d8", "gold": "#E9B949", "red": "#E5484D", "teal": "#3FB8AF",
+    "text": "#F3EFE6", "money": "#E9B949", "slate": "#8E9AAF", "grey": "#8C98A4", "ivory": "#F3EFE6", "white": "#F3EFE6",
+    "green": "#34C38F", "blue": "#5B8DEF", "opium": "#E8875B", "meth": "#C9D3DD", "kmt": "#5B8DEF", "us": "#F3EFE6",
+    "state": "#8E9AAF", "armed": "#B3A369", "river": "#8FD8FF", "jade": "#34C38F"}
+THEMES["triangle"]["shade"] = "14,18,24"
+THEMES["triangle"]["art"] = {"GOLD": "#E9B949", "NAVY": "#0E1218", "PANEL": "#171D26", "LAND": "#2a3340", "LINE": "#2a3340",
+                             "RED": "#E5484D"}
+_tri = THEMES["jade"]["css"]
+for _a, _b in (("#0B1411", "#0E1218"), ("11,20,17", "14,18,24"), ("52,195,143", "233,185,73"), ("#34C38F", "#E9B949"),
+               ("#12201a", "#161c26"), ("#101a16", "#10151d"), ("#17261f", "#1a2230"), ("242,181,46", "143,216,255")):
+    _tri = _tri.replace(_a, _b)
+THEMES["triangle"]["css"] = _tri + """
+/* Triangle: no Anton anywhere (bars, versus, terrain and reel titles use Lilita; labels Fredoka) */
+.bhd, .bval, .cbig, .vtl, .vh b, .vprog span, .snum, .rname, .rcount, .dcount, .glab2 b {{ font-family: Lilita, Fredoka, MM, sans-serif !important;
+  text-transform: none !important; letter-spacing: .005em !important; font-weight: 400 !important; }}
+.bkick {{ font-family: Fredoka, Inter, sans-serif !important; font-style: normal !important; font-weight: 700 !important; letter-spacing: .1em; text-transform: uppercase; font-size: 28px !important; }}
+.blab b, .slabel {{ font-family: Fredoka, Inter, MM, sans-serif !important; }}
+.vh i, .vtmy {{ display: none !important; }}
+.st-h, .st-n {{ font-family: Lilita, Fredoka, MM, sans-serif !important; text-transform: none !important; letter-spacing: .005em !important; }}
+.st-kick {{ font-family: Caveat, Fredoka, sans-serif !important; font-weight: 700 !important; text-transform: none !important; letter-spacing: 0 !important; font-size: 40px !important; }}
+.thead, .lin:not(.town) .lbox b {{ font-family: Lilita, Fredoka, sans-serif !important; text-transform: none !important; letter-spacing: .01em !important; }}
+.ovchip {{ background: rgba(14,18,24,.88) !important; }}
+.ovcap span {{ background: rgba(14,18,24,.84) !important; }}
+"""
+
 # ---------------------------------------------------------------- story: full-bleed photo, one beat per narration line
 def _swords(text, d0=0.0, step=0.07):
     """Kinetic words for story beats; *word* gets a yellow marker stroke that draws in."""
@@ -1356,7 +1533,7 @@ def _swords(text, d0=0.0, step=0.07):
             d = d0 + i * step
             inner = f"<span class='mk' style='--d:{d + .25:.2f}s'>{e(w)}</span>" if hl else e(w)
             span = f"<span class='w' style='--d:{d:.2f}s'>{inner}</span>"
-            if out and not w[0].isalnum() and w[0] not in "\"'(“$฿":
+            if out and not w[0].isalnum() and w[0] not in "\"'(“$฿·–—":   # a spaced dot or dash is its own word
                 out[-1] += span
             else:
                 out.append(span)
@@ -1490,6 +1667,10 @@ def _beat(b, v, go):
         many = " many" if len(cards) > 4 else ""
         body = f"{title}<div class='tree{many}'>{''.join(out)}</div>"
         t_end = .7
+    elif "blocks" in b:   # G16: a title and unscaled schematic blocks
+        title = f"<div class='sbig' style='font-size:{b.get('size', 84 if v else 96)}px'>{_swords(b['title'], .05)[0]}</div>" if b.get("title") else ""
+        body = title + _blocks_html(b, v)
+        t_end = .6 + len(b["blocks"]) * .6
     elif "quote" in b:
         words, t_end = _swords(b["quote"], .15, .05)
         body = (f"<div class='squote'><span class='qm'>“</span>{words}</div>"
@@ -1650,3 +1831,46 @@ def scene_story(s, v, state):
 @keyframes dpop {{ 0% {{ opacity:0; transform:scale(0); }} 70% {{ transform:scale(1.25); }} }}
 </style>"""
     return css_ + tag + f"<div class='story'>{_beat(beats[i], v, go)}</div>"
+
+
+# ---------------------------------------------------------------- board: the evidence board (episode 16, gap G5)
+BOARD_EXTRA = {"NO RELIABLE EVIDENCE": ("#8C98A4", "#0e1218"), "DOCUMENTED": ("#22c493", "#04231a")}
+
+
+def scene_board(s, v, state):
+    """Rows of evidence: s["rows"] = [{tag, text, at}] (tag: an evidence.TAGS word, "DOCUMENTED" or "NO RELIABLE EVIDENCE"),
+    s["focus"] = [{row, at}] re-glows a row; s["title"], s["kicker"]. A row is an empty "?" slot until its "at"."""
+    import evidence as EV
+    C = COLORS
+    t0 = float(CTX.get("t0", 0))
+    rows = []
+    for i, r in enumerate(s["rows"]):
+        word = str(r["tag"]).upper()
+        fill, ink = BOARD_EXTRA.get(word) or EV.TAGS[EV.parse_tag(word)[0]]
+        a = float(r.get("at", .3)) - t0
+        glow = "".join(f"<i class='bglow' style='--g:{float(f['at']) - t0:.3f}s'></i>" for f in s.get("focus", []) if f["row"] == i)
+        rows.append(f"<div class='brw'><div class='bq'>?</div><div class='bfull' style='--a:{a:.3f}s'>{glow}"
+                    f"<span class='bpill' style='background:{fill};color:{ink}'><i style='background:{ink}'></i>{e(word)}</span>"
+                    f"<span class='btx'>{e(r['text'])}</span></div></div>")
+    title = "".join(f"<b>{e(w)}</b>" if k % 2 else e(w) for k, w in enumerate(s.get("title", "").split("*")))
+    kick = f"<div class='bdk'>{e(s['kicker'])}</div>" if s.get("kicker") else ""
+    return f"""<style>
+.bdh {{ position:absolute; {'left:60px;right:60px;top:230px;text-align:center' if v else 'left:110px;top:110px'}; z-index:5; }}
+.bdk {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:{30 if v else 28}px; letter-spacing:.12em; text-transform:uppercase; color:{C['gold']}; }}
+.bdt {{ font-family:Lilita,Fredoka,MM,sans-serif; font-size:{80 if v else 72}px; line-height:1.02; color:#fff; text-shadow:0 6px 30px rgba(0,0,0,.6); }}
+.bdt b {{ font-weight:400; color:{C['gold']}; }}
+.bdr {{ position:absolute; {'left:50px;right:50px;top:520px' if v else 'left:110px;right:200px;top:300px'}; display:flex; flex-direction:column; gap:{26 if v else 22}px; }}
+.brw {{ position:relative; min-height:{170 if v else 118}px; border-radius:20px; background:rgba(255,255,255,.04); border:3px dashed rgba(255,255,255,.18); }}
+.bq {{ position:absolute; left:28px; top:50%; transform:translateY(-50%); font-family:Lilita,sans-serif; font-size:60px; color:rgba(255,255,255,.28); }}
+.bfull {{ position:absolute; inset:-3px; border-radius:20px; background:rgba({SHADE},.95); border:3px solid rgba(255,255,255,.16); display:flex;
+  {'flex-direction:column;align-items:flex-start;justify-content:center;gap:12px;padding:18px 26px' if v else 'align-items:center;gap:30px;padding:0 30px'};
+  box-shadow:0 18px 50px rgba(0,0,0,.45); opacity:0; animation:bdin .55s cubic-bezier(.2,.9,.3,1.2) var(--a) both; overflow:hidden; }}
+@keyframes bdin {{ from {{ opacity:0; transform:translateX(-40px); }} to {{ opacity:1; transform:none; }} }}
+.bpill {{ display:inline-flex; align-items:center; gap:10px; flex:none; font-family:Inter,sans-serif; font-weight:800; font-size:{30 if v else 28}px;
+  letter-spacing:.07em; padding:10px 20px 10px 16px; border-radius:40px; white-space:nowrap; position:relative; z-index:1; }}
+.bpill i {{ width:12px; height:12px; border-radius:50%; opacity:.85; }}
+.btx {{ font-family:Fredoka,Inter,MM,sans-serif; font-weight:700; font-size:{40 if v else 38}px; line-height:1.2; color:#fff; position:relative; z-index:1; }}
+.bglow {{ position:absolute; inset:0; border-radius:18px; box-shadow:inset 0 0 0 4px {C['gold']}; background:rgba(233,185,73,.10); opacity:0;
+  animation:bgl 1.6s ease-out var(--g) both; }}
+@keyframes bgl {{ 0% {{ opacity:0; }} 20% {{ opacity:1; }} 100% {{ opacity:.85; }} }}
+</style><div class='bdh'>{kick}<div class='bdt'>{title}</div></div><div class='bdr'>{''.join(rows)}</div>"""

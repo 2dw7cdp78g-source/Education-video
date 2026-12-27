@@ -733,7 +733,7 @@ def overlay_presenter(raw, out, pres, ss, fade_in, fade_out_at, dur, W, H, fast)
     Path(raw).unlink(missing_ok=True)
 
 
-CUE_KEYS = ("at", "out", "shrink_at", "split_at", "cam_t", "draw_at")
+CUE_KEYS = ("at", "out", "shrink_at", "split_at", "cam_t", "draw_at", "dim_at", "strike_at", "countries_at")
 
 
 def _cue_time(cue, lines):

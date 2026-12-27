@@ -620,7 +620,7 @@ the `hook` header.
 | 3 Thailand | `p_coffee` (crop) + chips "1958: opium smoking banned" and "very little poppy today (UN surveys)" | ESTABLISHED |
 | 4 Laos | world map: French Indochina, Laos outlined; "about ¼ of the budget" | ESTABLISHED |
 | 5 Laos today | `p_sez` → `p_kapok` → `p_signs`, 1.5 s each; card "2018 · sanctioned by the US Treasury · alleged drug, human and wildlife trafficking" on *sanctioned*, then "the company rejected the allegations" on *rejected*, **same size, both on screen together** | ATTRIBUTED |
-| 6 Myanmar | map U vertical: chip "fighting since the 2021 military takeover"; Shan State terracotta, "58,100 ha · the most in 20+ years (2026)", "Data: UNODC" | ESTIMATE |
+| 6 Myanmar | map U vertical: chip "fighting spread after the 2021 military takeover"; Shan State terracotta, "58,100 ha · the most in 20+ years (2026)", "Data: UNODC" | ESTIMATE |
 | 7 China | a flat river map with the Mekong coming down from China; date card "5 Oct 2011" (white, static); "13 Chinese sailors killed" (white, static, **no count-up, music out**); then "since Dec 2011: joint patrols · China · Laos · Myanmar · Thailand". **No boats, no victims, no executions** | ESTABLISHED |
 | 8 | question "Can one country *fix* it?" with four country chips (no flags) + end card | — |
 

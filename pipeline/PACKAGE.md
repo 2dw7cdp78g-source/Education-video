@@ -189,3 +189,42 @@ episode's vertical subtitle style (`subtitle_my_top`, `subtitle_my_pop: false`, 
               "text": "...", "evidence": "ESTABLISHED", "source": "GIA"}, {"layout": "end"}]},
 "photo_story": {"captioned": true, "items": [{"photo": "images/c_vase.jpg", "caption": "...", "credit": "..."}]}
 ```
+
+---
+
+## 7. Episode 16 additions (all opt-in; older episodes render byte-identical HTML)
+
+Built for `episodes/16-golden-triangle` (VISUALS §11 gaps). Nothing changes unless an episode uses the key.
+
+| Key | Where | What it does |
+|---|---|---|
+| `"theme": "triangle"` | episode | ink blue-black, gold accent `#E9B949`, meaning colours as names (`opium`, `meth`, `kmt`, `us`, `state`, `armed`, `river`, `jade`, `grey`); Lilita/Fredoka replace Anton in bars, versus, terrain titles and labels and stills |
+| `bg.pan: ["0% 50%", "100% 50%"]` | `view` | pans a wide photo between two positions over the scene (with `size`, e.g. `"auto 104%"`) |
+| overlay `kind: "black"` | overlays | cuts the frame to black from `at` (`fade` s); overlays listed after it sit on top |
+| overlay `kind: "img"`, `frame: false` | overlays | a bare picture or icon (SVG), no paper frame |
+| overlay `strike: true` (`strike_at`) | text/chip overlays | a red line drawn through the text |
+| `hex: true` | `world` | arcs and markers take any CSS colour, not only the five names |
+| `stamps: [{lon, lat, text, at, color, size}]` | `world` | small chips on the map (e.g. "opium monopoly") |
+| `rivers: ["Mekong", "Salween", "Irrawaddy"]`, `river_color` | `map` (and stills `map` slides) | named rivers from `pipeline/data/rivers.geojson` (Natural Earth, public domain) |
+| routes `at`, `arrow`, `dash`, `travel`, `dur`, `width` | `map` | a route that draws on at its cue, with an arrowhead; `travel: false` drops the moving dot |
+| markers `at`, `out`, `icon`, `icon_w`, `icon_dx`, `icon_dy` | `map` | a marker that pops in at its cue; an SVG icon beside it (e.g. a runway) |
+| `areas: [{center, r_km, color, label, at, out}]` | `map` | dashed "approximate, not a boundary" halos |
+| `"type": "board"`, `rows: [{tag, text, at}]`, `focus: [{row, at}]`, `title`, `kicker` | scene | the evidence board: rows fill in on their cue (`tag` = an evidence word, `DOCUMENTED` or `NO RELIABLE EVIDENCE`); a row without a time stays an empty "?" slot; `focus` re-glows a row |
+| `vs: false` with `left`/`right: {head, sub, text, quote, foot, text_size, strike: {text, at}}`, `topic`, `at`, `head_colors`, `card_h`, `card_top`, `badge: {text, at}`, `dim_at`, `question: {text, at}` | `versus` | two equal cards (stacked in 9:16), no VS badge and no tick or cross: two views, two charge sheets, one shared badge |
+| `countries: {name: colour}`, `countries_at`, `country_opacity`; `rivers: [{name, at, color, width}]`; `routes: [{coords, color, dash, at}]`; `areas`; `outline: {coords, at}` | `terrain` | country tints, rivers drawn on at their cue, routes, halos and a loose dashed outline, in the relief |
+| `tilt_safe_out: true`, `label_scale` | `terrain` | labels stand in a flat layer placed on the projected anchor every frame, so they stay visible when the camera tilts at high zoom (labels inside the 3D world sink into the map); `label_scale` multiplies every label's `k` |
+| `panels: [{title, at, note, bars: [...]}]` | `bars` | independent bar groups side by side (stacked in 9:16), each to its own scale |
+| `{"blocks": [{label, w, h, color}], "title", "note"}` | `story` beat | unscaled schematic blocks ("schematic · not to scale") |
+| stick prop `"k": "poppy"` (`capsule: true` for the seed head); accessories `"cap"`, `"pack"` | `stick` | botanical poppy doodle that grows in; peaked cap and backpack |
+| `ground: 704`, `paper: true` | `stick` | ground line at the figures' feet; the doodle world opens from and closes to cream paper |
+| `slots: {video, playlist}`, `tag: {tag, text}` | `endcard` (16:9) | empty frames for YouTube's end-screen elements, with an evidence tag on the left |
+| `icon: "triangle"`; `side: "right"` (thumbnail) | `key_art` / `thumbnail` variants | the gold triangle lockup above the title; a variant with the title right over a dark band; credit tiny bottom-left, bottom-right kept clear |
+
+New cue keys resolved by the build: `dim_at`, `strike_at`, `countries_at` (plus every nested `at`).
+
+```json
+{"type": "versus", "vs": false, "topic": "Arrested, but not for *drugs*", "at": [0.3, "@#1"],
+ "left": {"head": "Khun Sa (1934–2007)", "text": "Charge: *treason*", "strike": {"text": "drug trafficking", "at": "@not drug"}},
+ "right": {"head": "Lo Hsing Han (died 2013)", "text": "Charge: *insurrection*", "strike": {"text": "drugs", "at": "@not for drugs"}},
+ "dim_at": "@#2", "question": {"text": "Why *not* drugs?", "at": "@#2+0.2"}}
+```
