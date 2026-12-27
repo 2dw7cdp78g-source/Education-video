@@ -440,3 +440,292 @@ Fixes 1–8 are required to clear the ❌ rows. The rest are hedges for the ⚠�
 **FAIL** for now: 7 ❌ remain on the sheet. Once fixes 1–8 are applied, and the ⚠️ rows are used only with the hedges
 above, the sheet is fit for scripting. A full fact-check of `SCRIPT-DRAFT.md`, the Shorts, the carousel, the Burmese
 lines and the upload text is still required before production.
+
+---
+---
+
+# Script stage
+
+Fact-checking agent (`rbs-fact-check`) · 27 Dec 2026 · input: `SCRIPT-DRAFT.md` (27 Dec 2026) and `lines.py`, which is
+generated from it. I checked every narrated line in English and Burmese (95 documentary scenes and 27 Short lines),
+the 8 carousel slides, the FB post, the evidence tags and the on-screen claims in the visual notes.
+
+## Verdict: **FAIL** (script stage), with 2 ❌
+
+**111 claim rows: 96 ✅, 13 ⚠️, 2 ❌.**
+
+- **Both ❌ are in Chapter 5, at the reveal.**
+  - Scene 64 says the trade ran "with official permission". Lintner 2000, the reveal's own main source, says
+    "unofficial permission" and that the law "officially prohibited drug trafficking".
+  - Scene 65 says both men "had begun as" militia commanders. Khun Sa had his own armed band, and KMT training, before
+    1963.
+- **The fixes are small.** Both are one-line changes, and the reveal (scene 63) still holds as written.
+- **After the fixes:** apply the 15 exact replacements in "Script-stage fix list" below. If they go in word for word,
+  the script is a **PASS**. Re-check only the changed lines.
+- **Unchanged:** `lines.py` matches `SCRIPT-DRAFT.md` exactly (122 entries, no mismatch). I edited neither file.
+
+### How the claims were checked
+- **Re-read:** Research's local text of Lintner 2000, a working paper, not a book or thesis. I re-read it for every
+  Lintner line: scenes 33, 50, 53, 60, 63–65, 67, 70–71, 88 and 94, and Short 1 line 5.
+- **Read locally:** the cached Burma Library page with *Frontier*'s summary of Crisis Group, and cached Wikipedia text
+  (used only to find citations).
+- **Web search (summaries only):** the 2026 UNODC survey coverage, Crisis Group, Treasury and OFAC, RFA, the Thai
+  ban, Shan State's size, the 1959 abdications and the Burmese name spellings.
+- **Not reachable:** WebFetch could not reach thestar.com.my or ucanews.com. Following the network rule, I stopped
+  trying other hosts after that. No book or thesis PDF was opened. No personal data was sent.
+
+## 1. The 15 lines the Storytelling agent flagged
+
+| # | Line (scene) | Claim | Verdict | Independent source | Suggested fix |
+|---|---|---|---|---|---|
+| SC05 | 5 | "in the mountains around it, poppy fields are spreading again" | ⚠️ | "Spreading again" ✅: the area fell in 2024 (45,200 ha), then rose in 2025 (53,100) and 2026 (58,100, +9%). Coverage of the 2026 survey reports eastern Shan State, which includes the tripoint, up 20% and northern Shan up 48% (search). But "around it" puts the poppy around a casino on the Lao bank. | Fix 3: "in the hills nearby". |
+| SC13 | 13 | Shan State is "Myanmar's largest state" | ✅ | snl.no (*Store norske leksikon*): 155,801 km², "the largest state in Myanmar"; other reference works rank it 1st of 14 states and regions, about a quarter of the country (search) | — |
+| SC41 | 41 | "Some of America's allies in the region traded opium. That much is documented." | ✅ | The allies' own words: Gen. Duan Xiwen (*Weekend Telegraph*, 10 Mar 1967; Lintner fn 27, re-read). Gen. Ouane Rattikone of the US-backed Royal Lao Army seized the 1967 convoy's opium (McCoy pp.322–329; Gibson ch.21; W-KS citing Lintner 2007). | — |
+| SC49 | 49 | Nixon announced his China visit "that same month" (July 1971) | ✅ | Nixon's broadcast of 15 July 1971 (US Office of the Historian, "Rapprochement with China"); the name dates to July 1971 (G04). The link stays implicit; scene 48 attributes the motive to Lintner. | — |
+| SC53 | 53 | First battles in 1959, "the same year the Shan princes gave up their powers" | ✅ | *The Irrawaddy*: the saophas gave up their hereditary rights at a ceremony in Taunggyi on **29 April 1959**, with Ne Win present. Hsipaw and Yawnghwe abdication records give 1959 (search). Lintner 2000 p.8 (re-read): "renounced all their powers at a grand ceremony in Taunggyi". | — (if a day is shown: 29 April 1959) |
+| SC65 | 65 | "Both men had begun as commanders of these government militias. The opium alone, it seems, was not the problem." (OPINION) | ❌ (1st sentence) | Lintner 2000 p.10 (re-read): Lo was "chief of Kokang KKY" and Khun Sa "headed the KKY unit in Loi Maw" ✅. But Khun Sa "formed his first independent band of young men when he was sixteen" and had KMT training in the early 1950s; in 1963 he "re-formed his army" into a KKY unit (W-KS, citing Lintner 2007, and NYT obituary). So he did not *begin* as a militia commander. The OPINION sentence is well grounded: Lintner says Lo traded opium "with the government's unofficial permission" and was sentenced for "insurrection against the state". It is ambiguous, though ("not the problem" for whom?). | Fix 2: "Both men had commanded these government militias. For the government, it seems, the opium itself was not the problem." |
+| SC67 | 67 | According to Lintner, refinery owners from Bangkok, Hong Kong and Taiwan paid Khun Sa's army for protection | ⚠️ | **Not in Lintner 2000** (re-read). The only text is an uncited sentence in W-KS. The following sentence there cites Lintner 1999 pp.313–314, which could not be read. A search found no independent source; search tools flag it as a mirror-only claim. So "According to Lintner" cannot be confirmed. | Fix 6: replace it with what Lintner 2000 pp.10–11 does say, or cut (it is already the first optional cut). |
+| SC71 | 71 | "In such remote, underdeveloped hills, he wrote, that inevitably meant opium production." | ✅ | Lintner 2000 p.17 (re-read), verbatim: "which, in Burma's remote and underdeveloped hill areas inevitably meant opium production". Attributed, so it is a fair paraphrase. | — (see SC70 in section 2 for the line before it) |
+| SC76 | 76 | ICG 2019: the meth business "dwarfs the area's formal economy" (in quotation marks) | ⚠️ | The substance ✅: Crisis Group's own report page says meth has grown to outweigh Shan State's legal economy (search). But the exact words "dwarfs the area's formal economy" are ***Frontier*'s** summary sentence (Burma Library node 105376, read locally), and its subject is "illicit drug production", not ICG's text. The report itself could not be opened. | Fix 8: paraphrase, with no quotation marks; change the card title. |
+| SC88 | 88 | Most profit went to armed groups, traders and financiers; farmers "earned little" | ✅ (ATTRIBUTED) | Lintner 2000 p.10 (re-read): farmers "earned a pittance", paid "taxes" to rebels and bribes, while merchants lived as "respectable, local businessmen". Coverage of the UNODC 2026 survey says farmers receive "only part of the value generated" as the crop moves through processing and trade (search). | — |
+| SC89 | 89 | 2026 UN survey linked poppy to "food shortages, medical costs, debt and conflict" | ⚠️ | Two press summaries of the survey (Dec 2026) say:<br>- "food insecurity, medical costs and household debt" were the main drivers for conflict-displaced families;<br>- buying food was the top reason given, followed by land ownership and debt.<br>Conflict and displacement are the stated backdrop. "Food shortages" is not the survey's term; the issue is money for food. The report itself was not read. | Fix 10. |
+| SC94 | 94 | Lintner: jade funded war in the north; in Shan State "the one thing that could bring in cash was opium" | ✅ (ATTRIBUTED) | Lintner 2000 p.9 (re-read): Kachin rebels "gained control over the jade mining district"; "in Shan State there was no similar source of income ... One commodity, however ... could bring in cash: opium." A fair paraphrase. | — |
+| SH1-5 | Short 1, line 5 | Lintner 2000: opium "exchanged 'for bars of pure gold, hence the area's nickname'" | ✅ | Verbatim in Lintner 2000 p.11 (re-read): "There, the opium was exchanged for bars of pure gold, hence the area's nickname 'the Golden Triangle'." | — |
+| SH3-3 | Short 3, line 3 | "Thailand banned opium smoking in 1958" | ✅ | Revolutionary Party Proclamation No. 37, **9 Dec 1958**, abolished opium smoking and sale. Smokers became offenders from 1 July 1959, after a six-month treatment period (UNODC *Bulletin on Narcotics*, 1962; ONCB history via GlobalSecurity; Thai MFA 2021; search). | — (scene 73's on-screen chip "1958–59" is also right) |
+| SH3-7 | Short 3, line 7 | 2011: 13 Chinese sailors killed on this river; four countries have patrolled it together since | ✅ | Research-stage L07 and L09 (Reuters; *Bangkok Post*; Irish Times; China Daily/ECNS, 172nd patrol, Dec 2026). "Sailors" = the crews of two cargo boats. No perpetrator is named, and the visual plan has no images of the victims. | — |
+
+## 2. Every other line
+
+### Documentary
+
+| # | Line (scene) | Claim | Verdict | Independent source | Suggested fix |
+|---|---|---|---|---|---|
+| SC02–04 | 2–4 | Three countries visible from a hill; a museum about a drug; casino towers across the water | ✅ | G01, G09, G10 (W-BSR; Laungaramsri 2017; Lintner APMS 2003) | — |
+| SC06 | 6 | "It has been called a drug empire" | ✅ | Common press usage; a framing line, answered in scene 90 | — |
+| SC11–12 | 11–12 | Tripoint on the Mekong; BLUEPRINT first mention of Myanmar | ✅ | G01; BLUEPRINT §1, word for word | — |
+| SC14–15 | 14–15 | For decades one of the world's biggest sources of opium and heroin; today, researchers say, also meth | ✅ | P02 (UNODC: >50% in 1990); M10–M12 (UNODC via CNN; ICG 2019) | — |
+| SC16–17 | 16–17 | The popular gold answer (DISPUTED); opium once a government business | ✅ | G06; H01 | — |
+| SC18 | 18 | The East India Company "grew opium in India and shipped it to China" | ⚠️ | The Company ran the Bengal opium monopoly and sold the drug at auction in Calcutta. Private "country traders" shipped it to China, because the Company kept its own ships out of the banned trade (standard; Britannica, "Opium Wars"; Lintner p.3). | Fix 4. |
+| SC19–24 | 19–24 | 1842 Hong Kong; monopolies and franchises; Siam in the early 1850s; a quarter of French Indochina's budget; Shan protectorates; ~30 tons (ESTIMATE) | ✅ | H04; H01; H02 as fixed (Tarling 1962); H07 as fixed (*Bulletin SEI* figures); H08; H09 (Lintner p.4 re-read: "perhaps 30 tons or so") | — |
+| SC26 | 26 | The KMT lost the civil war in 1949 to "Mao's Communists" | ⚠️ (Burmese only) | The English is ✅. The Burmese drops "Mao's" (ကွန်မြူနစ်တွေ only), which loses a fact. | Fix 5. |
+| SC27–28 | 27–28 | Crossing around the start of 1950; "independent for only two years"; driven from the border; base around an old wartime airstrip | ✅ | K01–K02. Lintner p.7 (re-read): the Mong Hsat airstrip was "built during World War Two". Independence on 4 Jan 1948, Tachileik fighting in mid-1950: about 2½ years, so "only two years" is fair. | — |
+| SC30–32 | 30–32 | Truman approved; CIA flights via Thailand from early 1951; the Korea motive; opium tax, "several-fold" (ATTRIBUTED/ESTIMATE) | ✅ | K05–K07 (Scott, *APJ*; Kaufman, *China Quarterly* 166) | — |
+| SC33 | 33 | Duan Xiwen quote, 1967, a British newspaper | ✅ | Lintner p.7 and fn 27 (re-read): *Weekend Telegraph* (London), 10 Mar 1967. Wording verbatim. | — |
+| SC34–36 | 34–36 | Res. 707: 23 Apr 1953, 59–0–1, "disarmed and interned, or leave"; ROC abstained; flown out 1953–54; thousands stayed | ✅ | K11–K13; UN Digital Library 669592; FRUS doc. 68 | — |
+| SC37–38 | 37–38 | First big expansion with a foreign army (attributed to McCoy and Lintner); the US supplied it in secret | ✅ | Fix 18 wording; K05 | — |
+| SC40 | 40 | The CIA backed an army in Laos; Air America, secretly CIA-owned | ✅ | K27 (W-AIRAM; Leary 1999) | — |
+| SC43–46 | 43–46 | McCoy quote; Leary quoting Westermeyer; IG 1972 "nothing to substantiate"; no reliable evidence that the CIA ran the trade | ✅ | K27–K28 (W-AIRAM verbatim; Hersh, NYT 1972; CIA Reading Room). Leary's sentence continues "in or out of Laos"; the cut does not change its meaning. | — |
+| SC47–48 | 47–48 | Name in July 1971, credited to Green; Green's point, per Lintner, "as Washington had once claimed" | ✅ | G03–G05 (Chouvy 2010; Lintner GIJN 2022) | — |
+| SC50–51 | 50–51 | Lintner 2000 vs 2022; "it seems" Cold War name (OPINION) | ✅ | G06 (re-read p.11) | — |
+| SC54–55 | 54–55 | 1962 coup; nationalisation and black market; China armed the CPB from 1968 | ✅ | K18–K20, K24 | — |
+| SC56–58 | 56–58 | Two famous names; 1967 caravan into Laos attacked by Nationalist remnants; a Lao general bombed both sides and took the opium | ✅ | K25; W-KS citing Lintner 2007; McCoy pp.322–329. "Took the opium himself" = his troops seized it, which is acceptable. | — |
+| SC59–60 | 59–60 | Khun Sa arrested 1969 for treason, not drugs; Lo arrested in Thailand 1973, sentenced to death for insurrection | ✅ | D01, D04. Lintner p.12 (re-read): "not for opium trafficking ... but for 'insurrection against the state'". The arrest of 29 Oct 1969 was "two years" after 1967. | — |
+| SC61 | 61 | "two famous opium traders" (both dead) | ✅ | D01, D04 | — |
+| SC63 | 63 | **Reveal:** in 1963 the government created militias and let them move opium on government roads and through towns, if they fought rebels | ✅ | Lintner p.10 (re-read): Ne Win "authorised the setting up" of the KKY; "given the right to use all government-controlled roads and towns in Shan State for opium smuggling in exchange for fighting the rebels". Also McCoy and the Mannheim PGMD. | Optional: "set up" for "created", closer to "authorised the setting up". |
+| SC64 | 64 | "For ten years, until 1973, part of the opium trade ran **with official permission**" | ❌ | Lintner 2000, the reveal's own source (re-read): Lo trafficked "with the government's **unofficial** permission" (p.12), and the law "**officially prohibited** drug trafficking" (p.11). The 1973 disbanding ✅. | Fix 1. |
+| SC66 | 66 | Both later freed; 1989 grand-jury indictment; surrendered 1996; never sent to the US | ✅ | D01–D02 as fixed (AP, Mar 1990; Khun Sa freed 1974, Lo amnestied 1980; surrender 5 Jan 1996) | Accessibility, optional: gloss "grand jury" ("a US grand jury, the panel that decides on charges"). |
+| SC69 | 69 | 1989 CPB collapse by mutiny, a year after the 1988 uprising was crushed | ✅ | P03 | — |
+| SC70 | 70 | Ceasefire groups "were allowed to do 'any kind of business'" | ⚠️ | Lintner p.17 (re-read): "granted **unofficial** permission to engage in any kind of business". "Allowed", with no qualifier, drops the word that matters, especially next to scene 64. | Fix 7. |
+| SC72–75 | 72–75 | 1990 SE Asia >50% (UN); Thailand's several causes; the trade moved next door; ~5% by 2007 | ✅ | P02 as fixed; F7 / fix 17; C8; TNI 2008 quoting UNODC | — |
+| SC77–80 | 77–80 | BLUEPRINT coup line; 2022 +33% and nearly doubled, with the Douglas quote; ranked largest 2023–25; 2026 split, 1,466 t vs ~980 t | ✅ | M02, M04, M07–M09 as fixed (UN News; *Nation Thailand*; search: "about 980 tonnes, down 3%") | — |
+| SC81 | 81 | 349 t seized in 2025, a record, up almost 50% | ✅ | M13 (UNODC, 12 Jun 2026; +48%) | — |
+| SC82 | 82 | Laos leased the zone in 2007, for 99 years, to a Hong Kong-registered company | ✅ | G10; OFAC SDN list: "Kings Romans International (HK) Co., Limited", Hong Kong reg. 51510606 (search) | — |
+| SC83 | 83 | Treasury sanctioned "that company" in 2018 for drug, human and wildlife trafficking; "The company **denies** the allegations" | ⚠️ (minor) | The designation and wording ✅ (Treasury sm0272; *Federal Register*, 5 Feb 2018; OFAC lists the HK company). The rejection is dated **2018** (RFA, 5 Feb 2018: "Lao Casino Operator Rejects U.S. ... Designation"). No current statement was found, so the present tense is not supported. | Fix 9 ("has rejected"). |
+| SC85–87 | 85–87 | Not one cartel; the seven builders; taxed, armed, allowed | ✅ | C4; H01, K05, K23 | — |
+| SC90–92, 95 | 90–92, 95 | "Empire" = a regional economy over 70+ years; why it matters; "empire without an emperor"; "same pattern" | ✅ (OPINION, labelled) | C4 | — |
+
+### Shorts
+
+| # | Line | Claim | Verdict | Independent source | Suggested fix |
+|---|---|---|---|---|---|
+| SH1-2–4 | Short 1, lines 2–4 | Where it is; for decades a top opium source; the popular gold answer (DISPUTED) | ✅ | G01, P02, G06 | — |
+| SH1-6–9 | Short 1, lines 6–9 | July 1971, credited to Green; Green's point per Lintner; the 2022 correction; "In our view" (OPINION) | ✅ | G03–G06 | — |
+| SH2-2–4 | Short 2, lines 2–4 | Start of 1950 crossing, "eastern Myanmar"; CIA via Thailand, Korea motive; historians say taxed, several-fold | ✅ | K01, K05–K07. "Myanmar" for 1950 is fine for clarity; Shan State is in the east. | — |
+| SH2-5–8 | Short 2, lines 5–8 | Duan quote; "voted 59 to 0" (true; the abstention is omitted but not denied); flown out 1953–54; McCoy links the expansion to the army | ✅ | K09, K11, K13, fix 18 | — |
+| SH3-2 | Short 3, line 2 | Tripoint on the Mekong; hills long known for opium | ✅ | G01, P02 | — |
+| SH3-4 | Short 3, line 4 | Laos in French Indochina; opium about a quarter of the budget | ✅ | H07 as fixed | — |
+| SH3-5 | Short 3, line 5 | Casino zone leased to an HK company the Treasury sanctioned in 2018; "The company denies **the allegations**" | ⚠️ | Facts ✅ as SC82–83. But the line never says what the allegations are, so the viewer hears a denial of something unstated. That is unfair to both sides. | Fix 11. |
+| SH3-6 | Short 3, line 6 | "where conflict has gone on since a 2021 coup"; largest poppy area in 20+ years in 2026 | ⚠️ | The poppy figure ✅ (M07). But Myanmar's armed conflicts date from 1948–49 (scenes 52–55 say so). "Gone on since" implies they began in 2021; what happened is that fighting spread after the coup. A bare "coup" also skips the BLUEPRINT first mention. | Fix 12. |
+| SH3-8 | Short 3, line 8 | "One river, four governments" | ✅ | L07, L09 | — |
+
+### Carousel and FB post
+
+| # | Item | Claim | Verdict | Independent source | Suggested fix |
+|---|---|---|---|---|---|
+| CA1–2 | Slides 1–2 | Not one cartel; where it is; "definitions vary" | ✅ | C4; G01–G02 | — |
+| CA3 | Slide 3 | "...1953: the UN votes 59–0–1 that they **must leave**" | ⚠️ | Res. 707 says the forces must be "disarmed and either agree to internment or leave" (K11). | Fix 13. |
+| CA4 | Slide 4 | "**1842 Opium War**" | ⚠️ | The First Opium War was 1839–42. 1842 is the treaty and Hong Kong. | Fix 14. |
+| CA5–6 | Slides 5–6 | System and profits (attributed); 2026 split numbers; 349 t seized | ✅ | as SC85–88, SC80–81 | — |
+| CA7–8 | Slides 7–8 | Source list; question | ✅ | — | — |
+| FB1 | FB post, sentence 1 | "For **most of the 20th century**, the hills ... were one of the world's biggest sources of opium" | ⚠️ | Before the Second World War the Shan hills grew "perhaps 30 tons" a year (H09, said in scene 24). The region's world-scale role runs from the 1950s to the 2000s (P01–P02). The rest of the post ✅. | Fix 15. |
+
+## 3. Cross-checks the brief asked for
+
+- **Evidence tags.** Correct on every factual line.
+  - ESTIMATE is on every UNODC or US figure. ATTRIBUTED is on every single-source claim (15, 37, 45, 48, 67, 70–71,
+    76, 88–89, 94). DISPUTED is on the gold story and the CIA views. OPINION is on 51, 65 (2nd sentence), 90–92 and 95.
+  - Two lines carry ESTABLISHED for a causal summary: 73 and Short 3 line 3 ("all played a part"), and 74. This is
+    acceptable, because fix 17 supplied the wording, but ATTRIBUTED ("researchers credit...") would be stricter.
+- **No-single-cartel rule: holds.**
+  - Scenes 6, 67, 85–87, 90 and 92, carousel slides 1 and 5, and the FB post all frame a system. No line implies one
+    organisation runs the trade.
+  - The only pull the other way is the kept title, "Drug Empire". That is the owner's decision (default 1), and scenes
+    90–92 answer it.
+- **No living private person named as a criminal: holds.**
+  - The traffickers named are Khun Sa (d. 2007) and Lo Hsing Han (d. 2013). Duan Xiwen (d. 1980) appears on screen only.
+  - The casino company and its owner are unnamed in narration. The OFAC designation title is in the description only.
+  - The living people named (McCoy, Lintner, Jeremy Douglas on screen) are authors and officials, not accused.
+  - No relatives of Lo are named. No ethnic group is paired with production.
+- **Hooks pay off truthfully.**
+  - Scene 9's "one decision" is paid off at 63, and stays true after fix 1. The name surprise (8, 16) is paid off at
+    47–50.
+  - The Short 1 hook ("named after gold?") is answered: probably not. Shorts 2 and 3 are answered by their last lines.
+  - Neither Short 1 nor Short 2 leaks the reveal.
+- **Burmese = English.** Checked by script on all 122 entries.
+  - Every number and date matches, allowing for spelled-out words and centuries: "1800s" = ၁၉ ရာစု and "1900s" = ၂၀
+    ရာစု, both correct.
+  - The ။ count equals the English sentence count on every line.
+  - There are no em or en dashes, no brackets or English parentheticals, and no ကျွန်မ or ငါ. First person is
+    ကျွန်တော်/ကျွန်တော်တို့ throughout.
+  - Latin script is used only for names with no sourced Burmese form.
+  - One dropped fact: scene 26 loses "Mao's" (fix 5). No added facts were found.
+  - Every Burmese replacement below has been measured: the widest phrase is 1,865 px, within the 2,000 px limit, and the
+    sentence counts match.
+- **Accessibility.**
+  - The global question comes first. "Myanmar" first appears at 1:00, with the BLUEPRINT wording. Every first
+    mention is explained (KMT, CIA, CPB, ICG, special economic zone on screen).
+  - Not explained: "grand jury" (66, optional gloss), and "Golden Crescent", which appears in scene 72's visual
+    label only (explain it or drop it).
+  - No line describes the government after April 2026, so the current-government line is not needed.
+  - No graphic material is planned.
+- **Visual notes.**
+  - Scene 27's base map, the "US Army Map Service Kengtung sheet", was not among the files checked in research-stage
+    §5. Confirm its licence before `VISUALS.md` is locked.
+  - Scene 3's caption names the "Mekong Basin Civilization Museum": confirm the museum on the Commons file page.
+  - Everything else uses §5-approved files.
+- **Draft prose (not narrated).** "In ten lines" item 4 and "The reveal" section say "ten years with official
+  permission" and "licensed by one". Align them with fix 1.
+
+## 4. Burmese name spellings
+
+| Name | Spelling in the draft | Source found | Recommendation |
+|---|---|---|---|
+| Khun Sa | ခွန်ဆာ | English Wikipedia gives ခွန်ဆာ (langx template, Burmese) with IPA /kʰʊ̀ɰ̃ sʰà/ (native-name field and lead sentence). | **There is a source**, though it is a reference work. Keep it, and ask the owner, as a Burmese reader, to confirm. |
+| Lo Hsing Han | လော်စစ်ဟန် | English Wikipedia gives "Law Sit Han (လော်စစ်ဟန်)" with IPA /lɔ̀ sɪʔ hàɰ̃/. The Burmese form is the source of the romanisation "Law Sit Han". | **There is a source**, though it is a reference work. Keep it, and ask the owner to confirm. |
+
+I could not reach any Burmese-language press page to give a second source, so these rest on one reference work. Latin
+letters are not required. If the owner is unsure, "Khun Sa" and "Lo Hsing Han" in Latin script are the safe fallback,
+matching the other names in the film.
+
+## Script-stage fix list (exact replacements; Burmese phrase breaks as in `lines.py`)
+
+**Required (❌):**
+
+1. **Scene 64**
+   - EN: For ten years, until the militias were disbanded in 1973, part of the opium trade ran with the government's
+     unofficial permission, even though the law banned it.
+   - say: "For ten years, until the militias were disbanded in nineteen seventy-three, part of the opium trade ran with
+     the government's unofficial permission, even though the law banned it."
+   - MY: ၁၉၇၃ မှာ | ဒီ ပြည်သူ့စစ်တွေကို | ဖျက်သိမ်းလိုက်တဲ့အထိ | ဆယ်နှစ်ကြာအောင် | ဥပဒေက တားမြစ်ထားပေမဲ့ | ဘိန်း ကုန်သွယ်မှုရဲ့ | တစ်စိတ်တစ်ပိုင်းဟာ | အစိုးရရဲ့ | တရားဝင် မဟုတ်တဲ့ ခွင့်ပြုချက်နဲ့ | လည်ပတ်ခဲ့ပါတယ်။
+   - Source line: Lintner 2000, pp.10–12.
+2. **Scene 65**
+   - EN: Both men had commanded these government militias. For the government, it seems, the opium itself was not the
+     problem.
+   - MY: လူ နှစ်ဦးစလုံးဟာ | ဒီ အစိုးရ ပြည်သူ့စစ်တွေရဲ့ | တပ်မှူးတွေ ဖြစ်ခဲ့ကြပါတယ်။ | အစိုးရအတွက်တော့ | ဘိန်း ကိုယ်တိုင်က | ပြဿနာ မဟုတ်ခဲ့ပုံ ရပါတယ်။
+   - Badge: "commanded a government militia". Tags unchanged (ESTABLISHED, then OPINION).
+
+**Hedges (⚠️):**
+
+3. **Scene 5**
+   - EN: And in the hills nearby, poppy fields are spreading again.
+   - MY: အနီးအနား တောင်တန်းတွေမှာတော့ | ဘိန်းခင်းတွေ | ပြန်ပြီး | ကျယ်ပြန့်လာနေပါတယ်။
+4. **Scene 18**
+   - EN: In the 1800s, the British East India Company grew opium in India, and traders shipped it to China.
+   - say: "In the eighteen hundreds, the British East India Company grew opium in India, and traders shipped it to China."
+   - MY: ၁၉ ရာစုမှာ | ဗြိတိသျှ အရှေ့အိန္ဒိယ ကုမ္ပဏီက | အိန္ဒိယမှာ ဘိန်း စိုက်ခဲ့ပြီး | ကုန်သည်တွေက | တရုတ်ကို တင်ပို့ခဲ့ကြပါတယ်။
+5. **Scene 26** (the Burmese only; the English is unchanged)
+   - MY: ၁၉၄၉ မှာ | တရုတ်ရဲ့ အမျိုးသားရေးဝါဒီ ပါတီ | Kuomintang ဟာ | Mao ရဲ့ ကွန်မြူနစ်တွေကို | ပြည်တွင်းစစ်မှာ ရှုံးနိမ့်ခဲ့ပါတယ်။
+6. **Scene 67** (or cut it, as optional cut 1)
+   - EN: And even Khun Sa was not the whole system. According to Lintner, his convoys also carried opium for merchants
+     who lived openly in government-held market towns.
+   - say: "And even Koon Sah was not the whole system. According to Lint-ner, his convoys also carried opium for
+     merchants who lived openly in government-held market towns."
+   - MY: ခွန်ဆာ ကိုယ်တိုင်တောင် | စနစ် တစ်ခုလုံး မဟုတ်ပါဘူး။ | Lintner ရဲ့ အဆိုအရ | သူ့ ကုန်တင်တန်းတွေဟာ | အစိုးရ ထိန်းချုပ်တဲ့ ဈေးမြို့တွေမှာ | ပွင့်ပွင့်လင်းလင်း နေထိုင်ကြတဲ့ | ကုန်သည်တွေရဲ့ ဘိန်းကိုပါ | သယ်ဆောင်ပေးခဲ့ပါတယ်။
+   - Visual: the chain becomes "merchants (government-held towns) → militia convoys → Thai border". Source line:
+     Lintner 2000, pp.10–11. Tag ATTRIBUTED.
+7. **Scene 70**
+   - EN: The military government quickly agreed ceasefires with the new armed groups. According to Lintner, they were
+     given unofficial permission to do 'any kind of business'.
+   - say: "The military government quickly agreed ceasefires with the new armed groups. According to Lint-ner, they
+     were given unofficial permission to do any kind of business."
+   - MY: စစ်အစိုးရက | လက်နက်ကိုင် အဖွဲ့သစ်တွေနဲ့ | အမြန် | အပစ်အခတ်ရပ်စဲရေး | ချုပ်ဆိုခဲ့ပါတယ်။ | Lintner ရဲ့ အဆိုအရ | သူတို့ဟာ | “ဘယ်လို စီးပွားရေးမျိုးမဆို” | လုပ်ခွင့်ကို | တရားဝင် မဟုတ်ဘဲ | ရခဲ့ကြပါတယ်။
+8. **Scene 76**
+   - EN: Meanwhile, methamphetamine was rising. In 2019, the International Crisis Group, a conflict research
+     organisation, reported that the methamphetamine business in Shan State had grown far bigger than the area's
+     formal economy.
+   - say: "Meanwhile, methamphetamine was rising. In twenty nineteen, the International Crisis Group, a conflict
+     research organisation, reported that the methamphetamine business in Shan State had grown far bigger than the
+     area's formal economy."
+   - MY: တစ်ချိန်တည်းမှာ | စိတ်ကြွဆေး | တိုးလာနေပါတယ်။ | ၂၀၁၉ မှာ | International Crisis Group | ဆိုတဲ့ ပဋိပက္ခ သုတေသန အဖွဲ့က | ရှမ်းပြည်နယ်က | စိတ်ကြွဆေး လုပ်ငန်းဟာ | ဒေသရဲ့ တရားဝင် စီးပွားရေးထက် | အများကြီး ပိုကြီးလာပြီလို့ | အစီရင်ခံခဲ့ပါတယ်။
+   - Card title: "Bigger than the *economy*", with no quotation marks. Restore the quote only if the report text is read.
+9. **Scene 83**
+   - EN: In 2018, the US Treasury sanctioned that company, accusing its network of drug, human and wildlife trafficking.
+     The company has rejected the allegations.
+   - say: "In twenty eighteen, the U.S. Treasury sanctioned that company, accusing its network of drug, human and
+     wildlife trafficking. The company has rejected the allegations."
+   - MY: ၂၀၁၈ မှာ | အမေရိကန် | ဘဏ္ဍာရေး ဌာနက | အဲဒီ ကုမ္ပဏီကို | ပိတ်ဆို့ အရေးယူခဲ့ပြီး | သူ့ ကွန်ရက်ကို | မူးယစ်ဆေး၊ လူကုန်ကူးမှုနဲ့ | တောရိုင်းတိရစ္ဆာန် ကုန်ကူးမှုတွေနဲ့ | စွပ်စွဲခဲ့ပါတယ်။ | ကုမ္ပဏီကတော့ | စွပ်စွဲချက်တွေကို | ငြင်းပယ်ခဲ့ပါတယ်။
+   - Card: "The company rejected the allegations (RFA, 5 Feb 2018)".
+10. **Scene 89**
+    - EN: In 2021, a UN drugs official called it 'a poverty economy'. In its 2026 survey, the UN said many families grew
+      poppy to pay for food, medical costs and debts, as conflict drove people from their homes.
+    - say: "In twenty twenty-one, a U.N. drugs official called it a poverty economy. In its twenty twenty-six survey,
+      the U.N. said many families grew poppy to pay for food, medical costs and debts, as conflict drove people from
+      their homes."
+    - MY: ၂၀၂၁ မှာ | ကုလသမဂ္ဂ မူးယစ်ဆေး | အရာရှိ တစ်ဦးက | ဒါကို “ဆင်းရဲမှု စီးပွားရေး” | လို့ ခေါ်ခဲ့ပါတယ်။ | ၂၀၂၆ စစ်တမ်းမှာ | ပဋိပက္ခကြောင့် | အိုးအိမ်စွန့်ခွာရတဲ့ ကြားမှာ | မိသားစု အများအပြားဟာ | စားစရာ၊ ဆေးကုသစရိတ်နဲ့ | ကြွေးမြီတွေအတွက် | ဘိန်း စိုက်ခဲ့ကြတယ်လို့ | ကုလသမဂ္ဂက ဆိုပါတယ်။
+    - Icons: food · medicine · debt · displacement.
+11. **Short 3, line 5** (3 sentences; adds about 3 s, so the Short stays under 70 s at voice speed 1.13)
+    - EN: Today, a casino zone on its riverbank is leased to a Hong Kong-registered company. In 2018, the US Treasury
+      sanctioned it over alleged drug, human and wildlife trafficking. The company has rejected the allegations.
+    - say: "Today, a casino zone on its riverbank is leased to a Hong Kong-registered company. In twenty eighteen, the
+      U.S. Treasury sanctioned it over alleged drug, human and wildlife trafficking. The company has rejected the
+      allegations."
+    - MY: ဒီနေ့ သူ့ မြစ်ကမ်းပေါ်က | ကာစီနို ဇုန် တစ်ခုကို | ဟောင်ကောင်မှာ | မှတ်ပုံတင်ထားတဲ့ | ကုမ္ပဏီ တစ်ခုကို | ငှားရမ်းထားပါတယ်။ | အဲဒီ ကုမ္ပဏီကို | အမေရိကန် ဘဏ္ဍာရေး ဌာနက | ၂၀၁၈ မှာ | မူးယစ်ဆေး၊ လူကုန်ကူးမှုနဲ့ | တောရိုင်းတိရစ္ဆာန် ကုန်ကူးမှု | စွပ်စွဲချက်တွေနဲ့ | ပိတ်ဆို့ အရေးယူခဲ့ပါတယ်။ | ကုမ္ပဏီကတော့ | စွပ်စွဲချက်တွေကို | ငြင်းပယ်ခဲ့ပါတယ်။
+12. **Short 3, line 6**
+    - EN: In Myanmar, where fighting has spread since the military seized power in 2021, the UN found the largest area
+      of poppy in more than twenty years in 2026.
+    - say: "In Myanmar, where fighting has spread since the military seized power in twenty twenty-one, the U.N. found
+      the largest area of poppy in more than twenty years in twenty twenty-six."
+    - MY: ၂၀၂၁ မှာ | စစ်တပ်က အာဏာသိမ်းပြီးနောက် | တိုက်ပွဲတွေ ပြန့်ပွားလာတဲ့ | မြန်မာမှာတော့ | ၂၀၂၆ မှာ | နှစ် နှစ်ဆယ်ကျော်အတွင်း | အကျယ်ဆုံး ဘိန်းစိုက်မြေကို | ကုလသမဂ္ဂက | တွေ့ရှိခဲ့ပါတယ်။
+13. **Carousel slide 3:** replace "1953: the UN votes 59–0–1 that they must leave." with "1953: the UN votes 59–0–1
+    that they must be disarmed and interned, or leave."
+14. **Carousel slide 4:** replace "1842 Opium War" with "1839–42 First Opium War".
+15. **FB post, sentence 1:** replace "For most of the 20th century, the hills..." with "From the 1950s to the 2000s, the
+    hills where Myanmar, Laos and Thailand meet were one of the world's biggest sources of opium."
+
+**Optional:**
+- Scene 63: "set up" for "created".
+- Scene 66: gloss "grand jury".
+- Scene 72: drop "Golden Crescent" from the visual label, or explain it.
+- Scenes 73 and 74, and Short 3 line 3: ATTRIBUTED in place of ESTABLISHED.
+- Align the draft prose ("official permission", "licensed").
+
+## Script-stage counts
+
+| Part | ✅ | ⚠️ | ❌ | Rows |
+|---|---|---|---|---|
+| Documentary (81 rows) | 71 | 8 | 2 | 81 |
+| Shorts (21 rows) | 19 | 2 | 0 | 21 |
+| Carousel (8) and FB post (1) | 6 | 3 | 0 | 9 |
+| **Total** | **96** | **13** | **2** | **111** |
+
+**FAIL** for production: 2 ❌ remain (scenes 64 and 65), and four ⚠️ lines are narrated without a hedge (5, 18, 67,
+76). Apply fixes 1–15 as written above. Then a check of the changed lines only is needed, and the script is a
+**PASS**.
+
+### Sources used at this stage (beyond the research-stage list)
+- [Crisis Group, *Fire and Ice*, report page](https://crisisgroup.org/node/8906) · [*Frontier* summary, Burma Library node 105376](https://www.burmalibrary.org/en/node/105376)
+- [*The Irrawaddy*, the 1959 Taunggyi abdication ceremony](https://www.irrawaddy.com/?p=25522) · [snl.no, Shan](https://snl.no/Shan)
+- [UNODC *Bulletin on Narcotics*, 1962, "Present opium policy"](https://unodc.org/unodc/en/data-and-analysis/bulletin/bulletin_1962-01-01_2_page002.html) · [ONCB history (GlobalSecurity)](https://www.globalsecurity.org/intell/world/thailand/oncb.htm)
+- [US Treasury sm0272](https://home.treasury.gov/news/press-releases/sm0272) · [OFAC list, 30 Jan 2018](https://ofac.treasury.gov/media/7496/download) · [RFA, 5 Feb 2018](https://rfa.org/english/news/laos/lao-zhaowei-02052018145742.html)
+- Coverage of the UNODC Myanmar Opium Survey 2026: [*Nation Thailand*](https://www.nationthailand.com/news/asean/40074549), [*The Irrawaddy*](https://www.irrawaddy.com/news/burma/myanmar-opium-poppy-farms-expand-to-two-decade-record-un.html), [*The Star*](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/civil-war-struggles-drive-record-opium-boom) (search summaries; the report itself was not read)
+- Wikipedia "Khun Sa" and "Lo Hsing Han", used for the Burmese spellings and to find citations only

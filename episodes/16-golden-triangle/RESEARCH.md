@@ -1131,6 +1131,24 @@ applied.*
 | 70–80% addiction (U02) | figure | Lintner fn: one Red Lahu village | ⚠️ drop |
 | Images | licence | Commons API metadata, 27 Dec 2026 (rationales not read; HTTP 429) | Khun Sa 1974, the 1954 Hmong family photo, Young MTA Recruits, the "Mot Dang" file and the latex close-up ❌; the 1954 Burmese troops photo ⚠️ conditional; key panorama, maps and lithographs ✅ |
 
+*Script stage, 27 Dec 2026 (`SCRIPT-DRAFT.md` and `lines.py`). The full table (111 rows: 96 ✅, 13 ⚠️, 2 ❌) and 15
+exact replacement lines are in `FACTCHECK.md`, "Script stage". Verdict: **FAIL** until fixes 1–15 are applied.*
+
+| Item | Type (name / date / figure / location / quote) | Verified against | Result |
+|---|---|---|---|
+| KKY "official permission" (scene 64) | claim | Lintner 2000 pp.11–12 (re-read): "the government's unofficial permission"; the law "officially prohibited drug trafficking" | ❌ say "unofficial permission, even though the law banned it" |
+| Both men "began as" KKY commanders (scene 65) | claim | Lintner 2000 p.10; W-KS citing Lintner 2007 (Khun Sa's own band at 16, KMT training, "re-formed his army" in 1963) | ❌ say "had commanded" |
+| Refinery owners paid Khun Sa (scene 67, D03) | claim | Not in Lintner 2000; only an uncited W-KS sentence; no independent source found | ⚠️ replace with Lintner 2000 pp.10–11 (merchants in government towns), or cut |
+| Ceasefire "any kind of business" (scene 70, P04) | quote | Lintner 2000 p.17: "granted unofficial permission" | ⚠️ add "unofficial" |
+| ICG "dwarfs the area's formal economy" (scene 76, M11) | quote | Burma Library node 105376: these are *Frontier*'s words; ICG's page says meth outweighs the legal economy (search) | ⚠️ paraphrase, no quotation marks |
+| UNODC 2026 drivers (scene 89, M07) | claim | *Nation Thailand* and *The Star* summaries (search): food insecurity, medical costs, household debt; displacement | ⚠️ "to pay for food, medical costs and debts, as conflict drove people from their homes" |
+| Gold-bar quote (Short 1, line 5) | quote | Lintner 2000 p.11 (re-read) | ✅ verbatim |
+| Shan princes 1959 (scene 53) | date | *The Irrawaddy* (Taunggyi, 29 Apr 1959); Lintner p.8 | ✅ |
+| Shan State largest state (scene 13) | figure | snl.no (155,801 km²); reference works | ✅ |
+| Thai ban 1958 (Short 3, line 3) | date | UNODC *Bulletin* 1962; ONCB (Proclamation No. 37, 9 Dec 1958; enforced from 1 Jul 1959) | ✅ |
+| Treasury denial tense (scene 83; Short 3, line 5) | quote | RFA, 5 Feb 2018 (rejection dated 2018); OFAC lists Kings Romans International (HK) Co., Ltd | ⚠️ "has rejected"; Short 3 must state the allegations |
+| Burmese names ခွန်ဆာ / လော်စစ်ဟန် | name | English Wikipedia (both with IPA) | ✅ sourced in one reference work; owner to confirm |
+
 ---
 
 ## Claims most likely to be used (handoff to the Fact-checking agent)
