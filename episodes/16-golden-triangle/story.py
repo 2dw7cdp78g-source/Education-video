@@ -1,14 +1,78 @@
-"""Episode 16, THE GOLDEN TRIANGLE: DRAFT scene skeleton (Storytelling agent, 27 Dec 2026).
+"""Episode 16, THE GOLDEN TRIANGLE: the documentary's scenes (16:9), built from VISUALS.md (Creative Director, 27 Dec 2026).
 
-A placeholder for the Creative Director, not a visual plan. Every scene is a plain text card that shows the
-on-screen title from SCRIPT-DRAFT.md, with its evidence tag and source line, so the order, the tags and the
-timing can be checked before VISUALS.md exists. The rough visual note for each scene is kept as a comment.
-The Creative Director replaces these cards with photos, maps and illustrations (see SCRIPT-DRAFT.md and
-FACTCHECK.md section 5 for the approved images).
+Narration, spoken forms and Burmese phrases come from lines.py (generated from the fact-checked SCRIPT-DRAFT.md,
+commit 5a7cc88); nothing here changes a spoken word. This file only decides what is on screen, when, and with which
+evidence tag.
 
-Narration, spoken forms and Burmese come from lines.py; nothing here changes a spoken word.
+Timing: "@phrase" in any "at"/"out" key is a cue the build resolves to seconds from the scene start (the phrase's
+position in the spoken line); "@#k" is the start of the scene's k-th line, counted from 0 (pipeline/build.py, resolve_cues).
+
+Episode settings (make_episode.py, Production): theme "triangle" (VISUALS G1; "jade" until it exists), evidence_style
+"rail", author_intro False, standard_outro False, the Burmese subtitle settings of episode 15.
+
+Simplified against VISUALS (pipeline gaps not built yet) are listed in SIMPLIFIED below.
 """
+import json
+from pathlib import Path
+
 from lines import LINES
+
+HERE = Path(__file__).resolve().parent
+IMG = str(HERE / "images") + "/"
+ART = str(HERE / "art") + "/"
+MAP = str((HERE.parent / "14-135-races" / "map").resolve())   # the z8 relief built for episode 14 (89.5–103°E, 8.6–29.2°N)
+
+# places (lon, lat), VISUALS §5.1 (approximate; Fact-checking confirms before the render)
+TRIPOINT, CHIANGSAEN, TACHILEIK = (100.083, 20.354), (100.08, 20.27), (99.88, 20.45)
+KENGTUNG, MONGHSAT, MONGLA = (99.61, 21.29), (99.26, 20.53), (100.09, 21.68)
+PANGHSANG, LAUKKAI, NDAK = (99.19, 22.17), (98.75, 23.69), (98.4, 25.9)
+LASHIO, TAUNGGYI, GENGMA = (97.75, 22.94), (97.04, 20.78), (99.40, 23.54)
+BANGKOK, PATNA, CANTON, HONGKONG = (100.50, 13.75), (85.14, 25.59), (113.26, 23.13), (114.17, 22.30)
+TAIPEI, WASHINGTON, BEIJING = (121.56, 25.03), (-77.04, 38.90), (116.40, 39.90)
+LONDON, PARIS, HPAKANT = (-0.13, 51.51), (2.35, 48.86), (96.31, 25.61)
+YUNNAN_IN = (100.3, 22.6)    # where the 1950 route starts, inside Yunnan (schematic)
+
+# colours, VISUALS §2.2 (hex works in flat maps, terrain, bars and overlays; world arcs and markers take only
+# gold / red / teal / blue / white until G4)
+OPIUM, METH, KMT, US = "#E8875B", "#C9D3DD", "#5B8DEF", "#F3EFE6"
+STATE, ARMED, RIVER, JADE, GREY = "#8E9AAF", "#B3A369", "#8FD8FF", "#34C38F", "#8C98A4"
+MM, TH, LA, CN = "#3FB8AF", "#E58FB0", "#A991F2", "#7D8796"
+SHAN_DARK = "#2b4f4c"
+
+# Fallback credits until images/credits.json exists (VISUALS §7). Production downloads the files as images/c_<key>.jpg.
+CREDITS = {
+    "pano": "Douglas Perkins / CC BY 4.0",
+    "ciamap": "US CIA, 1989 · Library of Congress (public domain)",
+    "siammap": "Encyclopaedia Britannica map, 1890s (public domain)",
+    "patna": "lithograph after W.S. Sherwill · Wellcome Collection (public domain)",
+    "scott": "J.G. Scott (public domain)",
+    "bridge85": "Spielvogel / CC BY-SA 3.0",
+    "sez": "Slleong / CC0",
+    "signs": "Slleong / CC0",
+    "kapok": "Millethills / CC0",
+    "cap": "CIA (public domain)",
+    "coffee": "Takeaway / CC BY-SA 3.0",
+    "buddha": "Doug youvan / public domain",
+    "weights": "Chainwit. / CC BY 4.0",
+    "green": "US Government (public domain)",
+}
+ARCHIVE = {"ciamap", "siammap", "patna", "scott", "cap", "green"}   # not photos: no "Photo:" prefix
+
+_C = json.loads((HERE / "images" / "credits.json").read_text()) if (HERE / "images" / "credits.json").exists() else {}
+
+
+def cr(k):
+    """On-screen credit: 'Photo: Author / Licence (Wikimedia Commons)'."""
+    c = _C.get(f"c_{k}", {}).get("short") or CREDITS.get(k, "")
+    if not c:
+        return ""
+    return c if k in ARCHIVE else f"Photo: {c} (Wikimedia Commons)"
+
+
+def CAP(k, text):
+    """Caption chip: place · date · credit."""
+    c = cr(k)
+    return f"{text} · {c}" if c else text
 
 
 def L(n, **kw):
@@ -21,210 +85,616 @@ def L(n, **kw):
     return d
 
 
-def card(text, lines, **kw):
-    d = {"type": "story", "items": [{"big": text}], "lines": lines}
+def ph(k, **kw):
+    d = {"src": IMG + f"c_{k}.jpg"}
     d.update(kw)
     return d
 
 
+def ov(kind, text="", at=0, **kw):
+    d = {"kind": kind, "text": text, "at": at}
+    d.update(kw)
+    return d
+
+
+def chapter(n, title, shot, lines, **kw):
+    d = {"type": "reel", "kicker": f"Chapter {n}", "title": title, "shrink_at": 1.6, "shots": [shot], "lines": lines,
+         "first_trans": False}
+    d.update(kw)
+    return d
+
+
+def story(beats, lines, **kw):
+    d = {"type": "story", "items": beats, "lines": lines}
+    if len(beats) > 1 and len(lines) > 1:
+        d["reveal"] = True     # without it the last beat shows from the start (build.reveal_states)
+    d.update(kw)
+    return d
+
+
+def big(text, **kw):
+    d = {"big": text}
+    d.update(kw)
+    return d
+
+
+def value(text, **kw):
+    d = {"value": text}
+    d.update(kw)
+    return d
+
+
+def terrain(cam, lines, **kw):
+    d = {"type": "terrain", "map": MAP, "cam": cam, "lines": lines}
+    d.update(kw)
+    return d
+
+
+def tl(lon_lat, text, at, kind="big", **kw):
+    d = {"lon": lon_lat[0], "lat": lon_lat[1], "text": text, "at": at, "kind": kind}
+    d.update(kw)
+    return d
+
+
+def mk(p, name, color="white", **kw):
+    """Flat-map marker."""
+    d = {"lon": p[0], "lat": p[1], "name": name, "color": color}
+    d.update(kw)
+    return d
+
+
+def rt(a, b, color, **kw):
+    """Flat-map route (animated dashes with a travelling dot)."""
+    d = {"from": list(a), "to": list(b), "color": color}
+    d.update(kw)
+    return d
+
+
+QUOTE = 70   # testimony quotes: Fredoka, smaller than the Caveat default
+ILL = {"reconstruction": "illustration"}
+
+# The three banks in the panorama (scene 2): pixel positions Production reads off the photo, e.g. [(x, y), ...].
+# Empty = no rings (VISUALS scene 2: "if a bank is outside the crop, drop that ring").
+PANO_BANKS = []
+
+# Ring of actors for the doodle system map (86, 88, 90): (x, label, builder). The ring layout is G5/G9; this is a row.
+ACTOR_X = [150, 420, 690, 960, 1230, 1500, 1770]
+
+
+def actors(cues, s=.62):
+    """The seven builders of scene 86, one per x position. cues: entry time for each (cue strings or seconds)."""
+    spec = [("capitol", "colonial states", {}), ("capitol", "Cold War governments", {"c": STATE}),
+            ("man", "armies", {"c": KMT, "acc": ["hat"]}), ("man", "militias", {"c": STATE, "acc": ["badge"]}),
+            ("man", "traders", {"c": GREY}), ("man", "farmers", {"c": GREY}),
+            ("man", "foreign intelligence agencies", {"c": GREY, "acc": ["tie"]})]
+    items = [{"k": "hill", "x": 960, "y": 700, "s": 2.4, "at": 0, "z": 0, "c": "#e7dcc5"}]
+    for (k, label, extra), x, at in zip(spec, ACTOR_X, cues):
+        it = {"k": k, "x": x, "y": 700, "at": at, "s": s}
+        if k == "man":
+            it["pose"] = "stand"
+        it.update(extra)
+        items.append(it)
+        items.append({"k": "chip", "text": label, "x": x, "y": 380, "at": at, "c": "#ffffff", "fs": 26})
+    return items
+
+
 SCENES = [
-    # ---------------------------------------------------------------- Cold open: the global question
-    # 1: Black, then a slow fade up on the river panorama (Golden Triangle 2.jpg, Douglas Perkins, CC BY 4.0, 2014). No place names, no labels. The owner's hoo…
-    card('Not created by *criminals* alone?', [L('1', source="Owner's hook · thesis C4")], chapter_label='the global question'),
-    # 2: Same panorama, slow left-to-right pan. Three small unlabelled dots appear on the three banks (names held to Chapter 1).
-    card('*3* countries · 1 river', [L('2', evidence='ESTABLISHED', source='G01')]),
-    # 3: Golden Triangle Buddha.jpg (public domain, 2003), then 'Opium-related items' img 01 (Chainwit., CC BY 4.0), caption "Bronze weights, often called 'opi…
-    card('A museum about a *drug*', [L('3', evidence='ESTABLISHED', source='G09')]),
-    # 4: Golden Triangle Special Economic Zone 1.jpg (Slleong, CC0, 2019): skyline from the Thai bank. Caption: place and year only, no allegation.
-    card('Across the *water*', [L('4', evidence='ESTABLISHED', source='G10')]),
-    # 5: Animated relief map of the hills (no place names yet); soft green dots spread across them. No poppy photo (no licensed photo of a Shan State field exi…
-    card('Spreading *again*', [L('5', evidence='ESTIMATE', source='M07 (cultivation +9% in 2026)')]),
-    # 6: Title card THE GOLDEN TRIANGLE over the panorama. On "drug empire", the word EMPIRE appears in quotation marks. Cut to black: "Who *built* it?" One se…
-    card('Who *built* it?', [L('6', source='Main loop · C4', pause=1.0)]),
+    # ---------------------------------------------------------------- Cold open: the global question (no place named)
+    {"type": "view", "bg": {"src": IMG + "c_pano.jpg", "size": "auto 112%", "pos": "0% 50%", "kb": "in"},
+     "caption": CAP("pano", "30 Dec 2014"),
+     "overlays": [ov("text", "Not created by *criminals* alone?", 0, pos="title", size=80, out="@#1"),
+                  ov("chip", "war", "@of war", x=64, y=520, out="@#1"),
+                  ov("chip", "political instability", "@political instability", x=200, y=520, out="@#1"),
+                  ov("chip", "power struggles", "@power struggles", x=560, y=520, out="@#1"),
+                  ov("text", "*3* countries · 1 river", "@#1", pos="title", size=84),
+                  *[ov("ring", "", f"@three countries+{i * .4:.1f}", x=x, y=y, r=56) for i, (x, y) in enumerate(PANO_BANKS)]],
+     "lines": [L("1"), L("2", evidence="ESTABLISHED", source="Tourism Authority of Thailand · Sen 1991 (Police Journal)")],
+     "chapter_label": "The global question"},
+    {"type": "reel", "first_trans": False, "shots": [
+        ph("buddha", fit=True, zoom=[1.0, 1.06], caption=CAP("buddha", "A riverside Buddha statue · Nov 2003")),
+        ph("weights", at="@museum", zoom=[1.0, 1.08],
+           caption=CAP("weights", "Bronze weights, often called ‘opium weights’ · Mekong Basin Civilization Museum, Chiang Rai, 2021"))],
+     "overlays": [ov("text", "A museum about a *drug*", "@museum", pos="title", size=72),
+                  ov("chip", "Hall of Opium · opened 2003", "@museum+0.6", x=64, y=560)],
+     "lines": [L("3", evidence="ESTABLISHED", source="New York Times, 11 Sep 2007 · Mae Fah Luang Foundation")]},
+    {"type": "view", "bg": {"src": IMG + "c_sez.jpg", "size": "130%", "pos": "50% 50%", "kb": "in"},
+     "title": "Across the *water*", "caption": CAP("sez", "Across the river · 25 Jul 2019"),
+     "lines": [L("4")]},
+    terrain([[99.2, 20.7, 0.5, 44, 0], [99.4, 21.0, 0.62, 46, 4]], [L("5", evidence="ESTIMATE",
+            source="Map: RBS · Data: UNODC Myanmar Opium Survey 2026")],
+            states={"Shan": OPIUM}, draw_at="@spreading", dim_others=False,
+            overlays=[ov("note", "schematic · not field locations", "@spreading+0.4", x=64, y=640, size=26)]),
+    {"type": "view", "bg": {"src": IMG + "c_pano.jpg", "size": "auto 112%", "pos": "100% 50%", "kb": "in", "dim": .45},
+     "title": "The Golden *Triangle*", "size": 88,
+     "overlays": [ov("chip", "“a drug empire”", "@drug empire", x=64, y=300),
+                  ov("note", "what others have called it", "@drug empire+0.4", x=64, y=370, size=30),
+                  ov("text", "Who *built* it?", "@who actually", pos="center", size=120)],
+     "lines": [L("6", pause=1.0, music_out=True)]},
+
     # ---------------------------------------------------------------- Promise
-    # 7: Four-panel strip builds, one per phrase: Patna lithograph (c. 1850) → stick-figure soldiers on a hill path (label 'Illustration') → Air America cap (C…
-    card('One crop · four *stops*', [L('7', source='Structure of Chapters 2–5')], chapter_label='Promise'),
-    # 8: The words GOLDEN TRIANGLE in large type; the word GOLDEN flickers to a question mark.
-    card('Even the *name*', [L('8', source='G03–G06 (held to Chapter 4)')]),
-    # 9: Blurred document card "19__ · ???" with the chip COMING UP. Paper-rustle effect.
-    card('One *decision*', [L('9', source='K23 (held to the reveal)')]),
+    {"type": "reel", "first_trans": True, "title": "One crop · four *stops*", "shrink_at": 1.6, "shots": [
+        ph("patna", at=0, label="1800s", sub="an empire's trade", caption=CAP("patna", "Opium factory, Patna, India · c. 1850")),
+        {"src": ART + "lost_army.svg", "at": "@lost army", "fit": True, "label": "1950s", "sub": "a lost army", **ILL},
+        ph("cap", at="@airlift", fit=True, label="a secret airline",
+           caption=CAP("cap", "Air America cap, the CIA's airline in Laos, 1960s · CIA Museum")),
+        {"src": ART + "decision_card.svg", "at": "@own decisions", "fit": True, "label": "19__", "sub": "a government's decision"}],
+     "lines": [L("7")], "chapter_label": "Promise"},
+    story([big("The *Golden* Triangle", size=120)], [L("8")],
+          overlays=[ov("chip", "why ‘golden’?", "@surprise", x=120, y=600)]),
+    story([value("19__ · ???", label="one decision")], [L("9")],
+          overlays=[ov("chip", "COMING UP", "@one decision", x=64, y=680)]),
+
     # ---------------------------------------------------------------- Chapter 1: Three countries, one river
-    # 10: Chapter card. Globe turning to Southeast Asia.
-    card('1 · Three countries, one *river*', [L('10')], chapter_label='Three countries, one river'),
-    # 11: LOCATOR MAP (first mention of every place): Southeast Asia → the tripoint. Myanmar, Laos and Thailand labelled; the Mekong traced in light blue; pin a…
-    card('Where *three* countries meet', [L('11', evidence='ESTABLISHED', source='G01, G02')]),
-    # 12: Map pulls out: Myanmar highlighted between India, China and Thailand.
-    card('Myanmar (Burma)', [L('12', evidence='ESTABLISHED', source='BLUEPRINT §1 first mention')]),
-    # 13: Map zooms in: Shan State shaded; the China, Laos and Thailand borders traced one by one.
-    card('Shan *State*', [L('13', evidence='ESTABLISHED', source='RESEARCH first-mention table (W-SHAN)')]),
-    # 14: CIA map 'Major illicit opium cultivation areas and trafficking routes, 1989' (Library of Congress, public domain), slow push-in on Southeast Asia, dat…
-    card('Opium · *heroin*', [L('14', evidence='ESTABLISHED', source='P02, M04 · RESEARCH first-mention table')]),
-    # 15: Text card only: "methamphetamine · a synthetic stimulant · sold as pills or crystals". No seizure photos, no drug images. Source line: UNODC (via CNN,…
-    card('And now *methamphetamine*', [L('15', evidence='ATTRIBUTED', source='M10, M11, M12')]),
-    # 16: GOLDEN TRIANGLE in type; GOLDEN glints. Claim card: "Popular claim: named after gold paid for opium", tag DISPUTED, note "we test this in Chapter 4".
-    card('Paid in *gold*?', [L('16', evidence='DISPUTED', source='G06, C1 (opens the name loop)')]),
-    # 17: Map drifts back in time: the Britannica map of Siam and the Shan States fades in (public domain), caption "Britannica map, 1890s".
-    card('When opium was *legal*', [L('17', evidence='ESTABLISHED', source='H01 (loop to Chapter 2)')]),
+    {"type": "world", "focus": [-170, -50, 190, 72], "zoom": 1.10, "kicker": "Chapter 1", "title": "Three countries, one *river*",
+     "highlight": {"Myanmar": MM, "Laos": LA, "Thailand": TH}, "stagger": .25,
+     "lines": [L("10")], "chapter_label": "Three countries, one river"},
+    terrain([[100.5, 17.0, 0.2, 0, 0], [100.08, 20.35, 0.9, 42, 0], [100.08, 20.35, 0.95, 42, 0],
+             [96.5, 19.5, 0.2, 0, 0], [96.5, 19.5, 0.21, 4, 0], [98.6, 21.4, 0.45, 34, 0]],
+            [L("11", evidence="ESTABLISHED", source="Tourism Authority of Thailand · Sen 1991"),
+             L("12", evidence="ESTABLISHED"),
+             L("13", evidence="ESTABLISHED", source="Map: RBS · borders: Natural Earth · elevation: AWS Terrain Tiles")],
+            cam_t=[0, "@meet", "@#1-0.3", "@#1+1.6", "@#2", "@#2+4"], dim=.3, dim_others=False,
+            states={"Shan": MM}, draw_at="@Shan State",
+            labels=[tl(TRIPOINT, "Golden Triangle", "@Golden Triangle", k=.6, out="@#1"),
+                    tl((99.93, 20.52), "Myanmar", "@Myanmar, Laos", kind="town", k=.7, out="@#1"),
+                    tl((100.32, 20.45), "Laos", "@Laos and", kind="town", k=.7, out="@#1"),
+                    tl((99.95, 20.18), "Thailand", "@Thailand meet", kind="town", k=.7, out="@#1"),
+                    tl((100.14, 20.29), "Mekong River", "@Mekong", kind="town", k=.6, color=RIVER, out="@#1"),
+                    tl((96.0, 21.0), "Myanmar (Burma)", "@also called", k=.8, out="@#2"),
+                    tl((93.0, 24.4), "India", "@India", kind="town", k=1.4, out="@#2+0.6"),
+                    tl((100.8, 25.6), "China", "@China and", kind="town", k=1.4, out="@#2+0.6"),
+                    tl((101.0, 16.2), "Thailand", "@China and Thailand", kind="town", k=1.4, out="@#2+0.6"),
+                    tl((98.2, 21.4), "Shan State", "@Shan State", k=.8),
+                    tl((102.0, 20.2), "Laos", "@borders with", kind="town", k=1.2)],
+            overlays=[ov("chip", "no fixed border · definitions vary", "@mountain borderland", x=64, y=600, out="@#1"),
+                      ov("chip", "Southeast Asia", "@Southeast Asia", x=64, y=600, out="@#2"),
+                      ov("chip", "Myanmar's largest state", "@largest state", x=64, y=600)]),
+    {"type": "reel", "first_trans": False, "shots": [
+        ph("ciamap", size="260%", pos="78% 45%", zoom=[1.0, 1.1],
+           caption=CAP("ciamap", "‘Major illicit opium cultivation areas and trafficking routes’")),
+        {"src": ART + "poppy.svg", "at": "@dried sap", "fit": True, **ILL}],
+     "overlays": [ov("text", "Opium · *heroin*", 0, pos="title", size=72),
+                  ov("chip", "opium = the dried sap of the poppy", "@dried sap", x=64, y=560),
+                  ov("chip", "heroin = a stronger drug made from opium", "@heroin", x=64, y=620)],
+     "lines": [L("14", evidence="ESTABLISHED", source="UNODC · Lintner 2000")]},
+    story([big("And now *methamphetamine*", small="a cheap synthetic stimulant · sold as pills or crystals", hl=METH, size=100)],
+          [L("15", evidence="ATTRIBUTED", source="UNODC (via CNN, 2018) · International Crisis Group, 2019")]),
+    story([big("Paid in *gold*?", kick="A popular claim", size=120)],
+          [L("16", evidence="DISPUTED", source="a popular explanation, tested in Chapter 4")],
+          overlays=[ov("note", "we test this in Chapter 4", "@test that", x=680, y=560, size=36)]),
+    {"type": "view", "bg": {"src": IMG + "c_siammap.jpg", "size": "160%", "pos": "50% 40%", "kb": "in"},
+     "title": "When opium was *legal*", "caption": CAP("siammap", "Siam and the Shan States"),
+     "lines": [L("17", evidence="ESTABLISHED", source="Lintner 2000, p.1 (after McCoy 1972)")]},
+
     # ---------------------------------------------------------------- Chapter 2: When opium was legal
-    # 18: Chapter card, then the Patna lithograph 'A busy stacking room in the opium factory at Patna' (after W.S. Sherwill, c. 1850, Wellcome, public domain), …
-    card('2 · When opium was *legal*', [L('18', evidence='ESTABLISHED', source='H04')], chapter_label='When opium was legal'),
-    # 19: Animated map: India → China shipping arrow; Hong Kong pin. Date card "Treaty of Nanjing · 29 Aug 1842 · Hong Kong ceded to Britain".
-    card('The Opium *War*', [L('19', evidence='ESTABLISHED', source='H04')]),
-    # 20: Map of Southeast Asia c. 1900 (redrawn from the Britannica map): each colony gets a small "opium monopoly" stamp.
-    card('Sold by the *state*', [L('20', evidence='ESTABLISHED', source='H01 · FC H01 wording')]),
-    # 21: Siam on the Britannica map, label "Siam (today Thailand)". Text card "early 1850s · royal opium franchise". Source line: Tarling, Journal of the Siam …
-    card('Siam: a royal *franchise*', [L('21', evidence='ESTABLISHED', source='H02 as corrected · FC fix 14')]),
-    # 22: French Indochina shaded, Laos outlined. Pie graphic: one quarter. Source line: Bulletin de la Société des Études Indochinoises (budget figures, 1902–0…
-    card('About *¼* of the budget', [L('22', evidence='ESTABLISHED', source='H07 as corrected · FC fix 7')]),
-    # 23: 'Ministers of Shan saopha.jpg' (J.G. Scott, 1906, public domain), caption "Ministers of a Shan chief (saopha), 1906". Slow drift; not held over 5 s.
-    card('The Shan *princes*', [L('23', evidence='ESTABLISHED', source='H08')]),
-    # 24: Small number card "≈ 30 tons a year · before 1939", tag ESTIMATE, source line "Lintner 2000 (one estimate)".
-    card('≈ *30* tons a year', [L('24', evidence='ESTIMATE', source='H09')]),
-    # 25: The 30-ton card shrinks to a dot. Sound: distant footsteps.
-    card('Then came an *army*', [L('25', source='(loop to Chapter 3)')]),
+    chapter(2, "When opium was *legal*",
+            ph("patna", zoom=[1.0, 1.12], pos="30% 50%",
+               caption=CAP("patna", "Stacking room, the opium factory at Patna, India · c. 1850")),
+            [L("18", evidence="ESTABLISHED", source="Lintner 2000, pp.2–3")], chapter_label="When opium was legal",
+            overlays=[ov("chip", "British East India Company", "@East India", x=64, y=560)]),
+    {"type": "world", "focus": [78, 8, 122, 35], "zoom": 1.04, "highlight": {"India": "#59625e", "China": "#4a5560"},
+     "markers": [{"lon": PATNA[0], "lat": PATNA[1], "label": "Patna", "color": "white", "at": 0.3},
+                 {"lon": HONGKONG[0], "lat": HONGKONG[1], "label": "Hong Kong", "color": "gold", "dx": -18, "at": "@Hong Kong"}],
+     "arcs": [{"from": list(PATNA), "to": list(CANTON), "color": "white", "at": 0.5}],
+     "overlays": [ov("chip", "Treaty of Nanjing · 29 Aug 1842 · Hong Kong ceded to Britain", "@forty-two", x=64, y=600)],
+     "lines": [L("19", evidence="ESTABLISHED", source="Lintner 2000, pp.2–3 (Treaty of Nanjing, 1842)")]},
+    {"type": "world", "focus": [88, -2, 125, 30], "zoom": 1.04, "stagger": .2,
+     "highlight": {"Myanmar": "#A98F6A", "Malaysia": "#A98F6A", "Vietnam": "#7F7AA8", "Laos": "#7F7AA8", "Cambodia": "#7F7AA8",
+                   "Indonesia": "#6F9A8E", "Thailand": TH},
+     "labels": [{"lon": 96.5, "lat": 22.5, "text": "British", "size": 30, "at": "@colonial governments"},
+                {"lon": 106.0, "lat": 17.0, "text": "French Indochina", "size": 30, "at": "@colonial governments+0.4"},
+                {"lon": 113.0, "lat": 0.5, "text": "Dutch East Indies", "size": 30, "at": "@colonial governments+0.8"},
+                {"lon": 100.8, "lat": 15.2, "text": "Siam (a kingdom)", "size": 30, "at": "@and kings"}],
+     "overlays": [ov("chip", "opium monopolies · licensed franchises", "@They sold it", x=64, y=600),
+                  ov("note", "today's borders, shown for orientation", 0.6, x=64, y=670, size=24)],
+     "lines": [L("20", evidence="ESTABLISHED", source="Lintner 2000, p.1 (after McCoy 1972)")]},
+    {"type": "view", "bg": {"src": IMG + "c_siammap.jpg", "size": "220%", "pos": "45% 70%", "kb": "in"},
+     "caption": CAP("siammap", "Siam and the Shan States"),
+     "overlays": [ov("chip", "Siam (today Thailand)", "@Siam", x=64, y=200),
+                  ov("chip", "early 1850s · a royal opium franchise · run by Chinese tax farmers", "@royal franchise", x=64, y=270)],
+     "lines": [L("21", evidence="ESTABLISHED", source="Tarling, Journal of the Siam Society, 1962")]},
+    {"type": "world", "focus": [88, -2, 125, 30], "zoom": 1.06,
+     "highlight": {"Vietnam": "#5e5a7d", "Cambodia": "#5e5a7d", "Laos": LA},
+     "labels": [{"lon": 106.0, "lat": 15.5, "text": "French Indochina", "size": 30, "at": "@French Indochina"},
+                {"lon": 102.6, "lat": 20.2, "text": "Laos", "size": 34, "at": "@today's Laos"}],
+     "overlays": [ov("text", "about *¼*", "@quarter", x=64, y=200, size=150, color=OPIUM),
+                  ov("note", "of the colony's budget · early 1900s", "@quarter+0.5", x=64, y=380, size=34)],
+     "lines": [L("22", evidence="ESTABLISHED", source="Bulletin de la Société des Études Indochinoises (budgets, 1902–05)")]},
+    {"type": "view", "bg": {"src": IMG + "c_scott.jpg", "fit": True, "kb": "in"},
+     "caption": CAP("scott", "Ministers of a trans-Salween Shan chief (saopha) · 1906"),
+     "overlays": [ov("chip", "protectorates: local princes kept their titles", "@protectorates", x=64, y=200)],
+     "lines": [L("23", evidence="ESTABLISHED", source="Lintner 2000, p.4")]},
+    story([value("≈ 30 tons", color=OPIUM, label="of opium a year, before the Second World War",
+                 small="one estimate · mainly east of the Salween"),
+           big("Then came an *army*", size=120)],
+          [L("24", evidence="ESTIMATE", source="Lintner 2000, pp.4–5 (one estimate)"), L("25")]),
+
     # ---------------------------------------------------------------- Chapter 3: The lost army
-    # 26: Chapter card. Text card "Kuomintang (KMT) · China's Nationalist party · lost the civil war, 1949". Map of China, then Yunnan in the south-west.
-    card('3 · The lost *army*', [L('26', evidence='ESTABLISHED', source='K01 · FC fix 30')], chapter_label='The lost army'),
-    # 27: Animated map (base: US Army Map Service Kengtung sheet, public domain): a line of small soldier icons crosses from Yunnan into Shan State. Date "Dec 1…
-    card('Across the *border*', [L('27', evidence='ESTABLISHED', source='K01')]),
-    # 28: Date chip "independent since 4 Jan 1948". Map pins Tachileik (1950) and Mong Hsat (labels only, not narrated); a small runway icon at Mong Hsat.
-    card('A base in the *hills*', [L('28', evidence='ESTABLISHED', source='K02 · RESEARCH timeline (4 Jan 1948)')]),
-    # 29: Black frame, the question in type.
-    card('Who *supplied* them?', [L('29', source='(small loop)')]),
-    # 30: Map: dashed air route Thailand → Mong Hsat; small parachute icons (motion graphic, not a reconstruction of real drops). Source line: P.D. Scott, 'Oper…
-    card('A *secret* airlift', [L('30', evidence='ESTABLISHED', source='K05 · FC fix 8')]),
-    # 31: Wider map: arrows from Shan State into Yunnan, which push in and bounce back (no count, no force size); Korea highlighted in the north-east with "Kore…
-    card('A second *front*', [L('31', evidence='ESTABLISHED', source='K06 · FC fix 15 · K04')]),
-    # 32: Stick-figure mule caravan on a hill path, burned-in label "Illustration" (no faces, no drug handling). Then a bar rises from the 30-ton dot with no nu…
-    card('A war paid in *opium*', [L('32', evidence='ATTRIBUTED · ESTIMATE · DISPUTED (size)', source='K07, C3 · FC K07 wording')]),
-    # 33: Quote card, word for word, with the words before it in small type ("...an army must have guns, and to buy guns you must have money"). Source line: "Ge…
-    card('"The only money is *opium*"', [L('33', evidence='ESTABLISHED (quote, attributed)', source='K09')]),
-    # 34: Typeset card (RBS typesetting, labelled as such): "Complaint by the Union of Burma regarding aggression against it by the Government of the Republic o…
-    card('*59* – 0 – 1', [L('34', evidence='ESTABLISHED', source='K11, K12 · FC §1')]),
-    # 35: The "1" lights up: "Republic of China (Taiwan)". Source line: FRUS 1952–54, vol. XII, doc. 68.
-    card('The one *abstention*', [L('35', evidence='ESTABLISHED', source='FC §1 (UN vote record; FRUS doc. 68)')]),
-    # 36: Map: arrow Bangkok → Taiwan; most of the soldier icons stay in the hills. No figure for those who stayed (FACTCHECK K13). Small chip: "1961: about 4,0…
-    card('Thousands *stayed*', [L('36', evidence='ESTABLISHED', source='K13, K15')]),
-    # 37: Text card with both names and their works: McCoy, The Politics of Heroin (1972; 2003) · Lintner, The Golden Triangle Opium Trade (2000). Tag ATTRIBUTE…
-    card('A *foreign* army', [L('37', evidence='ATTRIBUTED', source='FC fix 18, F4 · K07')]),
-    # 38: The dashed air route from Thailand returns and pulses.
-    card('Supplied in *secret*', [L('38', evidence='ESTABLISHED', source='K05')]),
-    # 39: Soldier icons fade; the caravan paths stay lit.
-    card('Why did it *outlast* them?', [L('39', source='(carried to Chapters 4–5)')]),
+    {"type": "world", "focus": [73, 15, 135, 50], "zoom": 1.04, "kicker": "Chapter 3", "title": "The lost *army*",
+     "highlight": {"China": CN, "Taiwan": KMT},
+     "markers": [{"lon": TAIPEI[0], "lat": TAIPEI[1], "label": "Taiwan", "color": "blue", "dx": 18, "at": "@civil war"}],
+     "labels": [{"lon": 101.5, "lat": 24.5, "text": "Yunnan", "size": 30, "at": "@lost the civil war+1"}],
+     "overlays": [ov("chip", "Kuomintang (KMT) · China's Nationalist party", "@Nationalist party", x=64, y=560),
+                  ov("note", "lost the civil war, 1949", "@civil war", x=64, y=630, size=32)],
+     "lines": [L("26", evidence="ESTABLISHED", source="Lintner 2000 · McCoy 1972")], "chapter_label": "The lost army"},
+    {"type": "map", "focus": [97, 19, 102.6, 24.5], "highlight": {"Shan": MM}, "labels": ["Shan"],
+     "country_hl": {"Thailand": TH, "Laos": LA, "China": CN},
+     "kicker": "Dec 1949 – Jan 1950", "heading": "Across the border",
+     "markers": [mk(KENGTUNG, "Kengtung"), mk(TACHILEIK, "Tachileik", KMT)],
+     "routes": [rt(YUNNAN_IN, KENGTUNG, KMT, bend=.15), rt(KENGTUNG, TACHILEIK, KMT, bend=.15, delay=.8)],
+     "overlays": [ov("note", "directions only, not exact routes", 0.6, x=110, y=640, size=26)],
+     "lines": [L("27", evidence="ESTABLISHED", source="Lintner 2000, p.7 · Young 1970")]},
+    {"type": "map", "focus": [97, 19, 102.6, 24.5], "highlight": {"Shan": MM}, "labels": ["Shan"],
+     "country_hl": {"Thailand": TH, "Laos": LA, "China": CN},
+     "kicker": "Mid-1950", "heading": "A base in the hills",
+     "markers": [mk(TACHILEIK, "Tachileik"), mk(MONGHSAT, "Mong Hsat (July 1950)", KMT, dx=-1)],
+     "routes": [rt(TACHILEIK, MONGHSAT, KMT, bend=.2, delay=.4)],
+     "overlays": [ov("chip", "Burma: independent since 4 Jan 1948", "@independent", x=110, y=520),
+                  ov("chip", "an old wartime airstrip, rebuilt", "@airstrip", x=110, y=580),
+                  ov("img", "", "@airstrip", src=ART + "runway.svg", x=1180, y=420, w=220, h=120),
+                  ov("note", "directions only, not exact routes", 0.6, x=110, y=640, size=26)],
+     "lines": [L("28", evidence="ESTABLISHED", source="Lintner 2000, p.7 · Young 1970")]},
+    story([big("Who *supplied* them?", size=120)],
+          [L("29", evidence="ESTABLISHED", source="Kaufman, The China Quarterly 166, 2001")]),
+    {"type": "map", "focus": [96.5, 13, 104, 23], "highlight": {"Shan": MM}, "labels": False,
+     "country_hl": {"Thailand": TH, "Laos": LA},
+     "kicker": "From early 1951", "heading": "A secret airlift",
+     "caption": "approved by President Truman · run by the CIA · flown in through Thailand",
+     "markers": [mk(BANGKOK, "Bangkok"), mk(MONGHSAT, "Mong Hsat", KMT, dx=-1)],
+     "routes": [rt(BANGKOK, MONGHSAT, US, bend=.12)],
+     "overlays": [ov("img", "", "@flew in", src=ART + "parachute.svg", x=1240, y=170, w=180, h=220),
+                  ov("note", "schematic: supplies came from Taiwan via Thailand", 0.6, x=110, y=640, size=26)],
+     "lines": [L("30", evidence="ESTABLISHED", source="Kaufman, The China Quarterly 166, 2001 · P.D. Scott, ‘Operation Paper’")]},
+    {"type": "world", "focus": [92, 14, 132, 45], "zoom": 1.04,
+     "highlight": {"China": CN, "North Korea": "#d9dee5", "South Korea": "#d9dee5"},
+     "arcs": [{"from": [99.0, 21.4], "to": list(GENGMA), "color": "blue", "at": "@harass"},
+              {"from": list(GENGMA), "to": [98.7, 21.8], "color": "blue", "at": "@harass+1.4"}],
+     "labels": [{"lon": 127.5, "lat": 41.0, "text": "Korean War, 1950–53", "size": 30, "at": "@Korean War"},
+                {"lon": 104.5, "lat": 20.0, "text": "driven back each time, 1951–52", "size": 26, "at": "@draw Chinese"}],
+     "lines": [L("31", evidence="ESTABLISHED", source="Kaufman 2001 · McCoy 1991")]},
+    {"type": "stick", "theme": "doodle", "title": "Paid in *opium*", "sky": "paper", **ILL,
+     "items": [{"k": "hill", "x": 1450, "y": 700, "s": 1.3, "at": 0, "z": 1}, {"k": "hill", "x": 560, "y": 700, "s": 1.0, "at": 0, "z": 1, "c": "#cfe3b3"},
+               {"k": "man", "pose": "stand", "x": 1000, "y": 700, "at": 0.2, "c": KMT, "acc": ["hat"], "s": .85},
+               {"k": "sign", "text": "tax", "x": 1130, "y": 700, "at": 0.4, "fs": 40},
+               {"k": "mule", "x": -200, "y": 700, "to": [700, 700], "dur": 3.0, "at": "@taxed opium", "s": .8},
+               {"k": "mule", "x": -400, "y": 700, "to": [500, 700], "dur": 3.0, "at": "@taxed opium+0.3", "s": .8},
+               {"k": "man", "pose": "stand", "x": 1420, "y": 700, "at": "@local farmers", "c": GREY, "s": .75},
+               {"k": "man", "pose": "stand", "x": 1600, "y": 700, "at": "@local farmers+0.3", "c": GREY, "s": .75, "flip": True},
+               {"k": "chip", "text": "more poppy", "x": 1510, "y": 380, "at": "@grow more", "c": OPIUM},
+               {"k": "arrow", "x": 300, "y": 520, "at": "@several-fold", "c": OPIUM},
+               {"k": "chip", "text": "several-fold · estimates differ", "x": 420, "y": 330, "at": "@several-fold", "c": "#ffffff"}],
+     "overlays": [ov("tag", "size of the rise: estimates differ", "@estimates differ", tag="DISPUTED", x=120, y=660, size=26)],
+     "lines": [L("32", evidence="ATTRIBUTED", source="McCoy 1972 · Lintner 2000")]},
+    story([{"quote": "In these mountains, the only money is *opium*.", "small": "“…to buy guns you must have money.”",
+            "who": "Gen. Duan Xiwen, KMT 5th Army, to the Weekend Telegraph (London), 10 Mar 1967"}],
+          [L("33", evidence="ESTABLISHED (quote verified)", source="Weekend Telegraph, 10 Mar 1967, quoted in Lintner 2000 and McCoy 1972")],
+          qsize=QUOTE),
+    {"type": "bars", "kicker": "Complaint by the Union of Burma · UN General Assembly", "title": "*59* – 0 – 1",
+     "bars": [{"label": "In favour", "value": 59, "display": "59", "color": STATE, "at": "@fifty-nine"},
+              {"label": "Against", "value": 0, "display": "0", "color": STATE, "at": "@to nothing"},
+              {"label": "Abstained", "value": 1, "display": "1", "color": STATE, "at": "@one abstention"}],
+     "callout": {"text": "Republic of China (Taiwan)", "note": "the Nationalists' own government", "bar": 2, "tag": "ESTABLISHED",
+                 "at": "@by then"},
+     "overlays": [ov("chip", "23 April 1953 · General Assembly vote", "@twenty-third", x=120, y=600, size=30, out="@#1"),
+                  ov("note", "foreign forces: disarmed and interned, or leave", "@disarmed", x=120, y=660, size=28, out="@#1"),
+                  ov("note", "typeset by RBS from the UN record", 0.6, x=1300, y=700, size=22)],
+     "lines": [L("34", evidence="ESTABLISHED", source="UN Digital Library, record 669592 (vote of 23 Apr 1953)"),
+               L("35", evidence="ESTABLISHED", source="FRUS 1952–54, vol. XII, doc. 68")]},
+    {"type": "world", "focus": [95, 12, 124, 30], "zoom": 1.04, "highlight": {"Taiwan": KMT},
+     "arcs": [{"from": list(MONGHSAT), "to": list(TAIPEI), "color": "blue", "at": "@flown out"}],
+     "markers": [{"lon": TAIPEI[0], "lat": TAIPEI[1], "label": "Taiwan", "color": "blue", "at": "@flown out+1"},
+                 {"lon": MONGHSAT[0], "lat": MONGHSAT[1], "label": "thousands stayed", "color": "blue", "dx": -18,
+                  "at": "@thousands more"}],
+     "overlays": [ov("note", "flown out via Thailand, 1953–54", "@flown out+0.5", x=64, y=560, size=30),
+                  ov("note", "1961: a second airlift out", "@thousands more+1", x=64, y=620, size=28)],
+     "lines": [L("36", evidence="ESTABLISHED", source="FRUS 1952–54 · Lintner 2000")]},
+    story([big("A *foreign* army", small="the first big expansion of opium here came with a defeated foreign army",
+               ref="McCoy, The Politics of Heroin (1972; 2003) · Lintner, The Golden Triangle Opium Trade (2000)", size=120)],
+          [L("37", evidence="ATTRIBUTED", source="McCoy 1972 · Lintner 2000")],
+          overlays=[ov("note", "opium was already grown in Kokang and the Wa hills", "@opium here", x=120, y=650, size=30)]),
+    {"type": "map", "focus": [96.5, 13, 104, 23], "highlight": {"Shan": MM}, "labels": False,
+     "country_hl": {"Thailand": TH, "Laos": LA}, "heading": "Supplied in secret",
+     "markers": [mk(BANGKOK, "Bangkok"), mk(MONGHSAT, "Mong Hsat", KMT, dx=-1)],
+     "routes": [rt(BANGKOK, MONGHSAT, US, bend=.12, delay=0)],
+     "lines": [L("38", evidence="ESTABLISHED", source="Kaufman 2001 · P.D. Scott")]},
+    {"type": "map", "focus": [96.5, 19.6, 101.4, 23.6], "highlight": {"Shan": MM}, "labels": False,
+     "country_hl": {"Thailand": TH, "Laos": LA}, "heading": "Why did it outlast them?",
+     "markers": [mk(TACHILEIK, "Thai border")],
+     "routes": [rt((98.0, 22.3), TACHILEIK, OPIUM, bend=.15), rt((99.3, 22.0), TACHILEIK, OPIUM, bend=.15),
+                rt((97.6, 21.0), TACHILEIK, OPIUM, bend=.1)],
+     "overlays": [ov("note", "directions only", 0.6, x=110, y=640, size=26)],
+     "lines": [L("39")]},
+
     # ---------------------------------------------------------------- Chapter 4: A secret war, and a name
-    # 40: Chapter card. Map with Laos highlighted. Then 'Air America Cap' (CIA, Flickr, public domain), caption "Air America cap · CIA Museum collection". Slow …
-    card('4 · A secret war, and a *name*', [L('40', evidence='ESTABLISHED', source='K27')], chapter_label='A secret war, and a name'),
-    # 41: Three-row evidence board appears; row 1 fills: "DOCUMENTED · the CIA armed and supplied the KMT and an army in Laos · some allies traded opium".
-    card('Documented', [L('41', evidence='ESTABLISHED', source='FC fix 20 (documented)')]),
-    # 42: Row 2 fills: "DISPUTED · did US personnel knowingly carry drugs?"
-    card('Did they *know*?', [L('42', evidence='DISPUTED', source='FC fix 20 (contested) · C2')]),
-    # 43: Quote card, left side. Source line: "Alfred McCoy, The Politics of Heroin (2003), p.385".
-    card("One historian's *view*", [L('43', evidence='DISPUTED (one view)', source='K27')]),
-    # 44: Quote card, right side, facing the first. Source line: "William M. Leary, Studies in Intelligence (the CIA's journal), 1999 · quoting Joseph Westermey…
-    card('Another *view*', [L('44', evidence='DISPUTED (other view)', source='K27')]),
-    # 45: Text card "CIA Inspector General, 1972 · 'nothing to substantiate'", tag ATTRIBUTED (the agency's own finding). Source line: CIA Reading Room.
-    card("The CIA's own *inquiry*", [L('45', evidence='ATTRIBUTED', source='K28 · FC fix 20')]),
-    # 46: Row 3 fills: "NO RELIABLE EVIDENCE · that the CIA ran the trade". Then row 1 glows again.
-    card('What the record *shows*', [L('46', evidence='ESTABLISHED (support) · no reliable evidence (ran the trade)', source='C2 · FC fix 20')]),
-    # 47: 'Marshall Green.png' (US Government, 1965, public domain), small, in a frame. Caption "Marshall Green, US Assistant Secretary of State for East Asian …
-    card('July *1971*', [L('47', evidence='ESTABLISHED', source='G03, G04 · FC fix 9')]),
-    # 48: Map: a triangle drawn over the tripoint; China's border dims. Source line: Lintner, GIJN, 2022. Tag ATTRIBUTED.
-    card('Not grown in *China*', [L('48', evidence='ATTRIBUTED', source='G05')]),
-    # 49: Date card "15 July 1971 · Nixon announces his visit to China". Text only.
-    card('15 July 1971', [L('49', evidence='ESTABLISHED', source='G05 · FC G05')]),
-    # 50: The Chapter 1 claim card returns. Two dated cards side by side: "2000: 'hence the area's nickname'" and "2022: 'not how and why the area got its name'…
-    card('The writer *corrected* it', [L('50', evidence='DISPUTED', source='G06 · FC fix 10')]),
-    # 51: GOLDEN TRIANGLE type settles over the 1989 CIA map. Tag OPINION.
-    card('A Cold War *name*', [L('51', evidence='OPINION', source='Our reading of G03–G06')]),
+    {"type": "map", "focus": [99, 13.5, 108, 23], "labels": False, "country_hl": {"Laos": LA, "Thailand": TH, "Vietnam": "#4a5560"},
+     "kicker": "Chapter 4", "heading": "A secret war, and a name", "caption": "Laos, 1960s: the CIA backs an anti-communist army",
+     "overlays": [ov("img", "", "@Air America", src=IMG + "c_cap.jpg", x=1100, y=150, w=640, h=430),
+                  ov("caption", CAP("cap", "Air America cap · CIA Museum collection"), "@Air America", x=1100, y=600)],
+     "lines": [L("40", evidence="ESTABLISHED", source="McCoy 2003 · Leary 1999")], "chapter_label": "A secret war, and a name"},
+    story([big("Some allies traded *opium*", kick="DOCUMENTED", small="the CIA armed and supplied the KMT and an army in Laos"),
+           big("Did Americans *knowingly* help?", kick="THE HARD QUESTION")],
+          [L("41", evidence="ESTABLISHED", source="McCoy 1972 · Kaufman 2001"),
+           L("42", evidence="DISPUTED", source="McCoy 2003 · Leary 1999")]),
+    story([{"quote": "did not handle heroin, but it did provide its drug lord allies with transport, arms, and political *protection*",
+            "who": "Alfred McCoy, historian · The Politics of Heroin (2003), p.385"},
+           {"quote": "American-owned airlines ‘never *knowingly* transported opium’",
+            "who": "William Leary, historian, in the CIA's journal Studies in Intelligence (1999), quoting Joseph Westermeyer, a doctor in Laos"}],
+          [L("43", evidence="DISPUTED", source="McCoy 2003, p.385 (one view)"),
+           L("44", evidence="DISPUTED", source="Leary, Studies in Intelligence, 1999 (another view)")], qsize=60),
+    story([big("“nothing to *substantiate*”", kick="CIA Inspector General, 1972", small="the agency's own finding about itself", size=100)],
+          [L("45", evidence="ATTRIBUTED", source="CIA Reading Room (Inspector General report, 1972)")]),
+    story([big("No reliable evidence the CIA *ran* the trade", small="its support for armies that traded opium is on the record", size=84)],
+          [L("46", evidence="ESTABLISHED", source="McCoy 1972 · Kaufman 2001 · CIA Inspector General 1972")]),
+    story([{"img": IMG + "c_green.jpg", "years": "‘Golden Triangle’ comes into use", "title": "July *1971*",
+            "ref": "Marshall Green, senior US diplomat for East Asia · " + cr("green")}],
+          [L("47", evidence="ESTABLISHED", source="Lintner, GIJN, 2022")], img_h=350,
+          overlays=[ov("text", "GOLDEN TRIANGLE", "@came into use", x=1000, y=420, size=64)]),
+    {"type": "map", "focus": [93, 16, 106, 27], "labels": False,
+     "country_hl": {"Laos": LA, "Thailand": TH, "China": "#2a3038"},
+     "heading": "Not grown in China", "caption": "the area the name described · schematic",
+     "routes": [rt((97.8, 21.8), (102.0, 21.0), "gold", bend=0, delay=0), rt((102.0, 21.0), (100.0, 18.6), "gold", bend=0, delay=.6),
+                rt((100.0, 18.6), (97.8, 21.8), "gold", bend=0, delay=1.2)],
+     "lines": [L("48", evidence="ATTRIBUTED", source="Lintner, GIJN, 2022")]},
+    story([value("15 July 1971", color="white", label="Nixon announces he will visit China")],
+          [L("49", evidence="ESTABLISHED", source="public record, 15 Jul 1971")]),
+    story([big("Named after *gold*?", kick="The same author, twice", size=110)],
+          [L("50", evidence="DISPUTED", source="Lintner 2000, p.11 · Lintner, GIJN, 2022")],
+          overlays=[ov("chip", "2000 · ‘…hence the area's nickname’", "@In two thousand", x=120, y=560, size=32),
+                    ov("chip", "2022 · ‘that was not how and why the area got its name’", "@twenty twenty-two", x=120, y=630, size=32)]),
+    {"type": "view", "bg": {"src": IMG + "c_ciamap.jpg", "size": "260%", "pos": "78% 45%", "kb": "in"},
+     "title": "A Cold War *name*", "caption": CAP("ciamap", "CIA map, 1989"),
+     "lines": [L("51", evidence="OPINION", source="our reading of Lintner 2000 and 2022")]},
+
     # ---------------------------------------------------------------- Chapter 5: A state at war with itself
-    # 52: Chapter card. Map of Myanmar with Shan State.
-    card('5 · A state at war with *itself*', [L('52', source='K18')], chapter_label='A state at war with itself'),
-    # 53: Date card; the 1906 Shan ministers photo returns briefly, dimmed, caption "Ministers of a Shan chief, 1906".
-    card('1959', [L('53', evidence='ESTABLISHED', source='K18')]),
-    # 54: Date card "2 March 1962 · army coup". Text card "the Burmese Way to Socialism". Shop-shutter icon, then arrows to the borders ("black market"). Option…
-    card('1962 · the *coup*', [L('54', evidence='ESTABLISHED', source='K18, K19')]),
-    # 55: Map: the Communist Party of Burma base area shaded along the Yunnan border, label "backed by China from 1968 into the late 1970s". Other rebel areas p…
-    card('China arms the *communists*', [L('55', evidence='ESTABLISHED', source='K24 · FC fix 30')]),
-    # 56: Two empty name frames (no photos: the 'Khun Sa 1974' image is rejected, FACTCHECK §5).
-    card('Two famous *names*', [L('56', evidence='ESTABLISHED', source='D01, D04')]),
-    # 57: Name frame 1 fills with text only: "Khun Sa (1934–2007)". Animated map: caravan route from Shan State across the Mekong into Laos. No battle reconstru…
-    card('Khun Sa (1934–2007)', [L('57', evidence='ESTABLISHED', source='K25, D01')]),
-    # 58: Map only: two arrow groups meet; a third symbol closes over both. Chips: "a Shan opium caravan" · "Chinese Nationalist remnants" · "Royal Lao Army" (t…
-    card('Both sides *bombed*', [L('58', evidence='ESTABLISHED', source='K25')]),
-    # 59: Stamp on frame 1: "1969 · arrested · charge: treason" and a struck-through "drug trafficking".
-    card('Charge: *treason*', [L('59', evidence='ESTABLISHED', source='D01')]),
-    # 60: Frame 2: "Lo Hsing Han (died 2013)" (no birth year, FACTCHECK fix 27). Stamp "1973 · arrested · charge: insurrection", struck-through "drugs".
-    card('Charge: *insurrection*', [L('60', evidence='ESTABLISHED', source='D04')]),
-    # 61: Both struck-through stamps side by side. Black frame, the question in type.
-    card('Why *not* drugs?', [L('61', source='(reveal set-up)')]),
-    # 62: Music drops to a single low note. The blurred "19__ · ???" card from the promise returns.
-    card('The *decision*', [L('62', source='(reveal set-up)')]),
-    # 63: THE REVEAL. The card unblurs: "1963 · Ka Kwe Ye ('defence') militias · may use government roads and towns · in return: fight the rebels" (an RBS summa…
-    card('THE REVEAL · 1963', [L('63', evidence='ESTABLISHED', source='K23')]),
-    # 64: Timeline bar 1963 → 1973 fills; stamp "disbanded 1973".
-    card('1963–1973', [L('64', evidence='ESTABLISHED', source='K23')]),
-    # 65: Both name frames gain the same badge: "began as a government militia commander". Tags: ESTABLISHED, then OPINION on the second sentence.
-    card('Government *commanders*', [L('65', evidence='ESTABLISHED · OPINION (second sentence)', source='D01, D04, K23')]),
-    # 66: '1985 at Mae Sai-Tachileik Bridge. Spielvogel Archiv.jpg' (CC BY-SA 3.0), caption "Thai–Burmese border bridge, 1985 (date as given by the photographer…
-    card('Never *extradited*', [L('66', evidence='ESTABLISHED', source='D01, D02 as corrected · FC fix 5')]),
-    # 67: "Who gets paid" chain, stick-figure style, labelled "Illustration": refiners (Bangkok · Hong Kong · Taiwan) → protection payments → an armed group. No…
-    card('Not the whole *system*', [L('67', evidence='ATTRIBUTED', source='D03 · C4')]),
+    {"type": "map", "highlight": {"Shan": MM}, "labels": ["Shan"], "kicker": "Chapter 5", "heading": "A state at war with itself",
+     "lines": [L("52")], "chapter_label": "A state at war with itself"},
+    {"type": "view", "bg": {"src": IMG + "c_scott.jpg", "fit": True, "kb": "in", "dim": .6}, "value": "1959",
+     "caption": CAP("scott", "Ministers of a Shan chief · 1906"),
+     "overlays": [ov("chip", "first battles: the army and Shan rebels", "@first battles", x=64, y=330),
+                  ov("chip", "the Shan princes give up their powers", "@princes", x=64, y=400)],
+     "lines": [L("53", evidence="ESTABLISHED", source="Lintner 2000, p.8")]},
+    story([big("2 March 1962 · army *coup*", size=100)], [L("54", evidence="ESTABLISHED", source="Lintner 2000, pp.8–9")],
+          overlays=[ov("chip", "the Burmese Way to Socialism", "@Burmese Way", x=120, y=560, size=32),
+                    ov("chip", "business nationalised → a black market", "@black market", x=120, y=620, size=32),
+                    ov("tag", "‘delivered the economy into the hands of the opium traffickers’ · Chao Tzang Yawnghwe, Shan nationalist leader, 1987",
+                       "@black market+1.5", tag="OPINION", x=120, y=690, size=24)]),
+    {"type": "map", "focus": [96.5, 20.2, 101.6, 25.8], "highlight": {"Shan": SHAN_DARK}, "labels": False,
+     "country_hl": {"China": CN}, "kicker": "From 1968", "heading": "China arms the communists",
+     "caption": "the Communist Party of Burma · backed by China from 1968",
+     "markers": [mk(LAUKKAI, "Kokang", ARMED), mk(PANGHSANG, "Wa hills", ARMED), mk(MONGLA, "Mong La", ARMED)],
+     "overlays": [ov("note", "approximate base area, not a boundary", 0.6, x=110, y=640, size=26)],
+     "lines": [L("55", evidence="ESTABLISHED", source="Lintner 2000, pp.10, 15")]},
+    story([big("Two famous *names*", size=120)], [L("56")]),
+    {"type": "map", "focus": [97.8, 19.5, 102, 22.4], "highlight": {"Shan": MM}, "labels": False,
+     "country_hl": {"Laos": LA, "Thailand": TH},
+     "kicker": "1967", "heading": "Khun Sa (1934–2007)", "caption": "a Shan opium caravan crosses into Laos",
+     "markers": [mk((100.45, 20.9), "Nationalist remnants", KMT)],
+     "routes": [rt((98.9, 21.6), (100.6, 20.7), OPIUM, bend=.15)],
+     "overlays": [ov("chip", "both sides bombed", "@both sides", x=110, y=520),
+                  ov("chip", "a Royal Lao Army general took the opium", "@took the opium", x=110, y=580),
+                  ov("note", "schematic · directions only", 0.6, x=110, y=640, size=26)],
+     "lines": [L("57", evidence="ESTABLISHED", source="McCoy 1972, pp.322–329 · Gibson 2011, ch.21"),
+               L("58", evidence="ESTABLISHED", source="McCoy 1972, pp.322–329 · Gibson 2011, ch.21")]},
+    story([big("Charge: *treason*", kick="Khun Sa (1934–2007) · arrested 1969", small="not: drug trafficking"),
+           big("Charge: *insurrection*", kick="Lo Hsing Han (died 2013) · arrested in Thailand, 1973", small="sentenced in Burma · not: drugs"),
+           big("Why *not* drugs?", size=120)],
+          [L("59", evidence="ESTABLISHED", source="Lintner 2000, p.12"),
+           L("60", evidence="ESTABLISHED", source="Lintner 2000, p.12 · New York Times, 2013"), L("61")]),
+    story([value("19__ · ???", label="one decision"),
+           value("1963", color="gold", vsize=220, label="Ka Kwe Ye (‘defence’) militias",
+                 small="created by Burma's government · summary by RBS, not an original document")],
+          [L("62"), L("63", evidence="ESTABLISHED", pause=2.0,
+                      source="Lintner 2000, pp.10, 12 · McCoy 1972 · Mannheim Pro-Government Militias Database")],
+          overlays=[ov("chip", "may use government roads and towns to move opium", "@government roads", x=120, y=600, size=32),
+                    ov("chip", "in return: fight the rebels", "@fought the rebels", x=120, y=660, size=32)]),
+    {"type": "map", "focus": [96.5, 19.6, 101.4, 24.6], "highlight": {"Shan": SHAN_DARK}, "labels": False,
+     "kicker": "1963–1973", "heading": "Opium on government roads",
+     "markers": [mk(LASHIO, "Lashio", STATE), mk(TAUNGGYI, "Taunggyi", STATE, dx=-1), mk(KENGTUNG, "Kengtung", STATE),
+                 mk(TACHILEIK, "Tachileik", STATE)],
+     "routes": [rt(LASHIO, TAUNGGYI, STATE, bend=.08), rt(TAUNGGYI, KENGTUNG, STATE, bend=.08), rt(KENGTUNG, TACHILEIK, STATE, bend=.08)],
+     "overlays": [ov("chip", "the government's unofficial permission · the law still banned it", "@unofficial", x=110, y=520, size=30),
+                  ov("stamp", "disbanded 1973", "@disbanded", x=1250, y=240, size=60),
+                  ov("note", "schematic: not a road map", 0.6, x=110, y=640, size=26)],
+     "lines": [L("64", evidence="ESTABLISHED", source="Lintner 2000, pp.10–12")]},
+    story([big("Government *commanders*", small="Khun Sa · Lo Hsing Han", size=110)],
+          [L("65", evidence="ESTABLISHED", source="Lintner 2000, pp.12–13 · Mannheim Pro-Government Militias Database")],
+          overlays=[ov("stamp", "commanded a government militia", "@commanded", x=1100, y=240, size=44),
+                    ov("tag", "For the government, the opium itself was not the problem", "@it seems", tag="OPINION", x=120, y=660, size=28)]),
+    {"type": "reel", "first_trans": True, "shots": [
+        ph("bridge85", zoom=[1.0, 1.06], caption=CAP("bridge85", "Mae Sai–Tachileik bridge, Thai–Burmese border · 1985")),
+        ph("bridge85", at="@grand jury", size="150%", pos="50% 40%", zoom=[1.0, 1.05],
+           caption=CAP("bridge85", "Mae Sai–Tachileik bridge, Thai–Burmese border · 1985"))],
+     "overlays": [ov("chip", "both later freed", "@later freed", x=64, y=380),
+                  ov("chip", "Dec 1989 · US indictment (made public Mar 1990)", "@grand jury", x=64, y=440),
+                  ov("chip", "Jan 1996 · surrender", "@surrendered", x=64, y=500),
+                  ov("chip", "never sent to the US", "@never sent", x=64, y=560)],
+     "lines": [L("66", evidence="ESTABLISHED", source="AP, Mar 1990 · Lintner 2000, p.15")]},
+    {"type": "stick", "theme": "doodle", "title": "Not the whole *system*", "sky": "paper", **ILL,
+     "items": [{"k": "house", "x": 260, "y": 700, "at": 0.2, "c": STATE, "s": .9},
+               {"k": "man", "pose": "stand", "x": 440, "y": 700, "at": "@merchants", "c": GREY, "s": .7},
+               {"k": "sign", "text": "merchants · government-held towns", "x": 330, "y": 420, "at": "@merchants", "fs": 30},
+               {"k": "arrow", "x": 640, "y": 560, "at": "@convoys", "c": OPIUM},
+               {"k": "man", "pose": "walk", "x": 760, "y": 700, "to": [1240, 700], "dur": 4.0, "at": "@convoys", "c": ARMED,
+                "acc": ["hat"], "s": .75},
+               {"k": "mule", "x": 600, "y": 700, "to": [1080, 700], "dur": 4.0, "at": "@convoys", "s": .75},
+               {"k": "chip", "text": "militia convoys", "x": 960, "y": 380, "at": "@convoys", "c": ARMED},
+               {"k": "arrow", "x": 1400, "y": 560, "at": "@market towns", "c": OPIUM},
+               {"k": "sign", "text": "Thai border", "x": 1650, "y": 700, "at": "@market towns", "fs": 36}],
+     "lines": [L("67", evidence="ATTRIBUTED", source="Lintner 2000, pp.10–11")]},
+
     # ---------------------------------------------------------------- Chapter 6: Ceasefires and pills
-    # 68: Chapter card.
-    card('6 · Ceasefires and *pills*', [L('68', source='(small loop)')], chapter_label='Ceasefires and pills'),
-    # 69: Date card "1988 · uprising crushed" (no crackdown images). Then the 1968–89 base area breaks into four pieces (labels on screen only: UWSA, MNDAA, NDA…
-    card('April 1989 · the *split*', [L('69', evidence='ESTABLISHED', source='P03, P05')]),
-    # 70: Text card with the quoted words highlighted; source line "Lintner 2000, pp.16–17". The same pattern is described by Meehan (2011) and Crisis Group (20…
-    card('"Any kind of *business*"', [L('70', evidence='ATTRIBUTED', source='P04')]),
-    # 71: Relief map of the Shan hills, with US estimates as a bar chart: 836 t (1987) → 2,340 t (1995), tag ESTIMATE, source line "US State Department INCSR, v…
-    card('That meant *opium*', [L('71', evidence='ATTRIBUTED', source='P04 · P01 (on screen)')]),
-    # 72: World map (the 1989 CIA map): Golden Triangle and Golden Crescent areas glow; a half-filled circle "> 50% · Southeast Asia · 1990". Source line: UNODC…
-    card('More than *half*', [L('72', evidence='ESTIMATE', source='P02 · FC fix 22')]),
-    # 73: Date chips "opium smoking banned 1958–59". Then 'Maejantai Chiang Rai province 02/04/05.JPG' (Takeaway, CC BY-SA 3.0, 2011): coffee drying, nursery, r…
-    card('Coffee instead of *poppy*', [L('73', evidence='ESTABLISHED', source='H15, L02, L03, F7 · FC fix 17')]),
-    # 74: Map: an arrow slides from northern Thailand across the border into Shan State.
-    card('It moved *next door*', [L('74', evidence='ESTABLISHED', source='C8 · FC fix 17')]),
-    # 75: Share bars: about one-third (1998) → about 5% (2007), source line UNODC via TNI 2008. Then a wide valley ('Maejantai Chiang Rai province 06.JPG', no p…
-    card('Down to *≈ 5%*', [L('75', evidence='ESTIMATE', source='P02 (P12 on screen)')]),
-    # 76: Two blocks: a small "formal economy" block beside a much larger "methamphetamine business" block (schematic, no numbers). Text only: no labs, no drugs…
-    card('"Dwarfs" the *economy*', [L('76', evidence='ATTRIBUTED', source='M11, P14')]),
-    # 77: Date card "1 February 2021 · coup". Map of Myanmar.
-    card('1 February *2021*', [L('77', evidence='ESTABLISHED', source='BLUEPRINT §1 first mention')]),
-    # 78: Chart (redrawn by RBS from UNODC): area 30,200 → 40,100 ha; production 423 → 790 t. Tag ESTIMATE. Then the quote card, tag ATTRIBUTED, source line "Je…
-    card('+33% · nearly *×2*', [L('78', evidence='ESTIMATE · ATTRIBUTED', source='M02')]),
-    # 79: Chart: Myanmar and Afghanistan production lines, 2021–2025, crossing in 2023 (1,080 t against about 330 t). Source line: UNODC World Drug Report 2026.
-    card('Largest, *2023–2025*', [L('79', evidence="ESTABLISHED (UNODC's assessment)", source='M04, M08 · FC fix 3')]),
-    # 80: Two pairs of bars: area (Myanmar 58,100 ha, Afghanistan just over 43,000 ha) and production (Myanmar about 980 t, Afghanistan about 1,466 t). Tag ESTI…
-    card('2026: a *split* picture', [L('80', evidence='ESTIMATE', source='M07, M09 · FC fixes 1 and 3')]),
-    # 81: Bar chart of seizures: 171.5 t (2021) · 236 t (2024) · 349 t (2025). Label "seized", never "produced". Source line: UNODC, Synthetic Drugs in East and…
-    card('*349* tonnes seized', [L('81', evidence='ESTABLISHED', source='M13 · FC fix 24')]),
-    # 82: 'Kapok Star Hotel - view of building.jpg' (Millethills, CC0, 2024), building only, caption "Casino building, Golden Triangle Special Economic Zone, La…
-    card('A *99-year* lease', [L('82', evidence='ESTABLISHED', source='G10 · owner default 2')]),
-    # 83: Two cards in the same beat: "30 Jan 2018 · US Treasury sanctions · an official allegation, not a court finding" and "The company denies the allegation…
-    card('Sanctioned · *denied*', [L('83', evidence='ATTRIBUTED (official allegation; denied)', source='L05 · FC §4 · owner default 2 · L07 (chip)')]),
-    # 84: Montage of three earlier visuals, one per second: 1989 CIA map → seizure chart → casino skyline.
-    card('It *adapted*', [L('84', source='Summary of Chapter 6')]),
+    chapter(6, "Ceasefires and *pills*", ph("ciamap", size="260%", pos="78% 45%", zoom=[1.0, 1.1], caption=CAP("ciamap", "CIA map, 1989")),
+            [L("68")], chapter_label="Ceasefires and pills"),
+    {"type": "map", "focus": [96.0, 20.6, 101.8, 26.6], "highlight": {"Shan": SHAN_DARK, "Kachin": SHAN_DARK}, "labels": False,
+     "country_hl": {"China": CN}, "kicker": "April 1989", "heading": "The communist army splits",
+     "caption": "four new armed groups · approximate locations, not boundaries",
+     "markers": [mk(PANGHSANG, "UWSA (Wa)", ARMED), mk(LAUKKAI, "MNDAA (Kokang)", ARMED, dx=-1),
+                 mk(MONGLA, "NDAA (Mong La)", ARMED), mk(NDAK, "NDA-K (Kachin)", ARMED, dx=-1)],
+     "overlays": [ov("chip", "1988 · a nationwide democracy uprising, crushed", "@democracy uprising", x=110, y=520, out="@#1"),
+                  ov("chip", "ceasefires with the military government", "@ceasefires", x=110, y=520),
+                  ov("tag", "“any *kind* of business” · unofficial permission", "@unofficial", tag="ATTRIBUTED", x=110, y=590, size=30)],
+     "lines": [L("69", evidence="ESTABLISHED", source="Lintner 2000, p.16"),
+               L("70", evidence="ATTRIBUTED", source="Lintner 2000, pp.16–17 · same pattern: Meehan 2011, Crisis Group 2019")]},
+    {"type": "bars", "title": "That meant *opium*", "kicker": "Burma's opium harvest", "unit": "t",
+     "bars": [{"label": "1987", "value": 836, "display": "836 t", "tag": "ESTIMATE", "color": OPIUM, "at": 0.3},
+              {"label": "1995", "value": 2340, "display": "2,340 t", "tag": "ESTIMATE", "color": OPIUM, "at": 0.7}],
+     "lines": [L("71", evidence="ATTRIBUTED", source="US State Department INCSR, via Lintner 2000, p.15")]},
+    {"type": "view", "bg": {"src": IMG + "c_ciamap.jpg", "size": "170%", "pos": "72% 45%", "kb": "in", "dim": .45},
+     "title": "More than *half*", "value": "> 50%", "caption": CAP("ciamap", "CIA map, 1989"),
+     "overlays": [ov("note", "of the world's illicit opium · Southeast Asia, 1990 · most of it in Myanmar", "@more than half", x=64, y=420, size=32)],
+     "lines": [L("72", evidence="ESTIMATE", source="UNODC (figures for 1990)")]},
+    {"type": "view", "bg": {"src": IMG + "c_coffee.jpg", "size": "130%", "pos": "50% 50%", "kb": "in"},
+     "caption": CAP("coffee", "Coffee drying, Maejantai, Chiang Rai province, Thailand · 2011"),
+     "overlays": [ov("chip", "end of 1958: opium smoking banned", "@different path", x=64, y=200),
+                  ov("chip", "UN surveys today: very little poppy in Thailand", "@surveys", x=64, y=270),
+                  ov("chip", "crop replacement · enforcement · economic growth", "@Crop-replacement", x=64, y=340)],
+     "lines": [L("73", evidence="ESTABLISHED", source="UNODC surveys · Thai proclamation, 9 Dec 1958 · Mae Fah Luang Foundation")]},
+    {"type": "map", "focus": [97, 18.2, 102, 22.6], "highlight": {"Shan": OPIUM}, "labels": ["Shan"],
+     "country_hl": {"Thailand": TH, "Laos": LA}, "heading": "It moved next door",
+     "routes": [rt((99.9, 19.3), (98.9, 21.2), OPIUM, bend=.2, delay=.2)],
+     "lines": [L("74", evidence="ESTABLISHED", source="UNODC · Crisis Group")]},
+    {"type": "bars", "title": "Down to *≈ 5%*", "kicker": "Golden Triangle share of world opium",
+     "bars": [{"label": "1998", "value": 33, "display": "about one-third", "tag": "ESTIMATE", "color": OPIUM, "at": 0.3},
+              {"label": "2007", "value": 5, "display": "about 5%", "tag": "ESTIMATE", "color": OPIUM, "at": "@about five"}],
+     "lines": [L("75", evidence="ESTIMATE", source="UNODC, via Transnational Institute 2008")]},
+    story([big("Bigger than the *economy*", kick="International Crisis Group, 2019",
+               small="the methamphetamine business in Shan State · the area's formal economy", hl=METH, size=100)],
+          [L("76", evidence="ATTRIBUTED", source="International Crisis Group, Fire and Ice, 2019 · Lintner 2000")],
+          overlays=[ov("note", "meth from the 1990s (Lintner 2000)", "@was rising", x=120, y=660, size=28)]),
+    {"type": "map", "labels": False, "kicker": "1 February 2021", "heading": "The military seizes power",
+     "caption": "from the elected government",
+     "lines": [L("77", evidence="ESTABLISHED", source="Reuters · AP, Feb 2021")]},
+    {"type": "bars", "title": "Poppy up a *third*", "kicker": "Myanmar, after the coup · land under poppy", "unit": "ha",
+     "bars": [{"label": "2021", "value": 30200, "display": "30,200 ha", "tag": "ESTIMATE", "color": OPIUM, "at": 0.3},
+              {"label": "2022", "value": 40100, "display": "40,100 ha", "tag": "ESTIMATE", "color": OPIUM, "at": "@by a third"}],
+     "overlays": [ov("text", "opium: 423 → 790 t", "@nearly doubled", x=1180, y=200, size=60, color=OPIUM),
+                  ov("note", "estimated harvest, nearly ×2", "@nearly doubled+0.5", x=1180, y=280, size=28),
+                  ov("tag", "‘economic, security and governance disruptions’ · Jeremy Douglas, UNODC, Jan 2023", "@disruptions",
+                     tag="ATTRIBUTED", x=120, y=660, size=26)],
+     "lines": [L("78", evidence="ESTIMATE", source="UNODC Myanmar Opium Survey 2022 (Jan 2023)")]},
+    {"type": "bars", "title": "Largest, *2023–2025*", "kicker": "Estimated opium, 2023", "unit": "t",
+     "bars": [{"label": "Myanmar", "value": 1080, "display": "1,080 t", "color": OPIUM, "at": 0.3},
+              {"label": "Afghanistan", "value": 330, "display": "about 330 t", "color": OPIUM, "at": 0.7}],
+     "callout": {"text": "UN ranking: largest producer, 2023–2025", "bar": 0, "at": "@largest opium"},
+     "lines": [L("79", evidence="ESTABLISHED", source="UNODC World Drug Report 2026 · UNODC Myanmar Opium Survey 2023")]},
+    {"type": "map", "highlight": {"Shan": OPIUM}, "labels": ["Shan"], "kicker": "2026", "heading": "A split picture",
+     "caption": "Shan State: 89% of Myanmar's poppy area",
+     "overlays": [ov("chip", "58,100 ha · the most in more than 20 years", "@largest area", x=1080, y=200, size=30),
+                  ov("chip", "Land under poppy · Myanmar 58,100 ha · Afghanistan just over 43,000 ha", "@But Afghanistan",
+                     x=1080, y=270, size=26, w=760),
+                  ov("chip", "Estimated opium · Afghanistan ≈ 1,466 t · Myanmar ≈ 980 t", "@rebounded", x=1080, y=360, size=26, w=760)],
+     "lines": [L("80", evidence="ESTIMATE",
+                 source="Data: UNODC Myanmar Opium Survey 2026 · UNODC Afghanistan Opium Survey 2026")]},
+    {"type": "bars", "title": "*349* tonnes seized", "kicker": "Methamphetamine seized, East and Southeast Asia", "unit": "t",
+     "bars": [{"label": "2021", "value": 171.5, "display": "171.5 t", "color": METH, "at": 0.3},
+              {"label": "2024", "value": 236, "display": "236 t", "color": METH, "at": 0.6},
+              {"label": "2025", "value": 349, "display": "349 t · a record", "color": METH, "at": "@record"}],
+     "callout": {"text": "+48% in a year", "bar": 2, "at": "@up almost"},
+     "overlays": [ov("note", "seized, not produced", 0.8, x=120, y=690, size=28)],
+     "lines": [L("81", evidence="ESTABLISHED", source="UNODC, Synthetic Drugs in East and Southeast Asia, June 2026")]},
+    {"type": "reel", "first_trans": True, "shots": [
+        ph("sez", size="150%", pos="60% 50%", zoom=[1.0, 1.06], caption=CAP("sez", "Golden Triangle Special Economic Zone, Laos · 25 Jul 2019")),
+        ph("kapok", at="@casino towers", zoom=[1.0, 1.06],
+           caption=CAP("kapok", "Casino building, Golden Triangle Special Economic Zone, Laos · 31 Oct 2024")),
+        ph("signs", at="@economic zone", zoom=[1.0, 1.06],
+           caption=CAP("signs", "Street signs in Lao, Chinese and English · Golden Triangle SEZ · 25 Jul 2019"))],
+     "overlays": [ov("chip", "special economic zone: its own rules and low taxes for investors", "@economic zone+0.8", x=64, y=200),
+                  ov("chip", "leased by Laos in 2007 · 99 years · to a Hong Kong-registered company", "@ninety-nine", x=64, y=270)],
+     "lines": [L("82", evidence="ESTABLISHED", source="Lao government lease, 2007 · Laungaramsri 2017 · Garlick 2024")]},
+    story([big("Sanctioned · *rejected*", size=110)],
+          [L("83", evidence="ATTRIBUTED", source="US Treasury press release sm0272, 30 Jan 2018 · RFA, 5 Feb 2018")],
+          bg={"src": IMG + "c_sez.jpg", "dim": .75},
+          overlays=[ov("chip", "30 Jan 2018 · US Treasury sanctions · an official allegation, not a court finding", "@sanctioned",
+                       x=120, y=560, size=30, w=820),
+                    ov("chip", "The company rejected the allegations (RFA, 5 Feb 2018)", "@rejected", x=980, y=560, size=30, w=820),
+                    ov("note", "Since 2011: joint China–Laos–Myanmar–Thailand Mekong patrols", "@rejected+1.5", x=120, y=690, size=24)]),
+    {"type": "reel", "first_trans": True, "shots": [
+        ph("bridge85", label="1985", caption=CAP("bridge85", "Mae Sai–Tachileik bridge · 1985")),
+        ph("ciamap", at="@ended, but", size="260%", pos="78% 45%", label="1989", caption=CAP("ciamap", "CIA map, 1989")),
+        ph("sez", at="@adapted", label="2019", caption=CAP("sez", "Golden Triangle SEZ, Laos · 25 Jul 2019"))],
+     "overlays": [ov("text", "It *adapted*", "@adapted", pos="title", size=84)],
+     "lines": [L("84")]},
+
     # ---------------------------------------------------------------- Chapter 7: Who built it?
-    # 85: Chapter card over the panorama from scene 1. Type: NOT ONE CARTEL. NOT ONE KINGPIN.
-    card('7 · Who *built* it?', [L('85', evidence='ESTABLISHED (pattern)', source='C4')], chapter_label='Who built it?'),
-    # 86: The "who gets paid" chain from Chapter 5 grows into a full system map, labelled "Illustration": seven icons in a ring, joined by lines, no single cent…
-    card('A *system*', [L('86', evidence='ESTABLISHED (pattern)', source="C4 · owner's rule")]),
-    # 87: Three quick cards, each with its date and earlier visual: Patna lithograph (1800s) · air-route map (1951) · the 1963 reveal card.
-    card('Taxed · armed · *allowed*', [L('87', evidence='ESTABLISHED (recap)', source='H01, K05, K07, K23')]),
-    # 88: System map: the money lines thicken towards armed groups, traders and financiers; the farmer icon's line stays thin. No farmer faces; no ethnic group …
-    card('Who got *paid*?', [L('88', evidence='ATTRIBUTED', source='U06, U01')]),
-    # 89: Quote card "a poverty economy" (Jeremy Douglas, UNODC, via VOA, May 2021). Then four icons: food · medicine · debt · conflict. Source line: UNODC Myan…
-    card('"A poverty *economy*"', [L('89', evidence='ATTRIBUTED', source='M03, M07 (drivers) · FC fix 16')]),
-    # 90: The word EMPIRE from scene 6 returns in quotation marks, then unfolds into the system map. Tag OPINION. A callback to the hook's own words.
-    card('"Empire" = an *economy*', [L('90', evidence='OPINION', source='C4 · owner default 1')]),
-    # 91: Globe pulls out from the tripoint: thin lines to Washington, Beijing, Taipei, Bangkok, London and Paris (the capitals whose decisions appear in this f…
-    card('Why it *matters*', [L('91', evidence='OPINION', source="RESEARCH 'Why people everywhere should care'")]),
-    # 92: THE LINE TO REMEMBER, large type over the panorama (the same photo, colour-graded only). Silence after the line.
-    card('An empire without an *emperor*', [L('92', evidence='OPINION', source='Summary of the film (C4)', pause=1.0)]),
-    # 93: Comment prompt card: "Can a war economy end while the war goes on?"
-    card('Can it *end*?', [L('93', source='(open question)')]),
-    # 94: Split screen: left, the episode 15 jade image (jadeite vase, British Museum, CC0); right, the 1989 CIA map. Source line: Lintner 2000, p.9.
-    card('Jade · *opium*', [L('94', evidence='ATTRIBUTED', source='K21 · series bridge to episode 15')]),
-    # 95: End screen: episode 15, "The Price of Green" · playlist "Myanmar and the World" · RBS logo.
-    card('Next: *The Price of Green*', [L('95', evidence='OPINION (first sentence)', source='Series link (episodes/15-price-of-green)')]),
+    {"type": "view", "bg": {"src": IMG + "c_pano.jpg", "size": "auto 112%", "pos": "30% 50%", "kb": "in"},
+     "kicker": "Chapter 7", "title": "Who *built* it?", "caption": CAP("pano", "Sop Ruak, Thailand · 30 Dec 2014"),
+     "overlays": [ov("text", "Not one cartel.", "@one cartel", x=64, y=360, size=72),
+                  ov("text", "Not one kingpin.", "@kingpin", x=64, y=450, size=72)],
+     "lines": [L("85", evidence="ESTABLISHED (pattern)", source="McCoy · Lintner · UNODC · Crisis Group")], "chapter_label": "Who built it?"},
+    {"type": "stick", "theme": "doodle", "title": "Many *builders*", "sky": "paper", **ILL,
+     "items": actors(["@colonial states", "@Cold War governments", "@armies", "@militias", "@traders", "@farmers",
+                      "@foreign intelligence"]),
+     "lines": [L("86", evidence="ESTABLISHED (pattern)", source="McCoy 1972 · Lintner 2000")]},
+    {"type": "reel", "first_trans": True, "shots": [
+        ph("patna", label="taxed", sub="1800s", caption=CAP("patna", "Opium factory, Patna, India · c. 1850")),
+        {"src": ART + "lost_army.svg", "at": "@superpower", "fit": True, "label": "armed", "sub": "1951", **ILL},
+        {"src": ART + "decision_card.svg", "at": "@let militias", "fit": True, "label": "allowed", "sub": "1963"}],
+     "lines": [L("87", evidence="ESTABLISHED", source="Lintner 2000 · McCoy 1972 · Kaufman 2001")]},
+    {"type": "stick", "theme": "doodle", "title": "Who got *paid*?", "sky": "paper", **ILL,
+     "items": [{"k": "man", "pose": "stand", "x": 300, "y": 700, "at": 0.2, "c": ARMED, "acc": ["hat"], "s": .75},
+               {"k": "chip", "text": "armed groups", "x": 300, "y": 380, "at": "@armed groups", "c": "#ffffff"},
+               {"k": "man", "pose": "stand", "x": 700, "y": 700, "at": 0.4, "c": GREY, "s": .75},
+               {"k": "chip", "text": "traders", "x": 700, "y": 380, "at": "@traders", "c": "#ffffff"},
+               {"k": "man", "pose": "stand", "x": 1100, "y": 700, "at": 0.6, "c": GREY, "acc": ["tie"], "s": .75},
+               {"k": "chip", "text": "financiers", "x": 1100, "y": 380, "at": "@financiers", "c": "#ffffff"},
+               *[{"k": "coin", "x": x + dx, "y": 700, "at": f"@profit+{i * .15:.2f}", "s": .5}
+                 for i, (x, dx) in enumerate([(300, 110), (300, 160), (700, 110), (700, 160), (1100, 110), (1100, 160)])],
+               {"k": "man", "pose": "sad", "x": 1580, "y": 700, "at": "@farmers", "c": GREY, "s": .75},
+               {"k": "chip", "text": "farmers", "x": 1580, "y": 380, "at": "@farmers", "c": "#ffffff"},
+               {"k": "coin", "x": 1680, "y": 700, "at": "@earned little", "s": .3}],
+     "lines": [L("88", evidence="ATTRIBUTED", source="Lintner 2000, pp.4, 10–11")]},
+    story([{"quote": "a *poverty* economy", "who": "Jeremy Douglas, UNODC, May 2021 (via VOA)"}],
+          [L("89", evidence="ATTRIBUTED", source="VOA, May 2021 · UNODC Myanmar Opium Survey 2026")], qsize=90,
+          overlays=[ov("chip", "food", "@for food", x=120, y=640, size=34),
+                    ov("chip", "medicine", "@medical", x=320, y=640, size=34),
+                    ov("chip", "debt", "@debts", x=600, y=640, size=34),
+                    ov("chip", "displacement", "@drove people", x=780, y=640, size=34)]),
+    {"type": "stick", "theme": "doodle", "title": "A regional *economy*", "sky": "paper", **ILL,
+     "items": actors([0] * 7, s=.5) + [
+         {"k": "text", "text": "“empire”", "x": 960, "y": 250, "at": "@drug empire", "out": "@regional economy", "fs": 80},
+         {"k": "text", "text": "= a regional economy", "x": 960, "y": 250, "at": "@regional economy", "fs": 70},
+         {"k": "chip", "text": "war · political instability · power struggles", "x": 960, "y": 560, "at": "@seventy years", "c": "#ffffff"}],
+     "lines": [L("90", evidence="OPINION")]},
+    {"type": "world", "focus": [-170, -50, 190, 72], "zoom": 1.02,
+     "markers": [{"lon": TRIPOINT[0], "lat": TRIPOINT[1], "label": "Golden Triangle", "color": "gold", "dx": 18, "at": 0.3}] + [
+         {"lon": p[0], "lat": p[1], "label": n, "color": "white", "r": 8, "at": f"@decisions+{i * 1.2:.1f}"}
+         for i, (n, p) in enumerate([("Washington", WASHINGTON), ("Beijing", BEIJING), ("Taipei", TAIPEI), ("Bangkok", BANGKOK),
+                                      ("London", LONDON), ("Paris", PARIS)])],
+     "arcs": [{"from": list(TRIPOINT), "to": list(p), "color": "white", "at": f"@decisions+{i * 1.2:.1f}"}
+              for i, p in enumerate([WASHINGTON, BEIJING, TAIPEI, BANGKOK, LONDON, PARIS])],
+     "overlays": [ov("note", "capitals whose decisions appear in this film", "@decisions", x=64, y=660, size=26)],
+     "lines": [L("91", evidence="OPINION")]},
+    {"type": "view", "bg": {"src": IMG + "c_pano.jpg", "size": "auto 112%", "pos": "50% 50%", "kb": "in"},
+     "title": "An empire without an *emperor*", "size": 96,
+     "lines": [L("92", evidence="OPINION", pause=1.0)]},
+    story([big("Can it *end*?", size=130)], [L("93")],
+          overlays=[ov("chip", "Can a drug economy built by war end while the war goes on?", "@our question", x=120, y=580, size=32),
+                    ov("chip", "Tell us in the comments", "@ever end", x=120, y=650, size=32)]),
+    {"type": "map", "highlight": {"Kachin": JADE, "Shan": OPIUM}, "labels": ["Kachin", "Shan"],
+     "kicker": "Last episode · this episode", "heading": "Jade · opium",
+     "markers": [mk(HPAKANT, "Hpakant (jade)", JADE)],
+     "overlays": [ov("chip", "jade · Kachin State", "@jade from", x=1200, y=220, size=32),
+                  ov("chip", "opium · Shan State", "@in Shan State", x=1200, y=520, size=32)],
+     "lines": [L("94", evidence="ATTRIBUTED", source="Lintner 2000, p.9")]},
+    {"type": "endcard", "kicker": "Next on Research Based Story", "title": "The Price of Green",
+     "cta": "Tell us in the comments", "lines": [L("95", evidence="OPINION")]},
+]
+
+SIMPLIFIED = [
+    "G1 theme 'triangle' not built: make_episode uses 'jade' until it exists (accent green instead of gold).",
+    "G2 terrain: no traced Mekong, no country fills, no Golden Triangle outline (11-13: labels and a chip only); 5 has no field areas.",
+    "G3 flat-map routes cannot be cue-timed: the 1950 retreat is two map scenes (27, 28) instead of one continuing map; "
+    "the 1989 split (69) shows the four groups from the start; no rivers on flat maps; no area halos (55, 69).",
+    "G4 world arcs and markers use the five named colours (KMT = 'blue', US = 'white'); no colonial 'opium monopoly' stamps (20: one chip).",
+    "G5 evidence board (41-42, 46): story beats with evidence tags.",
+    "G6 two-sided quote cards (43-44, 50, 59-61, 65): story beats in turn, not side by side; 65's badge is a stamp.",
+    "G7 no panorama pan (Ken Burns instead), no cut to black in 6 (text over the dimmed photo), no red strike-through (59-60: 'not: …').",
+    "G8 bar panels (78, 80): one bar group plus text chips.",
+    "G9 stick props: no poppy (32: 'more poppy' chip), no plane or parachute crate (30: parachute.svg overlay); KMT cap = 'hat' accessory.",
+    "G10 art files lost_army.svg, poppy.svg, decision_card.svg, runway.svg, parachute.svg must exist in art/ before the build.",
+    "G11 one bed with pauses and music_out only; no sections, no effects.",
+    "G13 paper-fold transition not built: doodle scenes fade like the rest.",
+    "G16 schematic blocks (76): a type card.",
+    "Scene 1-2 rings on the three banks: PANO_BANKS is empty until Production reads the positions off the photo.",
+    "Scene 86/88/90 ring layout: a row of seven doodle builders.",
 ]
