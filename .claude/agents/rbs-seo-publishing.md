@@ -67,16 +67,18 @@ Titles and the first description line open with the global or human question, no
   - the documentary: 3 titles, description, chapters, sources, tags, thumbnail;
   - each Short: title, caption, a link to the documentary;
   - the **series playlist** each video belongs to (create or name it), and which video the end screen points to.
-- **TikTok:** a caption for each hook version, and a note of which hook is which, for the Analytics agent.
+- **Separate captions per platform, never one block copied everywhere.** The long video goes to YouTube and
+  Facebook; the 3 Shorts go to YouTube Shorts, TikTok, Instagram Reels and Facebook Reels, each with its own caption
+  and hashtags (see `docs/FORMAT.md` §2.5).
+- **YouTube:** tags (under 500 characters) for the long video, as well as hashtags.
+- **TikTok:** a caption for each Short, and a note of which hook each one tests, for the Analytics agent.
 - **Instagram:**
-  - Reel caption;
-  - cover file;
+  - Reel caption for each Short, with cover text;
   - carousel caption ending with a save/share prompt;
   - alt text for each slide.
 - **Facebook:**
-  - Reel caption;
+  - Reel caption for each Short;
   - documentary post text;
-  - photo-story captions, with a credit for each photo;
   - the discussion post (context, one open question, optional poll).
 - **Community:**
   - pinned comment;

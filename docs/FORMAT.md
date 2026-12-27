@@ -26,57 +26,73 @@ Rules for every script:
 - **End with meaning:** why it matters today and what it says about people or power. Then a question, or an
   unexpected final reveal.
 - **Long videos:** the main loop opens in the first 30 s. Each chapter opens its own small loop and closes it.
-- **Write 3 different hooks for every piece.** Hooks are tested (see TikTok), and winners are recorded in
+- **Write 3 different hooks for every piece.** Hooks are tested across the Shorts and platforms, and winners are recorded in
   `analytics/LEARNINGS.md`.
 
-## 2. The package for one topic
+## 2. The standard package for one topic (owner decision, 27 December 2026)
 
-### YouTube: the anchor
-- **Documentary:** 8–15 minutes, 16:9, with chapters.
-- **3–5 Shorts extracted from the documentary.** Each stands alone, with its own hook, payoff and question, plus a
-  "full story on the channel" link to the documentary.
-- **Search-friendly titles and descriptions:** the main search phrase is early in the title and in the first two
-  lines of the description.
-- **Content:**
-  - historical maps;
-  - archival material, licensed and credited;
-  - interviews: published interviews quoted with a citation, or our own interviews kept anonymous unless the
-    person is a public figure and agrees;
-  - citations on screen, with full sources in the description.
-- **Connected playlists:** every video goes into a series playlist (e.g. "Myanmar's overlooked history",
-  "Peoples of Myanmar"). End screens and pinned comments point to the next video in the series.
+Every topic produces exactly this package. Anything else (TikTok hook versions, separate Reels, a Facebook photo
+story, Reel covers) is made only when the owner asks for it.
 
-### TikTok
-- **30–75 s.**
-- **A strong opening in the first 2 seconds:** words on screen and the first line spoken at once.
-- **Fast visual changes:** something new every 1–2 s.
-- **Readable subtitles,** following the Burmese subtitle rules in `docs/ENGINE.md`.
-- **End with a question or an unexpected revelation.**
-- **Test different hooks for the same story:** 2–3 versions, with the same body and only the first 2–4 s changed.
+| # | Deliverable | Spec |
+|---|---|---|
+| 1 | **Long documentary** | 8–15 min, 16:9 (1920×1080), with chapters |
+| 2 | **3 Shorts** | 45–70 s each, 9:16 (1080×1920), cut from the documentary |
+| 3 | **YouTube thumbnail** for the long video | 1280×720, under 2 MB, plus 2 variants for A/B testing |
+| 4 | **Instagram carousel post** | 5–8 slides, 1080×1350 |
+| 5 | **Upload kit** | captions, descriptions and hashtags, written separately for each platform, plus YouTube tags |
 
-### Instagram
-- **Reels:** 30–90 s storytelling.
-- **An attractive cover for every Reel:**
-  - 1080×1920, with the title kept inside the centre 1080×1440 so it still reads in the profile grid;
-  - strong typography and cinematic imagery.
-- **Carousel for every topic:** 6–10 slides at 1080×1350:
-  - cover slide with a hook;
-  - historical facts, a map and a timeline;
+All videos carry the English narration, English and Burmese subtitles, the RBS logo and the mandatory centre
+watermark. Every fact in every piece, captions and slides included, passes the Fact-checking gate.
+
+### 2.1 Long documentary
+- 8–15 minutes, with chapters.
+- Search-friendly title: the main search phrase early in the title and in the first two lines of the description.
+- Historical maps; archival material, licensed and credited; citations and evidence tags on screen, full sources in
+  the description.
+- Interviews: published interviews quoted with a citation, or our own interviews kept anonymous unless the person
+  is a public figure and agrees.
+- Posted natively on **YouTube** and **Facebook**. Not on TikTok or Instagram (too long for their formats): those
+  platforms get the Shorts and the carousel, with the documentary link in the bio.
+- Every video goes into a series playlist. End screens and pinned comments point to the next video in the series.
+
+### 2.2 The 3 Shorts
+- 45–70 seconds each. Each stands alone: a hook in the first 2 seconds (words on screen and the first line spoken at
+  once), the mystery, the evidence, what researchers know, then an ending question and "Full story on RBS".
+- Something new on screen every 1–2 seconds. Readable subtitles, following the Burmese rules in `docs/ENGINE.md`.
+- The same 3 files are posted on **YouTube Shorts, TikTok, Instagram Reels and Facebook Reels**, each with its own
+  caption and hashtags.
+- A Short that gives away the documentary's reveal is posted only after the documentary.
+
+### 2.3 YouTube thumbnail
+- 1280×720, readable on a phone at 160 px wide: 2–4 words, a real credited photo, high contrast.
+- Keep the bottom-right corner clear (YouTube's timestamp). Small RBS mark in a corner.
+- No misleading arrows, shocked faces or claims beyond the script. AI images only if labelled.
+- Make the main thumbnail plus 2 variants (different words or image) for A/B testing.
+
+### 2.4 Instagram carousel post
+- 5–8 slides at 1080×1350, with consistent layout and typography and the RBS mark on every slide:
+  - slide 1: cover with a hook (matches the thumbnail design);
+  - fact slides: key facts, a map and/or timeline, each with its evidence tag and source line;
   - a sources slide;
-  - a last slide asking people to save and share.
+  - last slide: the question, plus "save", "share" and "full documentary on RBS".
+- About 25 words per slide at most. Photo credits on photo slides; "Illustration" labels where needed.
 
-### Facebook
-- **Reels experiments:** 60–120 s.
-- **Longer documentary videos:** the full documentary, uploaded natively.
-- **Shareable historical photo story:** 5–10 licensed historical photos, each with a 1–3 sentence caption, as an
-  album or carousel post.
-- **Discussion-oriented post:**
-  - a short piece of context;
-  - one open question;
-  - optionally a poll;
-  - written to start conversation, not to sell.
+### 2.5 Upload kit
+Written separately for each platform, never one block copied everywhere:
+- **YouTube (long):** 3 title options; full description (hook, what you will learn, chapters, sources, photo
+  credits, evidence-label note, subtitle note); **tags** (under 500 characters); 3–5 hashtags; pinned comment;
+  thumbnail text options; end-screen suggestion.
+- **Facebook (long):** story-first post ending in a discussion question; sources and credits; hashtags.
+- **Instagram:** carousel caption with hashtags and alt text per slide; a "link in bio" line for the documentary.
+- **Each Short, per platform:**
+  - YouTube Shorts: title, short description with the documentary link, hashtags including #Shorts;
+  - TikTok: caption under 150 characters, 3–6 hashtags, cover text;
+  - Instagram Reels: caption with a save/share prompt, 5–10 hashtags, alt text, cover text;
+  - Facebook Reels: caption ending in a question, 3–5 hashtags.
+- A Burmese line where it helps Burmese viewers; a posting schedule; the release order.
 
-### Community
+### 2.6 Community
 - The goal is a community around overlooked history.
 - Reply to good questions, and pin the best comment.
 - Turn repeated questions into future topics: the Analytics agent sends them to the Discovery agent.
@@ -86,25 +102,21 @@ Rules for every script:
 | Deliverable | Script / words | Visual plan | Built by | Packaged by |
 |---|---|---|---|---|
 | Documentary 8–15 min | Storytelling | Creative Director | Production | SEO & Publishing |
-| 3–5 YouTube Shorts | Storytelling (cut list) | Creative Director | Production | SEO & Publishing |
-| TikTok 30–75 s + 2–3 hook versions | Storytelling | Creative Director | Production | SEO & Publishing |
-| IG Reel 30–90 s + cover | Storytelling | Creative Director | Production | SEO & Publishing |
-| IG carousel 6–10 slides | Storytelling (slide text) | Creative Director | Production | SEO & Publishing |
-| FB Reel 60–120 s | Storytelling | Creative Director | Production | SEO & Publishing |
-| FB photo story, discussion post | Storytelling (captions) | Creative Director (photo choice) | Production (images) | SEO & Publishing |
+| 3 Shorts, 45–70 s | Storytelling (cut list) | Creative Director | Production | SEO & Publishing |
+| YouTube thumbnail + 2 variants | SEO & Publishing (text options) | Creative Director | Production | SEO & Publishing |
+| Instagram carousel, 5–8 slides | Storytelling (slide text) | Creative Director | Production | SEO & Publishing |
+| Upload kit (captions, descriptions, hashtags, YouTube tags) | n/a | n/a | n/a | SEO & Publishing |
 | Playlists, pinned comments, community plan | n/a | n/a | n/a | SEO & Publishing |
-| Hook test results | n/a | n/a | n/a | Analytics |
 
 Every fact in every piece goes through the Fact-checking gate, carousels and captions included.
 
 ## 4. File layout
 
-Each topic goes in `episodes/<id>/`. Finished files go in `output/<id>/`:
+Each topic goes in `episodes/<id>/` (Shorts may use `episodes/shorts-NN-<topic>/`). Finished files go in
+`output/<id>/`:
 - `long.mp4`;
-- `short-*.mp4`;
-- `tiktok-<hook>.mp4`;
-- `reel-ig.mp4` and `reel-ig-cover.jpg`;
-- `reel-fb.mp4`;
-- `carousel/01.jpg` … `carousel/10.jpg`;
-- `photo-story/`;
-- `upload.md`, which holds every caption, title, description, discussion post and playlist entry, by platform.
+- `short-*.mp4` (3 files);
+- `thumbnail.jpg`, `thumbnail-b.jpg`, `thumbnail-c.jpg`;
+- `carousel/01.jpg` … `carousel/08.jpg` (5–8 slides);
+- `upload.md`, which holds every caption, title, description, hashtag and tag, by platform. A copy is committed as
+  `episodes/<id>/UPLOAD.md`.

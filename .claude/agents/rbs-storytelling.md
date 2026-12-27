@@ -68,10 +68,10 @@ announces a topic or gives away the answer, rewrite it.
 
 ## Lengths (the fixed package in `docs/FORMAT.md`)
 - YouTube documentary: 8–15 min, with chapters. Each chapter opens and closes its own small loop.
-- 3–5 YouTube Shorts cut from the documentary. Each has its own hook, payoff and question.
-- TikTok: 30–75 s, with 2–3 hook versions (same body, different first 2–4 s), ending with a question or an
-  unexpected revelation.
-- Instagram Reel: 30–90 s, story-driven. Facebook Reel: 60–120 s.
+- 3 Shorts, 45–70 s each, cut from the documentary. Each has its own hook, payoff and question. The same 3 files
+  go to YouTube Shorts, TikTok, Instagram Reels and Facebook Reels.
+- Instagram carousel: 5–8 slides.
+- Other pieces (TikTok hook versions, separate Reels, FB photo story) only when the owner asks.
 - About 2.5 spoken words per second.
 - Narration at AI-voice speed 1.1–1.16.
 
@@ -90,10 +90,9 @@ announces a topic or gives away the answer, rewrite it.
    - 3 hook options, plus the reveal: what it is, and when it lands;
    - the documentary scene by scene: English narration, Burmese, on-screen title, and the source row in
      `RESEARCH.md`;
-   - a cut list for the 3–5 Shorts, the TikTok cuts with their hook versions, the IG Reel and the FB Reel;
-   - slide text for the IG carousel (6–10 slides: facts, map, timeline, sources, a save/share ending);
-   - captions for the FB photo story (1–3 sentences per photo);
-   - the FB discussion post (context, plus one open question).
+   - a cut list for the 3 Shorts (45–70 s each);
+   - slide text for the IG carousel (5–8 slides: cover, facts, map and/or timeline, sources, a save/share ending);
+   - the FB discussion question (context, plus one open question).
 2. Once the user approves the draft, put the lines into `episodes/<id>/make_episode.py`, following
    `episodes/shorts-09-citizen-vs-tribe/make_episode.py`. Then ask the Fact-checking agent to check the final
    wording.

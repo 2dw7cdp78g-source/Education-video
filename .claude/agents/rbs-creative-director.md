@@ -58,8 +58,8 @@ Also put a date stamp on each archival photo, a source line under each claim, an
 ## Per-platform look (from `docs/FORMAT.md`)
 - **TikTok:** words on screen in the first 2 s, a visual change every 1–2 s, big readable subtitles.
 - **Instagram:**
-  - a cinematic cover for each Reel, 1080×1920, with the title inside the centre 1080×1440;
-  - a carousel of 6–10 slides at 1080×1350, with a consistent layout and typography.
+  - a carousel of 5–8 slides at 1080×1350, with a consistent layout and typography;
+- **YouTube thumbnail:** 1280×720, 2–4 words, a real credited photo, plus 2 variants for A/B testing.
 - **YouTube documentary:**
   - historical maps;
   - archival photos and documents (licensed, credited);

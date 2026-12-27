@@ -62,12 +62,11 @@ Carousel slides, covers and photo-story images get a small RBS mark in a corner.
 ## Deliverables for every topic (`docs/FORMAT.md`)
 Build the whole package into `output/<id>/`:
 - `long.mp4` (8–15 min, 16:9);
-- 3–5 `short-*.mp4`;
-- `tiktok-<hook>.mp4` (30–75 s, one file per hook version);
-- `reel-ig.mp4` (30–90 s) and `reel-ig-cover.jpg`;
-- `reel-fb.mp4` (60–120 s);
-- `carousel/NN.jpg` (1080×1350);
-- `photo-story/` (the chosen photos, captioned or clean as planned).
+- 3 `short-*.mp4` (45–70 s each, 9:16);
+- `thumbnail.jpg`, `thumbnail-b.jpg`, `thumbnail-c.jpg` (1280×720);
+- `carousel/NN.jpg` (5–8 slides, 1080×1350).
+
+Other pieces (TikTok hook versions, separate Reels and covers, FB photo story) only when the owner asks.
 
 If the pipeline can't yet make one of these, build the missing tool in `pipeline/` (reuse the Playwright scene
 renderer for covers and slides), and say so in the report. Check lengths against the platform limits.

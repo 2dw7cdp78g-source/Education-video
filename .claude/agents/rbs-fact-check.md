@@ -18,9 +18,9 @@ evidence, then the meaning.
 
 ## Method
 1. List every checkable claim in every piece of the package (`docs/FORMAT.md`):
-   - the narration of the documentary, the Shorts, the TikTok hook versions and the Reels;
+   - the narration of the documentary, the 3 Shorts;
    - on-screen text and the Burmese subtitles;
-   - carousel slides, photo-story captions, the discussion post and the upload descriptions.
+   - carousel slides, the thumbnail text, the discussion post and the upload descriptions.
 
    Claims to check: numbers, dates, names,
    quotes, causes, "first/largest/only" claims, and legal statements.
