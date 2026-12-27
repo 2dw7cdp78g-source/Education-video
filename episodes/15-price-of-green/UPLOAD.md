@@ -191,7 +191,7 @@ Full documentary: link in bio.
 
 #Jade #Jadeite #HistoryDocumentary #ResourceCurse #ResearchBasedStory
 ```
-Alt text: Close-up of a polished green jadeite stone with the title "The Price of Green".
+Alt text: A green jadeite vase beside a jade mine, with the title "The Price of Green".
 
 ### Carousel caption (8 slides, for when the carousel is rendered; `carousel/01–08.jpg` do not exist yet)
 ```
@@ -208,7 +208,7 @@ Full documentary: link in bio.
 ```
 
 **Alt text, one per slide**
-1. A polished green jadeite stone with the title "The Price of Green" and the line "This stone sells for millions. Who really benefits?"
+1. A green jadeite vase above a jade mine, with the title "The Price of Green" and the line "This stone sells for millions. Who really benefits?"
 2. Text slide: "jade" is two stones, nephrite and jadeite; imperial jade gets its green from traces of chromium.
 3. Text slide: a jadeite necklace sold for US$27.4 million at Sotheby's Hong Kong in April 2014, a world record for jade jewellery.
 4. Map of Myanmar between India, China and Thailand, zooming to Kachin State and the jade-mining town of Hpakant, with Mogaung and the Chinese border town of Ruili marked.

@@ -75,7 +75,7 @@ def _doc(W, H, body, mark=(36, 36, 92), extra_css=""):
             f"<body class='still'>{body}{m}</body></html>")
 
 
-def _photo(src, box, pos="center", fit=False, dim=0.0):
+def _photo(src, box, pos="center", fit=False, dim=0.0, size=None):
     """A photo in box=(left, top, width, height). fit=True shows the whole photo on a blurred copy of itself."""
     l, t, w, h = box
     st = f"left:{l}px;top:{t}px;width:{w}px;height:{h}px"
@@ -84,7 +84,8 @@ def _photo(src, box, pos="center", fit=False, dim=0.0):
         out += f"<div class='st-fill' style=\"{st};background-image:url('file://{src}')\"></div>"
         out += f"<div class='st-ph st-fit' style=\"{st};background-image:url('file://{src}')\"></div>"
     else:
-        out += f"<div class='st-ph' style=\"{st};background-image:url('file://{src}');background-position:{pos}\"></div>"
+        bs = f";background-size:{size}" if size else ""   # size: zoom into the photo, e.g. "auto 170%"
+        out += f"<div class='st-ph' style=\"{st};background-image:url('file://{src}');background-position:{pos}{bs}\"></div>"
     if dim:
         out += f"<div style='position:absolute;{st};background:rgba(0,0,0,{dim})'></div>"
     return out
@@ -108,6 +109,32 @@ def _rec(d, where):
 
 
 # ---------------------------------------------------------------- key art: cover / thumbnail / carousel slide 1
+def _seam(W, H, vertical_cut, at, amp=26, teeth=9, colour=None):
+    """A jagged jade-green seam between the two halves of a split key art (svg)."""
+    col = colour or S.COLORS["gold"]
+    L = H if vertical_cut else W
+    pts = []
+    for i in range(teeth * 2 + 1):
+        u = L * i / (teeth * 2)
+        off = amp if i % 2 else -amp
+        pts.append((at + off, u) if vertical_cut else (u, at + off))
+    d = "M" + " L".join(f"{x:.0f},{y:.0f}" for x, y in pts)
+    return (f"<svg style='position:absolute;left:0;top:0;z-index:3' width='{W}' height='{H}' viewBox='0 0 {W} {H}'>"
+            f"<path d='{d}' fill='none' stroke='rgba(0,0,0,.55)' stroke-width='22' stroke-linejoin='miter'/>"
+            f"<path d='{d}' fill='none' stroke='{col}' stroke-width='9' stroke-linejoin='miter' "
+            f"style='filter:drop-shadow(0 0 14px {col})'/></svg>")
+
+
+def _split_photos(d, W, H, vertical_cut, at):
+    """photo on the left/top, photo2 on the right/bottom; each box overlaps the seam so no gap shows."""
+    a = (0, 0, at + 40, H) if vertical_cut else (0, 0, W, at + 40)
+    b = (at - 40, 0, W - at + 40, H) if vertical_cut else (0, at - 40, W, H - at + 40)
+    clip_a = (f"clip-path:polygon(0 0,{at}px 0,{at}px 100%,0 100%)" if vertical_cut else f"clip-path:polygon(0 0,100% 0,100% {at}px,0 {at}px)")
+    out = (f"<div style='position:absolute;inset:0;z-index:1'>{_photo(d['photo2'], b, d.get('pos2', 'center'), d.get('fit2'), d.get('dim2', 0), d.get('size2'))}</div>"
+           f"<div style='position:absolute;inset:0;z-index:2;{clip_a}'>{_photo(d['photo'], a, d.get('pos', 'center'), d.get('fit'), d.get('dim', 0), d.get('bgsize'))}</div>")
+    return out + _seam(W, H, vertical_cut, at)
+
+
 def key_art(d, W, H, n=None):
     C = S.COLORS
     title = _rich(d.get("title", ""))
@@ -115,6 +142,22 @@ def key_art(d, W, H, n=None):
     line = d.get("line", "")
     cred = f"<div class='st-cred'>{e(d['credit'])}</div>" if d.get("credit") else ""
     ph = _photo(d["photo"], (0, 0, W, H), d.get("pos", "center"), d.get("fit"), d.get("dim", 0)) if d.get("photo") else "<div class='st-amb'></div>"
+    if W == 1280 and d.get("photo2"):   # split thumbnail: stone left (0-640), mine right, title right-aligned over the mine
+        size = d.get("size", 112)
+        at = d.get("split_at", 640)
+        grad = ("linear-gradient(270deg, rgba(8,8,10,.86) 0%, rgba(8,8,10,.62) 30%, rgba(8,8,10,.25) 42%, rgba(8,8,10,0) 50%),"
+                "linear-gradient(0deg, rgba(8,8,10,.55) 0%, rgba(8,8,10,0) 22%)")
+        tag = (f"<div style='position:absolute;left:{at - 40}px;top:40px;transform:translateX(-100%);font-family:Anton,Inter,sans-serif;"
+               f"font-size:{d.get('tag_size', 70)}px;line-height:1;color:{C['gold']};text-shadow:0 6px 30px rgba(0,0,0,.85);z-index:6'>{e(d['tag'])}</div>"
+               if d.get("tag") else "")
+        body = (_split_photos(d, W, H, True, at) + f"<div style='position:absolute;inset:0;z-index:4;background:{grad}'></div>" + tag
+                + f"<div style='position:absolute;right:52px;top:40px;bottom:150px;width:{W - at - 40}px;display:flex;flex-direction:column;"
+                f"justify-content:center;align-items:flex-end;text-align:right;gap:18px;z-index:6'>{kick}"
+                f"<div class='st-h' style='font-size:{size}px'>{title}</div>"
+                f"<div style='width:150px;height:8px;background:{C['gold']};border-radius:4px'></div></div>"
+                + _rec(d, "left:30px;top:30px")
+                + (f"<div class='st-cred' style='position:absolute;left:24px;bottom:12px;max-width:{at - 60}px;font-size:14px;z-index:6'>{e(d['credit'])}</div>" if d.get("credit") else ""))
+        return _doc(W, H, body, mark=(22, 22, 64))
     if W == 1280:   # YouTube thumbnail: big short title on the left, photo behind; nothing in the bottom-right (duration)
         grad = "linear-gradient(90deg, rgba(8,8,10,.92) 0%, rgba(8,8,10,.72) 38%, rgba(8,8,10,0) 70%)"
         size = d.get("size", 124)
@@ -135,6 +178,19 @@ def key_art(d, W, H, n=None):
                 + _rec(d, "left:64px;top:276px"))
         return _doc(W, H, body, mark=(276, 40, 96))
     # carousel cover 1080x1350
+    if d.get("photo2"):   # split cover: stone y 0-620, mine below, seam about y 675, title across the seam
+        size = d.get("size", 132)
+        at = d.get("split_at", 640)
+        grad = (f"linear-gradient(180deg, rgba(8,8,10,.35) 0%, rgba(8,8,10,0) 18%, rgba(8,8,10,0) 34%, rgba(8,8,10,.72) 46%, "
+                f"rgba(8,8,10,.82) 66%, rgba(8,8,10,.55) 80%, rgba(8,8,10,.92) 100%)")
+        swipe = (f"<div class='st-n' style='color:#fff'>{'1 / ' + str(n) if n else ''}&nbsp;&nbsp;SWIPE <span style='color:{C['gold']}'>&#8594;</span></div>")
+        body = (_split_photos(d, W, H, False, at) + f"<div style='position:absolute;inset:0;z-index:4;background:{grad}'></div>"
+                f"<div style='position:absolute;left:56px;right:56px;top:{at + d.get('title_dy', -150)}px;display:flex;flex-direction:column;align-items:flex-start;gap:22px;z-index:6'>"
+                f"{kick}<div class='st-h' style='font-size:{size}px'>{title}</div>"
+                f"<div style='width:170px;height:9px;background:{C['gold']};border-radius:4px'></div>"
+                + (f"<div class='st-line' style='font-size:46px'>{e(line)}</div>" if line else "") + "</div>"
+                f"<div class='st-foot' style='z-index:6'><div style='max-width:760px'>{cred}</div>{swipe}</div>" + _rec(d, "left:56px;top:56px"))
+        return _doc(W, H, body)
     size = d.get("size", 136)
     grad = "linear-gradient(180deg, rgba(8,8,10,.45) 0%, rgba(8,8,10,0) 26%, rgba(8,8,10,.2) 45%, rgba(8,8,10,.9) 76%, rgba(8,8,10,.96) 100%)"
     swipe = (f"<div class='st-n' style='color:#fff'>{'1 / ' + str(n) if n else ''}&nbsp;&nbsp;SWIPE <span style='color:{C['gold']}'>&#8594;</span></div>")
@@ -148,7 +204,7 @@ def key_art(d, W, H, n=None):
 
 # ---------------------------------------------------------------- carousel slides (1080x1350)
 def _frame(d, n, k, series, inner, W=1080, H=1350):
-    chip = "background:rgba(8,8,10,.78);padding:6px 14px 4px;border-radius:8px;display:inline-block" if d.get("photo") else ""
+    chip = "background:rgba(8,8,10,.78);padding:6px 14px 4px;border-radius:8px;display:inline-block" if (d.get("photo") or d.get("photos")) else ""
     head = f"<div class='st-head'><div class='st-kick' style='{chip}'>{e(d.get('kicker') or series)}</div></div>"
     foot = f"<div class='st-foot'>{_ev(d)}<div class='st-n'>{k} / {n}</div></div>"
     return _doc(W, H, "<div class='st-amb'></div>" + head + inner + foot)
@@ -158,7 +214,24 @@ def slide_fact(d, n, k, series):
     C = S.COLORS
     inner = ""
     y = 150
-    if d.get("photo"):
+    if d.get("photos"):   # two (or more) photos side by side, each with a label chip
+        ph_h = d.get("photo_h", 560)
+        k_ = len(d["photos"])
+        w_ = 1080 // k_
+        for j, p in enumerate(d["photos"]):
+            inner += _photo(p["photo"], (j * w_, 0, w_, ph_h), p.get("pos", "center"), p.get("fit"))
+            if p.get("label"):
+                inner += (f"<div class='st-pill' style='position:absolute;left:{j * w_ + 30}px;top:{ph_h - 120}px;z-index:5'>{e(p['label'])}</div>")
+            if p.get("credit"):   # each photo carries its own credit inside its half
+                inner += (f"<div class='st-cred' style='position:absolute;left:{j * w_ + 30}px;width:{w_ - 60}px;top:{ph_h - 52}px;font-size:18px;"
+                          f"line-height:1.2;z-index:5'>{e(p['credit'])}</div>")
+        inner += "".join(f"<div style='position:absolute;left:{j * w_ - 3}px;top:0;width:6px;height:{ph_h}px;background:{C['gold']};z-index:4'></div>"
+                         for j in range(1, k_))
+        inner += f"<div style='position:absolute;left:0;right:0;top:0;height:{ph_h}px;background:linear-gradient(180deg, rgba(0,0,0,.82) 0%, rgba(0,0,0,.3) 18%, rgba(0,0,0,0) 34%, rgba(0,0,0,0) 72%, {C['bg']} 100%)'></div>"
+        if d.get("credit"):
+            inner += f"<div class='st-cred' style='position:absolute;left:30px;right:30px;top:{ph_h - 46}px;text-align:right;font-size:19px'>{e(d['credit'])}</div>"
+        y = ph_h + 30
+    elif d.get("photo"):
         ph_h = d.get("photo_h", 560)
         inner += _photo(d["photo"], (0, 0, 1080, ph_h), d.get("pos", "center"), d.get("fit"))
         inner += f"<div style='position:absolute;left:0;right:0;top:0;height:{ph_h}px;background:linear-gradient(180deg, rgba(0,0,0,.82) 0%, rgba(0,0,0,.35) 18%, rgba(0,0,0,0) 34%, rgba(0,0,0,0) 70%, {C['bg']} 100%)'></div>"
@@ -178,7 +251,7 @@ def slide_fact(d, n, k, series):
                       f"background:{C['gold']};margin-top:16px'></span><span>{_rich(p)}</span></div>" for p in d["points"])
         pts = f"<div class='st-body' style='font-size:{d.get('fs', 36)}px'>{pts}</div>"
     body = f"<div class='st-body' style='font-size:{d.get('fs', 38)}px;margin-top:26px'>{_rich(d.get('body', ''))}</div>" if d.get("body") else ""
-    box = (f"top:{y}px" if d.get("photo") else "top:150px;bottom:150px;display:flex;flex-direction:column;justify-content:center")
+    box = (f"top:{y}px" if (d.get("photo") or d.get("photos")) else "top:150px;bottom:150px;display:flex;flex-direction:column;justify-content:center")
     inner += (f"<div style='position:absolute;left:56px;right:56px;{box}'><div>"
               f"<div class='st-h' style='font-size:{d.get('size', 92)}px'>{_rich(d.get('title', ''))}</div>{big}{body}{pts}</div></div>")
     return _frame(d, n, k, series, inner)
@@ -312,7 +385,7 @@ def photo_story_item(d, k, n, W, H, captioned):
 
 
 # ---------------------------------------------------------------- build
-def _abs(ep_dir, d, keys=("photo", "img")):
+def _abs(ep_dir, d, keys=("photo", "photo2", "img")):
     d = dict(d)
     for kk in keys:
         if d.get(kk) and not str(d[kk]).startswith("/"):
@@ -348,6 +421,13 @@ def build_all(ep, ep_dir, out_dir, work, only_thumb=False, render=None):
     if th.get("layout"):
         d = merged({k: v for k, v in th.items() if k != "layout"})
         jobs.append(_job(key_art(d, 1280, 720), out_dir / "thumbnail.jpg", 1280, 720, d, work, "thumbnail"))
+        for vi, var in enumerate(th.get("variants") or []):   # A/B test versions, same design system
+            dv = dict(d)
+            dv.update(_abs(ep_dir, {k: v for k, v in var.items() if k != "file"}))
+            for k in [k for k, v in var.items() if v is None]:
+                dv.pop(k, None)
+            nm = var.get("file") or f"thumbnail-{chr(98 + vi)}.jpg"
+            jobs.append(_job(key_art(dv, 1280, 720), out_dir / nm, 1280, 720, dv, work, Path(nm).stem))
     if not only_thumb:
         if ep.get("cover"):
             d = merged(ep["cover"])
