@@ -1,0 +1,1206 @@
+{
+ "id": "shorts-10-price-of-green",
+ "title": "Shorts pack 10: The Price of Green",
+ "channel_html": "Research Based Story <b>· RBS</b>",
+ "theme": "jade",
+ "evidence_style": "rail",
+ "author_intro": false,
+ "standard_outro": false,
+ "short_endcard_kicker": "Full story on RBS",
+ "short_cta": "Full documentary on YouTube",
+ "short_endcard_len": 2.0,
+ "music": {
+  "style": "default",
+  "level_lufs": -29
+ },
+ "subtitle_pop": true,
+ "subtitle_my_bold": true,
+ "subtitle_my_pop": false,
+ "subtitle_my_box": false,
+ "subtitle_chunk": 22,
+ "subtitle_en_chunk": 30,
+ "subtitle_my_min": 2.0,
+ "subtitle_my_cap": 50,
+ "subtitle_my_latin_scale": 0.64,
+ "subtitle_my_pack": 950,
+ "subtitle_my_cross": 0.7,
+ "subtitle_scale": 1.25,
+ "subtitle_my_scale": 2.3,
+ "subtitle_v_margins": [
+  606,
+  400
+ ],
+ "subtitle_my_top": 1338,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.12,
+  "gap_scale": 0.7,
+  "lead": 0.2,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_vase.jpg",
+    "size": "auto 100%",
+    "pos": "50% 50%",
+    "kb": "in"
+   },
+   "caption": "Jadeite vase · China, 1700s · British Museum · Photo: Vassil / CC0 (Wikimedia Commons)",
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "China's favourite *green* jade",
+     "at": 0.2,
+     "pos": "mid",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "China's favourite green jade is a newcomer.",
+     "my": "တရုတ်ရဲ့ အကြိုက်ဆုံး အစိမ်းရောင် ကျောက်စိမ်းဟာ ရောက်လာတာ မကြာသေးတဲ့ ကျောက်ပါ။",
+     "my_split": "တရုတ်ရဲ့ အကြိုက်ဆုံး | အစိမ်းရောင် ကျောက်စိမ်းဟာ | ရောက်လာတာ | မကြာသေးတဲ့ ကျောက်ပါ။"
+    }
+   ]
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "pair": [
+      {
+       "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_nephrite.jpg",
+       "pos": "50% 45%"
+      },
+      {
+       "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_rough.jpg",
+       "pos": "40% 40%"
+      }
+     ],
+     "labels": [
+      "NEPHRITE",
+      "JADEITE"
+     ],
+     "caption": "Nephrite, Hotan Museum · Photo: John Hill / CC BY-SA 3.0 (Wikimedia Commons) | Rough jadeite · Photo: 丘崈 / CC0 (Wikimedia Commons)"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "“Jade” is two different stones",
+     "at": 0.2,
+     "y": 250,
+     "size": 36
+    }
+   ],
+   "lines": [
+    {
+     "en": "One is nephrite, the stone Chinese artists carved for thousands of years.",
+     "my": "တစ်မျိုးက nephrite ဖြစ်ပြီး တရုတ် အနုပညာရှင်တွေ နှစ်ထောင်ချီ ထွင်းခဲ့တဲ့ ကျောက်ပါ။",
+     "my_split": "တစ်မျိုးက nephrite ဖြစ်ပြီး | တရုတ် အနုပညာရှင်တွေ | နှစ်ထောင်ချီ ထွင်းခဲ့တဲ့ ကျောက်ပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "GIA, Jade"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "img": "/home/user/Education-video/episodes/15-price-of-green/images/c_cabochon_sq.jpg",
+     "years": "Jade no. 2",
+     "title": "*Jadeite*",
+     "ref": "Polished jadeite · Burke Museum, Seattle · Photo: Joe Mabel / CC BY-SA 3.0 (Wikimedia Commons)"
+    }
+   ],
+   "lines": [
+    {
+     "en": "The other is a rarer, harder stone called jadeite, and that is the stone in the record-breaking necklace.",
+     "my": "နောက်တစ်မျိုးကတော့ ပိုရှားပြီး ပိုမာတဲ့ jadeite ကျောက်ဖြစ်ပြီး စံချိန်တင် ဆွဲကြိုးက ဒီကျောက်ပါ။",
+     "my_split": "နောက်တစ်မျိုးကတော့ | ပိုရှားပြီး ပိုမာတဲ့ | jadeite ကျောက်ဖြစ်ပြီး | စံချိန်တင် ဆွဲကြိုးက | ဒီကျောက်ပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "GIA · Sotheby's Hong Kong, 2014"
+    }
+   ],
+   "img_h": 300,
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "rarer · harder",
+     "at": "@rarer",
+     "y": 186,
+     "size": 34,
+     "out": "@record-breaking"
+    },
+    {
+     "kind": "chip",
+     "text": "record necklace: US$27.4m, 2014",
+     "at": "@record-breaking",
+     "y": 186,
+     "size": 34
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "world",
+   "focus": [
+    72,
+    6,
+    124,
+    46
+   ],
+   "zoom": 1.0,
+   "highlight": {
+    "China": "#3d5148",
+    "Myanmar": "#59625e"
+   },
+   "markers": [
+    {
+     "lon": 79.92,
+     "lat": 37.11,
+     "label": "Khotan (Hotan)",
+     "color": "#E9E4D4",
+     "at": "@far west"
+    },
+    {
+     "lon": 116.4,
+     "lat": 39.9,
+     "label": "Beijing",
+     "color": "#E9E4D4",
+     "dx": -18,
+     "at": "@carried"
+    },
+    {
+     "lon": 96.0,
+     "lat": 21.5,
+     "label": "?",
+     "color": "#8C98A4",
+     "r": 16,
+     "dx": -26,
+     "at": "@neighbouring kingdom"
+    }
+   ],
+   "arcs": [
+    {
+     "from": [
+      79.92,
+      37.11
+     ],
+     "to": [
+      116.4,
+      39.9
+     ],
+     "color": "#E9E4D4",
+     "at": "@carried"
+    },
+    {
+     "from": [
+      96.31,
+      25.61
+     ],
+     "to": [
+      116.4,
+      39.9
+     ],
+     "color": "gold",
+     "at": "@brighter green"
+    }
+   ],
+   "labels": [
+    {
+     "lon": 97,
+     "lat": 43.5,
+     "text": "white nephrite",
+     "color": "#E9E4D4",
+     "size": 34,
+     "at": "@carried+0.8"
+    },
+    {
+     "lon": 106,
+     "lat": 18.5,
+     "text": "green jadeite · 1700s",
+     "color": "#34C38F",
+     "size": 34,
+     "at": "@brighter green+1"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Yet for most of China's history, the most prized jade was white nephrite, much of it carried from the far west of today's China.",
+     "my": "ဒါပေမဲ့ တရုတ် သမိုင်းရဲ့ အများစုမှာ အမြတ်နိုးဆုံး ကျောက်က အဖြူရောင် nephrite ဖြစ်ပြီး အများအပြားကို ဒီနေ့ တရုတ်ရဲ့ အနောက်ဘက် အစွန်ကနေ သယ်လာခဲ့တာပါ။",
+     "my_split": "ဒါပေမဲ့ တရုတ် သမိုင်းရဲ့ အများစုမှာ | အမြတ်နိုးဆုံး ကျောက်က | အဖြူရောင် nephrite ဖြစ်ပြီး | အများအပြားကို ဒီနေ့ တရုတ်ရဲ့ | အနောက်ဘက် အစွန်ကနေ | သယ်လာခဲ့တာပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "Royal Collection Trust · R. Hughes"
+    },
+    {
+     "en": "Then, in the 1700s, a brighter green stone began to arrive from the south-west, from a neighbouring kingdom.",
+     "my": "ပြီးတော့ ၁၈ ရာစုမှာ ပိုတောက်တဲ့ အစိမ်းရောင် ကျောက်တစ်မျိုး အနောက်တောင်ဘက်က အိမ်နီးချင်း ဘုရင့်နိုင်ငံ တစ်ခုကနေ စရောက်လာပါတယ်။",
+     "my_split": "ပြီးတော့ ၁၈ ရာစုမှာ | ပိုတောက်တဲ့ အစိမ်းရောင် | ကျောက်တစ်မျိုး | အနောက်တောင်ဘက်က | အိမ်နီးချင်း ဘုရင့်နိုင်ငံ တစ်ခုကနေ | စရောက်လာပါတယ်။",
+     "say": "Then, in the seventeen hundreds, a brighter green stone began to arrive from the south-west, from a neighbouring kingdom.",
+     "evidence": "ESTABLISHED"
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_kingfisher.jpg",
+    "size": "auto 100%",
+    "pos": "18% 50%",
+    "kb": "in"
+   },
+   "kicker": "fei cui",
+   "title": "翡翠 = *kingfisher*",
+   "caption": "Common kingfisher · Japan, 2019 · Photo: 谷崎かおる / public domain (Wikimedia Commons)",
+   "overlays": [
+    {
+     "kind": "note",
+     "text": "named after the bird's green-blue feathers",
+     "at": "@after the bird",
+     "y": 420,
+     "size": 36
+    }
+   ],
+   "lines": [
+    {
+     "en": "The Chinese called it fei cui, the word for kingfisher, after the bird's bright green-blue feathers.",
+     "my": "တရုတ်တွေက ဒါကို ပိန်ညင်းငှက် လို့ အဓိပ္ပာယ်ရတဲ့ fei cui လို့ ခေါ်ပြီး ဒီငှက်ရဲ့ တောက်ပတဲ့ အစိမ်းပြာရောင် အမွေးကို အစွဲပြုထားတာပါ။",
+     "my_split": "တရုတ်တွေက ဒါကို | ပိန်ညင်းငှက် လို့ အဓိပ္ပာယ်ရတဲ့ | fei cui လို့ ခေါ်ပြီး | ဒီငှက်ရဲ့ တောက်ပတဲ့ | အစိမ်းပြာရောင် အမွေးကို | အစွဲပြုထားတာပါ။",
+     "say": "The Chinese called it fay tsway, the word for kingfisher, after the bird's bright green-blue feathers.",
+     "evidence": "ESTABLISHED",
+     "source": "Chinese dictionary meaning · GIA"
+    }
+   ]
+  },
+  {
+   "type": "bars",
+   "title": "A *newcomer* in China",
+   "scale": "broken",
+   "break_at": 1000,
+   "bars": [
+    {
+     "label": "Nephrite in China",
+     "value": 5000,
+     "display": "thousands of years",
+     "color": "#E9E4D4",
+     "at": "@deeply Chinese"
+    },
+    {
+     "label": "Green jadeite in China",
+     "value": 275,
+     "display": "about 250–300 years",
+     "color": "gold",
+     "at": "@two hundred and fifty"
+    }
+   ],
+   "lines": [
+    {
+     "en": "So the green jade many people now think of as deeply Chinese became fashionable in China only about 250 to 300 years ago.",
+     "my": "ဒါကြောင့် လူအများက အလွန် တရုတ်ဆန်တယ်လို့ ထင်ကြတဲ့ အစိမ်းရောင် ကျောက်စိမ်းဟာ တရုတ်မှာ ခေတ်စားလာတာ နှစ် ၂၅၀ ကနေ ၃၀၀ လောက်ပဲ ရှိသေးတာပါ။",
+     "my_split": "ဒါကြောင့် လူအများက | အလွန် တရုတ်ဆန်တယ်လို့ ထင်ကြတဲ့ | အစိမ်းရောင် ကျောက်စိမ်းဟာ | တရုတ်မှာ ခေတ်စားလာတာ | နှစ် ၂၅၀ ကနေ ၃၀၀ လောက်ပဲ | ရှိသေးတာပါ။",
+     "say": "So the green jade many people now think of as deeply Chinese became fashionable in China only about two hundred and fifty to three hundred years ago.",
+     "evidence": "ESTABLISHED",
+     "source": "Royal Collection Trust · Lotus Gemology (R. Hughes)"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "rows_top": 520
+  },
+  {
+   "type": "world",
+   "focus": [
+    -142,
+    -20,
+    168,
+    62
+   ],
+   "zoom": 1.0,
+   "highlight": {
+    "Myanmar": "gold"
+   },
+   "stagger": 0,
+   "markers": [
+    {
+     "lon": -89.6,
+     "lat": 15.0,
+     "label": "Guatemala",
+     "color": "white",
+     "at": "@a few places"
+    },
+    {
+     "lon": -120.75,
+     "lat": 36.4,
+     "label": "California",
+     "color": "white",
+     "at": "@a few places+0.4"
+    },
+    {
+     "lon": 137.86,
+     "lat": 37.04,
+     "label": "Japan",
+     "color": "white",
+     "dx": -24,
+     "at": "@Japan"
+    },
+    {
+     "lon": 96.3,
+     "lat": 25.6,
+     "label": "northern Myanmar",
+     "color": "gold",
+     "r": 20,
+     "dx": -24,
+     "at": "@northern Myanmar"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 262,
+   "overlays": [
+    {
+     "kind": "note",
+     "text": "dots show regions, not mine sites",
+     "at": "@Japan",
+     "y": 640,
+     "size": 28
+    }
+   ],
+   "lines": [
+    {
+     "en": "Jadeite is found in a few places, from Guatemala to Japan, but most of the world's finest jadeite comes from northern Myanmar.",
+     "my": "jadeite ကျောက်ကို Guatemala ကနေ ဂျပန်အထိ နေရာ အနည်းငယ်မှာ တွေ့ရပေမဲ့ ကမ္ဘာ့ အကောင်းဆုံး jadeite အများစုက မြန်မာနိုင်ငံ မြောက်ပိုင်းက လာပါတယ်။",
+     "my_split": "jadeite ကျောက်ကို | Guatemala ကနေ ဂျပန်အထိ | နေရာ အနည်းငယ်မှာ တွေ့ရပေမဲ့ | ကမ္ဘာ့ အကောင်းဆုံး jadeite | အများစုက | မြန်မာနိုင်ငံ မြောက်ပိုင်းက | လာပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "GIA · redrawn by RBS"
+    }
+   ]
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map",
+   "cam": [
+    [
+     96.4,
+     19.2,
+     0.5,
+     0,
+     0
+    ],
+    [
+     96.4,
+     19.4,
+     0.56,
+     8,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Myanmar is a country in Southeast Asia, between India, China and Thailand.",
+     "my": "မြန်မာဟာ အိန္ဒိယ၊ တရုတ်နဲ့ ထိုင်းကြားက အရှေ့တောင်အာရှ နိုင်ငံ တစ်ခုပါ။",
+     "my_split": "မြန်မာဟာ အိန္ဒိယ၊ | တရုတ်နဲ့ ထိုင်းကြားက | အရှေ့တောင်အာရှ နိုင်ငံ တစ်ခုပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "Map: RBS · elevation: AWS Terrain Tiles"
+    }
+   ],
+   "labels": [
+    {
+     "lon": 95.9,
+     "lat": 21.0,
+     "text": "Myanmar",
+     "at": "@Myanmar",
+     "kind": "big",
+     "k": 0.9
+    },
+    {
+     "lon": 93.0,
+     "lat": 24.6,
+     "text": "India",
+     "at": "@India",
+     "kind": "town",
+     "k": 1.6
+    },
+    {
+     "lon": 99.9,
+     "lat": 24.2,
+     "text": "China",
+     "at": "@China",
+     "kind": "town",
+     "k": 1.6
+    },
+    {
+     "lon": 99.6,
+     "lat": 18.6,
+     "text": "Thailand",
+     "at": "@Thailand",
+     "kind": "town",
+     "k": 1.6
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "Southeast Asia",
+     "at": "@Southeast Asia",
+     "y": 250,
+     "size": 40
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_cabbage.jpg",
+    "size": "auto 100%",
+    "pos": "50% 50%",
+    "kb": "in"
+   },
+   "caption": "Jadeite Cabbage · Qing dynasty · National Palace Museum, Taipei (OGDL-Taiwan 1.0)",
+   "lines": [
+    {
+     "en": "A stone from a neighbouring kingdom became a symbol of Chinese luxury.",
+     "my": "အိမ်နီးချင်း ဘုရင့်နိုင်ငံက ကျောက်တစ်မျိုးဟာ တရုတ် ဇိမ်ခံမှုရဲ့ သင်္ကေတ ဖြစ်လာခဲ့ပါတယ်။",
+     "my_split": "အိမ်နီးချင်း ဘုရင့်နိုင်ငံက | ကျောက်တစ်မျိုးဟာ | တရုတ် ဇိမ်ခံမှုရဲ့ | သင်္ကေတ ဖြစ်လာခဲ့ပါတယ်။"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Which “traditional” things in *your* culture came from somewhere else?",
+     "small": "Full story on RBS",
+     "size": 74
+    }
+   ],
+   "lines": [
+    {
+     "en": "Which 'traditional' things in your culture actually came from somewhere else? Full story on RBS.",
+     "my": "သင့် ယဉ်ကျေးမှုထဲက ရိုးရာလို့ ထင်ရတဲ့ ဘယ်အရာတွေက တကယ်တော့ တခြားနေရာက လာတာလဲ။ ဇာတ်လမ်း အပြည့်အစုံကို RBS မှာ ကြည့်ပါ။",
+     "my_split": "သင့် ယဉ်ကျေးမှုထဲက | ရိုးရာလို့ ထင်ရတဲ့ ဘယ်အရာတွေက | တကယ်တော့ | တခြားနေရာက လာတာလဲ။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။",
+     "say": "Which traditional things in your culture actually came from somewhere else? Full story on R B S.",
+     "pause": 0.3
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_sentinel.jpg",
+    "size": "auto 130%",
+    "pos": "98% 78%",
+    "kb": "in"
+   },
+   "caption": "Sentinel-2 satellite image · 3 Aug 2020 · Contains modified Copernicus Sentinel data 2020",
+   "lines": [
+    {
+     "en": "Heavy rain was blamed for a mine collapse that killed at least 170 people. A satellite study told a different story.",
+     "my": "အနည်းဆုံး လူ ၁၇၀ သေဆုံးခဲ့တဲ့ မိုင်း ပြိုကျမှုအတွက် မိုးသည်းထန်မှုကို အပြစ်ပုံခဲ့ကြပါတယ်။ ဂြိုဟ်တု လေ့လာမှု တစ်ခုကတော့ တခြား ဇာတ်လမ်းကို ပြောပြပါတယ်။",
+     "my_split": "အနည်းဆုံး လူ ၁၇၀ သေဆုံးခဲ့တဲ့ | မိုင်း ပြိုကျမှုအတွက် | မိုးသည်းထန်မှုကို | အပြစ်ပုံခဲ့ကြပါတယ်။ | ဂြိုဟ်တု လေ့လာမှု တစ်ခုကတော့ | တခြား ဇာတ်လမ်းကို | ပြောပြပါတယ်။",
+     "say": "Heavy rain was blamed for a mine collapse that killed at least one hundred and seventy people. A satellite study told a different story.",
+     "evidence": "ESTABLISHED",
+     "source": "Lin et al. 2021 · AFP · AP",
+     "music_out": true
+    }
+   ]
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map",
+   "cam": [
+    [
+     96.4,
+     19.2,
+     0.5,
+     0,
+     0
+    ],
+    [
+     96.31,
+     24.3,
+     1.3,
+     25,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "It happened near Hpakant, a jade-mining town in northern Myanmar, in Southeast Asia.",
+     "my": "ဒါဟာ အရှေ့တောင်အာရှ၊ မြန်မာနိုင်ငံ မြောက်ပိုင်းက ကျောက်စိမ်း မိုင်းမြို့ ဖားကန့် အနီးမှာ ဖြစ်ခဲ့တာပါ။",
+     "my_split": "ဒါဟာ အရှေ့တောင်အာရှ၊ | မြန်မာနိုင်ငံ မြောက်ပိုင်းက | ကျောက်စိမ်း မိုင်းမြို့ ဖားကန့် အနီးမှာ | ဖြစ်ခဲ့တာပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "Map: RBS · elevation: AWS Terrain Tiles"
+    }
+   ],
+   "states": {
+    "Kachin": "gold"
+   },
+   "dim_others": false,
+   "labels": [
+    {
+     "lon": 95.6,
+     "lat": 22.4,
+     "text": "Myanmar",
+     "at": 0.3,
+     "kind": "big",
+     "k": 0.9,
+     "out": "@northern Myanmar+1.2"
+    },
+    {
+     "lon": 101.2,
+     "lat": 26.8,
+     "text": "China",
+     "at": 0.6,
+     "kind": "town",
+     "k": 1.4
+    },
+    {
+     "lon": 96.31,
+     "lat": 25.61,
+     "text": "Hpakant",
+     "at": "@Hpakant",
+     "kind": "big",
+     "k": 0.6
+    },
+    {
+     "lon": 97.39,
+     "lat": 25.38,
+     "text": "Myitkyina",
+     "at": "@jade-mining",
+     "kind": "town",
+     "k": 0.6
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_mine1.jpg",
+     "size": "auto 100%",
+     "pos": "45% 50%",
+     "zoom": [
+      1.12,
+      1.0
+     ],
+     "caption": "Jade mining, Kachin State, 2018 · Photo: Yin Min Tun / CC BY-SA 3.0 (Wikimedia Commons)"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "The *unwashed*",
+     "at": 0.3,
+     "pos": "title",
+     "size": 96
+    },
+    {
+     "kind": "chip",
+     "text": "what independent jade pickers are called locally",
+     "at": "@known locally",
+     "y": 360,
+     "size": 32
+    }
+   ],
+   "lines": [
+    {
+     "en": "Back in Hpakant, independent jade pickers, known locally as 'the unwashed', search the waste of the big mines for stones.",
+     "my": "ဖားကန့်မှာတော့ ကိုယ်ပိုင် ကျောက်ရှာသူတွေက မိုင်းကြီးတွေရဲ့ မြေစာထဲမှာ ကျောက်စိမ်းကို လက်နဲ့ ရှာဖွေကြပါတယ်။",
+     "my_split": "ဖားကန့်မှာတော့ | ကိုယ်ပိုင် ကျောက်ရှာသူတွေက | မိုင်းကြီးတွေရဲ့ မြေစာထဲမှာ | ကျောက်စိမ်းကို လက်နဲ့ | ရှာဖွေကြပါတယ်။",
+     "say": "Back in Pah-kant, independent jade pickers, known locally as the unwashed, search the waste of the big mines for stones.",
+     "evidence": "ESTABLISHED",
+     "source": "AFP 2020 · Pulitzer Center"
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "value": "2 July 2020",
+     "color": "white",
+     "calm": true
+    }
+   ],
+   "lines": [
+    {
+     "en": "Then came the morning of 2 July 2020.",
+     "my": "ပြီးတော့ ၂၀၂၀ ဇူလိုင် ၂ ရက် မနက်ခင်း ရောက်လာပါတယ်။",
+     "my_split": "ပြီးတော့ ၂၀၂၀ ဇူလိုင် ၂ ရက် | မနက်ခင်း ရောက်လာပါတယ်။",
+     "say": "Then came the morning of the second of July, twenty twenty.",
+     "evidence": "ESTABLISHED",
+     "music_out": true,
+     "pause": 0.6
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_sentinel.jpg",
+    "size": "auto 200%",
+    "pos": "40.8% 93.5%",
+    "kb": "none"
+   },
+   "caption": "Sentinel-2 satellite image · 3 Aug 2020 · Contains modified Copernicus Sentinel data 2020",
+   "evidence_top": 990,
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "Wai Khar, Hpakant, Myanmar",
+     "at": 0.4,
+     "y": 250,
+     "size": 32
+    },
+    {
+     "kind": "ring",
+     "text": "",
+     "at": "@collapsed into",
+     "x": 262,
+     "y": 580,
+     "r": 95
+    }
+   ],
+   "lines": [
+    {
+     "en": "At a site called Wai Khar, a huge heap of mining waste collapsed into a lake, and a wave of mud and water swept over the people below.",
+     "my": "Wai Khar လို့ ခေါ်တဲ့ နေရာမှာ မိုင်းမြေစာပုံ အကြီးကြီး တစ်ခု ကန်ထဲ ပြိုကျပြီး ရွှံ့နဲ့ ရေ လှိုင်းက အောက်က လူတွေကို ဖုံးလွှမ်း သွားပါတယ်။",
+     "my_split": "Wai Khar လို့ ခေါ်တဲ့ နေရာမှာ | မိုင်းမြေစာပုံ အကြီးကြီး တစ်ခု | ကန်ထဲ ပြိုကျပြီး | ရွှံ့နဲ့ ရေ လှိုင်းက | အောက်က လူတွေကို | ဖုံးလွှမ်း သွားပါတယ်။",
+     "say": "At a site called Why Kah, a huge heap of mining waste collapsed into a lake, and a wave of mud and water swept over the people below.",
+     "evidence": "ESTABLISHED",
+     "source": "Lin et al. 2021",
+     "music_out": true
+    }
+   ]
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Heavy rain, and a *warning*",
+     "small": "1 July: authorities warned against mining there. Early reports blamed the rain.",
+     "size": 86
+    }
+   ],
+   "lines": [
+    {
+     "en": "Heavy rain had fallen in the days before, and the authorities had warned against mining there the day before. Early reports blamed the rain.",
+     "my": "မတိုင်ခင် ရက်တွေမှာ မိုး သည်းထန်စွာ ရွာခဲ့ပြီး တစ်ရက် အလိုမှာ အာဏာပိုင်တွေက အဲဒီမှာ မတူးဖို့ သတိပေးခဲ့ပါတယ်။ အစောပိုင်း သတင်းတွေက မိုးကို အပြစ်ပုံခဲ့ကြပါတယ်။",
+     "my_split": "မတိုင်ခင် ရက်တွေမှာ | မိုး သည်းထန်စွာ ရွာခဲ့ပြီး | တစ်ရက် အလိုမှာ အာဏာပိုင်တွေက | အဲဒီမှာ မတူးဖို့ သတိပေးခဲ့ပါတယ်။ | အစောပိုင်း သတင်းတွေက | မိုးကို အပြစ်ပုံခဲ့ကြပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "BBC · Red Cross · Reuters",
+     "music_out": true
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Rain that year: *normal* or lighter than usual",
+     "kick": "Peer-reviewed satellite study",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "But a satellite study later found the rain that year had been normal or lighter than usual.",
+     "my": "ဒါပေမဲ့ နောက်ပိုင်း ဂြိုဟ်တု လေ့လာမှု တစ်ခုက အဲဒီနှစ်ရဲ့ မိုးရေချိန်ဟာ ပုံမှန် ဒါမှမဟုတ် ပုံမှန်ထက် နည်းခဲ့တာကို တွေ့ရှိခဲ့ပါတယ်။",
+     "my_split": "ဒါပေမဲ့ နောက်ပိုင်း | ဂြိုဟ်တု လေ့လာမှု တစ်ခုက | အဲဒီနှစ်ရဲ့ မိုးရေချိန်ဟာ | ပုံမှန် ဒါမှမဟုတ် | ပုံမှန်ထက် နည်းခဲ့တာကို | တွေ့ရှိခဲ့ပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Lin et al., ISPRS Journal 177 (2021), peer-reviewed"
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "img": "/home/user/Education-video/episodes/15-price-of-green/art/slope.svg",
+     "title": "Why the slope *failed*",
+     "years": "2020"
+    }
+   ],
+   "lines": [
+    {
+     "en": "The pit walls were too steep, and the slope had been moving for months.",
+     "my": "တွင်း နံရံတွေက မတ်လွန်းနေပြီး မြေစောင်းက လနဲ့ချီ ရွေ့နေခဲ့တာပါ။",
+     "my_split": "တွင်း နံရံတွေက | မတ်လွန်းနေပြီး | မြေစောင်းက လနဲ့ချီ | ရွေ့နေခဲ့တာပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "Lin et al. 2021"
+    }
+   ],
+   "reconstruction": "illustration",
+   "img_h": 380,
+   "evidence_top": 1000
+  },
+  {
+   "type": "headlines",
+   "start": 0.6,
+   "items": [
+    {
+     "outlet": "Nature (news)",
+     "date": "29 June 2021",
+     "text": "Deadly Myanmar mine disaster caused by poor planning, say data sleuths"
+    }
+   ],
+   "lines": [
+    {
+     "en": "As the journal Nature put it in a headline, the disaster was 'caused by poor planning, say data sleuths'.",
+     "my": "Nature သိပ္ပံဂျာနယ်ရဲ့ ခေါင်းစဉ် တစ်ခုအရ ဒီ ဘေးအန္တရာယ်ဟာ “စီမံကိန်း ညံ့ဖျင်းမှုကြောင့် ဖြစ်တယ်လို့ ဒေတာ စုံစမ်းသူတွေ ဆိုပါတယ်”။",
+     "my_split": "Nature သိပ္ပံဂျာနယ်ရဲ့ | ခေါင်းစဉ် တစ်ခုအရ | ဒီ ဘေးအန္တရာယ်ဟာ | “စီမံကိန်း ညံ့ဖျင်းမှုကြောင့် | ဖြစ်တယ်လို့ | ဒေတာ စုံစမ်းသူတွေ ဆိုပါတယ်”။",
+     "evidence": "ESTABLISHED",
+     "source": "Silver, Nature (news), 29 June 2021"
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "When a disaster comes from how a mine is run, who should *answer* for it?",
+     "small": "Full story on RBS",
+     "size": 74
+    }
+   ],
+   "lines": [
+    {
+     "en": "When a disaster comes from how a mine is run, who should answer for it? Full story on RBS.",
+     "my": "ဘေးအန္တရာယ် တစ်ခုက မိုင်း လည်ပတ်ပုံကြောင့် ဖြစ်လာရင် ဘယ်သူ တာဝန်ယူသင့်သလဲ။ ဇာတ်လမ်း အပြည့်အစုံကို RBS မှာ ကြည့်ပါ။",
+     "my_split": "ဘေးအန္တရာယ် တစ်ခုက | မိုင်း လည်ပတ်ပုံကြောင့် ဖြစ်လာရင် | ဘယ်သူ တာဝန်ယူသင့်သလဲ။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။",
+     "say": "When a disaster comes from how a mine is run, who should answer for it? Full story on R B S.",
+     "pause": 0.3
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/15-price-of-green/images/c_hksamples.jpg",
+    "size": "auto 100%",
+    "pos": "50% 50%",
+    "kb": "in"
+   },
+   "caption": "Jade samples, Hong Kong · Dec 2018 · Photo: Jaudeoml Vome / CC BY-SA 4.0 (Wikimedia Commons)",
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "How much is a country's jade *worth*?",
+     "at": 0.2,
+     "pos": "mid",
+     "size": 80
+    }
+   ],
+   "lines": [
+    {
+     "en": "How much is a country's jade worth? Nobody agrees.",
+     "my": "နိုင်ငံ တစ်ခုရဲ့ ကျောက်စိမ်းက ဘယ်လောက် တန်ဖိုးရှိလဲ။ ဘယ်သူမှ သဘောမတူကြပါဘူး။",
+     "my_split": "နိုင်ငံ တစ်ခုရဲ့ ကျောက်စိမ်းက | ဘယ်လောက် တန်ဖိုးရှိလဲ။ | ဘယ်သူမှ သဘောမတူကြပါဘူး။"
+    }
+   ]
+  },
+  {
+   "type": "world",
+   "focus": [
+    -142,
+    -20,
+    168,
+    62
+   ],
+   "zoom": 1.0,
+   "highlight": {
+    "Myanmar": "gold"
+   },
+   "stagger": 0,
+   "markers": [
+    {
+     "lon": -89.6,
+     "lat": 15.0,
+     "label": "Guatemala",
+     "color": "white",
+     "at": "@a few places"
+    },
+    {
+     "lon": -120.75,
+     "lat": 36.4,
+     "label": "California",
+     "color": "white",
+     "at": "@a few places+0.4"
+    },
+    {
+     "lon": 137.86,
+     "lat": 37.04,
+     "label": "Japan",
+     "color": "white",
+     "dx": -24,
+     "at": "@Japan"
+    },
+    {
+     "lon": 96.3,
+     "lat": 25.6,
+     "label": "northern Myanmar",
+     "color": "gold",
+     "r": 20,
+     "dx": -24,
+     "at": "@northern Myanmar"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 262,
+   "overlays": [
+    {
+     "kind": "note",
+     "text": "dots show regions, not mine sites",
+     "at": "@Japan",
+     "y": 640,
+     "size": 28
+    }
+   ],
+   "lines": [
+    {
+     "en": "Jadeite is found in a few places, from Guatemala to Japan, but most of the world's finest jadeite comes from northern Myanmar.",
+     "my": "jadeite ကျောက်ကို Guatemala ကနေ ဂျပန်အထိ နေရာ အနည်းငယ်မှာ တွေ့ရပေမဲ့ ကမ္ဘာ့ အကောင်းဆုံး jadeite အများစုက မြန်မာနိုင်ငံ မြောက်ပိုင်းက လာပါတယ်။",
+     "my_split": "jadeite ကျောက်ကို | Guatemala ကနေ ဂျပန်အထိ | နေရာ အနည်းငယ်မှာ တွေ့ရပေမဲ့ | ကမ္ဘာ့ အကောင်းဆုံး jadeite | အများစုက | မြန်မာနိုင်ငံ မြောက်ပိုင်းက | လာပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "GIA · redrawn by RBS"
+    }
+   ]
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map",
+   "cam": [
+    [
+     96.4,
+     19.2,
+     0.5,
+     0,
+     0
+    ],
+    [
+     96.4,
+     19.4,
+     0.56,
+     8,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Myanmar is a country in Southeast Asia, between India, China and Thailand.",
+     "my": "မြန်မာဟာ အိန္ဒိယ၊ တရုတ်နဲ့ ထိုင်းကြားက အရှေ့တောင်အာရှ နိုင်ငံ တစ်ခုပါ။",
+     "my_split": "မြန်မာဟာ အိန္ဒိယ၊ | တရုတ်နဲ့ ထိုင်းကြားက | အရှေ့တောင်အာရှ နိုင်ငံ တစ်ခုပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "Map: RBS · elevation: AWS Terrain Tiles"
+    }
+   ],
+   "labels": [
+    {
+     "lon": 95.9,
+     "lat": 21.0,
+     "text": "Myanmar",
+     "at": "@Myanmar",
+     "kind": "big",
+     "k": 0.9
+    },
+    {
+     "lon": 93.0,
+     "lat": 24.6,
+     "text": "India",
+     "at": "@India",
+     "kind": "town",
+     "k": 1.6
+    },
+    {
+     "lon": 99.9,
+     "lat": 24.2,
+     "text": "China",
+     "at": "@China",
+     "kind": "town",
+     "k": 1.6
+    },
+    {
+     "lon": 99.6,
+     "lat": 18.6,
+     "text": "Thailand",
+     "at": "@Thailand",
+     "kind": "town",
+     "k": 1.6
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "Southeast Asia",
+     "at": "@Southeast Asia",
+     "y": 250,
+     "size": 40
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "bars",
+   "title": "What is the jade *worth*?",
+   "size": 76,
+   "unit": "US$",
+   "bars": [
+    {
+     "label": "Official auction sales, 2014",
+     "value": 3500000000.0,
+     "display": "≈ US$3.5bn",
+     "tag": "ESTABLISHED (official)",
+     "color": "money",
+     "at": "@three and a half"
+    },
+    {
+     "label": "Harvard Ash Center estimate, 2011",
+     "value": 8000000000.0,
+     "display": "≈ US$8bn",
+     "tag": "ESTIMATE",
+     "color": "money",
+     "at": "@eight billion"
+    },
+    {
+     "label": "Global Witness estimate, 2014",
+     "value": 31000000000.0,
+     "display": "up to US$31bn",
+     "tag": "DISPUTED",
+     "color": "money",
+     "at": "@thirty-one"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Official sales at the government's 2014 auctions came to about 3.5 billion dollars.",
+     "my": "အစိုးရရဲ့ ၂၀၁၄ လေလံပွဲတွေမှာ တရားဝင် ရောင်းရငွေက ဒေါ်လာ ၃.၅ ဘီလီယံလောက် ရှိပါတယ်။",
+     "my_split": "အစိုးရရဲ့ ၂၀၁၄ လေလံပွဲတွေမှာ | တရားဝင် ရောင်းရငွေက | ဒေါ်လာ ၃.၅ ဘီလီယံလောက် | ရှိပါတယ်။",
+     "say": "Official sales at the government's twenty fourteen auctions came to about three and a half billion dollars.",
+     "source": "First MEITI report · Global Witness 2015, p.101 (official emporium data)"
+    },
+    {
+     "en": "Harvard researchers estimated about 8 billion dollars in 2011.",
+     "my": "ဟားဗတ် သုတေသီတွေက ၂၀၁၁ မှာ ဒေါ်လာ ၈ ဘီလီယံလောက်လို့ ခန့်မှန်းခဲ့ပါတယ်။",
+     "my_split": "ဟားဗတ် သုတေသီတွေက | ၂၀၁၁ မှာ | ဒေါ်လာ ၈ ဘီလီယံလောက်လို့ | ခန့်မှန်းခဲ့ပါတယ်။",
+     "say": "Harvard researchers estimated about eight billion dollars in twenty eleven.",
+     "source": "Harvard Ash Center estimate (2011), as reported by Reuters, Oct 2013"
+    },
+    {
+     "en": "And Global Witness estimated that the jade officially produced in 2014 was worth as much as 31 billion dollars. That is a sum equal to almost half of Myanmar's official economic output.",
+     "my": "Global Witness ကတော့ ၂၀၁၄ မှာ တရားဝင် ထုတ်လုပ်ခဲ့တဲ့ ကျောက်စိမ်းဟာ ဒေါ်လာ ၃၁ ဘီလီယံအထိ တန်ဖိုးရှိတယ်လို့ ခန့်မှန်းခဲ့ပါတယ်။ ဒါဟာ မြန်မာ့ တရားဝင် စီးပွားရေး ထုတ်လုပ်မှုရဲ့ ထက်ဝက်နီးပါးနဲ့ ညီမျှတဲ့ ငွေပမာဏ ဖြစ်ပါတယ်။",
+     "my_split": "Global Witness ကတော့ | ၂၀၁၄ မှာ တရားဝင် | ထုတ်လုပ်ခဲ့တဲ့ ကျောက်စိမ်းဟာ | ဒေါ်လာ ၃၁ ဘီလီယံအထိ | တန်ဖိုးရှိတယ်လို့ ခန့်မှန်းခဲ့ပါတယ်။ | ဒါဟာ မြန်မာ့ တရားဝင် | စီးပွားရေး ထုတ်လုပ်မှုရဲ့ | ထက်ဝက်နီးပါးနဲ့ ညီမျှတဲ့ | ငွေပမာဏ ဖြစ်ပါတယ်။",
+     "say": "And Global Witness estimated that the jade officially produced in twenty fourteen was worth as much as thirty-one billion dollars. That is a sum equal to almost half of Myanmar's official economic output.",
+     "source": "Global Witness 2015, p.6 · GDP: IMF, FY2014/15"
+    },
+    {
+     "en": "Global Witness itself says its figures are only estimates, and one of the Harvard researchers called this one 'possible though not certain'.",
+     "my": "Global Witness ကိုယ်တိုင်က သူတို့ ကိန်းဂဏန်းတွေဟာ ခန့်မှန်းချက်တွေသာ ဖြစ်တယ်လို့ ဆိုပြီး ဟားဗတ် သုတေသီ တစ်ဦးကတော့ ဒီကိန်းဂဏန်းကို “ဖြစ်နိုင်ပေမဲ့ မသေချာဘူး” လို့ ပြောခဲ့ပါတယ်။",
+     "my_split": "Global Witness ကိုယ်တိုင်က | သူတို့ ကိန်းဂဏန်းတွေဟာ | ခန့်မှန်းချက်တွေသာ | ဖြစ်တယ်လို့ ဆိုပြီး | ဟားဗတ် သုတေသီ တစ်ဦးကတော့ | ဒီကိန်းဂဏန်းကို | “ဖြစ်နိုင်ပေမဲ့ မသေချာဘူး” လို့ | ပြောခဲ့ပါတယ်။",
+     "source": "Global Witness 2015, p.26 · David Dapice (Harvard Ash Center) via AP, Oct 2015"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "rows_top": 520
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "value": "≈ US$389 million",
+     "color": "money",
+     "label": "government revenue from jade and gems, FY2014/15",
+     "small": "MEITI says the figure may be overstated"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Myanmar's own transparency reports show the government collected only a few hundred million dollars from jade and gems.",
+     "my": "မြန်မာ့ ကိုယ်ပိုင် ပွင့်လင်းမြင်သာမှု အစီရင်ခံစာအရ အစိုးရဟာ ကျောက်စိမ်းနဲ့ ကျောက်မျက်တွေကနေ ဒေါ်လာ သန်းရာချီလောက်ပဲ ကောက်ခံ ရရှိခဲ့ပါတယ်။",
+     "my_split": "မြန်မာ့ ကိုယ်ပိုင် | ပွင့်လင်းမြင်သာမှု အစီရင်ခံစာအရ | အစိုးရဟာ ကျောက်စိမ်းနဲ့ | ကျောက်မျက်တွေကနေ | ဒေါ်လာ သန်းရာချီလောက်ပဲ | ကောက်ခံ ရရှိခဲ့ပါတယ်။",
+     "evidence": "ESTABLISHED (official)",
+     "source": "Myanmar EITI report FY2014/15 (via NRGI)"
+    }
+   ],
+   "evidence_top": 1000
+  },
+  {
+   "type": "bars",
+   "title": "Under *2%*",
+   "unit": "US$",
+   "bars": [
+    {
+     "label": "Global Witness estimate, 2014",
+     "value": 31000000000.0,
+     "display": "up to US$31bn",
+     "tag": "DISPUTED",
+     "color": "money",
+     "at": 0.3
+    },
+    {
+     "label": "State revenue, FY2014/15",
+     "value": 389000000.0,
+     "display": "≈ US$389m",
+     "tag": "ESTABLISHED (official)",
+     "color": "money",
+     "at": 0.9
+    }
+   ],
+   "callout": {
+    "text": "under 2%",
+    "tag": "DISPUTED",
+    "note": "depends on Global Witness's US$31bn estimate",
+    "bar": 1,
+    "at": "@under two"
+   },
+   "lines": [
+    {
+     "en": "Against Global Witness's estimate, that is under two percent.",
+     "my": "Global Witness ရဲ့ ခန့်မှန်းချက်နဲ့ ယှဉ်ရင် ဒါဟာ ၂ ရာခိုင်နှုန်းတောင် မပြည့်ပါဘူး။",
+     "my_split": "Global Witness ရဲ့ | ခန့်မှန်းချက်နဲ့ ယှဉ်ရင် | ဒါဟာ ၂ ရာခိုင်နှုန်းတောင် | မပြည့်ပါဘူး။",
+     "source": "MEITI FY2014/15 via NRGI · Global Witness 2015",
+     "pause": 0.8,
+     "music_out": true
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "rows_top": 520
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Who should benefit *first*?",
+     "small": "The state? The people on the land? The miners? · Full story on RBS",
+     "size": 74
+    }
+   ],
+   "lines": [
+    {
+     "en": "Who should benefit first from a country's natural wealth: the state, the people on the land, or the miners? Full story on RBS.",
+     "my": "နိုင်ငံ တစ်ခုရဲ့ သဘာဝ ကြွယ်ဝမှုကနေ နိုင်ငံတော်၊ မြေပေါ်က လူတွေ၊ ဒါမှမဟုတ် မိုင်းလုပ်သားတွေထဲက ဘယ်သူ အရင် အကျိုးခံစားသင့်သလဲ။ ဇာတ်လမ်း အပြည့်အစုံကို RBS မှာ ကြည့်ပါ။",
+     "my_split": "နိုင်ငံ တစ်ခုရဲ့ သဘာဝ ကြွယ်ဝမှုကနေ | နိုင်ငံတော်၊ မြေပေါ်က လူတွေ၊ | ဒါမှမဟုတ် မိုင်းလုပ်သားတွေထဲက | ဘယ်သူ အရင် | အကျိုးခံစားသင့်သလဲ။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။",
+     "say": "Who should benefit first from a country's natural wealth: the state, the people on the land, or the miners? Full story on R B S.",
+     "pause": 0.3
+    }
+   ],
+   "evidence_top": 1000
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-newcomer-jade",
+   "hook": "A *newcomer*?",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "caption": "China's favourite green jade is a newcomer. Where did it come from? #Jade #China #Myanmar #History",
+   "hashtags": [
+    "#Jade",
+    "#Myanmar",
+    "#Documentary",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Price of Green"
+  },
+  {
+   "id": "short-satellites-saw",
+   "hook": "What the *satellites* saw",
+   "scenes": [
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "caption": "Rain was blamed for the 2020 Hpakant jade-mine collapse. A satellite study found otherwise. #Myanmar #Jade #Science",
+   "hashtags": [
+    "#Jade",
+    "#Myanmar",
+    "#Documentary",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Price of Green"
+  },
+  {
+   "id": "short-number-nobody",
+   "hook": "Worth *how much*?",
+   "scenes": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "caption": "How much is Myanmar's jade worth? US$3.5bn, US$8bn or US$31bn? And how much reached the state? #Jade #Myanmar #Economics",
+   "hashtags": [
+    "#Jade",
+    "#Myanmar",
+    "#Documentary",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Price of Green"
+  }
+ ],
+ "sources": [
+  "Every claim and its source: episodes/15-price-of-green/FACTCHECK.md and RESEARCH.md.",
+  "Photos: Wikimedia Commons, each with its author and licence (episodes/15-price-of-green/images/credits.json); satellite image: contains modified Copernicus Sentinel data 2020."
+ ],
+ "upload": {
+  "titles": [
+   "The Price of Green: three Shorts"
+  ],
+  "description": "Three standalone Shorts. See the Shorts section for each caption.",
+  "footer": "Narration: AI voice. Music: original. Photos: Wikimedia Commons, each with its author and licence. Drawings: RBS.",
+  "tags": [
+   "jade",
+   "jadeite",
+   "Myanmar",
+   "Hpakant",
+   "China",
+   "Global Witness",
+   "documentary"
+  ],
+  "hashtags": [
+   "#Jade",
+   "#Myanmar",
+   "#Documentary"
+  ]
+ }
+}

@@ -33,7 +33,7 @@ overlaps the subtitles, the logo or the centre watermark.
 | `source` | scene or line | `"Global Witness 2015, p.26"` → "Source: Global Witness 2015, p.26"; `"Map: RBS"` is shown as written |
 | `evidence: null` / `source: null` | line | clears the tag or source from that line on |
 | `evidence_pos` | scene | `"left"`, `"right"`, `"top"` (9:16), `"top-right"`, `"top-left"` (16:9) |
-| `evidence_top` | scene | rail y position in px (9:16 column; in 16:9 it moves the top rail down. 16:9 stick scenes with a title default to title_y + 150) |
+| `evidence_top` | scene | rail y position in px (9:16 column; in 16:9 it moves the top rail down. 16:9 stick scenes with a title default to title_y + 150; 9:16 stick scenes put the rail in one row under the title, or at y 250 (under the hook header) with no title) |
 
 An unknown tag stops the build with a message (e.g. a typo such as `ESTABLISED`).
 
@@ -69,6 +69,8 @@ Two checks enforce it:
 - `scale` is one of: `"linear"` (to scale); `"log"` (`log_min`, `log_max`); or `"broken"` (`break_at`: longer bars
   are drawn cut). A scale note is always shown.
 - Timing: `at` is seconds, or an `"@phrase"` cue; `at_line` is a line index, with an optional `delay`.
+- 9:16 only: `rows_top` (px) moves the first bar row down, e.g. to 480 with `"evidence_pos": "top"` and
+  `"evidence_top": 350`, so the evidence rail sits in one row under the title instead of the left column over the bars.
 - Colours:
   - `"money"` is gold, the default for every money figure;
   - `"slate"` is for governments and official datasets;
@@ -126,6 +128,7 @@ Other keys added for this:
 | `labels` | `world` | `[{"text", "lon", "lat", "size", "color", "at"}]` (text-only country names) |
 | `crop` | `story` img beat | `{"w": 470, "h": 470, "pos": "62% 50%"}` cuts the framed picture to a box (object-fit: cover) |
 | `subtitle_my_latin_scale` | episode | scale Latin words inside Burmese lines to the Burmese letter size (ep15: 0.64); off by default |
+| `short_endcard_len` | episode | seconds of the end card after each Short (default 3.0; shorts-10 uses 2.0) |
 | `subtitle_my_pack` | episode | max Burmese line width in px (measured with Noto Sans Myanmar Bold at the subtitle size; ep15: 1600): whole hand-broken phrases may share a line, at most 2 lines, grouping chosen so the shortest subtitle is longest; off by default |
 | `subtitle_my_cross` | episode | seconds (ep15: 0.7): a Burmese subtitle under `subtitle_my_min` may borrow time from a touching neighbour across a line boundary, never moving a boundary further than this from the speech; off by default |
 | `labels[].out` | `terrain` | a label fades out at this time or cue (e.g. `"out": "@#2"`), so it does not slide into the subtitles as the camera moves |

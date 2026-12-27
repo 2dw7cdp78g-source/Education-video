@@ -517,6 +517,17 @@ def render_scene(scene, orient, state=None, hook="", ctx=None, seed=0):
         sc = {k: v_ for k, v_ in scene.items() if not (k == "source" and CTX.get("own_source"))}
         if not v and scene.get("type") == "stick" and scene.get("title") and not scene.get("evidence_top"):
             sc["evidence_top"] = int(scene.get("title_y", 60)) + 150   # the centred stick title owns the top band
+        if v and scene.get("type") == "stick" and not scene.get("evidence_pos"):
+            # 9:16: the left column (x 34-300 from y 740) sits on the figures, so the rail becomes one row under the title
+            sc["evidence_pos"] = "top"
+            if not scene.get("evidence_top"):
+                ty = int(scene.get("title_y", 182 if scene.get("split") else 196))
+                if scene.get("title"):
+                    n = max(1, -(-len(scene["title"].replace("*", "")) // 17))   # Lilita caps: about 17 per line
+                    sc["evidence_top"] = (ty + int(scene.get("title_size", 104)) * n
+                                          + (round(int(scene.get("title_my_size", 48)) * 1.75) if scene.get("title_my") else 0) + 14)
+                else:
+                    sc["evidence_top"] = 250   # under the Short hook header (y 100-235)
         body += EV.rail_html(sc, v, CTX)
         src = ""
     return page(orient, body, source=src, hook=hook,

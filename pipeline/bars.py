@@ -102,7 +102,8 @@ def scene_bars(s, v, state):
     co_at = _at(co, max(base) + 1.2) if co else None
     # geometry
     if v:
-        top, avail = (560 if s.get("title") else 420), (1060 - (560 if s.get("title") else 420))
+        top = int(s.get("rows_top") or (560 if s.get("title") else 420))   # rows_top: room for a rail row under the title
+        avail = 1060 - top
         co_h = 230 if co else 0
         rh = min(190, (avail - co_h) / max(1, n))
         track_x0, track_x1 = 50, 1030

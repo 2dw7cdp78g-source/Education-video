@@ -1243,7 +1243,7 @@ def main():
                         sh_items.append((a - a0 + off, b - a0 + off, l))
                 parts.append(f"atrim={a0:.3f}:{b0:.3f},asetpts=PTS-STARTPTS,afade=t=in:d=0.08,afade=t=out:st={max(0, b0 - a0 - 0.12):.3f}:d=0.12")
                 off += b0 - a0
-            end_len = 3.0
+            end_len = float(ep.get("short_endcard_len", 3.0))
             endcard = {"type": "endcard", "title": sh.get("endcard_title") or ep.get("short_endcard_title", ep["title"]),
                        "cta": ep.get("short_cta", "Full video on YouTube")}
             if ep.get("short_endcard_kicker"):

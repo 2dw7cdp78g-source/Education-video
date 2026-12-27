@@ -11,7 +11,8 @@ Episode keys (all optional; see pipeline/PACKAGE.md):
   line["evidence"], line["source"]   change the tag / source line from the start of that narration line
                            (set to null to clear it). Scene times come from the build (CTX["line_t"]).
   scene["evidence_pos"]    override where the rail sits: "left" (vertical default), "right", "top" (vertical),
-                           "top-right" (16:9 default), "top-left" (16:9).
+                           "top-right" (16:9 default), "top-left" (16:9). Vertical stick scenes default to "top", one
+                           row under the title (scenes.py works out evidence_top), so the rail never sits on the figures.
 
 The tags, source line and label are drawn together in one "evidence rail" that never overlaps the subtitles, the
 corner logo or the centre watermark:
@@ -229,6 +230,7 @@ def css(v):
 .evrail.vl {{ left:34px; top:var(--top); width:280px; flex-direction:column; align-items:flex-start; }}
 .evrail.vr {{ right:34px; top:var(--top); width:280px; flex-direction:column; align-items:flex-end; text-align:right; }}
 .evrail.vt {{ left:40px; right:150px; top:132px; flex-direction:row; flex-wrap:wrap; align-items:center; }}
+.evrail.vt .evsrc {{ max-width:620px; }}
 @keyframes evon {{ from {{ opacity:0; }} to {{ opacity:1; }} }}   /* step-start: fully on from the first frame of --a */
 @keyframes evoff {{ from {{ opacity:1; }} to {{ opacity:0; }} }}
 .evrail > .evnew {{ animation: evin .35s cubic-bezier(.2,.9,.3,1.2) var(--a) both; }}
@@ -262,7 +264,7 @@ def rail_html(scene, v, ctx):
     if not v and cls in ("vl", "vr", "vt"):
         cls = "h"
     top = scene.get("evidence_top", RAIL_V_TOP)
-    htop = f"top:{int(scene['evidence_top'])}px;" if cls.startswith("h") and scene.get("evidence_top") else ""
+    htop = f"top:{int(scene['evidence_top'])}px;" if (cls.startswith("h") or cls == "vt") and scene.get("evidence_top") else ""
     out, prev = [], (None, None, None, None)
     for a, b, rec, tag, qual, src in tl:
         last = b >= sd - 1e-3
