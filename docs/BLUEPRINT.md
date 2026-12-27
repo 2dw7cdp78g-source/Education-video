@@ -318,7 +318,7 @@ places or events appears.
   5. The visuals note: which images are archival (with credits) and which are AI reconstructions.
   6. "Narration: AI voice." Byline. Series playlist link.
 - **Tags:** 10–15 real search phrases, from broad to specific. **Hashtags:** 3–5.
-- **Thumbnails:** 3–5 large words, one strong image, readable at phone size, no shock imagery.
+- **Thumbnails:** 2–4 large words, one strong real image, readable at phone size, no shock imagery; a main version plus 2 variants for A/B testing.
 - **Playlists:** every video belongs to a series (e.g. "Myanmar's Overlooked History", "Peoples of Myanmar",
   "Myanmar and the World"). End screens point to the next video.
 - **Per-platform packaging:** see [FORMAT.md](FORMAT.md).
@@ -345,8 +345,7 @@ places or events appears.
 |---|---|
 | Day 0 | YouTube documentary, plus the Facebook native documentary |
 | Day 0–1 | IG carousel, FB discussion post |
-| Day 1–3 | TikTok hook versions, one a day |
-| Day 2–7 | YouTube Shorts, one every 1–2 days; IG Reel; FB Reel; FB photo story |
+| Day 1–6 | The 3 Shorts, one every 1–2 days, each posted the same day on YouTube Shorts, TikTok, IG Reels and FB Reels. A Short that gives away the reveal goes last. |
 | Day 7 and 28 | Analytics report. Comments feed the next topic. |
 
 ### Final pre-publish checklist
