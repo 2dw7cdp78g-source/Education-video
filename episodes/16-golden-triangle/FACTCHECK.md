@@ -729,3 +729,36 @@ matching the other names in the film.
 - [US Treasury sm0272](https://home.treasury.gov/news/press-releases/sm0272) · [OFAC list, 30 Jan 2018](https://ofac.treasury.gov/media/7496/download) · [RFA, 5 Feb 2018](https://rfa.org/english/news/laos/lao-zhaowei-02052018145742.html)
 - Coverage of the UNODC Myanmar Opium Survey 2026: [*Nation Thailand*](https://www.nationthailand.com/news/asean/40074549), [*The Irrawaddy*](https://www.irrawaddy.com/news/burma/myanmar-opium-poppy-farms-expand-to-two-decade-record-un.html), [*The Star*](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/12/civil-war-struggles-drive-record-opium-boom) (search summaries; the report itself was not read)
 - Wikipedia "Khun Sa" and "Lo Hsing Han", used for the Burmese spellings and to find citations only
+
+---
+
+# Script stage: re-check
+
+Fact-checking agent · 27 Dec 2026 · input: commit 5a7cc88 (`SCRIPT-DRAFT.md`, `lines.py`). Only the changed lines
+were checked.
+
+## Verdict: **PASS** for the script, with one condition before render (`story.py`)
+
+| Item | Result |
+|---|---|
+| Narration, scenes 5, 18, 64, 65, 67, 70, 76, 83, 89 and Short 3 lines 5–6 (English, say, Burmese) | ✅ Word for word as fixes 1–12. Scene 26's Burmese has "Mao ရဲ့" (fix 5) ✅. Scene 67 also uses Latin "Khun Sa" in the Burmese line, per the owner ✅. |
+| `lines.py` vs `SCRIPT-DRAFT.md` | ✅ All 122 entries match. On every line, numbers, dates and the ။ count match the English. There are no dashes or brackets, and the first person is ကျွန်တော်. |
+| Latin names in the Burmese, scenes 57, 59, 60 and 66 | ✅ The grammar reads naturally ("တစ်ဦးက Khun Sa ပါ။", "Khun Sa ကို ဖမ်းဆီးခဲ့ပါတယ်", "Lo Hsing Han ကို", "Khun Sa ကို ... တရားစွဲခဲ့ပေမဲ့"). The particles attach as they do for the other Latin-script names, and the meaning is unchanged. |
+| Carousel slides 3–4 and FB post sentence 1 | ✅ As fixes 13–15. |
+| Scene 72 visual (no "Golden Crescent") | ✅ |
+| On-screen titles and cards in the draft for scenes 65, 67, 76, 83 and 89 | ✅ "commanded a government militia"; the merchants → convoys → border chain, sourced to Lintner pp.10–11; "Bigger than the *economy*", with no quotation marks; "The company rejected the allegations (RFA, 5 Feb 2018)"; food · medicine · debt · displacement. |
+| The reveal notes in the draft | ✅ "unofficial permission, even though the law banned it", and "had commanded". |
+| Optional items not applied: scene 63 "set up", the scene 66 "grand jury" gloss, and ATTRIBUTED for 73–74 and Short 3 line 3 | ✅ None is needed for accuracy. "Created" fairly summarises Ne Win "authorised the setting up" of the KKY programme. The other two are style and labelling preferences. |
+
+**Condition before render:** `story.py` (generated from the draft) still carries the old on-screen text.
+- Scene 65: the badge "began as a government militia commander".
+- Scene 67: the refiners chain (Bangkok · Hong Kong · Taiwan → protection payments).
+- Scene 72: Golden Crescent.
+- Scene 76: the card title '"Dwarfs" the *economy*'.
+- Scene 83: "The company denies…".
+
+Scenes 65, 67 and 76 would put unsupported claims on screen. `story.py` must be regenerated, or brought into line with
+the draft's on-screen column, before any build. Production's frame check should confirm this.
+
+**Housekeeping, not narrated:** the draft's old handoff table (around lines 630–637) still describes the pre-fix
+lines 67, 76 and 89. This is harmless, but it could be marked as superseded.
