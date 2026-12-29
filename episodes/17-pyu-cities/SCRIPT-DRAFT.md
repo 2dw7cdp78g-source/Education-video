@@ -596,7 +596,7 @@ Each crop is used with FACTCHECK §4a's **exact** caption.
 | Pyu | **ပျူ** | W-PYU, W-PYUL | |
 | Sri Ksetra | **သရေခေတ္တရာ** | The owner's marker-stone photo; W-SK | Sourced |
 | Beikthano | **ဗိဿနိုး** | W-BK | Sourced. The same spelling is the Burmese for Vishnu (scene 29 explains "Vishnu City"). |
-| Halin | **ဟန်လင်း** (proposed) | W-HL (ဟန်လင်း / ဟန်လင်းကြီး) | **Owner to choose:** ဟန်လင်း or ဟံလင်း (the latter is from a Commons caption by Ko Ko Chit Chit) |
+| Halin | **ဟန်လင်း** | W-HL (ဟန်လင်း / ဟန်လင်းကြီး) | **Owner approved ဟန်လင်း (29 Dec 2026).** |
 | Pyay | ပြည် (proposed) | No source row; the everyday Burmese name of the town | **Not used in any subtitle.** It is an English map label only (scene 33). |
 | Nanzhao | **Nanzhao** (Latin letters) · proposed နန်ချောင် | No source | Scenes 85, 89, 90; Short 1 |
 | Chang'an | **Chang'an** (Latin) · proposed ချန်အန် | No source | Scenes 81, 85; Short 1 |
