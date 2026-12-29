@@ -1061,6 +1061,24 @@ def narrate_timeline(ep, scenes, ep_dir, out_dir, work, args, prefix=""):
             music.make_pulse_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -27))
         elif ep["music"].get("style") == "sorrow":
             music.make_sorrow_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -26))
+        elif ep["music"].get("style") == "orchestral":   # G11 (episode 17): timpani into each chapter, bells on cue
+            first = {}
+            for (a, b), l in zip(times, lines):
+                first.setdefault(l["scene"], a)
+            swells = [first[si] for si, sc in enumerate(scenes) if sc.get("chapter_label") and si and si in first]
+            bells = []
+            for (a, b), l in zip(times, lines):   # "bell": "end" (after the last word), "@phrase" or seconds from its start
+                bl = l.get("bell")
+                if bl is None:
+                    continue
+                sg = l.get("_segs") or []
+                if bl == "end":
+                    bells.append(a + (sg[-1][1] + 0.25 if sg else b - a))
+                elif isinstance(bl, str) and bl.startswith("@"):
+                    bells.append(a + _cue_time(bl, [(0.0, b - a, l)]))
+                else:
+                    bells.append(a + float(bl))
+            music.make_orchestral_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -30), swells=swells, bells=bells)
         else:
             music.make_bed(total + 3.5, bed, level_lufs=ep["music"].get("level_lufs", -28))
         outs = merge_windows([(a - 0.2, b + 0.3) for (a, b), l in zip(times, lines) if l.get("music_out")])

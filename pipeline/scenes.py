@@ -587,6 +587,11 @@ def render_scene(scene, orient, state=None, hook="", ctx=None, seed=0):
             body += (f"<style>.stage.imgcap{{top:auto !important;bottom:{'900' if v else '230'}px !important;transform:none !important;"
                      f"right:{'70' if v else '700'}px !important}} .bgimg{{filter:grayscale({1 if THEME[0] == 'cinema' else 0}) brightness(.85) !important}}</style>")
     src = scene.get("source", "")
+    if scene.get("cut_in") and CTX.get("enter"):   # G7 (episode 17): open on a cut, words on screen from the first frame
+        body += "<style>body.enter .fade, body.hookenter .hook { animation: none !important; }</style>"
+    if scene.get("hook_pill"):   # episode 17 Shorts: the hook header on a dark pill, readable over cream drawings
+        body += (f"<style>.hook {{ width: fit-content; margin: 0 auto; padding: 6px 22px; border-radius: 16px;"
+                 f" background: rgba({SHADE},.86); }}</style>")
     import overlays as OV
     body += OV.overlays_html(scene, v, CTX)   # timed overlays and the photo caption chip (G1, G12)
     bg_ = scene.get("bg")
@@ -1519,6 +1524,26 @@ THEMES["triangle"]["css"] = _tri + """
 .thead, .lin:not(.town) .lbox b {{ font-family: Lilita, Fredoka, sans-serif !important; text-transform: none !important; letter-spacing: .01em !important; }}
 .ovchip {{ background: rgba(14,18,24,.88) !important; }}
 .ovcap span {{ background: rgba(14,18,24,.84) !important; }}
+"""
+
+# Episode 17 (VISUALS §2.2, gap G1): "pyu" is "triangle" with the accent key "gold" set to PYU GOLD #E3B04B (the Pyu
+# cities, always dots, and the highlighted word) and a warmer ink. Fixed meaning colours (by name, for maps, bars and
+# overlays): water, brick, field, india, china, nanzhao, bagan, angkor, other, grey, red (only the "no" stamp).
+THEMES["pyu"] = dict(THEMES["triangle"])
+THEMES["pyu"]["colors"] = dict(THEMES["triangle"]["colors"], **{
+    "bg": "#0F1216", "panel": "#181D24", "land": "#2c333d", "land_line": "#0F1216", "neighbour": "#161b22",
+    "neighbour_line": "#2c333d", "gold": "#E3B04B", "money": "#E3B04B", "river": "#6FC3DF", "teal": "#5FB3A1",
+    "water": "#6FC3DF", "brick": "#C8643B", "field": "#9DBF6A", "india": "#E58FB0", "china": "#8FA3D9", "nanzhao": "#F08A3C",
+    "bagan": "#B9A3E8", "angkor": "#5FB3A1", "other": "#A7B3BF", "grey": "#8C98A4", "sand": "#C9A66B"})
+THEMES["pyu"]["shade"] = "15,18,22"
+THEMES["pyu"]["art"] = {"GOLD": "#E3B04B", "NAVY": "#0F1216", "PANEL": "#181D24", "LAND": "#2c333d", "LINE": "#2c333d",
+                        "RED": "#E5484D"}
+_pyu = THEMES["triangle"]["css"]
+for _a, _b in (("#E9B949", "#E3B04B"), ("233,185,73", "227,176,75"), ("#0E1218", "#0F1216"), ("14,18,24", "15,18,22")):
+    _pyu = _pyu.replace(_a, _b)
+THEMES["pyu"]["css"] = _pyu + """
+/* Pyu: the flat map panel fades out on every side (the base mask leaves the middle of each edge hard) */
+.mapbox {{ -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 74%, transparent 100%) !important; }}
 """
 
 # ---------------------------------------------------------------- story: full-bleed photo, one beat per narration line

@@ -699,7 +699,9 @@ def _versus_plain(s, v):
     if s.get("question"):
         qa = float(s["question"].get("at", 2)) - t0
         qt = "".join(f"<b>{e(w)}</b>" if k % 2 else e(w) for k, w in enumerate(s["question"]["text"].split("*")))
-        q = f"<div class='vqq' style='--qa:{qa:.3f}s'>{qt}</div>"
+        halo = (";background:radial-gradient(ellipse 60% 50% at 50% 50%, rgba(0,0,0,.82) 55%, rgba(0,0,0,0) 100%);padding:40px 0"
+                if s["question"].get("halo") else "")   # opt-in (episode 17): a dark halo so the dimmed cards never read through
+        q = f"<div class='vqq' style='--qa:{qa:.3f}s{halo}'>{qt}</div>"
     dim = f".vp {{ animation: vin .6s cubic-bezier(.2,.9,.3,1.2) var(--at) both, vdim .6s ease {float(s['dim_at']) - t0:.3f}s forwards; }}" if s.get("dim_at") is not None else ""
     top = s.get("card_top", 560 if v else 250)
     css = f"""<style>

@@ -19,7 +19,7 @@ Photos:
   LICENSED (empty today); until then the scene uses its fallback (VISUALS §7.2).
 Drawings: art/ (RBS illustrations and diagrams; VISUALS §8 and G-list). Not yet drawn: the build shows empty frames.
 
-Simplified against VISUALS (pipeline gaps not built yet): see SIMPLIFIED at the end.
+Built and simplified against VISUALS §11: see SIMPLIFIED at the end.
 """
 import json
 from pathlib import Path
@@ -74,9 +74,11 @@ OCAP = {
     "ruins_dry": "Terraced brick monument (site unconfirmed)",
     "terrace_steps": "Terraced brick monument (site unconfirmed)",
 }
-# Photographer credits. Only stones_shed is known (watermark kept). The owner supplies the rest (FACTCHECK §6.2);
-# a final render with an empty credit fails the frame check (VISUALS §12).
-OCREDIT = {"stones_shed": "Thiha the Traveller"}
+# Photographer credits (owner decision, 29 Dec 2026): stones_shed by Thiha the Traveller (watermark kept); behance_stupa
+# via Behance; excavation via the Myanmar Ministry of Information; every other owner photo: photographer unknown.
+OCREDIT = {"stones_shed": "Photo: Thiha the Traveller", "behance_stupa": "Photo via Behance",
+           "excavation": "Photo via Myanmar Ministry of Information"}
+OCREDIT_DEFAULT = "Photographer unknown"
 NOT_ON_SCREEN = {"collage_tr", "collage_bl", "tripadvisor_stupas", "stargardt_maps"}   # never used (FACTCHECK §4a, owner)
 
 # background-size for a contained owner crop at about 1:1 (16:9): 780 px high -> 74%; 878 -> 82%; 584 -> 56%;
@@ -112,8 +114,12 @@ _C = json.loads((HERE / "images" / "credits.json").read_text()) if (HERE / "imag
 
 def ocap(k):
     """Owner crop caption chip: the exact FACTCHECK caption, then the photographer credit when the owner has supplied it."""
-    c = OCREDIT.get(k) or _C.get(f"o_{k}", {}).get("short")
-    return f"{OCAP[k]} · Photo: {c}" if c else OCAP[k]
+    c = OCREDIT.get(k) or _C.get(f"o_{k}", {}).get("short") or OCREDIT_DEFAULT
+    return f"{OCAP[k]} · {c}"
+
+
+def ocredit(k):
+    return OCREDIT.get(k) or OCREDIT_DEFAULT
 
 
 def ccap(k, text):
@@ -272,7 +278,8 @@ DRY = {"center": list(DRYZONE), "r_km": 170, "color": "#D9B26F", "label": "dry z
 
 # The Sri Ksetra site diagram (VISUALS §5, map S): an original RBS diagram, layers of one viewBox (art/sk_*.svg), all
 # placed in the same box. 16:9 box right of the text column; 9:16 box in the action zone.
-SK = {"x": 1080, "y": 110, "w": 640}       # right edge 1720: clear of the logo corner; bottom 750: clear of subtitles
+SK = {"x": 1070, "y": 220, "w": 560}       # top 200: under a 4-line source rail; right edge 1640: clear of the 802 chip;
+                                           # bottom 780: clear of the subtitles
 SKV = {"x": 240, "y": 520, "w": 600}       # 9:16 action zone y 520-1120
 SKV_CMP = {"x": 30, "y": 600, "w": 500}    # 9:16 comparison (S3-8): circle left, squares right, same scale
 SK_SRC = "Phases after Stargardt & Amable, University of Cambridge · diagram: RBS (simplified, not their figure)"
@@ -291,8 +298,8 @@ BAGAN_SQ_V = [(600 + (i % 2) * 120, 560 + (i // 2) * 116) for i in range(10)]   
 
 def bagan_squares(cue, v=False, step=0.18):
     pos = BAGAN_SQ_V if v else BAGAN_SQ
-    # square side = 0.2 x the diagram box width (the same scale as the circle): 128 px in 16:9, 100 px in 9:16
-    return [img("bagan_square", f"{cue}+{i * step:.2f}", x, y, 100 if v else 128) for i, (x, y) in enumerate(pos)]
+    # square side = 0.2 x the diagram box width (the same scale as the circle): 116 px in 16:9 (SK), 100 px in 9:16 (SKV_CMP)
+    return [img("bagan_square", f"{cue}+{i * step:.2f}", x, y, 100 if v else round(0.2 * SK["w"])) for i, (x, y) in enumerate(pos)]
 
 
 # The "802" bookmark (scene 22 → scene 86): a small chip under the logo on every scene in between (added below).
@@ -303,8 +310,8 @@ SCENES = [
     # ------------------------------------------------------------ Cold open: the global question (1–5)
     reel([own("collage_br", zoom=[1.0, 1.06], pos="50% 40%")],
          [L("1")],
-         overlays=[ov("text", "Long *before* the famous temples?", 0, pos="title", size=76)],
-         chapter_label="Before Angkor?"),
+         overlays=[ov("text", "Long *before* the famous temples?", -0.6, pos="title", size=76)],
+         chapter_label="Before Angkor?", cut_in=True),
     reel([own("brick_curve"),
           art("moat_tank", at="@Moats", **ILL),
           own("monastery_model", at="@Monasteries"),
@@ -326,12 +333,12 @@ SCENES = [
 
     # ------------------------------------------------------------ Promise (6–8)
     story([big("What's *ahead*", size=100)], [L("6")], chapter_label="Promise",
-          overlays=[img("icon_3dots", "@three of its cities", 120, 470, 220),
-                    ov("chip", "3 cities", "@three of its cities", x=150, y=690, size=34),
-                    img("icon_journey", "@follow its musicians", 520, 470, 260),
-                    ov("chip", "1 journey", "@follow its musicians", x=560, y=690, size=34),
-                    img("icon_pillar", "@four languages", 960, 440, 200),
-                    ov("chip", "4 languages", "@four languages", x=960, y=690, size=34)]),
+          overlays=[img("icon_3dots", "@three of its cities", 980, 300, 220),
+                    ov("chip", "3 cities", "@three of its cities", x=1010, y=560, size=34),
+                    img("icon_journey", "@follow its musicians", 1250, 300, 260),
+                    ov("chip", "1 journey", "@follow its musicians", x=1290, y=560, size=34),
+                    img("icon_pillar", "@four languages", 1590, 300, 200),
+                    ov("chip", "4 languages", "@four languages", x=1580, y=560, size=34)]),
     story([value("? km²", label="one city, measured against Southeast Asia")], [L("7")],
           overlays=[img("tape", "@measure", 1150, 160, 560)]),
     story([quote("“…the end of their *people*”", "a ninth-century Chinese text, in translation · the full source in Chapter 6")],
@@ -361,10 +368,10 @@ SCENES = [
             overlays=[ov("chip", "Southeast Asia · today's borders", "@Southeast Asia", x=64, y=600, out="@#1"),
                       ov("chip", "hot · dry · little rain", "@hot, dry", x=64, y=600),
                       ov("note", "approximate, not a boundary", "@dry zone+0.6", x=64, y=660, size=24)],
-            chapter_label="Where are we?"),
+            ),   # no chapter mark here: "A Forgotten World" starts 2 s earlier (YouTube chapters need 10 s or more)
     # Map N (the network of dots), flat: 13-15
     {"type": "map", "focus": [92.8, 17.6, 98.6, 23.6], "labels": False, "rivers": ["Irrawaddy"], "river_color": WATER,
-     "areas": [dict(DRY, at=0), {"center": [95.6, 20.6], "r_km": 250, "color": GREY, "label": "one empire?",
+     "areas": [dict(DRY, at=0, label=None), {"center": [95.6, 20.6], "r_km": 235, "color": GREY, "label": "one empire?",
                                  "at": "@one empire", "out": "@#2"}]
               + [{"center": list(p), "r_km": 22, "color": FIELD, "at": f"@their farmland+{i * .25:.2f}"} for i, p in enumerate(PYU3)],
      "markers": pyu_dots(at="@the Pyu"),
@@ -391,12 +398,12 @@ SCENES = [
                  "UNESCO, Pyu Ancient Cities (World Heritage listing, 2014)")],
           [L("17", evidence="ATTRIBUTED", source="UNESCO, Pyu Ancient Cities, 2014")], qsize=QUOTE,
           overlays=[ov("note", "BCE / CE = before / after year 1 (BC / AD)", "@two hundred B.C.E.", x=120, y=680, size=26)]),
-    story([big("Working by the early centuries *CE*", size=84)],
+    story([big("Working by the early centuries *CE*", size=64)],
           [L("18", evidence="ESTABLISHED", source="Hudson 2018 (radiocarbon) · UNESCO 2014")],
-          overlays=[img("tl_dashed", "@Radiocarbon", 120, 470, 560),
-                    img("tl_solid", "@already working", 680, 470, 900),
-                    ov("chip", "radiocarbon: from the 1st century CE", "@already working", x=760, y=560, size=28),
-                    ov("tag", "c. 200 BCE: UNESCO's start date", "@Radiocarbon+0.6", tag="DISPUTED", x=120, y=560, size=24)]),
+          overlays=[img("tl_dashed", "@Radiocarbon", 120, 590, 520),
+                    img("tl_solid", "@already working", 700, 590, 860),
+                    ov("chip", "radiocarbon: from the 1st century CE", "@already working", x=780, y=690, size=28),
+                    ov("tag", "c. 200 BCE: UNESCO's start date", "@Radiocarbon+0.6", tag="DISPUTED", x=120, y=690, size=24)]),
     # Map R (region), flat: 19-23 (one map; the titles change in the text column)
     {"type": "map", "focus": [90.5, 6.5, 111.5, 26.5], "labels": False, "neighbours": True,
      "country_hl": {"Vietnam": OTHER, "Cambodia": ANGKORC, "Thailand": GREY, "Laos": GREY},
@@ -464,9 +471,9 @@ SCENES = [
          [L("34", evidence="ESTABLISHED", source="Htin Aung 1967 · the site's World Heritage marker")],
          overlays=[ov("text", "Śrī Kṣetra = ‘Field of *Glory*’", "@Field of Glory", x=64, y=160, size=66),
                    ov("chip", "Sanskrit, an ancient language of India", "@ancient language", x=64, y=280, size=30)]),
-    {"type": "view", "bg": {"src": ART + "sk_base.svg", "fit": True, "kb": "none"},
+    {"type": "view",
      "title": "An almost *round* city", "size": 72,
-     "overlays": [sk("p2_walls", 0.2),
+     "overlays": [sk("base", 0), sk("p2_walls", 0.2),
                   img("three_shapes", "@almost round", 110, 420, 560),
                   ov("note", "Halin and Beikthano: roughly rectangular · Sri Ksetra: almost round", "@almost round+0.4",
                      x=110, y=660, size=24)]
@@ -493,13 +500,13 @@ SCENES = [
             chapter_label="How Did They Live?",
             overlays=[ov("chip", "the dry zone: little rain", "@rain is scarce", x=64, y=560, size=30)]),
     story([big("Catch the *rain*", size=110)], [L("41", evidence="ESTABLISHED", source="UNESCO 2014 · Stargardt 2012")],
-          overlays=[img("icon_tank", "@tanks", 120, 470, 200), ov("chip", "tanks", "@tanks", x=150, y=690, size=32),
-                    img("icon_canal", "@canals", 420, 470, 200), ov("chip", "canals", "@canals", x=450, y=690, size=32),
-                    img("icon_moat", "@moats", 720, 470, 200), ov("chip", "moats", "@moats", x=750, y=690, size=32)]),
+          overlays=[img("icon_tank", "@tanks", 1000, 300, 200), ov("chip", "tanks", "@tanks", x=1040, y=540, size=32),
+                    img("icon_canal", "@canals", 1280, 300, 200), ov("chip", "canals", "@canals", x=1315, y=540, size=32),
+                    img("icon_moat", "@moats", 1560, 300, 200), ov("chip", "moats", "@moats", x=1600, y=540, size=32)]),
     # Map S: the Sri Ksetra site diagram grows phase by phase (42-44); an original RBS diagram, credited to the research
-    {"type": "view", "bg": {"src": ART + "sk_base.svg", "fit": True, "kb": "in"},
+    {"type": "view",
      "title": "Sri Ksetra *grows*", "size": 72,
-     "overlays": [ov("note", "a Cambridge reconstruction, simplified", 0.6, x=64, y=190, size=26),
+     "overlays": [sk("base", 0), ov("note", "a Cambridge reconstruction, simplified", 0.6, x=64, y=190, size=26),
                   img("phase_strip", "@four phases", 64, 250, 900),
                   ov("chip", "Phase 1 · c. 3rd–1st century BCE", "@#1", x=64, y=420, size=32, out="@#2"),
                   sk("p1", "@small settlement"),
@@ -519,8 +526,8 @@ SCENES = [
           [L("45", evidence="ESTABLISHED", source="UNESCO, Pyu Ancient Cities, 2014")],
           overlays=[ov("chip", "UNESCO, 2014: some ancient canals and tanks still used for farming", "@still in use", x=64, y=200, size=30)])
      if ok("pond") else
-     {"type": "view", "bg": {"src": ART + "sk_plan.svg", "fit": True, "kb": "in"},
-      "overlays": [sk("water", "@canals and tanks"),
+     {"type": "view",
+      "overlays": [sk("plan", 0), sk("water", "@canals and tanks"),
                    ov("chip", "UNESCO, 2014: some ancient canals and tanks still used for farming", "@still in use", x=64, y=200, size=30),
                    ov("note", "diagram: RBS", 0.6, x=64, y=660, size=24)],
       "lines": [L("45", evidence="ESTABLISHED", source="UNESCO, Pyu Ancient Cities, 2014")]}),
@@ -557,17 +564,17 @@ SCENES = [
                    ov("chip", "stone urns, for royalty", "@for royalty", x=64, y=270, size=32)]),
     story([value("464", label="urns in one excavated cemetery at Sri Ksetra", calm=True)],
           [L("52", evidence="ESTABLISHED", source="State Party report to UNESCO (cemetery HMA 53)")],
-          overlays=[img("urn_grid", 0.4, 1100, 140, 620)]),
+          overlays=[img("urn_grid", 0.4, 1200, 210, 560, label="illustration", label_at=(0, -56))]),
     reel([com("urn_hari", "Royal stone urn (closed), Sri Ksetra", size="auto 100%") if ok("urn_hari") else art("urn_closed", **ILL)],
          [L("53", evidence="ESTABLISHED", source="Blagden 1917 · Moore 2012")],
          overlays=[ov("chip", "four royal stone urns · found 1911", "@found in", x=64, y=200, size=30),
                    ov("chip", "names such as Hari Vikrama", "@Hari Vikrama", x=64, y=270, size=30)]),
     story([big("Water · Iron · Trade · *Faith*", size=96)], [L("54")],
-          overlays=[img("icon_water", "@Water", 120, 470, 170, out="@last of these"),
-                    img("icon_iron", "@iron", 360, 470, 170, out="@last of these"),
-                    img("icon_trade", "@trade", 600, 470, 170, out="@last of these"),
-                    img("icon_faith", "@faith", 840, 470, 170),
-                    ov("note", "outlived the cities", "@outlive", x=840, y=670, size=32)]),
+          overlays=[img("icon_water", "@Water", 120, 590, 150, out="@last of these"),
+                    img("icon_iron", "@iron", 360, 590, 150, out="@last of these"),
+                    img("icon_trade", "@trade", 600, 590, 150, out="@last of these"),
+                    img("icon_faith", "@faith", 840, 590, 150),
+                    ov("note", "outlived the cities", "@outlive", x=1020, y=640, size=32)]),
 
     # ------------------------------------------------------------ Chapter 4: Religion and Civilization (55–68)
     chapter(4, "Religion and *Civilization*", own("collage_tl", zoom=[1.0, 1.05]),
@@ -585,9 +592,9 @@ SCENES = [
      if ok("vishnu") else
      story([big("Hindu gods *too*", small="sculptures of Vishnu found at Sri Ksetra", size=110)],
            [L("58", evidence="ESTABLISHED", source="Aung-Thwin 2005 · site literature")])),
-    {"type": "view", "bg": {"src": ART + "sk_plan.svg", "fit": True, "kb": "in"},
+    {"type": "view",
      "title": "A relic chamber", "size": 64,
-     "overlays": [sk("khinba", "@relic chamber"),
+     "overlays": [sk("plan", 0), sk("khinba", "@relic chamber"),
                   ov("text", "1926–27", "@nineteen twenty-six", x=64, y=260, size=120, color=PYU),
                   ov("note", "the Khin Ba mound · diagram: RBS", "@relic chamber+0.4", x=64, y=420, size=26)]
                  + ([ov("img", "", "@relic chamber+0.6", src=IMG + "c_relief.jpg", x=110, y=460, w=200, h=266),
@@ -606,7 +613,7 @@ SCENES = [
      "card_h": 330, "head_colors": [GREY, GREY],
      "left": {"head": "Some scholars", "text": "*5th–6th* century", "text_size": 56, "foot": "Cambridge symposium, 1995"},
      "right": {"head": "Others", "text": "*later*", "text_size": 56, "foot": "later palaeographic readings"},
-     "question": {"text": "Either way: among the oldest surviving *Pali* texts", "at": "@Either way"},
+     "dim_at": "@Either way", "question": {"text": "Either way: among the oldest surviving *Pali* texts", "at": "@Either way", "halo": True},
      "lines": [L("62", evidence="DISPUTED", source="Stargardt 1995 · others (see description)")]},
     (reel([com("goldplates", "Gold plates with Pali Buddhist verses, Maunggun near Sri Ksetra, 5th–6th century. British Library, Or.5340",
                size="auto 60%")],
@@ -618,38 +625,38 @@ SCENES = [
            [L("63", evidence="ESTABLISHED", source="British Library, Or.5340/A–B")])),
     story([quote("“Within the city there is absolutely no taking of *life*.”", "Fan Chuo, Man Shu, c. 863 · trans. G.H. Luce")],
           [L("64", evidence="ATTRIBUTED", source="Fan Chuo, Man Shu, c. 863, trans. Luce (via Moore 2004)")], qsize=80),
-    {"type": "view", "bg": {"src": ART + "sk_plan.svg", "fit": True, "kb": "in"},
-     "overlays": [ov("tag", "one outsider's picture, in translation", "@one outsider", tag="OPINION", x=64, y=200, size=28),
+    {"type": "view",
+     "overlays": [sk("plan", 0), ov("tag", "one outsider's picture, in translation", "@one outsider", tag="OPINION", x=64, y=200, size=28),
                   sk("walls_glow", "@thick walls"),
                   ov("text", "Walls *2–5 m* thick", "@thick walls", x=64, y=300, size=80),
                   ov("note", "Pyu walls in general · diagram: RBS", "@thick walls+0.5", x=64, y=420, size=24)],
      "lines": [L("65", evidence="ESTABLISHED", source="Moore 2004, p. 3")]},
     reel([own("small_stupa"), own("collage_tl", at="@solid stupas")],
          [L("66", evidence="ATTRIBUTED", source="Aung-Thwin 2005")],
-         overlays=[img("bagan_temple", "@temples of Bagan", 1380, 160, 380),
-                   ov("note", "a Bagan temple (Illustration)", "@temples of Bagan+0.3", x=1380, y=560, size=22),
+         overlays=[img("bagan_temple", "@temples of Bagan", 1380, 200, 340, label="illustration", label_at=(0, -56)),
+                   ov("note", "a Bagan-style temple, drawn", "@temples of Bagan+0.3", x=1380, y=560, size=22),
                    ov("chip", "forerunners? (historians)", "@forerunners", x=64, y=200, size=32)]),
     {"type": "map", "focus": [92.8, 17.6, 98.6, 23.6], "labels": False, "rivers": ["Irrawaddy"], "river_color": WATER,
      "markers": pyu_dots(at=0, names=True) + [mk(BAGAN, "Bagan", BAGANC, dx=-1, at="@Bagan is")],
      "kicker": "From the 11th century", "heading": "Bagan",
      "caption": "the kingdom famous today for its thousands of temples",
      "lines": [L("67", evidence="ESTABLISHED", source="Aung-Thwin 2005 · Map: RBS")]},
-    {"type": "view", "bg": {"src": ART + "sk_base.svg", "fit": True, "kb": "in"},
+    {"type": "view",
      "title": "How *big*?", "size": 96,
-     "overlays": [sk("p3", 0), sk("p4", "@water, wealth"),
+     "overlays": [sk("base", 0), sk("p3", 0), sk("p4", "@water, wealth"),
                   ov("chip", "latest phase · c. 9th century CE", "@water, wealth", x=64, y=300, size=28),
-                  img("tape", "@how big", 1100, 90, 680),
+                  img("tape", "@how big", 70, 590, 470),
                   ov("text", "? km²", "@greatest city", x=64, y=380, size=150, color=PYU)],
      "lines": [L("68", pause=1.5, source=SK_SRC)]},
 
     # ------------------------------------------------------------ Chapter 5: Connections Beyond Myanmar (69–88)
     # 69-72: THE REVEAL on one board: the circuit is measured, Bagan's walled city at the same scale, x10, then the claim
-    {"type": "view", "bg": {"src": ART + "compare_base.svg", "fit": True, "kb": "none"},
+    {"type": "view", "bg": {"src": ART + "compare_base.svg", "kb": "none", "dim": 0.15},
      "kicker": "Chapter 5", "title": "Connections Beyond *Myanmar*", "size": 72,
-     "overlays": [sk("circuit", 0.3), sk("tape", "@measuring"),
+     "overlays": [sk("circuit", 0.3, out="@#3"), sk("tape", "@measuring", out="@#3"),
                   ov("text", "c. *15–19* km²", "@fifteen", x=64, y=240, size=110, out="@#3"),
                   ov("note", "depending on the survey", "@depending", x=64, y=380, size=30, out="@#3"),
-                  img("bagan_square", "@walled city of Bagan", 120, 440, 128, out="@ten times"),
+                  img("bagan_square", "@walled city of Bagan", 120, 440, round(0.2 * SK["w"]), out="@ten times"),
                   ov("note", "the walled city of Bagan · same scale", "@walled city of Bagan", x=270, y=470, size=26, out="@ten times"),
                   *[dict(o, out="@#3") for o in bagan_squares("@ten times")],
                   ov("text", "× 10+", "@ten times+1.8", x=840, y=500, size=100, color=PYU, out="@#3"),
@@ -664,15 +671,15 @@ SCENES = [
      "lines": [L("69", source=SK_SRC),
                L("70", evidence="ESTIMATE", source="Aung Myint 1998 (via Moore 2004) · Cambridge survey (Antiquity, 2015)"),
                L("71", evidence="ESTABLISHED", source="Moore 2004 (Bagan: 104 ha) · Aung-Thwin 2005 (140 ha)"),
-               L("72", evidence="ATTRIBUTED", source="J. Stargardt et al., University of Cambridge (Antiquity, 2015)", pause=2.0)],
+               L("72", evidence="ATTRIBUTED", source="J. Stargardt et al., University of Cambridge (Antiquity, 2015)", pause=2.0, bell="end")],
      "chapter_label": "Connections Beyond Myanmar"},
     {"type": "bars", "title": "Far *smaller*", "kicker": "Walled areas of Pyu cities measured so far", "unit": "ha",
      "bars": [{"label": "Sri Ksetra (lowest figure)", "value": 1477, "display": "1,477–1,857 ha", "color": PYU, "at": 0.3},
               {"label": "Halin (highest figure)", "value": 664, "display": "208–664 ha · figures differ", "color": PYU, "at": "@other Pyu"},
               {"label": "Beikthano", "value": 292, "display": "c. 292 ha", "color": PYU, "at": "@other Pyu+0.3"},
               {"label": "Maingmaw", "value": 222, "display": "c. 222 ha", "color": PYU, "at": "@other Pyu+0.6"}],
-     "callout": {"text": "No full ranking of the region's early cities exists", "bar": 0, "at": "@No one has ranked"},
-     "overlays": [ov("note", "Sri Ksetra at its lowest figure, the others at their highest", "@far smaller", x=120, y=700, size=24)],
+     "overlays": [ov("chip", "No full ranking of the region's early cities exists", "@No one has ranked", x=110, y=640, size=28),
+                  ov("note", "Sri Ksetra at its lowest figure, the others at their highest", "@far smaller", x=120, y=712, size=24)],
      "lines": [L("73", evidence="ESTABLISHED", source="Moore 2004, table (after Aung Myint 1998) · Aung-Thwin 2005 · Myanmar Times 2014")]},
     reel([own("collage_br", zoom=[1.0, 1.05], pos="50% 40%"), own("terrace_steps", at="@already stood")],
          [L("74", evidence="ESTABLISHED", source="Hudson 2018 · Higham")],
@@ -690,7 +697,7 @@ SCENES = [
               arc(SRIKSETRA, DVARAVATI, OTHER, "@where it stood+0.8"), arc(SRIKSETRA, OCEO, OTHER, "@where it stood+1.2"),
               arc(MANIPUR, HALIN, "#F3EEE4", "@overland"), arc(HALIN, DALI, "#F3EEE4", "@overland+0.6"),
               arc(ANDHRA, BEIKTHANO, INDIA, "@Buddhism"), arc(ANDHRA, SRIKSETRA, INDIA, "@writing")],
-     "overlays": [ov("note", "links shown by finds and shared forms · directions only", "@where it stood+1.6", x=64, y=660, size=24),
+     "overlays": [ov("note", "links shown by finds and shared forms · directions only", "@where it stood+1.6", x=64, y=735, size=24),
                   ov("text", "An overland *route*", "@#1", x=64, y=160, size=72, out="@#2"),
                   ov("text", "From *India*", "@#2", x=64, y=160, size=72),
                   ov("chip", "Buddhism", "@Buddhism", x=64, y=290, size=30),
@@ -729,8 +736,8 @@ SCENES = [
                   "to": [520 + (i % 7) * 120 + (i // 7) * 40, 560 + (i // 7) * 36], "dur": 3.0,
                   "at": f"@thirty-five+{(i % 7) * .08 + (i // 7) * .12:.2f}", "c": PYU, "s": .34, "z": 1 + i // 7}
                  for i in range(35)]
-              + [{"k": "chip", "text": "led by a royal envoy", "x": 960, "y": 330, "at": "@royal envoy", "c": "#ffffff"},
-                 {"k": "chip", "text": "12 songs · Buddhist themes · an Indian language", "x": 960, "y": 330, "at": "@twelve songs",
+              + [{"k": "chip", "text": "led by a royal envoy", "x": 820, "y": 395, "at": "@royal envoy", "c": "#ffffff"},
+                 {"k": "chip", "text": "12 songs · Buddhist themes · an Indian language", "x": 820, "y": 395, "at": "@twelve songs",
                   "c": "#ffffff"}],
      "overlays": [img("harp", "@arched harps", 1380, 180, 360),
                   ov("note", "an arched harp (drawing, not a copy of a Pyu instrument)", "@arched harps+0.4", x=1300, y=600, size=22)],
@@ -752,7 +759,7 @@ SCENES = [
      "head_colors": [CHINA, ANGKORC],
      "left": {"head": "802 · Chang'an", "text": "Pyu musicians at the *Tang* court", "text_size": 46, "foot": "New Tang History"},
      "right": {"head": "802 · Angkor", "text": "conventional start of the *Khmer* empire", "text_size": 46, "foot": "Higham · Coedès"},
-     "dim_at": "@not connected", "question": {"text": "A coincidence of *dates*, not a link", "at": "@not connected+0.3"},
+     "dim_at": "@not connected", "question": {"text": "A coincidence of *dates*, not a link", "at": "@not connected+0.3", "halo": True},
      "lines": [L("86", evidence="ESTABLISHED", source="Twitchett & Christie 1959 · Higham"),
                L("87", evidence="OPINION", source="our juxtaposition, not a cause")]},
     {"type": "map", "focus": [92.5, 17.6, 103.5, 27.6], "labels": False, "rivers": ["Irrawaddy"], "river_color": WATER,
@@ -820,7 +827,7 @@ SCENES = [
           overlays=[ov("chip", "c. 1102 · a Bagan king's inscription names Pyu dancers", "@inscription", x=120, y=600, size=30),
                     ov("note", "the same inscription also mentions Burmese and Mon dancing", "@Tircul+1", x=120, y=670, size=26)]),
     reel([com("myazedi", "Myazedi pillar A, Bagan, 18 Nov 2016", size="auto 100%") if ok("myazedi") else art("pillar", **ILL)],
-         [L("102", evidence="ESTABLISHED", source="Coedès · Myazedi inscription (UNESCO Memory of the World, 2015)")],
+         [L("102", evidence="ESTABLISHED", source="Coedès · Myazedi inscription (UNESCO Memory of the World, 2015)", bell="@1113")],
          overlays=[ov("text", "1113", "@eleven thirteen", x=64, y=160, size=150, color=PYU),
                    ov("note", "ME 474 = 1112/13", "@eleven thirteen+0.5", x=64, y=330, size=26),
                    ov("chip", "a stone in four languages", "@four languages", x=64, y=400, size=30)]),
@@ -855,7 +862,7 @@ SCENES = [
           overlays=[ov("text", "Not quite.", "@Not quite", x=120, y=620, size=90)]),
     story([value("22 March 638", label="the start of the calendar Myanmar still uses")],
           [L("107", evidence="ESTABLISHED", source="Luce · Than Tun · Frasch 2024")],
-          overlays=[img("calendar_page", "@calendar", 1250, 140, 460),
+          overlays=[img("calendar_page", "@calendar", 1390, 250, 370, label="illustration", label_at=(0, -56)),
                     ov("tag", "scholars credit the Pyu with starting it", "@scholars credit", tag="ATTRIBUTED", x=120, y=690, size=26)]),
     story([value("ME 1388", label="the Myanmar year, by that count", small="until Myanmar New Year, mid-April 2027")],
           [L("108", evidence="ESTABLISHED", source="Myanmar calendar (638 CE epoch)")]),
@@ -925,16 +932,16 @@ SHORT1 = [   # "The Orchestra That Crossed Asia" (any time)
                 "s": .42, "z": 1 + i // 6} for i in range(18)]
               + [{"k": "chip", "text": "Buddhist themes · an Indian language", "x": 540, "y": 760, "at": "@Buddhist", "c": "#ffffff"}],
      "lines": [N("S1-5", evidence="ESTABLISHED", source="New Tang History (1060), via Twitchett & Christie 1959")]},
-    reel([art("harp", **ILL)], [N("S1-6", evidence="ESTABLISHED", source="New Tang History, via Twitchett & Christie 1959")],
+    reel([art("harp", size="60% auto", pos="50% 42%", **ILL)], [N("S1-6", evidence="ESTABLISHED", source="New Tang History, via Twitchett & Christie 1959")],
          overlays=[ov("chip", "arched harps", "@arched harps", y=250, size=40),
-                   ov("note", "a drawing, not a copy of a Pyu instrument", 0.6, y=1160, x=200, size=26)]),
+                   ov("chip", "a drawing, not a copy of a Pyu instrument", 0.6, y=335, size=28)]),
     reel([own("behance_stupa", v=True), art("bronzes", at="@five small", **ILL)],
          [N("S1-7", evidence="ESTABLISHED", source="Moore 2004, p. 8")],
          overlays=[ov("chip", "5 small bronze figures", "@five small", y=250, size=40),
-                   ov("note", "silhouettes, not the actual figures", "@five small+0.4", y=1160, x=230, size=26)]),
+                   ov("chip", "silhouettes, not the actual figures", "@five small+0.4", y=335, size=28)]),
     story([big("Pyu *or* Mon performers?", small="one scholar's idea (G.H. Luce) · not proven", size=96)],
           [N("S1-8", evidence="OPINION", source="Luce 1960, via Moore 2004")]),
-    {"type": "versus", "vs": False, "topic": "*802*, twice", "at": [0.2, "@Khmer"], "card_h": 420, "head_colors": [CHINA, ANGKORC],
+    {"type": "versus", "vs": False, "topic": "*802*, twice", "at": [0.2, "@also the year"], "card_h": 420, "head_colors": [CHINA, ANGKORC],
      "left": {"head": "802 · Chang'an", "text": "Pyu musicians at the *Tang* court", "text_size": 50},
      "right": {"head": "802 · Angkor", "text": "conventional start of the *Khmer* empire", "text_size": 50},
      "lines": [N("S1-9", evidence="ESTABLISHED", source="Higham · Coedès")]},
@@ -988,27 +995,27 @@ SHORT3 = [   # "The City Before Angkor" (post after the documentary: it gives aw
      "routes": [rt(HALIN, BEIKTHANO, FIELD, bend=.05, at="@network", dash=True, arrow=False, travel=False),
                 rt(BEIKTHANO, SRIKSETRA, FIELD, bend=.05, at="@network+0.4", dash=True, arrow=False, travel=False)],
      "heading": "Centuries earlier",
-     "overlays": [ov("chip", "Southeast Asia", "@Southeast Asia", y=250, size=40)],
+     "overlays": [ov("chip", "Southeast Asia", "@Southeast Asia", y=395, size=40)],
      "lines": [N("S3-3", evidence="ESTABLISHED", source="Hudson 2018 · UNESCO 2014")]},
     terrain([[95.5, 20.5, 0.4, 10, 0], [95.29, 18.82, 0.86, 40, 0]], [N("S3-4", evidence="ESTABLISHED", source="Moore 2004 · Map: RBS")],
             cam_t=[0, "@Sri Ksetra"], dim=.25, dim_others=False, label_scale=1.5,
             rivers=[{"name": "Irrawaddy", "at": "@Irrawaddy", "width": 6, "color": WATER}],
             labels=[tl(SRIKSETRA, "Sri Ksetra", "@Sri Ksetra", k=.7)]),
-    {"type": "view", "bg": {"src": ART + "sk_base.svg", "fit": True, "kb": "in"},
-     "overlays": [sk("p2_walls", 0.2, SKV), img("gate_inturned", "@gates curve", 690, 1000, 260),
+    {"type": "view",
+     "overlays": [sk("base", 0, SKV), sk("p2_walls", 0.2, SKV), img("gate_inturned", "@gates curve", 690, 1000, 260),
                   ov("text", "Almost *round*", "@almost round", y=250, x=260, size=100)],
      "lines": [N("S3-5", evidence="ESTABLISHED", source="UNESCO nomination · Moore 2004 · " + SK_SRC)]},
-    {"type": "view", "bg": {"src": ART + "sk_base.svg", "fit": True, "kb": "in"},
-     "overlays": [sk("p2_walls", 0, SKV), sk("palace", "@palace", SKV), sk("monuments", "@Buddhist monuments", SKV),
+    {"type": "view",
+     "overlays": [sk("base", 0, SKV), sk("p2_walls", 0, SKV), sk("palace", "@palace", SKV), sk("monuments", "@Buddhist monuments", SKV),
                   sk("tanks", "@water tanks", SKV), sk("canals", "@canals", SKV), sk("fields", "@rice fields", SKV),
                   ov("chip", "palace · monuments · tanks · canals · fields", "@Inside", y=250, size=32)],
      "lines": [N("S3-6", evidence="ATTRIBUTED", source=SK_SRC)]},
-    {"type": "view", "bg": {"src": ART + "compare_base.svg", "fit": True, "kb": "none"},
+    {"type": "view", "bg": {"src": ART + "compare_base.svg", "kb": "none", "dim": 0.15},
      "overlays": [sk("circuit", 0, SKV), sk("tape", "@enclosed", SKV),
                   ov("text", "c. *15–19* km²", "@fifteen", y=250, x=170, size=110),
                   ov("note", "depending on the survey", "@depending", y=400, x=330, size=32)],
      "lines": [N("S3-7", evidence="ESTIMATE", source="Aung Myint 1998 (via Moore 2004) · Cambridge survey 2015")]},
-    {"type": "view", "bg": {"src": ART + "compare_base.svg", "fit": True, "kb": "none"},
+    {"type": "view", "bg": {"src": ART + "compare_base.svg", "kb": "none", "dim": 0.15},
      "overlays": [sk("circuit", 0, SKV_CMP), *bagan_squares("@ten times", v=True),
                   ov("text", "× 10+", "@ten times+1.8", y=250, x=380, size=130, color=PYU),
                   ov("note", "Bagan's walled city as a square of the same area · same scale", "@walled city", y=1150, x=60, size=24)],
@@ -1033,30 +1040,37 @@ SHORTS = [
 ]
 
 # ================================================================ STILLS (VISUALS §10): one shared design
-_TCREDIT = "Photo: " + (OCREDIT.get("behance_stupa") or "[owner to supply]")
+def _tcred(k):
+    """Still credit: the FACTCHECK §4a caption and the owner's credit line."""
+    return f"{OCAP[k]} · {ocredit(k)}"
+
+
 STILLS = {
+    # G8: photo_band True shows a low-resolution photo near its native size (at most 1.2x) in a framed band; False keeps
+    # the same type over a full-bleed photo (thumbnails A and B: 1.23x and 1.09x, fine).
     "key_art": {"photo": IMG + "o_behance_stupa.jpg", "photo_band": True, "pos": "50% 45%", "kicker": "Research Based Story",
-                "title": "Before *Angkor*…", "line": "The ancient cities history almost forgot", "credit": _TCREDIT},
+                "title": "Before *Angkor*…", "line": "The ancient cities history almost forgot", "credit": _tcred("behance_stupa")},
     "thumbnail": {"layout": "key_art", "title": "Before|*Angkor*…", "size": 150, "photo": IMG + "o_behance_stupa.jpg",
-                  "pos": "50% 45%", "bgsize": "1280px auto", "credit": _TCREDIT, "variants": [
-        {"file": "thumbnail-b.jpg", "photo": IMG + "o_small_stupa.jpg", "pos": "50% 40%", "bgsize": "1280px auto", "side": "right",
-         "title": "Who built|*this*?", "size": 140, "credit": "Photo: " + (OCREDIT.get("small_stupa") or "[owner to supply]")},
-        {"file": "thumbnail-c.jpg", "photo": IMG + "o_collage_br.jpg", "pos": "50% 40%", "bgsize": "1280px auto",
-         "title": "*Lost*, or|renamed?", "size": 132, "credit": "Photo: " + (OCREDIT.get("collage_br") or "[owner to supply]")}]},
+                  "photo_band": False, "kicker": None, "line": None,
+                  "pos": "50% 45%", "credit": _tcred("behance_stupa"), "variants": [
+        {"file": "thumbnail-b.jpg", "photo": IMG + "o_small_stupa.jpg", "pos": "50% 40%", "side": "right", "photo_band": False,
+         "title": "Who built|*this*?", "size": 140, "credit": _tcred("small_stupa")},
+        {"file": "thumbnail-c.jpg", "photo": IMG + "o_collage_br.jpg", "pos": "0% 50%", "bgsize": "102% auto", "photo_band": True,
+         "band_max": 1.05,   # 581 px wide: shown at 1.05x; 102% trims the collage seam on its right edge
+         "title": "*Lost*, or|renamed?", "size": 118, "credit": _tcred("collage_br")}]},
     "carousel": {"series": "The Lost Civilization of Myanmar", "slides": [
         {"layout": "cover", "title": "Before *Angkor*…", "line": "The ancient cities history almost forgot."},
         {"layout": "map", "title": "Three cities, one *dry plain*", "size": 76,
          "map": {"focus": [92.8, 17.6, 98.6, 23.6], "labels": False, "rivers": ["Irrawaddy"], "river_color": WATER,
-                 "areas": [dict(DRY)], "markers": pyu_dots(names=True)},
-         "caption": "Halin, Beikthano and Sri Ksetra, in Myanmar, between India, China and Thailand. "
-                    "Myanmar's first World Heritage site (UNESCO, 2014).",
+                 "areas": [dict(DRY, label=None)], "markers": pyu_dots(names=True)},
+         "caption": "Halin, Beikthano, Sri Ksetra: between India, China and Thailand. Myanmar's first World Heritage site (2014).",
          "evidence": "ESTABLISHED", "source": "UNESCO 2014 · Map: RBS · borders and rivers: Natural Earth"},
-        {"layout": "fact", "photo": ART + "network_card.svg", "fit": True, "photo_h": 620,
+        {"layout": "fact", "photo": ART + "network_card.svg", "fit": True, "photo_h": 760,
          "title": "A network, not an *empire*", "size": 76,
          "body": "Each walled city ruled itself and its farmland. UNESCO speaks of “Pyu Kingdoms”, plural, "
                  "from about 200 BCE to 900 CE.",
-         "evidence": "ATTRIBUTED", "source": "UNESCO 2014 · Aung-Thwin 2005"},
-        {"layout": "fact", "photo": ART + "compare_card.svg", "fit": True, "photo_h": 640,
+         "evidence": "ATTRIBUTED", "source": "UNESCO 2014 · Aung-Thwin 2005 · diagram: RBS (schematic)"},
+        {"layout": "fact", "photo": ART + "compare_card.svg", "fit": True, "photo_h": 760,
          "title": "The city *before Angkor*", "size": 76,
          "body": "Sri Ksetra's walls enclosed about 15–19 km², more than ten times the walled city of Bagan. "
                  "Its Cambridge excavator calls it Southeast Asia's largest city before Angkor.",
@@ -1067,35 +1081,35 @@ STILLS = {
                  "surviving Pali texts. Their date is debated.",
          "evidence": "ESTABLISHED (the date: disputed)", "source": "Moore 2004 · Stargardt 1995"},
         {"layout": "timeline", "title": "From walled cities to *Bagan*", "size": 76, "fs": 30, "top": 250, "events": [
-            {"date": "early centuries CE", "text": "walled cities working"},
+            {"date": "1st c. CE", "text": "walled cities working (radiocarbon)"},
             {"date": "638", "text": "Myanmar's calendar begins (credited to the Pyu)"},
             {"date": "802", "text": "*Pyu musicians in Chang'an* · the year Angkor conventionally begins"},
             {"date": "832", "text": "Nanzhao raid"},
             {"date": "1113", "text": "the last great Pyu text"}],
          "evidence": "ESTABLISHED (638: credited to the Pyu)", "source": "Hudson 2018 · Twitchett & Christie 1959 · Frasch 2024"},
         {"layout": "sources", "items": [
-            "UNESCO, *Pyu Ancient Cities* (2014)", "J. Stargardt et al., *Antiquity* (2015)", "B. Hudson, *Bagan and the World* (2018)",
-            "T.O. Pryce et al., *Antiquity* (2024)", "E. Moore, *Early Landscapes of Myanmar* (2004)", "C. Galloway (2010)",
+            "UNESCO, *Pyu Ancient Cities* (2014)", "J. Stargardt et al., *Antiquity* (2015)", "B. Hudson, in *Bagan and the World* (2018)",
+            "T.O. Pryce et al., *Antiquity* (2024)", "E. Moore, *Early Landscapes of Myanmar* (2007)", "C. Galloway (2010)",
             "Fan Chuo, *Man Shu*, trans. G.H. Luce", "D. Twitchett & A. Christie (1959)", "T. Frasch (2024)"],
          "note": "Map credit: phases after Stargardt & Amable, University of Cambridge · diagram: RBS", "fs": 30},
-        {"layout": "end", "photo": IMG + "o_heritage_stone.jpg", "title": "Lost, or *renamed*?", "size": 80,
+        {"layout": "end", "photo": IMG + "o_heritage_stone.jpg", "pos": "50% 46%", "photo_h": 380, "title": "Lost, or *renamed*?", "size": 64,
          "question": "The Pyu did not vanish. They became part of Bagan's story, and were almost forgotten. "
                      "Which other “lost” civilization changed its name?",
          "actions": ["Save", "Share", "Full documentary on Research Based Story"], "icons": ["save", "share", "watch"],
-         "evidence": "OPINION", "credit": "World Heritage marker, Sri Ksetra · Photo: " + (OCREDIT.get("heritage_stone") or "[owner to supply]")}]},
+         "evidence": "OPINION", "credit": _tcred("heritage_stone")}]},
 }
 
-SIMPLIFIED = [
-    "G1 theme 'pyu' not built: the build uses 'triangle' (its accent #E9B949 is close to PYU gold); every meaning colour "
-    "is passed as a hex, so maps and bars already show the §2.2 colours.",
-    "G2 the Sri Ksetra diagram is layered SVG files (art/sk_*.svg) shown as bare img overlays on a view scene; no "
-    "draw-on animation of the wall line (layers fade in).",
+SIMPLIFIED = [   # what production built against VISUALS §11, and what it simplified
+    "G1 built: theme 'pyu' (scenes.py), plus a soft edge fade on the flat map panel.",
+    "G2 built as layered SVG files (art/sk_*.svg) shown as img overlays on a view scene; the layers fade in (no "
+    "draw-on of the wall line); the straight P4 east wall ('our reading') is not drawn.",
     "G3 owner crops: contained with a blurred fill (reel 'fit' + 'size'); no slow lateral pan inside the frame.",
-    "G4 Commons files: every scene that wants one uses its fallback until its key is in LICENSED.",
-    "G5 the 802 bookmark is a plain chip under the logo on scenes 23-85; it does not fly from scene 22's '802' into the corner.",
-    "G6 scene 1: the hook title is on screen from 0 s; no cut from black (the default 0.5 s fade).",
-    "G7 music: one bed (style 'sorrow' until 'orchestral' exists) with pauses and music_out; no sections, no effects.",
-    "G8 stills: 'photo_band' (a low-resolution photo in a band over the ink panel) is not built; until it is, key art and "
-    "slide 1 use the photo as cover at its native size, and thumbnails A-C upscale the crops (C: 2.2x) - see VISUALS §10.",
-    "G9 scene 82-84 musicians: 35 stick figures walk in rows; no instruments in their hands (the harp is a drawing beside them).",
+    "G4 skipped (caller's decision): every scene that wants a Commons file uses its fallback; nothing downloaded.",
+    "G5 the 802 bookmark is a plain chip under the logo; it does not fly from the '802' scene into the corner.",
+    "G6 scene 1: the hook is on screen from frame 0 (cut_in); no lateral pan.",
+    "G7 built: 'cut_in' opens scene 1 and each Short on a cut, words and voice at once.",
+    "G8 built: 'photo_band' (opt-in, with band_max and bgsize) for thumbnail C, the carousel cover and the end slide.",
+    "G9 the 35 musicians walk in rows; no instruments in their hands (the harp is a drawing beside them).",
+    "G11 built: an 'orchestral' music bed (drone, harp motif, timpani before chapter swells, bells on two lines); no "
+    "wind, paper or trowel effects.",
 ]

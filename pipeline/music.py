@@ -310,3 +310,105 @@ def make_pulse_bed(seconds, out_wav, level_lufs=-27):
                     "-ar", "48000", "-ac", "2", "-t", f"{seconds:.3f}", str(out_wav)], check=True)
     os.remove(raw)
     os.remove(irf)
+
+
+# ---------------------------------------------------------------- "orchestral": mystery bed for episode 17 (VISUALS §3, G11)
+# Low strings (cello and bass drone in D minor), a slow five-note harp motif (D-F-A-G-E), a soft string pad, timpani
+# swells on chapter starts and a far bell on cue. No percussion loop. Synthesised from scratch (no samples).
+ORCH_CHORDS = [  # (bass root, pad voicing); 4 bars of about 9.5 s each, then repeat
+    ("D2", ["D3", "A3", "F4"]), ("A#1", ["D3", "F3", "A#3"]), ("G1", ["D3", "G3", "A#3"]), ("A1", ["C#3", "E3", "A3"]),
+    ("D2", ["D3", "F3", "A3"]), ("F1", ["C3", "F3", "A3"]), ("G1", ["D3", "G3", "A#3"]), ("A1", ["E3", "A3", "C#4"]),
+]
+ORCH_MOTIF = ["D4", "F4", "A4", "G4", "E4"]
+
+
+def _harp(f, dur=4.0, vel=0.5):
+    """Plucked harp string: bright attack, warm partials, long decay."""
+    t = np.arange(int(dur * SR)) / SR
+    out = np.zeros_like(t)
+    for n, a in ((1, 1.0), (2, .42), (3, .18), (4, .08), (5, .04)):
+        out += a * np.exp(-t * (0.9 + 0.55 * n)) * np.sin(2 * np.pi * f * n * t + n * .7)
+    return out * np.minimum(1, t / 0.006) * vel
+
+
+def _timpani(dur=3.4, f=hz("D2")):
+    """A soft timpani roll swelling up and dying away (pitched noise bursts on D)."""
+    t = np.arange(int(dur * SR)) / SR
+    rng = np.random.default_rng(7)
+    out = np.zeros_like(t)
+    for k in range(int(dur * 11)):   # roll: about 11 strokes a second
+        s = int(k / 11 * SR)
+        st = np.arange(int(0.6 * SR)) / SR
+        hit = (np.sin(2 * np.pi * f * st) + .5 * np.sin(2 * np.pi * f * 1.5 * st) + .25 * rng.normal(0, 1, len(st)) * np.exp(-st * 40))
+        hit *= np.exp(-st * 6) * rng.uniform(.6, 1)
+        e = min(len(out), s + len(hit))
+        out[s:e] += hit[:e - s]
+    swell = np.sin(np.pi * np.clip(t / dur, 0, 1)) ** 1.5
+    return out * swell * 0.22
+
+
+def _bell(dur=6.0, f=hz("A4")):
+    """A far, soft temple-like bell: inharmonic partials with long decays."""
+    t = np.arange(int(dur * SR)) / SR
+    out = np.zeros_like(t)
+    for r, a, d in ((0.5, .5, .5), (1.0, 1.0, .7), (2.0, .55, 1.0), (2.76, .35, 1.4), (5.4, .18, 2.2), (8.93, .08, 3.0)):
+        out += a * np.exp(-t * d) * np.sin(2 * np.pi * f * r * t)
+    return out * np.minimum(1, t / 0.003) * 0.32
+
+
+def compose_orchestral(seconds, swells=(), bells=(), seed=17):
+    """Stereo float array. swells: times (s) of chapter starts (a timpani swell rising into them); bells: times (s)."""
+    rng = np.random.default_rng(seed)
+    bar = 9.6
+    n = int((seconds + 6) * SR)
+    L = np.zeros(n + int(14 * SR))
+    R = np.zeros_like(L)
+
+    def put(x, start, gl, gr):
+        s = int(max(0.0, start) * SR)
+        if s >= len(L):
+            return
+        e = min(len(L), s + len(x))
+        L[s:e] += x[:e - s] * gl
+        R[s:e] += x[:e - s] * gr
+
+    k = 0
+    while k * bar < seconds + 4:
+        root, voicing = ORCH_CHORDS[k % len(ORCH_CHORDS)]
+        t0 = k * bar
+        # cello + double bass drone on the root (two bows overlapping so the drone never breaks)
+        put(_bowed(hz(root), bar + 1.6, 0.7, rng), t0 - 0.4, .34, .30)
+        put(_bowed(hz(root) * 2, bar + 1.6, 0.8, rng), t0 - 0.2, .18, .22)
+        # string pad (violas, second violins): soft, slow swell
+        for j, nt in enumerate(voicing):
+            put(_bowed(hz(nt), bar + 1.2, 0.9, rng), t0 + 0.3 * j, .07 + .02 * (j % 2), .09 - .02 * (j % 2))
+        # harp: the five-note motif every other bar, otherwise two quiet chord tones
+        if k % 2 == 0:
+            for j, nt in enumerate(ORCH_MOTIF):
+                put(_harp(hz(nt), 4.5, rng.uniform(.30, .38)), t0 + 1.2 + j * 1.15, .42, .30)
+        else:
+            for j, nt in enumerate(voicing[1:]):
+                put(_harp(hz(nt) * 2, 4.0, .18), t0 + 2.0 + j * 2.4, .30, .40)
+        k += 1
+    for s in swells:   # rise into the chapter start
+        put(_timpani(), s - 2.6, .5, .5)
+    for s in bells:
+        put(_bell(), s, .42, .48)
+    L, R = L[:n], R[:n]
+    peak = max(np.max(np.abs(L)), np.max(np.abs(R))) + 1e-9
+    return np.stack([L, R], axis=1) / peak * 0.8
+
+
+def make_orchestral_bed(seconds, out_wav, level_lufs=-30, swells=(), bells=()):
+    import os
+    import soundfile as sf
+    st = compose_orchestral(seconds, swells, bells)
+    raw, irf = str(out_wav) + ".raw.wav", str(out_wav) + ".ir.wav"
+    sf.write(raw, st.astype(np.float32), SR)
+    sf.write(irf, _impulse(3.6).astype(np.float32), SR)
+    fc = (f"[0:a][1:a]afir=dry=10:wet=8[r];[r]highpass=f=38,lowpass=f=8500,"
+          f"afade=t=in:d=3,afade=t=out:st={max(0, seconds - 5):.2f}:d=5,loudnorm=I={level_lufs}:TP=-3:LRA=9[o]")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-i", irf, "-filter_complex", fc, "-map", "[o]",
+                    "-ar", "48000", "-ac", "2", "-t", f"{seconds:.3f}", str(out_wav)], check=True)
+    os.remove(raw)
+    os.remove(irf)

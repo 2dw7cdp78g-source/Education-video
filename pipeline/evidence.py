@@ -276,7 +276,8 @@ def rail_html(scene, v, ctx):
             kids.append(tag_html(tag, qual, cls=f"evtag{new}"))
         if src:
             new = " evnew" if src != prev[3] and (a > 0 or ctx.get("enter")) else ""
-            kids.append(f"<span class='evsrc{new}'>{e(source_text(src))}</span>")
+            sw = f" style='max-width:{int(scene['evidence_src_w'])}px'" if scene.get("evidence_src_w") else ""   # opt-in (ep17 Shorts)
+            kids.append(f"<span class='evsrc{new}'{sw}>{e(source_text(src))}</span>")
         prev = (rec, tag, qual, src)
         b_css = f"{(b - t0):.3f}s" if not last else "99999s"
         # on 0.03 s early (under one frame): at exactly --a a step animation has not switched yet

@@ -1,0 +1,2029 @@
+{
+ "id": "shorts-12-pyu-cities",
+ "title": "Shorts pack 12: The Lost Civilization of Myanmar",
+ "channel_html": "Research Based Story <b>· RBS</b>",
+ "theme": "pyu",
+ "evidence_style": "rail",
+ "author_intro": false,
+ "standard_outro": false,
+ "short_endcard_kicker": "Full story on RBS",
+ "short_cta": "Full documentary on YouTube",
+ "short_endcard_len": 2.0,
+ "music": {
+  "style": "orchestral",
+  "level_lufs": -29
+ },
+ "subtitle_pop": true,
+ "subtitle_my_bold": true,
+ "subtitle_my_pop": false,
+ "subtitle_my_box": false,
+ "subtitle_chunk": 22,
+ "subtitle_en_chunk": 30,
+ "subtitle_my_min": 2.0,
+ "subtitle_my_cap": 50,
+ "subtitle_my_latin_scale": 0.64,
+ "subtitle_my_pack": 950,
+ "subtitle_my_cross": 0.7,
+ "subtitle_scale": 1.25,
+ "subtitle_my_scale": 2.3,
+ "subtitle_v_margins": [
+  606,
+  400
+ ],
+ "subtitle_my_top": 1338,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.13,
+  "gap_scale": 0.5,
+  "lead": 0.2,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "world",
+   "focus": [
+    86,
+    8,
+    118,
+    40
+   ],
+   "zoom": 1.0,
+   "hex": true,
+   "highlight": {
+    "China": "#8FA3D9",
+    "Myanmar": "#C9A66B"
+   },
+   "arcs": [
+    {
+     "from": [
+      95.29,
+      18.8
+     ],
+     "to": [
+      108.94,
+      34.26
+     ],
+     "color": "#E3B04B",
+     "at": 0.2
+    }
+   ],
+   "markers": [
+    {
+     "lon": 95.29,
+     "lat": 18.8,
+     "label": "",
+     "color": "#E3B04B",
+     "at": 0
+    },
+    {
+     "lon": 108.94,
+     "lat": 34.26,
+     "label": "",
+     "color": "#8FA3D9",
+     "at": 0.9
+    }
+   ],
+   "overlays": [],
+   "lines": [
+    {
+     "en": "Who sent thirty-five musicians across Asia in 802?",
+     "my": "၈၀၂ ခုနှစ်မှာ ဂီတသမား ၃၅ ဦးကို အာရှကို ဖြတ်ပြီး ဘယ်သူ စေလွှတ်ခဲ့သလဲ။",
+     "my_split": "၈၀၂ ခုနှစ်မှာ | ဂီတသမား ၃၅ ဦးကို | အာရှကို ဖြတ်ပြီး | ဘယ်သူ | စေလွှတ်ခဲ့သလဲ။",
+     "say": "Who sent thirty-five musicians across Asia in eight hundred and two?"
+    }
+   ],
+   "cut_in": true,
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map",
+   "cam": [
+    [
+     100.0,
+     16.0,
+     0.12,
+     0,
+     0
+    ],
+    [
+     95.6,
+     20.6,
+     0.34,
+     20,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "They came from a Pyu city-state in what is now Myanmar, in Southeast Asia, between India and China.",
+     "my": "သူတို့ဟာ အိန္ဒိယနဲ့ တရုတ်ကြား၊ အရှေ့တောင်အာရှက ယနေ့ မြန်မာနိုင်ငံ ဖြစ်နေတဲ့ နေရာက ပျူ မြို့ပြနိုင်ငံ တစ်ခုကနေ လာခဲ့ကြတာပါ။",
+     "my_split": "သူတို့ဟာ | အိန္ဒိယနဲ့ တရုတ်ကြား၊ | အရှေ့တောင်အာရှက | ယနေ့ မြန်မာနိုင်ငံ | ဖြစ်နေတဲ့ နေရာက | ပျူ မြို့ပြနိုင်ငံ တစ်ခုကနေ | လာခဲ့ကြတာပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "UNESCO 2014 · Map: RBS",
+     "say": "They came from a Pew city-state in what is now Myanmar, in Southeast Asia, between India and China."
+    }
+   ],
+   "tilt_safe_out": true,
+   "cam_t": [
+    0,
+    "@Myanmar"
+   ],
+   "dim": 0.25,
+   "dim_others": false,
+   "countries": {
+    "India": "#E58FB0",
+    "China": "#8FA3D9"
+   },
+   "countries_at": "@India",
+   "country_opacity": 0.16,
+   "label_scale": 1.5,
+   "labels": [
+    {
+     "lon": 96.0,
+     "lat": 22.0,
+     "text": "Myanmar",
+     "at": "@Myanmar",
+     "kind": "big",
+     "k": 0.7
+    },
+    {
+     "lon": 91.6,
+     "lat": 24.4,
+     "text": "India",
+     "at": "@India",
+     "kind": "town",
+     "k": 1.0
+    },
+    {
+     "lon": 100.6,
+     "lat": 25.4,
+     "text": "China",
+     "at": "@China",
+     "kind": "town",
+     "k": 1.0
+    },
+    {
+     "lon": 95.29,
+     "lat": 18.8,
+     "text": "a Pyu city",
+     "at": "@Pyu city",
+     "kind": "town",
+     "k": 0.8
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "Southeast Asia",
+     "at": "@Southeast Asia",
+     "y": 250,
+     "size": 40
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "world",
+   "focus": [
+    86,
+    8,
+    118,
+    40
+   ],
+   "zoom": 1.0,
+   "hex": true,
+   "highlight": {
+    "China": "#8FA3D9",
+    "Myanmar": "#C9A66B"
+   },
+   "arcs": [
+    {
+     "from": [
+      95.29,
+      18.8
+     ],
+     "to": [
+      108.94,
+      34.26
+     ],
+     "color": "#F3EEE4",
+     "at": "@straight line"
+    }
+   ],
+   "markers": [
+    {
+     "lon": 95.29,
+     "lat": 18.8,
+     "label": "",
+     "color": "#E3B04B",
+     "at": 0
+    },
+    {
+     "lon": 108.94,
+     "lat": 34.26,
+     "label": "Chang'an",
+     "color": "#8FA3D9",
+     "at": "@Chang'an"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "the capital of Tang China",
+     "at": "@Tang dynasty",
+     "y": 250,
+     "size": 36
+    },
+    {
+     "kind": "text",
+     "text": "*2,000+* km",
+     "at": "@two thousand",
+     "y": 1060,
+     "x": 300,
+     "size": 96
+    },
+    {
+     "kind": "note",
+     "text": "in a straight line",
+     "at": "@straight line",
+     "y": 1170,
+     "x": 380,
+     "size": 30
+    }
+   ],
+   "lines": [
+    {
+     "en": "Their goal was Chang'an, the capital of China's Tang dynasty, more than two thousand kilometres away in a straight line.",
+     "my": "သူတို့ရဲ့ ခရီးပန်းတိုင်ကတော့ မျဉ်းဖြောင့် တိုင်းရင် ကီလိုမီတာ နှစ်ထောင်ကျော် ဝေးတဲ့ တရုတ် Tang မင်းဆက်ရဲ့ မြို့တော် Chang'an ပါ။",
+     "my_split": "သူတို့ရဲ့ | ခရီးပန်းတိုင်ကတော့ | မျဉ်းဖြောင့် တိုင်းရင် | ကီလိုမီတာ နှစ်ထောင်ကျော် | ဝေးတဲ့ | တရုတ် Tang မင်းဆက်ရဲ့ | မြို့တော် | Chang'an ပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "Twitchett & Christie 1959 · Map: RBS",
+     "say": "Their goal was Chahng-ahn, the capital of China's Tang dynasty, more than two thousand kilometres away in a straight line."
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "world",
+   "focus": [
+    86,
+    8,
+    118,
+    40
+   ],
+   "zoom": 1.0,
+   "hex": true,
+   "highlight": {
+    "China": "#8FA3D9",
+    "Myanmar": "#C9A66B"
+   },
+   "arcs": [
+    {
+     "from": [
+      95.29,
+      18.8
+     ],
+     "to": [
+      100.23,
+      25.61
+     ],
+     "color": "#E3B04B",
+     "at": "@through Nanzhao"
+    },
+    {
+     "from": [
+      100.23,
+      25.61
+     ],
+     "to": [
+      108.94,
+      34.26
+     ],
+     "color": "#E3B04B",
+     "at": "@through Nanzhao+1"
+    }
+   ],
+   "markers": [
+    {
+     "lon": 95.29,
+     "lat": 18.8,
+     "label": "",
+     "color": "#E3B04B",
+     "at": 0
+    },
+    {
+     "lon": 108.94,
+     "lat": 34.26,
+     "label": "Chang'an",
+     "color": "#8FA3D9",
+     "at": 0
+    },
+    {
+     "lon": 100.23,
+     "lat": 25.61,
+     "label": "Nanzhao",
+     "color": "#8C98A4",
+     "at": "@through Nanzhao"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "tag",
+     "text": "Chinese records say",
+     "at": "@Chinese records",
+     "tag": "ATTRIBUTED",
+     "x": 300,
+     "y": 250,
+     "size": 30
+    },
+    {
+     "kind": "note",
+     "text": "route approximate",
+     "at": "@south-west",
+     "y": 1170,
+     "x": 380,
+     "size": 28
+    }
+   ],
+   "lines": [
+    {
+     "en": "Chinese records say they travelled through Nanzhao, a kingdom in south-west China.",
+     "my": "သူတို့ဟာ တရုတ် အနောက်တောင်ပိုင်းက Nanzhao နိုင်ငံကို ဖြတ်ပြီး လာခဲ့တယ်လို့ တရုတ် မှတ်တမ်းတွေက ဆိုပါတယ်။",
+     "my_split": "သူတို့ဟာ | တရုတ် အနောက်တောင်ပိုင်းက | Nanzhao နိုင်ငံကို ဖြတ်ပြီး | လာခဲ့တယ်လို့ | တရုတ် မှတ်တမ်းတွေက | ဆိုပါတယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "Moore 2004",
+     "say": "Chinese records say they travelled through Nan-jow, a kingdom in south-west China."
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "stick",
+   "theme": "doodle",
+   "title": "*12* songs",
+   "sky": "paper",
+   "paper": true,
+   "reconstruction": "illustration",
+   "items": [
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 180,
+     "y": 1110,
+     "at": 0.15,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 325,
+     "y": 1110,
+     "at": 0.2,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 470,
+     "y": 1110,
+     "at": 0.25,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 615,
+     "y": 1110,
+     "at": 0.30000000000000004,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 760,
+     "y": 1110,
+     "at": 0.35,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 905,
+     "y": 1110,
+     "at": 0.4,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 1
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 180,
+     "y": 1050,
+     "at": 0.45000000000000007,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 2
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 325,
+     "y": 1050,
+     "at": 0.5,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 2
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 470,
+     "y": 1050,
+     "at": 0.55,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 2
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 615,
+     "y": 1050,
+     "at": 0.6,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 2
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 760,
+     "y": 1050,
+     "at": 0.65,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 2
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 905,
+     "y": 1050,
+     "at": 0.7000000000000001,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 2
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 180,
+     "y": 990,
+     "at": 0.7500000000000001,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 325,
+     "y": 990,
+     "at": 0.8,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 470,
+     "y": 990,
+     "at": 0.8500000000000001,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 615,
+     "y": 990,
+     "at": 0.9,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 760,
+     "y": 990,
+     "at": 0.9500000000000001,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "man",
+     "pose": "stand",
+     "x": 905,
+     "y": 990,
+     "at": 1.0,
+     "c": "#E3B04B",
+     "s": 0.42,
+     "z": 3
+    },
+    {
+     "k": "chip",
+     "text": "Buddhist themes · an Indian language",
+     "x": 540,
+     "y": 760,
+     "at": "@Buddhist",
+     "c": "#ffffff"
+    }
+   ],
+   "lines": [
+    {
+     "en": "The Tang history records twelve songs on Buddhist themes, sung in an Indian language.",
+     "my": "Tang သမိုင်းမှာ အိန္ဒိယ ဘာသာစကားနဲ့ သီဆိုတဲ့ ဗုဒ္ဓဘာသာ အကြောင်းအရာ သီချင်း ၁၂ ပုဒ်ကို မှတ်တမ်းတင်ထားပါတယ်။",
+     "my_split": "Tang သမိုင်းမှာ | အိန္ဒိယ ဘာသာစကားနဲ့ | သီဆိုတဲ့ | ဗုဒ္ဓဘာသာ အကြောင်းအရာ | သီချင်း ၁၂ ပုဒ်ကို | မှတ်တမ်းတင်ထားပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "New Tang History (1060), via Twitchett & Christie 1959"
+    }
+   ]
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/harp.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.03
+     ],
+     "size": "60% auto",
+     "pos": "50% 42%",
+     "reconstruction": "illustration"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Officials wrote down their instruments, including arched harps.",
+     "my": "အရာရှိတွေဟာ စောင်းကောက်တွေ အပါအဝင် သူတို့ရဲ့ တူရိယာတွေကို ချရေးခဲ့ကြပါတယ်။",
+     "my_split": "အရာရှိတွေဟာ | စောင်းကောက်တွေ | အပါအဝင် | သူတို့ရဲ့ တူရိယာတွေကို | ချရေးခဲ့ကြပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "New Tang History, via Twitchett & Christie 1959"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "arched harps",
+     "at": "@arched harps",
+     "y": 250,
+     "size": 40
+    },
+    {
+     "kind": "chip",
+     "text": "a drawing, not a copy of a Pyu instrument",
+     "at": 0.6,
+     "y": 335,
+     "size": 28
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/images/o_behance_stupa.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "caption": "A great Pyu-period stupa at Sri Ksetra (probably Payama or Payagyi) · Photo via Behance"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bronzes.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.03
+     ],
+     "at": "@five small",
+     "reconstruction": "illustration"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Near a great stupa at Sri Ksetra, one of their cities, archaeologists found five small bronze figures of dancers and musicians.",
+     "my": "သူတို့ မြို့တွေထဲက တစ်မြို့ဖြစ်တဲ့ သရေခေတ္တရာက စေတီကြီး တစ်ဆူ အနီးမှာ ကချေသည်နဲ့ ဂီတသမားတွေရဲ့ ကြေးရုပ်လေး ငါးရုပ်ကို ရှေးဟောင်းသုတေသီတွေ တွေ့ခဲ့ပါတယ်။",
+     "my_split": "သူတို့ မြို့တွေထဲက | တစ်မြို့ဖြစ်တဲ့ | သရေခေတ္တရာက | စေတီကြီး တစ်ဆူ အနီးမှာ | ကချေသည်နဲ့ | ဂီတသမားတွေရဲ့ | ကြေးရုပ်လေး ငါးရုပ်ကို | ရှေးဟောင်းသုတေသီတွေ | တွေ့ခဲ့ပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Moore 2004, p. 8",
+     "say": "Near a great stupa at Shree Kuh-shay-truh, one of their cities, archaeologists found five small bronze figures of dancers and musicians."
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "5 small bronze figures",
+     "at": "@five small",
+     "y": 250,
+     "size": 40
+    },
+    {
+     "kind": "chip",
+     "text": "silhouettes, not the actual figures",
+     "at": "@five small+0.4",
+     "y": 335,
+     "size": 28
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Pyu *or* Mon performers?",
+     "small": "one scholar's idea (G.H. Luce) · not proven",
+     "size": 96
+    }
+   ],
+   "lines": [
+    {
+     "en": "One scholar thought they might show Pyu or Mon performers like these, but that is not proven.",
+     "my": "သူတို့ဟာ ဒီလို ပျူ ဒါမှမဟုတ် မွန် ဖျော်ဖြေသူတွေကို ပုံဖော်ထားတာ ဖြစ်နိုင်တယ်လို့ ပညာရှင် တစ်ဦးက ယူဆခဲ့ပေမဲ့ သက်သေ မပြနိုင်သေးပါဘူး။",
+     "my_split": "သူတို့ဟာ | ဒီလို ပျူ ဒါမှမဟုတ် | မွန် ဖျော်ဖြေသူတွေကို | ပုံဖော်ထားတာ | ဖြစ်နိုင်တယ်လို့ | ပညာရှင် တစ်ဦးက | ယူဆခဲ့ပေမဲ့ | သက်သေ | မပြနိုင်သေးပါဘူး။",
+     "evidence": "OPINION",
+     "source": "Luce 1960, via Moore 2004",
+     "say": "One scholar thought they might show Pew or Mon performers like these, but that is not proven."
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "versus",
+   "vs": false,
+   "topic": "*802*, twice",
+   "at": [
+    0.2,
+    "@also the year"
+   ],
+   "card_h": 420,
+   "head_colors": [
+    "#8FA3D9",
+    "#5FB3A1"
+   ],
+   "left": {
+    "head": "802 · Chang'an",
+    "text": "Pyu musicians at the *Tang* court",
+    "text_size": 50
+   },
+   "right": {
+    "head": "802 · Angkor",
+    "text": "conventional start of the *Khmer* empire",
+    "text_size": 50
+   },
+   "lines": [
+    {
+     "en": "And 802 is also the year conventionally given for the start of the Khmer empire of Angkor, in Cambodia.",
+     "my": "၈၀၂ ဟာ ကမ္ဘောဒီးယားက Angkor ရဲ့ ခမာ အင်ပါယာ စတင်တဲ့ နှစ်အဖြစ် သမားရိုးကျ သတ်မှတ်ကြတဲ့ နှစ်လည်း ဖြစ်ပါတယ်။",
+     "my_split": "၈၀၂ ဟာ | ကမ္ဘောဒီးယားက | Angkor ရဲ့ ခမာ အင်ပါယာ | စတင်တဲ့ နှစ်အဖြစ် | သမားရိုးကျ | သတ်မှတ်ကြတဲ့ | နှစ်လည်း ဖြစ်ပါတယ်။",
+     "say": "And eight hundred and two is also the year conventionally given for the start of the Kuh-mair empire of Angkor, in Cambodia.",
+     "evidence": "ESTABLISHED",
+     "source": "Higham · Coedès"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 410,
+   "card_top": 520,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "A coincidence of *dates*",
+     "small": "not a link",
+     "size": 96
+    }
+   ],
+   "lines": [
+    {
+     "en": "The two events are not connected. But as Angkor's story began, Pyu musicians were performing in China.",
+     "my": "ဒီ ဖြစ်ရပ် နှစ်ခုဟာ ဆက်စပ်မှု မရှိပါဘူး။ ဒါပေမဲ့ Angkor ရဲ့ ဇာတ်လမ်း စတင်ချိန်မှာ ပျူ ဂီတသမားတွေဟာ တရုတ်မှာ ဖျော်ဖြေနေကြပါပြီ။",
+     "my_split": "ဒီ ဖြစ်ရပ် နှစ်ခုဟာ | ဆက်စပ်မှု | မရှိပါဘူး။ | ဒါပေမဲ့ | Angkor ရဲ့ ဇာတ်လမ်း | စတင်ချိန်မှာ | ပျူ ဂီတသမားတွေဟာ | တရုတ်မှာ | ဖျော်ဖြေနေကြပါပြီ။",
+     "evidence": "OPINION",
+     "say": "The two events are not connected. But as Angkor's story began, Pew musicians were performing in China."
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "A song *1,200* years old",
+     "small": "What would you want to hear? · Full story on RBS",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "Thirty years later, raiders came from Nanzhao. What would you want to hear in a song more than twelve centuries old? Full story on RBS.",
+     "my": "နှစ်သုံးဆယ် အကြာမှာ Nanzhao က စီးနင်းတိုက်ခိုက်သူတွေ ရောက်လာခဲ့ပါတယ်။ ရာစုနှစ် ဆယ့်နှစ်ခုကျော် သက်တမ်းရှိတဲ့ သီချင်း တစ်ပုဒ်ထဲမှာ ဘာကို ကြားချင်ပါသလဲ။ ဇာတ်လမ်း အပြည့်အစုံကို RBS မှာ ကြည့်ပါ။",
+     "my_split": "နှစ်သုံးဆယ် အကြာမှာ | Nanzhao က | စီးနင်းတိုက်ခိုက်သူတွေ | ရောက်လာခဲ့ပါတယ်။ | ရာစုနှစ် ဆယ့်နှစ်ခုကျော် | သက်တမ်းရှိတဲ့ | သီချင်း တစ်ပုဒ်ထဲမှာ | ဘာကို ကြားချင်ပါသလဲ။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။",
+     "pause": 0.3,
+     "say": "Thirty years later, raiders came from Nan-jow. What would you want to hear in a song more than twelve centuries old? Full story on R B S."
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/pillar.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.03
+     ],
+     "reconstruction": "illustration"
+    }
+   ],
+   "lines": [
+    {
+     "en": "This stone is the key to a lost language.",
+     "my": "ဒီ ကျောက်စာဟာ ပျောက်ဆုံးသွားတဲ့ ဘာသာစကား တစ်ခုရဲ့ သော့ပါ။",
+     "my_split": "ဒီ ကျောက်စာဟာ | ပျောက်ဆုံးသွားတဲ့ | ဘာသာစကား တစ်ခုရဲ့ | သော့ပါ။"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "1 stone · *4* languages",
+     "at": -0.6,
+     "pos": "title",
+     "size": 100
+    }
+   ],
+   "cut_in": true,
+   "hook_pill": true
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map",
+   "cam": [
+    [
+     100.0,
+     16.0,
+     0.12,
+     0,
+     0
+    ],
+    [
+     94.86,
+     21.17,
+     0.62,
+     30,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "It stands at Bagan, in Myanmar, in Southeast Asia, a city famous for its thousands of temples.",
+     "my": "ဒါဟာ အရှေ့တောင်အာရှ၊ မြန်မာနိုင်ငံက ဘုရားပုထိုး ထောင်ပေါင်းများစွာနဲ့ နာမည်ကြီးတဲ့ ပုဂံမှာ ရှိပါတယ်။",
+     "my_split": "ဒါဟာ | အရှေ့တောင်အာရှ၊ | မြန်မာနိုင်ငံက | ဘုရားပုထိုး | ထောင်ပေါင်းများစွာနဲ့ | နာမည်ကြီးတဲ့ | ပုဂံမှာ ရှိပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Map: RBS",
+     "say": "It stands at Ba-gahn, in Myanmar, in Southeast Asia, a city famous for its thousands of temples."
+    }
+   ],
+   "tilt_safe_out": true,
+   "cam_t": [
+    0,
+    "@Bagan"
+   ],
+   "dim": 0.25,
+   "dim_others": false,
+   "label_scale": 1.5,
+   "rivers": [
+    {
+     "name": "Irrawaddy",
+     "at": 0,
+     "width": 6,
+     "color": "#6FC3DF"
+    }
+   ],
+   "labels": [
+    {
+     "lon": 94.86,
+     "lat": 21.17,
+     "text": "Bagan",
+     "at": "@Bagan",
+     "kind": "big",
+     "k": 0.7
+    },
+    {
+     "lon": 96.2,
+     "lat": 22.4,
+     "text": "Myanmar",
+     "at": "@in Myanmar",
+     "kind": "town",
+     "k": 1.0
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "Southeast Asia",
+     "at": "@Southeast Asia",
+     "y": 250,
+     "size": 40
+    },
+    {
+     "kind": "chip",
+     "text": "famous for its thousands of temples",
+     "at": "@thousands",
+     "y": 320,
+     "size": 34
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/pillar_faces.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.03
+     ],
+     "reconstruction": "illustration"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In 1113, a prince of Bagan had one message carved on it in four languages: Burmese, Pali, Mon and Pyu.",
+     "my": "၁၁၁၃ မှာ ပုဂံ မင်းသား တစ်ပါးဟာ စာသား တစ်ခုတည်းကို မြန်မာ၊ ပါဠိ၊ မွန်နဲ့ ပျူ ဘာသာ လေးမျိုးနဲ့ အဲဒီပေါ်မှာ ရေးထိုးစေခဲ့ပါတယ်။",
+     "my_split": "၁၁၁၃ မှာ | ပုဂံ မင်းသား တစ်ပါးဟာ | စာသား တစ်ခုတည်းကို | မြန်မာ၊ ပါဠိ၊ မွန်နဲ့ ပျူ | ဘာသာ လေးမျိုးနဲ့ | အဲဒီပေါ်မှာ | ရေးထိုးစေခဲ့ပါတယ်။",
+     "say": "In eleven thirteen, a prince of Ba-gahn had one message carved on it in four languages: Burmese, Pali, Mon and Pew.",
+     "evidence": "ESTABLISHED",
+     "source": "Myazedi inscription, 1113"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "1113",
+     "at": "@eleven thirteen",
+     "y": 250,
+     "x": 380,
+     "size": 130,
+     "color": "#E3B04B"
+    },
+    {
+     "kind": "chip",
+     "text": "Burmese",
+     "at": "@Burmese",
+     "x": 120,
+     "y": 1060,
+     "size": 34
+    },
+    {
+     "kind": "chip",
+     "text": "Pali",
+     "at": "@Pali",
+     "x": 360,
+     "y": 1060,
+     "size": 34
+    },
+    {
+     "kind": "chip",
+     "text": "Mon",
+     "at": "@Mon and",
+     "x": 540,
+     "y": 1060,
+     "size": 34
+    },
+    {
+     "kind": "chip",
+     "text": "Pyu",
+     "at": "@and Pyu",
+     "x": 720,
+     "y": 1060,
+     "size": 40,
+     "color": "#E3B04B"
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/pillar.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.03
+     ],
+     "reconstruction": "illustration"
+    }
+   ],
+   "lines": [
+    {
+     "en": "He made it in memory of his father, King Kyansittha.",
+     "my": "သူဟာ သူ့ဖခင် ကျန်စစ်သားမင်းကို အောက်မေ့တဲ့ အနေနဲ့ ရေးထိုးခဲ့တာပါ။",
+     "my_split": "သူဟာ | သူ့ဖခင် | ကျန်စစ်သားမင်းကို | အောက်မေ့တဲ့ အနေနဲ့ | ရေးထိုးခဲ့တာပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "Myazedi inscription, 1113",
+     "say": "He made it in memory of his father, King Chan-sit-tha."
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "in memory of King Kyansittha",
+     "at": "@in memory",
+     "y": 250,
+     "size": 38
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/pillar_faces.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.03
+     ],
+     "reconstruction": "illustration"
+    }
+   ],
+   "lines": [
+    {
+     "en": "When it was found in the 1880s, scholars could read its Burmese and its Pali. The Pyu text was a mystery.",
+     "my": "၁၈၈၀ ပြည့်လွန်နှစ်တွေမှာ ဒီကျောက်စာကို တွေ့တဲ့အခါ ပညာရှင်တွေဟာ မြန်မာ စာနဲ့ ပါဠိ စာကို ဖတ်နိုင်ခဲ့ပါတယ်။ ပျူ စာကတော့ ပဟေဠိ ဖြစ်နေခဲ့ပါတယ်။",
+     "my_split": "၁၈၈၀ ပြည့်လွန်နှစ်တွေမှာ | ဒီကျောက်စာကို | တွေ့တဲ့အခါ | ပညာရှင်တွေဟာ | မြန်မာ စာနဲ့ | ပါဠိ စာကို | ဖတ်နိုင်ခဲ့ပါတယ်။ | ပျူ စာကတော့ | ပဟေဠိ | ဖြစ်နေခဲ့ပါတယ်။",
+     "say": "When it was found in the eighteen eighties, scholars could read its Burmese and its Pali. The Pew text was a mystery.",
+     "evidence": "ESTABLISHED",
+     "source": "Forchhammer 1886–87 · Blagden 1911"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "found in the 1880s",
+     "at": "@eighteen eighties",
+     "y": 250,
+     "size": 38
+    },
+    {
+     "kind": "chip",
+     "text": "Burmese ✓",
+     "at": "@its Burmese",
+     "x": 120,
+     "y": 1060,
+     "size": 34
+    },
+    {
+     "kind": "chip",
+     "text": "Pali ✓",
+     "at": "@its Pali",
+     "x": 400,
+     "y": 1060,
+     "size": 34
+    },
+    {
+     "kind": "chip",
+     "text": "Pyu ?",
+     "at": "@a mystery",
+     "x": 650,
+     "y": 1060,
+     "size": 40,
+     "color": "#E3B04B"
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "map",
+   "focus": [
+    92.8,
+    17.6,
+    98.6,
+    23.6
+   ],
+   "labels": false,
+   "rivers": [
+    "Irrawaddy"
+   ],
+   "river_color": "#6FC3DF",
+   "markers": [
+    {
+     "lon": 95.8,
+     "lat": 22.47,
+     "name": "Halin",
+     "color": "#E3B04B",
+     "at": 0.3
+    },
+    {
+     "lon": 95.38,
+     "lat": 20.0,
+     "name": "Beikthano",
+     "color": "#E3B04B",
+     "at": 0.3
+    },
+    {
+     "lon": 95.29,
+     "lat": 18.8,
+     "name": "Sri Ksetra",
+     "color": "#E3B04B",
+     "at": 0.3
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      95.8,
+      22.47
+     ],
+     "to": [
+      95.38,
+      20.0
+     ],
+     "color": "#9DBF6A",
+     "bend": 0.05,
+     "at": "@network",
+     "dash": true,
+     "arrow": false,
+     "travel": false
+    },
+    {
+     "from": [
+      95.38,
+      20.0
+     ],
+     "to": [
+      95.29,
+      18.8
+     ],
+     "color": "#9DBF6A",
+     "bend": 0.05,
+     "at": "@network+0.4",
+     "dash": true,
+     "arrow": false,
+     "travel": false
+    }
+   ],
+   "heading": "A network of city-states",
+   "lines": [
+    {
+     "en": "The Pyu had built some of Southeast Asia's earliest cities, as a network of city-states.",
+     "my": "ပျူတွေဟာ မြို့ပြနိုင်ငံ ကွန်ရက် တစ်ခုအဖြစ် အရှေ့တောင်အာရှရဲ့ အစောဆုံး မြို့တွေထဲက တချို့ကို တည်ဆောက်ခဲ့ကြပါတယ်။",
+     "my_split": "ပျူတွေဟာ | မြို့ပြနိုင်ငံ ကွန်ရက် | တစ်ခုအဖြစ် | အရှေ့တောင်အာရှရဲ့ | အစောဆုံး မြို့တွေထဲက | တချို့ကို | တည်ဆောက်ခဲ့ကြပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Hudson 2018 · UNESCO 2014",
+     "say": "The Pew had built some of Southeast Asia's earliest cities, as a network of city-states."
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "A translation *key*",
+     "small": "from 1911: C.O. Blagden starts reading Pyu",
+     "size": 100
+    }
+   ],
+   "lines": [
+    {
+     "en": "Because the message was the same, the stone worked like a translation key. From 1911, the scholar C.O. Blagden used it to start reading Pyu.",
+     "my": "စာသားက အတူတူ ဖြစ်တဲ့အတွက် ဒီကျောက်စာဟာ ဘာသာပြန် သော့ တစ်ချောင်းလို အလုပ်လုပ်ခဲ့ပါတယ်။ ၁၉၁၁ ကစပြီး ပညာရှင် C.O. Blagden က ပျူ ဘာသာကို စဖတ်ဖို့ ဒါကို အသုံးပြုခဲ့ပါတယ်။",
+     "my_split": "စာသားက | အတူတူ ဖြစ်တဲ့အတွက် | ဒီကျောက်စာဟာ | ဘာသာပြန် သော့ | တစ်ချောင်းလို | အလုပ်လုပ်ခဲ့ပါတယ်။ | ၁၉၁၁ ကစပြီး | ပညာရှင် C.O. Blagden က | ပျူ ဘာသာကို | စဖတ်ဖို့ | ဒါကို အသုံးပြုခဲ့ပါတယ်။",
+     "say": "Because the message was the same, the stone worked like a translation key. From nineteen eleven, the scholar C. O. Blagden used it to start reading Pew.",
+     "evidence": "ESTABLISHED",
+     "source": "Blagden 1911"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "tå · hni · *ho*",
+     "small": "1 · 2 · 3, as reconstructed by G.H. Luce",
+     "size": 120
+    }
+   ],
+   "lines": [
+    {
+     "en": "Scholars have since rebuilt some Pyu words. G.H. Luce reconstructed the numbers one, two and three, shown here.",
+     "my": "အဲဒီကစပြီး ပညာရှင်တွေဟာ ပျူ စကားလုံး တချို့ကို ပြန်လည် ဖော်ထုတ်ခဲ့ကြပါတယ်။ G.H. Luce က တစ်၊ နှစ်၊ သုံး ဆိုတဲ့ ဂဏန်းတွေကို ပြန်လည် ဖော်ထုတ်ခဲ့ပြီး ဒီမှာ ပြထားပါတယ်။",
+     "my_split": "အဲဒီကစပြီး | ပညာရှင်တွေဟာ | ပျူ စကားလုံး တချို့ကို | ပြန်လည် | ဖော်ထုတ်ခဲ့ကြပါတယ်။ | G.H. Luce က | တစ်၊ နှစ်၊ သုံး ဆိုတဲ့ | ဂဏန်းတွေကို | ပြန်လည် ဖော်ထုတ်ခဲ့ပြီး | ဒီမှာ ပြထားပါတယ်။",
+     "say": "Scholars have since rebuilt some Pew words. G. H. Luce reconstructed the numbers one, two and three, shown here.",
+     "evidence": "ATTRIBUTED",
+     "source": "Luce 1985 (via Miyake)"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Still only *partly* understood",
+     "size": 96
+    }
+   ],
+   "lines": [
+    {
+     "en": "It is the last great Pyu text we know, and Pyu is still only partly understood.",
+     "my": "ဒါဟာ ကျွန်တော်တို့ သိတဲ့ နောက်ဆုံး အရေးပါတဲ့ ပျူ စာ ဖြစ်ပြီး ပျူ ဘာသာကို အခုထိ တစ်စိတ်တစ်ပိုင်းပဲ နားလည်ရသေးပါတယ်။",
+     "my_split": "ဒါဟာ | ကျွန်တော်တို့ သိတဲ့ | နောက်ဆုံး အရေးပါတဲ့ | ပျူ စာ ဖြစ်ပြီး | ပျူ ဘာသာကို | အခုထိ | တစ်စိတ်တစ်ပိုင်းပဲ | နားလည်ရသေးပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Miyake 2021",
+     "say": "It is the last great Pew text we know, and Pew is still only partly understood."
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "value": "2015",
+     "label": "UNESCO Memory of the World Register"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In 2015, UNESCO added the inscription to its Memory of the World Register.",
+     "my": "၂၀၁၅ မှာ UNESCO က ဒီကျောက်စာကို ကမ္ဘာ့မှတ်တမ်းအမွေအနှစ် စာရင်းထဲ ထည့်သွင်းခဲ့ပါတယ်။",
+     "my_split": "၂၀၁၅ မှာ | UNESCO က | ဒီကျောက်စာကို | ကမ္ဘာ့မှတ်တမ်းအမွေအနှစ် | စာရင်းထဲ | ထည့်သွင်းခဲ့ပါတယ်။",
+     "say": "In twenty fifteen, UNESCO added the inscription to its Memory of the World Register.",
+     "evidence": "ESTABLISHED",
+     "source": "UNESCO, 2015"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Which language would *you* save?",
+     "small": "Full story on RBS",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "Without it, Pyu might still be silent. Which language would you save from being forgotten? Full story on RBS.",
+     "my": "ဒီကျောက်စာ မရှိရင် ပျူ ဘာသာဟာ အခုထိ တိတ်ဆိတ်နေဦးမှာ ဖြစ်နိုင်ပါတယ်။ မေ့ပျောက်ခြင်းကနေ ဘယ် ဘာသာစကားကို ကယ်တင်ချင်ပါသလဲ။ ဇာတ်လမ်း အပြည့်အစုံကို RBS မှာ ကြည့်ပါ။",
+     "my_split": "ဒီကျောက်စာ မရှိရင် | ပျူ ဘာသာဟာ | အခုထိ | တိတ်ဆိတ်နေဦးမှာ | ဖြစ်နိုင်ပါတယ်။ | မေ့ပျောက်ခြင်းကနေ | ဘယ် ဘာသာစကားကို | ကယ်တင်ချင်ပါသလဲ။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။",
+     "pause": 0.3,
+     "say": "Without it, Pew might still be silent. Which language would you save from being forgotten? Full story on R B S."
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/images/o_collage_br.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "caption": "Bawbawgyi stupa, Sri Ksetra. About 46 m high; Pyu period · Photographer unknown"
+    }
+   ],
+   "lines": [
+    {
+     "en": "What was Southeast Asia's biggest city before Angkor?",
+     "my": "Angkor မတိုင်မီ အရှေ့တောင်အာရှရဲ့ အကြီးဆုံးမြို့က ဘာလဲ။",
+     "my_split": "Angkor မတိုင်မီ | အရှေ့တောင်အာရှရဲ့ | အကြီးဆုံးမြို့က | ဘာလဲ။"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "Before *Angkor*?",
+     "at": -0.6,
+     "pos": "title",
+     "size": 120
+    }
+   ],
+   "cut_in": true,
+   "hook_pill": true
+  },
+  {
+   "type": "map",
+   "focus": [
+    90.5,
+    6.5,
+    111.5,
+    26.5
+   ],
+   "labels": false,
+   "country_hl": {
+    "Cambodia": "#5FB3A1"
+   },
+   "country_opacity": 0.2,
+   "markers": [
+    {
+     "lon": 103.87,
+     "lat": 13.41,
+     "name": "Angkor",
+     "color": "#5FB3A1",
+     "dx": -1,
+     "at": "@Angkor"
+    }
+   ],
+   "heading": "802 · conventional start",
+   "lines": [
+    {
+     "en": "Angkor, in Cambodia, is famous for its temples. The Khmer empire that built it is conventionally dated from 802.",
+     "my": "ကမ္ဘောဒီးယားက Angkor ဟာ သူ့ ဘုရားကျောင်းတွေနဲ့ နာမည်ကြီးပါတယ်။ အဲဒါကို တည်ဆောက်ခဲ့တဲ့ ခမာ အင်ပါယာကို ၈၀၂ ကစလို့ သမားရိုးကျ သတ်မှတ်ကြပါတယ်။",
+     "my_split": "ကမ္ဘောဒီးယားက | Angkor ဟာ | သူ့ ဘုရားကျောင်းတွေနဲ့ | နာမည်ကြီးပါတယ်။ | အဲဒါကို တည်ဆောက်ခဲ့တဲ့ | ခမာ အင်ပါယာကို | ၈၀၂ ကစလို့ | သမားရိုးကျ | သတ်မှတ်ကြပါတယ်။",
+     "say": "Angkor, in Cambodia, is famous for its temples. The Kuh-mair empire that built it is conventionally dated from eight hundred and two.",
+     "evidence": "ESTABLISHED",
+     "source": "Higham · Coedès"
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "map",
+   "focus": [
+    90.5,
+    6.5,
+    111.5,
+    26.5
+   ],
+   "labels": false,
+   "country_hl": {
+    "Cambodia": "#5FB3A1"
+   },
+   "country_opacity": 0.2,
+   "markers": [
+    {
+     "lon": 103.87,
+     "lat": 13.41,
+     "name": "Angkor",
+     "color": "#5FB3A1",
+     "dx": -1,
+     "at": 0
+    },
+    {
+     "lon": 95.8,
+     "lat": 22.47,
+     "name": "",
+     "color": "#E3B04B",
+     "at": "@the Pyu"
+    },
+    {
+     "lon": 95.38,
+     "lat": 20.0,
+     "name": "",
+     "color": "#E3B04B",
+     "at": "@the Pyu"
+    },
+    {
+     "lon": 95.29,
+     "lat": 18.8,
+     "name": "",
+     "color": "#E3B04B",
+     "at": "@the Pyu"
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      95.8,
+      22.47
+     ],
+     "to": [
+      95.38,
+      20.0
+     ],
+     "color": "#9DBF6A",
+     "bend": 0.05,
+     "at": "@network",
+     "dash": true,
+     "arrow": false,
+     "travel": false
+    },
+    {
+     "from": [
+      95.38,
+      20.0
+     ],
+     "to": [
+      95.29,
+      18.8
+     ],
+     "color": "#9DBF6A",
+     "bend": 0.05,
+     "at": "@network+0.4",
+     "dash": true,
+     "arrow": false,
+     "travel": false
+    }
+   ],
+   "heading": "Centuries earlier",
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "Southeast Asia",
+     "at": "@Southeast Asia",
+     "y": 395,
+     "size": 40
+    }
+   ],
+   "lines": [
+    {
+     "en": "But centuries earlier, in what is now Myanmar, in Southeast Asia, a people called the Pyu were building a network of walled city-states.",
+     "my": "ဒါပေမဲ့ ရာစုနှစ်တွေ အလျင်က အရှေ့တောင်အာရှ၊ ယနေ့ မြန်မာနိုင်ငံ ဖြစ်နေတဲ့ နေရာမှာ ပျူ လို့ ခေါ်တဲ့ လူမျိုးတွေဟာ မြို့ရိုးကာ မြို့ပြနိုင်ငံ ကွန်ရက် တစ်ခုကို တည်ဆောက်နေခဲ့ကြပါပြီ။",
+     "my_split": "ဒါပေမဲ့ | ရာစုနှစ်တွေ အလျင်က | အရှေ့တောင်အာရှ၊ | ယနေ့ မြန်မာနိုင်ငံ | ဖြစ်နေတဲ့ နေရာမှာ | ပျူ လို့ ခေါ်တဲ့ | လူမျိုးတွေဟာ | မြို့ရိုးကာ မြို့ပြနိုင်ငံ | ကွန်ရက် တစ်ခုကို | တည်ဆောက်နေခဲ့ကြပါပြီ။",
+     "evidence": "ESTABLISHED",
+     "source": "Hudson 2018 · UNESCO 2014",
+     "say": "But centuries earlier, in what is now Myanmar, in Southeast Asia, a people called the Pew were building a network of walled city-states."
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map",
+   "cam": [
+    [
+     95.5,
+     20.5,
+     0.4,
+     10,
+     0
+    ],
+    [
+     95.29,
+     18.82,
+     0.86,
+     40,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "The largest we know was Sri Ksetra, near the Irrawaddy River.",
+     "my": "ကျွန်တော်တို့ သိတဲ့ အကြီးဆုံးမြို့ကတော့ ဧရာဝတီ မြစ်အနီးက သရေခေတ္တရာ ဖြစ်ပါတယ်။",
+     "my_split": "ကျွန်တော်တို့ သိတဲ့ | အကြီးဆုံးမြို့ကတော့ | ဧရာဝတီ မြစ်အနီးက | သရေခေတ္တရာ | ဖြစ်ပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Moore 2004 · Map: RBS",
+     "say": "The largest we know was Shree Kuh-shay-truh, near the Irrawaddy River."
+    }
+   ],
+   "tilt_safe_out": true,
+   "cam_t": [
+    0,
+    "@Sri Ksetra"
+   ],
+   "dim": 0.25,
+   "dim_others": false,
+   "label_scale": 1.5,
+   "rivers": [
+    {
+     "name": "Irrawaddy",
+     "at": "@Irrawaddy",
+     "width": 6,
+     "color": "#6FC3DF"
+    }
+   ],
+   "labels": [
+    {
+     "lon": 95.29,
+     "lat": 18.8,
+     "text": "Sri Ksetra",
+     "at": "@Sri Ksetra",
+     "kind": "big",
+     "k": 0.7
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_base.svg",
+     "at": 0,
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_p2_walls.svg",
+     "at": 0.2,
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/gate_inturned.svg",
+     "at": "@gates curve",
+     "x": 690,
+     "y": 1000,
+     "w": 260,
+     "frame": false
+    },
+    {
+     "kind": "text",
+     "text": "Almost *round*",
+     "at": "@almost round",
+     "y": 250,
+     "x": 260,
+     "size": 100
+    }
+   ],
+   "lines": [
+    {
+     "en": "Its brick walls form an almost round circuit, and its gates curve inward.",
+     "my": "သူ့ရဲ့ အုတ်မြို့ရိုးတွေဟာ အဝိုင်းနီးပါး ပုံသဏ္ဌာန် ရှိပြီး မြို့တံခါးတွေက အတွင်းဘက်ကို ကွေ့ဝင်နေပါတယ်။",
+     "my_split": "သူ့ရဲ့ အုတ်မြို့ရိုးတွေဟာ | အဝိုင်းနီးပါး | ပုံသဏ္ဌာန် ရှိပြီး | မြို့တံခါးတွေက | အတွင်းဘက်ကို | ကွေ့ဝင်နေပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "UNESCO nomination · Moore 2004 · Phases after Stargardt & Amable, University of Cambridge · diagram: RBS (simplified, not their figure)"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 360,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_base.svg",
+     "at": 0,
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_p2_walls.svg",
+     "at": 0,
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_palace.svg",
+     "at": "@palace",
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_monuments.svg",
+     "at": "@Buddhist monuments",
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_tanks.svg",
+     "at": "@water tanks",
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_canals.svg",
+     "at": "@canals",
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_fields.svg",
+     "at": "@rice fields",
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "chip",
+     "text": "palace · monuments · tanks · canals · fields",
+     "at": "@Inside",
+     "y": 250,
+     "size": 32
+    }
+   ],
+   "lines": [
+    {
+     "en": "Inside were a palace, Buddhist monuments, water tanks, canals and rice fields.",
+     "my": "မြို့ရိုးအတွင်းမှာ နန်းတော်၊ ဘုရားတွေ၊ ရေကန်တွေ၊ တူးမြောင်းတွေနဲ့ စပါးခင်းတွေ ရှိခဲ့ပါတယ်။",
+     "my_split": "မြို့ရိုးအတွင်းမှာ | နန်းတော်၊ ဘုရားတွေ၊ | ရေကန်တွေ၊ | တူးမြောင်းတွေနဲ့ | စပါးခင်းတွေ | ရှိခဲ့ပါတယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "Phases after Stargardt & Amable, University of Cambridge · diagram: RBS (simplified, not their figure)"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 360,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/17-pyu-cities/art/compare_base.svg",
+    "kb": "none",
+    "dim": 0.15
+   },
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_circuit.svg",
+     "at": 0,
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_tape.svg",
+     "at": "@enclosed",
+     "x": 240,
+     "y": 520,
+     "w": 600,
+     "frame": false
+    },
+    {
+     "kind": "text",
+     "text": "c. *15–19* km²",
+     "at": "@fifteen",
+     "y": 250,
+     "x": 170,
+     "size": 110
+    },
+    {
+     "kind": "note",
+     "text": "depending on the survey",
+     "at": "@depending",
+     "y": 400,
+     "x": 330,
+     "size": 32
+    }
+   ],
+   "lines": [
+    {
+     "en": "The walls enclosed about fifteen to nineteen square kilometres, depending on the survey.",
+     "my": "စစ်တမ်းပေါ် မူတည်ပြီး မြို့ရိုးတွေဟာ စတုရန်း ကီလိုမီတာ ၁၅ ကနေ ၁၉ လောက်ကို ဝိုင်းရံထားပါတယ်။",
+     "my_split": "စစ်တမ်းပေါ် မူတည်ပြီး | မြို့ရိုးတွေဟာ | စတုရန်း ကီလိုမီတာ | ၁၅ ကနေ ၁၉ လောက်ကို | ဝိုင်းရံထားပါတယ်။",
+     "evidence": "ESTIMATE",
+     "source": "Aung Myint 1998 (via Moore 2004) · Cambridge survey 2015"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 360,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "bg": {
+    "src": "/home/user/Education-video/episodes/17-pyu-cities/art/compare_base.svg",
+    "kb": "none",
+    "dim": 0.15
+   },
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/sk_circuit.svg",
+     "at": 0,
+     "x": 30,
+     "y": 600,
+     "w": 500,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bagan_square.svg",
+     "at": "@ten times+0.00",
+     "x": 600,
+     "y": 560,
+     "w": 100,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bagan_square.svg",
+     "at": "@ten times+0.18",
+     "x": 720,
+     "y": 560,
+     "w": 100,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bagan_square.svg",
+     "at": "@ten times+0.36",
+     "x": 600,
+     "y": 676,
+     "w": 100,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bagan_square.svg",
+     "at": "@ten times+0.54",
+     "x": 720,
+     "y": 676,
+     "w": 100,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bagan_square.svg",
+     "at": "@ten times+0.72",
+     "x": 600,
+     "y": 792,
+     "w": 100,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bagan_square.svg",
+     "at": "@ten times+0.90",
+     "x": 720,
+     "y": 792,
+     "w": 100,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bagan_square.svg",
+     "at": "@ten times+1.08",
+     "x": 600,
+     "y": 908,
+     "w": 100,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bagan_square.svg",
+     "at": "@ten times+1.26",
+     "x": 720,
+     "y": 908,
+     "w": 100,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bagan_square.svg",
+     "at": "@ten times+1.44",
+     "x": 600,
+     "y": 1024,
+     "w": 100,
+     "frame": false
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/17-pyu-cities/art/bagan_square.svg",
+     "at": "@ten times+1.62",
+     "x": 720,
+     "y": 1024,
+     "w": 100,
+     "frame": false
+    },
+    {
+     "kind": "text",
+     "text": "× 10+",
+     "at": "@ten times+1.8",
+     "y": 250,
+     "x": 380,
+     "size": 130,
+     "color": "#E3B04B"
+    },
+    {
+     "kind": "note",
+     "text": "Bagan's walled city as a square of the same area · same scale",
+     "at": "@walled city",
+     "y": 1150,
+     "x": 60,
+     "size": 24
+    }
+   ],
+   "lines": [
+    {
+     "en": "That is more than ten times the area of the walled city of Bagan, Myanmar's famous later capital.",
+     "my": "ဒါဟာ မြန်မာ့ နာမည်ကြီး နောက်ပိုင်း မင်းနေပြည် ပုဂံရဲ့ မြို့ရိုးအတွင်း ဧရိယာထက် ဆယ်ဆကျော် ကြီးပါတယ်။",
+     "my_split": "ဒါဟာ | မြန်မာ့ နာမည်ကြီး | နောက်ပိုင်း မင်းနေပြည် | ပုဂံရဲ့ | မြို့ရိုးအတွင်း ဧရိယာထက် | ဆယ်ဆကျော် | ကြီးပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Moore 2004 · Aung-Thwin 2005",
+     "say": "That is more than ten times the area of the walled city of Ba-gahn, Myanmar's famous later capital."
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 360,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "The largest city *before Angkor*?",
+     "small": "according to the Cambridge archaeologist who led the excavations",
+     "size": 96
+    }
+   ],
+   "lines": [
+    {
+     "en": "According to the Cambridge archaeologist who led the excavations, it was the largest city in Southeast Asia before Angkor.",
+     "my": "တူးဖော်မှုတွေကို ဦးဆောင်ခဲ့တဲ့ Cambridge ရှေးဟောင်းသုတေသီရဲ့ အဆိုအရ ဒါဟာ Angkor မတိုင်မီ အရှေ့တောင်အာရှရဲ့ အကြီးဆုံးမြို့ ဖြစ်ခဲ့ပါတယ်။",
+     "my_split": "တူးဖော်မှုတွေကို | ဦးဆောင်ခဲ့တဲ့ | Cambridge ရှေးဟောင်းသုတေသီရဲ့ | အဆိုအရ | ဒါဟာ Angkor မတိုင်မီ | အရှေ့တောင်အာရှရဲ့ | အကြီးဆုံးမြို့ | ဖြစ်ခဲ့ပါတယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "J. Stargardt et al., University of Cambridge (Antiquity, 2015)",
+     "pause": 0.8
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "bars",
+   "title": "Far *smaller*",
+   "kicker": "Walled areas measured so far",
+   "unit": "ha",
+   "rows_top": 480,
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "bars": [
+    {
+     "label": "Sri Ksetra (lowest)",
+     "value": 1477,
+     "display": "1,477–1,857 ha",
+     "color": "#E3B04B",
+     "at": 0.3
+    },
+    {
+     "label": "Halin (highest)",
+     "value": 664,
+     "display": "208–664 ha",
+     "color": "#E3B04B",
+     "at": "@other Pyu"
+    },
+    {
+     "label": "Beikthano",
+     "value": 292,
+     "display": "c. 292 ha",
+     "color": "#E3B04B",
+     "at": "@other Pyu+0.3"
+    }
+   ],
+   "lines": [
+    {
+     "en": "No one has ranked every early city in the region. But the other Pyu cities measured so far are far smaller.",
+     "my": "ဒေသထဲက အစောပိုင်း မြို့တိုင်းကို ဘယ်သူမှ အဆင့် မသတ်မှတ်ရသေးပါဘူး။ ဒါပေမဲ့ အခုထိ တိုင်းတာထားတဲ့ တခြား ပျူမြို့တွေဟာ အများကြီး ပိုသေးပါတယ်။",
+     "my_split": "ဒေသထဲက | အစောပိုင်း မြို့တိုင်းကို | ဘယ်သူမှ | အဆင့် မသတ်မှတ်ရသေးပါဘူး။ | ဒါပေမဲ့ | အခုထိ တိုင်းတာထားတဲ့ | တခြား ပျူမြို့တွေဟာ | အများကြီး | ပိုသေးပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Moore 2004, table · Aung-Thwin 2005",
+     "say": "No one has ranked every early city in the region. But the other Pew cities measured so far are far smaller."
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Centuries before *802*",
+     "small": "radiocarbon dates",
+     "size": 100
+    }
+   ],
+   "lines": [
+    {
+     "en": "And radiocarbon dates show Sri Ksetra was working centuries before 802.",
+     "my": "ပြီးတော့ သရေခေတ္တရာဟာ ၈၀၂ မတိုင်မီ ရာစုနှစ်တွေ အလျင်ကတည်းက လည်ပတ်နေပြီလို့ ရေဒီယိုကာဗွန် ရက်စွဲတွေက ပြသပါတယ်။",
+     "my_split": "ပြီးတော့ | သရေခေတ္တရာဟာ | ၈၀၂ မတိုင်မီ | ရာစုနှစ်တွေ အလျင်ကတည်းက | လည်ပတ်နေပြီလို့ | ရေဒီယိုကာဗွန် ရက်စွဲတွေက | ပြသပါတယ်။",
+     "say": "And radiocarbon dates show Shree Kuh-shay-truh was working centuries before eight hundred and two.",
+     "evidence": "ESTABLISHED",
+     "source": "Hudson 2018"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Remembered, or *forgotten*?",
+     "small": "Full story on RBS",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "Why do you think some great cities are remembered, and others almost forgotten? Full story on RBS.",
+     "my": "မြို့ကြီး တချို့ကို လူတွေ မှတ်မိနေပြီး တချို့ကိုတော့ မေ့လုနီးပါး ဖြစ်သွားတာ ဘာကြောင့်လို့ ထင်ပါသလဲ။ ဇာတ်လမ်း အပြည့်အစုံကို RBS မှာ ကြည့်ပါ။",
+     "my_split": "မြို့ကြီး တချို့ကို | လူတွေ မှတ်မိနေပြီး | တချို့ကိုတော့ | မေ့လုနီးပါး | ဖြစ်သွားတာ | ဘာကြောင့်လို့ | ထင်ပါသလဲ။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။",
+     "pause": 0.3,
+     "say": "Why do you think some great cities are remembered, and others almost forgotten? Full story on R B S."
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-orchestra",
+   "title": "The Orchestra That Crossed Asia",
+   "hook": "*35* musicians · 802",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "caption": "In 802, 35 musicians from a city in today's Myanmar reached the capital of Tang China. #History #Myanmar #Music",
+   "hashtags": [
+    "#Pyu",
+    "#Myanmar",
+    "#History",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Lost Civilization of Myanmar"
+  },
+  {
+   "id": "short-four-languages",
+   "title": "The Stone That Speaks Four Languages",
+   "hook": "1 stone · *4* languages",
+   "scenes": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "caption": "One stone, four languages, and the key to a language nobody speaks today. #History #Myanmar #Language",
+   "hashtags": [
+    "#Pyu",
+    "#Myanmar",
+    "#History",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Lost Civilization of Myanmar"
+  },
+  {
+   "id": "short-before-angkor",
+   "title": "The City Before Angkor",
+   "hook": "Before *Angkor*?",
+   "scenes": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+   ],
+   "caption": "Long before Angkor, a walled city of brick stood in today's Myanmar. How big was it? #History #Archaeology #Myanmar",
+   "hashtags": [
+    "#Pyu",
+    "#Myanmar",
+    "#History",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Lost Civilization of Myanmar"
+  }
+ ],
+ "sources": [
+  "Every claim and its source: episodes/17-pyu-cities/FACTCHECK.md and RESEARCH.md."
+ ],
+ "upload": {
+  "titles": [
+   "The Lost Civilization of Myanmar: three Shorts"
+  ],
+  "description": "Three standalone Shorts. See the Shorts section for each caption.",
+  "footer": "Narration: AI voice. Music: original. Photos: the owner's, captioned on screen. Maps and drawings: RBS.",
+  "tags": [
+   "Pyu",
+   "Myanmar",
+   "Sri Ksetra",
+   "Bagan",
+   "Angkor",
+   "history",
+   "archaeology",
+   "documentary"
+  ],
+  "hashtags": [
+   "#Pyu",
+   "#Myanmar",
+   "#History"
+  ]
+ }
+}

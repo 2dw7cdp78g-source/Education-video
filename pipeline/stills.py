@@ -144,8 +144,63 @@ def _icon(d, size=70):
             f"<path d='M50 8 L92 82 L8 82 Z' fill='none' stroke='{g}' stroke-width='9' stroke-linejoin='round'/></svg>")
 
 
+def _key_art_band(d, W, H, n=None):
+    """G8 (episode 17): opt-in with the key "photo_band". True: a low-resolution photo is shown near its native size
+    (at most 1.2x) in a framed band over the ink panel, with a dim blurred copy behind, so nothing is upscaled; False:
+    the same typography over a full-bleed photo (for photos big enough). "side": "right" puts the title on the right."""
+    C = S.COLORS
+    from PIL import Image
+    title = _rich(d.get("title", ""))
+    pw, ph_ = Image.open(d["photo"]).size
+    right = d.get("side") == "right"
+    kick = f"<div class='st-pill'>{e(d['kicker'])}</div>" if d.get("kicker") else ""
+    line = f"<div class='st-line' style='font-size:{46 if W == 1080 else 34}px'>{e(d['line'])}</div>" if d.get("line") else ""
+    fill = (f"<div class='st-fill' style=\"left:-60px;top:-60px;width:{W + 120}px;height:{H + 120}px;background-image:url('file://{d['photo']}');"
+            f"filter:blur(40px) brightness(.32) saturate(1.1)\"></div>")
+    if W == 1280:
+        if d["photo_band"]:
+            k = min(d.get("band_max", 1.2), 690 / pw, 520 / ph_)
+            bw, bh = round(pw * k), round(ph_ * k)
+            bx = 40 if right else W - bw - 46
+            by = max(40, (H - bh) // 2 - 20)
+            ph = (fill + f"<div style='position:absolute;left:{bx - 8}px;top:{by - 8}px;width:{bw + 16}px;height:{bh + 16}px;"
+                  f"background:{C['gold']};border-radius:10px;box-shadow:0 24px 70px rgba(0,0,0,.7)'></div>"
+                  + _photo(d["photo"], (bx, by, bw, bh), d.get("pos", "center"), False, 0, d.get("bgsize")))
+            tx = (f"left:{bx + bw + 50}px;right:46px" if right else f"left:56px;width:{bx - 90}px")
+            cred_pos = f"left:{bx}px;top:{by + bh + 16}px;max-width:{bw}px"
+        else:
+            grad = (f"linear-gradient({'270' if right else '90'}deg, rgba({S.SHADE},.95) 0%, rgba({S.SHADE},.78) 38%, rgba({S.SHADE},0) 68%)")
+            ph = (_photo(d["photo"], (0, 0, W, H), d.get("pos", "center"), False, 0, d.get("bgsize"))
+                  + f"<div style='position:absolute;inset:0;background:{grad}'></div>")
+            tx = "right:56px;width:640px" if right else "left:56px;width:700px"
+            cred_pos = "left:20px;bottom:12px;max-width:760px"
+        body = (ph + f"<div style='position:absolute;{tx};top:0;bottom:40px;display:flex;flex-direction:column;justify-content:center;"
+                f"gap:20px;{'align-items:flex-end;text-align:right' if right and not d['photo_band'] else ''}'>"
+                f"<div class='st-h' style='font-size:{d.get('size', 130)}px'>{title}</div></div>"
+                + (f"<div class='st-cred' style='position:absolute;{cred_pos};font-size:16px;background:rgba({S.SHADE},.7);"
+                   f"padding:3px 8px;border-radius:4px'>{e(d['credit'])}</div>" if d.get("credit") else "")
+                + _rec(d, "left:56px;top:30px"))
+        return _doc(W, H, body, mark=(22, 22, 70) if not (right and d["photo_band"]) else (22, 22, 70))
+    # carousel cover 1080x1350 (or a vertical cover): the photo as a band across the top, the title under it
+    k = min(1.2, W / pw)
+    bw, bh = round(pw * k), round(ph_ * k)
+    top = 150
+    bh = min(bh, 640)
+    swipe = (f"<div class='st-n' style='color:#fff'>{'1 / ' + str(n) if n else ''}&nbsp;&nbsp;SWIPE <span style='color:{C['gold']}'>&#8594;</span></div>")
+    cred = f"<div class='st-cred'>{e(d['credit'])}</div>" if d.get("credit") else ""
+    body = (fill + f"<div style='position:absolute;left:{(W - bw) // 2}px;top:{top}px;width:{bw}px;height:{bh}px;"
+            f"box-shadow:0 30px 80px rgba(0,0,0,.6);border-bottom:8px solid {C['gold']}'>"
+            + _photo(d["photo"], (0, 0, bw, bh), d.get("pos", "center")) + "</div>"
+            f"<div style='position:absolute;left:56px;right:56px;top:{top + bh + 46}px;display:flex;flex-direction:column;align-items:flex-start;gap:22px'>"
+            f"{kick}<div class='st-h' style='font-size:{d.get('size', 136)}px'>{title}</div>{line}</div>"
+            f"<div class='st-foot'><div style='max-width:700px'>{cred}</div>{swipe}</div>" + _rec(d, "left:56px;top:40px"))
+    return _doc(W, H, body)
+
+
 def key_art(d, W, H, n=None):
     C = S.COLORS
+    if "photo_band" in d:   # G8, episode 17 (opt-in: older episodes never set the key)
+        return _key_art_band(d, W, H, n)
     title = _rich(d.get("title", ""))
     if d.get("icon"):
         kick = _icon(d, 64 if W == 1280 else 84) + (f"<div class='st-pill'>{e(d['kicker'])}</div>" if d.get("kicker") else "")
@@ -376,11 +431,21 @@ def slide_end(d, n, k, series):
     rows = "".join(f"<div style='display:flex;align-items:center;gap:26px;margin-top:30px'><svg viewBox='0 0 60 60' width='64' height='64' "
                    f"style='color:{C['gold']};flex:none'>{_ICONS.get(icons[i % len(icons)], _ICONS['save'])}</svg>"
                    f"<span class='st-body' style='font-size:40px;font-weight:700'>{_rich(a)}</span></div>" for i, a in enumerate(acts))
-    inner = (f"<div style='position:absolute;left:56px;right:56px;top:190px'>"
+    top, pre = 190, ""
+    if d.get("photo"):   # opt-in (episode 17): a photo band across the top, its credit on it, the question below
+        ph_h = d.get("photo_h", 420)
+        pre = (_photo(d["photo"], (0, 0, 1080, ph_h), d.get("pos", "center"), False, 0, d.get("bgsize"))
+               + f"<div style='position:absolute;left:0;right:0;top:0;height:{ph_h}px;background:linear-gradient(180deg, rgba(0,0,0,.7) 0%, "
+               f"rgba(0,0,0,0) 30%, rgba(0,0,0,0) 70%, {C['bg']} 100%)'></div>"
+               + (f"<div class='st-cred' style='position:absolute;left:56px;right:56px;top:{ph_h - 44}px;font-size:20px'>{e(d['credit'])}</div>"
+                  if d.get("credit") else ""))
+        top = ph_h + 40
+    inner = (pre + f"<div style='position:absolute;left:56px;right:56px;top:{top}px'>"
              f"<div class='st-h' style='font-size:{d.get('size', 88)}px;line-height:1.04'>{_rich(d.get('question', ''))}</div>"
              f"<div style='width:180px;height:10px;background:{C['gold']};margin:44px 0 20px'></div>{rows}</div>"
-             f"<div style='position:absolute;left:0;right:0;bottom:130px;text-align:center'><img src='file://{LOGO}' style='width:150px;height:150px;"
-             f"filter:drop-shadow(0 8px 24px rgba(0,0,0,.6))'><div class='st-kick' style='margin-top:12px;color:#fff'>Research Based Story</div></div>")
+             + ("" if d.get("photo") else   # with a photo band there is no room: the corner mark carries the brand
+                f"<div style='position:absolute;left:0;right:0;bottom:130px;text-align:center'><img src='file://{LOGO}' style='width:150px;height:150px;"
+                f"filter:drop-shadow(0 8px 24px rgba(0,0,0,.6))'><div class='st-kick' style='margin-top:12px;color:#fff'>Research Based Story</div></div>"))
     return _frame(d, n, k, series, inner)
 
 

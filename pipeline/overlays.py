@@ -151,6 +151,11 @@ def overlays_html(scene, v, ctx):
         elif kind == "img" and o.get("frame") is False:   # a bare picture or icon (svg), no paper frame
             inner = (f"<img src=\"file://{o['src']}\" style='display:block;width:{o.get('w', 200)}px;"
                      f"height:{str(o['h']) + 'px' if o.get('h') else 'auto'};object-fit:contain'>")
+            if o.get("label"):   # a drawing inside a scene of facts: its own burned-in "Illustration" badge, while it shows
+                import evidence as EV
+                lx, ly = o.get("label_at", (0, -52))
+                inner = (f"<style>{EV.css(v)}</style><div style='position:relative'>{inner}<div style='position:absolute;"
+                         f"left:{lx}px;top:{ly}px'>{EV.recon_html(EV.recon_label(o['label']))}</div></div>")
         elif kind == "img":   # a framed inset photo (src absolute path), w px wide; optional caption under it
             capn = f"<div class='ovnote' style='font-size:{22 if not v else 26}px;margin-top:8px'>{e(o['caption'])}</div>" if o.get("caption") else ""
             inner = (f"<div style='background:#f4f1ea;padding:10px;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6);transform:rotate({o.get('rot', -1.5)}deg)'>"
