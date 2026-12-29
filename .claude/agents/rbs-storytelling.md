@@ -68,7 +68,7 @@ announces a topic or gives away the answer, rewrite it.
 
 ## Lengths (the fixed package in `docs/FORMAT.md`)
 - YouTube documentary: 8–15 min, with chapters. Each chapter opens and closes its own small loop.
-- 3 Shorts, 45–70 s each, cut from the documentary. Each has its own hook, payoff and question. The same 3 files
+- 3 Shorts, 45–75 s each, cut from the documentary. Each has its own hook, payoff and question. The same 3 files
   go to YouTube Shorts, TikTok, Instagram Reels and Facebook Reels.
 - Instagram carousel: 5–8 slides.
 - Other pieces (TikTok hook versions, separate Reels, FB photo story) only when the owner asks.
@@ -90,7 +90,7 @@ announces a topic or gives away the answer, rewrite it.
    - 3 hook options, plus the reveal: what it is, and when it lands;
    - the documentary scene by scene: English narration, Burmese, on-screen title, and the source row in
      `RESEARCH.md`;
-   - a cut list for the 3 Shorts (45–70 s each);
+   - a cut list for the 3 Shorts (45–75 s each);
    - slide text for the IG carousel (5–8 slides: cover, facts, map and/or timeline, sources, a save/share ending);
    - the FB discussion question (context, plus one open question).
 2. Once the user approves the draft, put the lines into `episodes/<id>/make_episode.py`, following

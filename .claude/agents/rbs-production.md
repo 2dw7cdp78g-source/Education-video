@@ -62,7 +62,7 @@ Carousel slides, covers and photo-story images get a small RBS mark in a corner.
 ## Deliverables for every topic (`docs/FORMAT.md`)
 Build the whole package into `output/<id>/`:
 - `long.mp4` (8–15 min, 16:9);
-- 3 `short-*.mp4` (45–70 s each, 9:16);
+- 3 `short-*.mp4` (45–75 s each, 9:16; voice no faster than 1.13);
 - `thumbnail.jpg`, `thumbnail-b.jpg`, `thumbnail-c.jpg` (1280×720);
 - `carousel/NN.jpg` (5–8 slides, 1080×1350).
 

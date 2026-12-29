@@ -202,7 +202,7 @@ The discussion post gives away the 1963 decision, so post it only after the docu
 ## 3. TikTok (documentary)
 
 **Don't post the 12:42 film on TikTok.** FORMAT.md §2.1: TikTok and Instagram get the Shorts and the carousel, with the
-documentary link in the bio. The three Shorts (55.6 s, 65.3 s and 68.6 s) and their TikTok captions, cover text and
+documentary link in the bio. The three Shorts (58.8 s, 69.9 s and 73.3 s) and their TikTok captions, cover text and
 hook-test note are in `output/shorts-11-golden-triangle/upload.md`. Put the YouTube documentary link in the TikTok bio
 while the Shorts run.
 

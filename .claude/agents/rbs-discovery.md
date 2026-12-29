@@ -33,7 +33,7 @@ evidence, then the meaning.
   China's Luxury Market Depends on Myanmar's Jade".
 
 ## Fit with the fixed format (`docs/FORMAT.md`)
-- Each idea must support the whole package: an 8–15 min documentary, 3 Shorts of 45–70 s, a thumbnail,
+- Each idea must support the whole package: an 8–15 min documentary, 3 Shorts of 45–75 s, a thumbnail,
   and a 5–8 slide carousel with maps and a timeline.
 - Name its **series playlist**.
 - Name **the hidden reveal** that will be held back until late in the video.

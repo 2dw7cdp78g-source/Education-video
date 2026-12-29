@@ -259,8 +259,8 @@ ep = {
     "subtitle_my_scale": 2.3,
     "subtitle_v_margins": [606, 400],
     "subtitle_my_top": 1338,   # as shorts-10: clear of the English line above
-    "ai_voice": {"voice": "soft", "blend": {"am_michael": 0.6, "am_onyx": 0.4}, "lang": "en-us", "speed": 1.22,
-                 "gap_scale": 0.5, "lead": 0.2,   # 1.22: keeps Shorts 2 and 3 under 70 s
+    "ai_voice": {"voice": "soft", "blend": {"am_michael": 0.6, "am_onyx": 0.4}, "lang": "en-us", "speed": 1.13,
+                 "gap_scale": 0.5, "lead": 0.2,   # 1.13: owner allows Shorts up to 75 s (29 Dec 2026)
                  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"},
     "people": {},
     "scenes": S,

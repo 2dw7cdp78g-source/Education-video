@@ -5,9 +5,9 @@ Global Drug Empire". Each one links back to the full documentary.
 
 | # | File | Length | Hook (on screen) | Release |
 |---|---|---|---|---|
-| 1 | `short-golden-name.mp4` | 55.6 s | Named after *gold*? | any time (it can also go out before the documentary as a trailer) |
-| 2 | `short-cold-war.mp4` | 65.3 s | A *secret* war | any time (it stops before the 1963 reveal; it can also be a trailer) |
-| 3 | `short-three-countries.mp4` | 68.6 s | *3* countries · 1 river | **only after the documentary is live** (it uses the 2026 figures and the casino-zone sanction) |
+| 1 | `short-golden-name.mp4` | 58.8 s | Named after *gold*? | any time (it can also go out before the documentary as a trailer) |
+| 2 | `short-cold-war.mp4` | 69.9 s | A *secret* war | any time (it stops before the 1963 reveal; it can also be a trailer) |
+| 3 | `short-three-countries.mp4` | 73.3 s | *3* countries · 1 river | **only after the documentary is live** (it uses the 2026 figures and the casino-zone sanction) |
 
 **For every platform and every Short:**
 - Subtitles: upload `en.srt` and `my.srt` where the platform allows it (YouTube). Elsewhere the subtitles are burned in.
@@ -15,7 +15,7 @@ Global Drug Empire". Each one links back to the full documentary.
   description. No AI-generated images; drawn scenes are labelled "Illustration".
 - YouTube: set the **Related video** on each Short to the documentary, and add each Short to the playlist
   "Myanmar and the World".
-- Lengths: 55.6–68.6 s, all inside FORMAT's 45–70 s, so the same files work on YouTube Shorts, TikTok, Instagram Reels
+- Lengths: 58.8–73.3 s, all inside FORMAT's 45–75 s, so the same files work on YouTube Shorts, TikTok, Instagram Reels
   and Facebook Reels.
 - Replace `[link]` with the documentary URL once it is live.
 - Cover files are not rendered (FORMAT §2: covers only when the owner asks). The cover text is given for each Short;
@@ -54,7 +54,7 @@ were made for this episode.
 
 ---
 
-## Short 1: "Why Is It Called the Golden Triangle?" (`short-golden-name.mp4`, 55.6 s)
+## Short 1: "Why Is It Called the Golden Triangle?" (`short-golden-name.mp4`, 58.8 s)
 
 ### YouTube Shorts
 **Title:** Why Is It Called the Golden Triangle? (37 characters)
@@ -126,7 +126,7 @@ Full documentary: [link]
 
 ---
 
-## Short 2: "How the Cold War Changed Myanmar's Borderlands" (`short-cold-war.mp4`, 65.3 s)
+## Short 2: "How the Cold War Changed Myanmar's Borderlands" (`short-cold-war.mp4`, 69.9 s)
 
 No photographs in this Short: maps, a quote card, a vote chart and a labelled drawing. It stops before 1963.
 
@@ -200,7 +200,7 @@ Full documentary: [link]
 
 ---
 
-## Short 3: "Three Countries, One Complicated Border" (`short-three-countries.mp4`, 68.6 s). Release after the documentary.
+## Short 3: "Three Countries, One Complicated Border" (`short-three-countries.mp4`, 73.3 s). Release after the documentary.
 
 Dignity: the 2011 killings are told in plain words, with no "massacre", "shocking" or "brutal" framing in any caption,
 and no boats, victims or executions on any cover. The casino-zone sanction always appears together with the

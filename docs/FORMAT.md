@@ -37,7 +37,7 @@ story, Reel covers) is made only when the owner asks for it.
 | # | Deliverable | Spec |
 |---|---|---|
 | 1 | **Long documentary** | 8–15 min, 16:9 (1920×1080), with chapters |
-| 2 | **3 Shorts** | 45–70 s each, 9:16 (1080×1920), cut from the documentary |
+| 2 | **3 Shorts** | 45–75 s each, 9:16 (1080×1920), cut from the documentary |
 | 3 | **YouTube thumbnail** for the long video | 1280×720, under 2 MB, plus 2 variants for A/B testing |
 | 4 | **Instagram carousel post** | 5–8 slides, 1080×1350 |
 | 5 | **Upload kit** | captions, descriptions and hashtags, written separately for each platform, plus YouTube tags |
@@ -57,7 +57,7 @@ watermark. Every fact in every piece, captions and slides included, passes the F
 - Every video goes into a series playlist. End screens and pinned comments point to the next video in the series.
 
 ### 2.2 The 3 Shorts
-- 45–70 seconds each. Each stands alone: a hook in the first 2 seconds (words on screen and the first line spoken at
+- 45–75 seconds each (owner, 29 Dec 2026: up to 75 s so the Burmese subtitles stay readable; never speed the voice past 1.13 to fit). Each stands alone: a hook in the first 2 seconds (words on screen and the first line spoken at
   once), the mystery, the evidence, what researchers know, then an ending question and "Full story on RBS".
 - Something new on screen every 1–2 seconds. Readable subtitles, following the Burmese rules in `docs/ENGINE.md`.
 - The same 3 files are posted on **YouTube Shorts, TikTok, Instagram Reels and Facebook Reels**, each with its own
@@ -102,7 +102,7 @@ Written separately for each platform, never one block copied everywhere:
 | Deliverable | Script / words | Visual plan | Built by | Packaged by |
 |---|---|---|---|---|
 | Documentary 8–15 min | Storytelling | Creative Director | Production | SEO & Publishing |
-| 3 Shorts, 45–70 s | Storytelling (cut list) | Creative Director | Production | SEO & Publishing |
+| 3 Shorts, 45–75 s | Storytelling (cut list) | Creative Director | Production | SEO & Publishing |
 | YouTube thumbnail + 2 variants | SEO & Publishing (text options) | Creative Director | Production | SEO & Publishing |
 | Instagram carousel, 5–8 slides | Storytelling (slide text) | Creative Director | Production | SEO & Publishing |
 | Upload kit (captions, descriptions, hashtags, YouTube tags) | n/a | n/a | n/a | SEO & Publishing |
