@@ -613,3 +613,30 @@ Phrase widths were measured with PIL at 125 px, using `pipeline/fonts/NotoSansMy
 - Moore 2004 pp. 7–10 and Galloway 2010 pp. 70–71 (local text, re-read)
 - Wikipedia raw text (used only to find sources): *Pyu city-states*, *Pagan Kingdom*, *Early Pagan Kingdom*, *Sri Ksetra kingdom*, *Hanlin, Burma*
 - Refused or unreachable at this stage: library.oapen.org (Aung-Thwin 2005); archeologie.culture.gouv.fr (DNS); zh.wikisource.org
+
+---
+
+# Script stage: re-check
+
+Fact-checking agent · 29 Dec 2026 · input: the changed lines listed in the draft's "Script-stage fixes applied" section.
+
+## Verdict: **PASS**, once one word changes in scene 101 ("In 1102" → "Around 1102")
+
+That change needs no further check.
+
+**Mechanical checks.**
+- `lines.py` matches the draft on all 147 entries.
+- The changed Burmese lines have no brackets, dashes or English parentheticals.
+- The ။ count matches the English on every line.
+- The widest phrase in the file is still 1,936 px.
+
+| # | Line (scene) | Claim | Verdict | Independent source | Suggested fix |
+|---|---|---|---|---|---|
+| RC1 | S1–S11, scene 2 tag | Fixes as written in "Script stage" | ✅ Applied word for word (EN, spoken form, MY, on-screen text and source lines) | — | — |
+| RC2 | 61 | "Theravada, the main form of Buddhism in Myanmar", whose scriptures are in Pali, which is still used there | ✅ The Burmese matches (ထေရဝါဒ; အခုထိ သုံးနေဆဲ). | Standard reference fact; F12 | — |
+| RC3 | 77 | "The classical languages Sanskrit and Pali" | ✅ The Burmese ဂန္ထဝင် ဘာသာစကား = "classical language". | C03, C04 | — |
+| RC4 | 88 | "The kingdom the musicians had passed through" | ✅ It comes 30 s after scene 85's "Chinese records say", so the hedge carries over. | C08 | Optional, to drop the route from scene 88 altogether: EN "Yet thirty years later, Nanzhao would send raiders." · MY `ဒါပေမဲ့ \| နှစ်သုံးဆယ် အကြာမှာ \| Nanzhao က \| စီးနင်းတိုက်ခိုက်သူတွေကို \| စေလွှတ်လာပါတော့မယ်။` (max 1,335 px) |
+| RC5 | 101 | "In 1102" | ⚠️ The sources differ: Moore gives 1102, Blagden 1923 "ca. 1102", and a Kyoto paper 1101. The on-screen text already says "c. 1102". | Moore p. 7; Blagden 1923 and the Kyoto paper (search) | **Required.** EN: "Around 1102, a Bagan king's inscription still names Pyu dancers. It calls them Tircul, which was probably the Pyu's own name for themselves." · say: "Around eleven oh two, a Bagan king's inscription still names Pyu dancers. It calls them Tircul, which was probably the Pyu's own name for themselves." · MY: change only the first phrase, `၁၁၀၂ မှာ` → `၁၁၀၂ ဝန်းကျင်မှာ` (966 px); the rest stays the same. |
+| RC6 | 108 | ME 1388 | ✅ until mid-April 2027 | §1 | S12 applies only if the video is published after that date. |
+
+**Counts at re-check:** 13 changed or new lines: 12 ✅, 1 ⚠️, 0 ❌. With the RC5 change made, the script is cleared for production.
