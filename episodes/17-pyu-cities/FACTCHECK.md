@@ -640,3 +640,49 @@ That change needs no further check.
 | RC6 | 108 | ME 1388 | ✅ until mid-April 2027 | §1 | S12 applies only if the video is published after that date. |
 
 **Counts at re-check:** 13 changed or new lines: 12 ✅, 1 ⚠️, 0 ❌. With the RC5 change made, the script is cleared for production.
+
+---
+
+# Shorts Burmese re-check (29 Dec 2026)
+
+Fact-checking agent · input: the condensed Burmese subtitle text of S1-1 to S3-12 in `lines.py`, compared with the previous copy.
+
+## Verdict: **PASS**
+
+**Mechanical checks.**
+- The English and spoken text are the same in all 34 Short lines; only the Burmese changed.
+- The ။ count and every Burmese numeral are the same as before on all 34 lines (၈၀၂, ၃၅, ၁၂, ၁၁၁၃, ၁၈၈၀, ၁၉၁၁, ၂၀၁၅, ၁၅–၁၉).
+- No new name or Burmese spelling appears. သရေခေတ္တရာ, ကျန်စစ်သားမင်း, ဧရာဝတီ, ပုဂံ, Nanzhao, Tang, Chang'an, C.O. Blagden and G.H. Luce are unchanged. ဟန်လင်း is not used in the Shorts.
+- The widest Short phrase is now 1,229 px (S2-9), well inside the file's 1,936 px maximum.
+
+**Hedges kept.** Every hedge survives:
+
+| Hedge | Line | Burmese |
+|---|---|---|
+| "Chinese records say" | S1-4 | တရုတ် မှတ်တမ်းတွေက ဆိုပါတယ် |
+| "might … not proven" | S1-8 | ဖြစ်နိုင်တယ်လို့ … ယူဆခဲ့ပေမဲ့ … သက်သေ မပြနိုင်သေး |
+| "conventionally" | S1-9, S3-2 | သမားရိုးကျ |
+| "more than" | S1-3, S1-11, S3-8 | ကျော် |
+| "we know" | S2-9, S3-4 | ကျွန်တော်တို့ သိတဲ့ |
+| "still only partly understood" | S2-9 | တစ်စိတ်တစ်ပိုင်းပဲ … ရသေး |
+| "might still be silent" | S2-11 | အခုထိ … နိုင်ပါတယ် |
+| "about … depending on the survey" | S3-7 | လောက်; စစ်တမ်းပေါ် မူတည်ပြီး |
+| "according to" | S3-9 | အဆိုအရ |
+| "measured so far" | S3-10 | အခုထိ တိုင်းတာထားတဲ့ |
+
+| # | Line | Change | Verdict | Note |
+|---|---|---|---|---|
+| BR1 | S1-5 | အကြောင်းအရာ → ဗုဒ္ဓဘာသာဆိုင်ရာ | ✅ | "Songs relating to Buddhism" says the same as "songs on Buddhist themes". It does not claim the songs were liturgy. |
+| BR2 | S1-7 | Reordered: ကချေသည်နဲ့ ဂီတသမား ကြေးရုပ်လေး ငါးရုပ် | ✅ | Five, small, bronze, dancers and musicians, near a stupa, at Sri Ksetra: all are kept, and nothing is added. |
+| BR3 | S2-7 | ဒါကို သုံးပြီး … စဖတ်ခဲ့ | ✅ | "Used it to start reading Pyu": "from 1911" and "start" are both kept. |
+| BR4 | S2-9 | အခုထိ dropped | ✅ | ရသေး still carries "still", and ပဲ carries "only". |
+| BR5 | S2-11 | Question recast: မေ့မသွားအောင် ကယ်ချင် | ✅ | The meaning is the same, "which language would you save from being forgotten". The first sentence keeps "might" (နိုင်). |
+| BR6 | S3-5 | အဝိုင်းနီးပါး ဖြစ်ပြီး | ✅ | "Almost round" is kept (နီးပါး). |
+| BR7 | S3-10 | မသတ်မှတ်ရသေး → အဆင့် မစီရသေး | ✅ | "Has not yet ranked" is, if anything, closer to the English. |
+| BR8 | the other 27 S lines | Phrases merged; small particles dropped (သူတို့ဟာ, သူ့, ရဲ့, တစ်ခု, နေ) | ✅ | No change of fact, number or certainty. |
+
+**Optional, readability only (not a fact issue):**
+- S1-6: the first card reads `အရာရှိတွေဟာ စောင်းကောက်တွေ` on its own. It would read better as `အရာရှိတွေဟာ | စောင်းကောက်တွေ အပါအဝင် | သူတို့ တူရိယာတွေကို | ချရေးခဲ့ကြပါတယ်။`
+- S2-7: the break `ပညာရှင် | C.O. Blagden က` separates the title from the name. It could be `၁၉၁၁ ကစပြီး | ပညာရှင် C.O. Blagden က ဒါကို သုံးပြီး`, but check the width.
+
+**Counts:** 34 lines: 34 ✅, 0 ⚠️, 0 ❌. The Shorts' Burmese is cleared for production.
