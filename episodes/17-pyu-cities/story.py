@@ -1062,7 +1062,8 @@ STILLS = {
         {"layout": "cover", "title": "Before *Angkor*…", "line": "The ancient cities history almost forgot."},
         {"layout": "map", "title": "Three cities, one *dry plain*", "size": 76,
          "map": {"focus": [92.8, 17.6, 98.6, 23.6], "labels": False, "rivers": ["Irrawaddy"], "river_color": WATER,
-                 "areas": [dict(DRY, label=None)], "markers": pyu_dots(names=True)},
+                 "areas": [dict(DRY, center=[95.5, 20.62], r_km=228, label=None)],   # stills: wide enough to hold all three
+                 "markers": [mk(p, nm) for p, nm in zip(PYU3, ["Halin", "Beikthano", "Sri Ksetra"])]},   # no "at": full opacity in a still
          "caption": "Halin, Beikthano, Sri Ksetra: between India, China and Thailand. Myanmar's first World Heritage site (2014).",
          "evidence": "ESTABLISHED", "source": "UNESCO 2014 · Map: RBS · borders and rivers: Natural Earth"},
         {"layout": "fact", "photo": ART + "network_card.svg", "fit": True, "photo_h": 760,

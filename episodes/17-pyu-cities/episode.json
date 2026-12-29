@@ -6469,10 +6469,10 @@
      "areas": [
       {
        "center": [
-        95.45,
-        21.0
+        95.5,
+        20.62
        ],
-       "r_km": 170,
+       "r_km": 228,
        "color": "#D9B26F",
        "label": null
       }
@@ -6482,22 +6482,19 @@
        "lon": 95.8,
        "lat": 22.47,
        "name": "Halin",
-       "color": "#E3B04B",
-       "at": 0
+       "color": "#E3B04B"
       },
       {
        "lon": 95.38,
        "lat": 20.0,
        "name": "Beikthano",
-       "color": "#E3B04B",
-       "at": 0
+       "color": "#E3B04B"
       },
       {
        "lon": 95.29,
        "lat": 18.8,
        "name": "Sri Ksetra",
-       "color": "#E3B04B",
-       "at": 0
+       "color": "#E3B04B"
       }
      ]
     },
