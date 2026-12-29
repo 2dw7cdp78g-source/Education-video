@@ -4,7 +4,7 @@ Storytelling agent (`rbs-storytelling`) · 29 Dec 2026 · inputs: `RESEARCH.md`,
 FAIL with 30 fixes; FACTCHECK overrides RESEARCH), `docs/BLUEPRINT.md`, `docs/BRAND.md`, `docs/FORMAT.md`,
 `docs/ENGINE.md`, `analytics/LEARNINGS.md`, `GLOSSARY.md`, `research/shorts-ideas/FORMULA.md`. House style: episode 16.
 
-**Status: Script-stage fixes applied; awaiting owner approval and re-check of changed lines.** The script-stage
+**Status: Owner approved 29 Dec 2026. Script-stage fact-check PASS (re-check applied).** The script-stage
 fact-check (FACTCHECK.md, "Script stage") found 0 errors and 11 hedging or wording issues. Fixes S1–S11 and the scene 2
 tag change are in, word for word; S12 is a noted default only (see "Script-stage fixes applied"). `lines.py` matches this file
 line for line (113 documentary entries and 34 Short entries; both files are generated from one source and
