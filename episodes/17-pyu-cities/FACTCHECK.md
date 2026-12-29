@@ -460,3 +460,156 @@ is still required before production.
 - Met essay, Mon-Dvāravatī: https://www.metmuseum.org/en/essays/the-mon-dvaravati-tradition-of-early-north-central-thailand
 - Pyu coin symbolism (*Malaysian Journal of History*): https://ejournal.usm.my/mjha/article/view/6018
 - Wikipedia (raw, for sources only): *Irrawaddy River*, *Funan*, *Bawbawgyi Pagoda*, *Myazedi inscription*, *Pyu city-states*, *Anawrahta*
+
+---
+
+# Script stage: `SCRIPT-DRAFT.md` and `lines.py` (second pass)
+
+Fact-checking agent · 29 Dec 2026 · input: `SCRIPT-DRAFT.md` and `lines.py` (both 29 Dec 2026, 09:11).
+
+## Verdict: **FAIL** (script stage). 12 one-line fixes; **PASS once fixes S1–S11 are applied word for word** (S12 only if the video goes out after mid-April 2027)
+
+**156 text units checked:**
+- 113 documentary lines;
+- 34 Short lines;
+- 8 carousel slides;
+- the FB post.
+
+Results: **145 ✅, 11 ⚠️, 0 ❌.** On-screen chips, source lines, the 16 owner-crop captions and the Commons list were checked too.
+
+**Why FAIL.** Five ⚠️ claims are in the narration with no hedge: scenes 85 and 89, Short 1 line 2, Short 2 line 8 and Short 3 line 6. Scene 25 also makes a present-day claim with no dated source (fix 30). After the fixes, re-check only the changed lines.
+
+**Mechanical checks: all pass.**
+- `lines.py` matches the draft for all 147 entries, English and Burmese.
+- The Burmese has no brackets, dashes or English parentheticals. First person is ကျွန်တော် / ကျွန်တော်တို့ only.
+- The ။ count equals the English sentence count on every line. (The two apparent misses, Short 2 lines 7–8, are the initials "C.O." and "G.H.")
+- The widest phrase is 1,936 px.
+- **Burmese meaning:** numbers, dates and certainty match the English on every line, and no facts are added. There are two accepted narrowings:
+  - scene 2: "brick towers" is rendered as အုတ်စေတီကြီးတွေ, which is true of the pictured stupas;
+  - scene 25: ဆားချက် is the ordinary word for salt-making; the line is replaced anyway by S1.
+- **Owner's rule:** no "Pyu kingdom / empire / capital / king" appears anywhere.
+  - "Kingdom", "empire" and "king" are used only for Nanzhao, the Tang, Angkor and Bagan, plus scene 14's denial and UNESCO's plural.
+  - One slip goes the other way: Short 1 line 2 credits the mission to all the city-states (S8).
+- **Reveal attribution (scene 72, Short 3 line 9, carousel 4): ✅ exact.**
+  - The source's words are "the largest Southeast Asian city before Angkor times" (Stargardt et al., *Antiquity* Project Gallery, 2015, as cited by W-SK).
+  - The 2015 seasons were "led by Janice Stargardt" (W-SK; the Cambridge project page calls her "Director").
+  - The spoken "the Cambridge archaeologist who led the excavations" and the on-screen "J. Stargardt et al." agree, and scene 73's limit follows.
+- **Hooks:** every hook is paid off, and every payoff is true:
+  - scene 1 → scene 74;
+  - scene 7 → scenes 70–72;
+  - scene 8 → scenes 92–94;
+  - the Shorts → S1 line 2, S2 line 7, S3 line 9.
+- **Accessibility:**
+  - Every hook gives the global frame first, except scene 1 (the owner's wording; Myanmar is explained at 0:58).
+  - No governing bodies are named, so no first-mention line is out of date.
+  - Suffering is not sensationalised.
+  - Optional: "Theravada" (scene 61) and "Sanskrit" (scene 77) are not explained.
+
+### Flagged lines
+
+| # | Line (scene) | Claim | Verdict | Independent source | Suggested fix |
+|---|---|---|---|---|---|
+| SC1 | 25 | Salt "is still made" at Halin, per a French mission report | ⚠️ | No dated source:<br>- The French Ministry of Culture's Halin page (MAFM digs, 2017–2020) does not mention salt (search).<br>- MAFM papers treat the age of salt production as an open question.<br>- Myanmar university papers (MERAL) say villagers make salt, with no date.<br><br>What does hold: hot springs (W-HL) and salt as a source of wealth (Hudson 2005). Halin is in Sagaing Region, so avoid present-tense claims there. | **S1** (and S2, which follows from it) |
+| SC2 | 26 (on screen) | "94 new dates (12 before)" | Narration ✅; "(12 before)" ⚠️ | French Ministry page: 2017–2020, five areas, "more than 4,000 years" (search). Pryce 2024: 94 dates. "12 before" appears only in a search summary. | **S2**; drop "(12 before)" |
+| SC3 | 85 | "The embassy came through Nanzhao" | ⚠️ unhedged | Moore p. 8 (re-read) says only that Nanzhao "initiated communications with the Pyu" and sent its own embassies in 800, 802 and 807. Two searches found no independent text for the route. | **S3**: "Chinese records say", as Short 1 line 4 already does |
+| SC4 | 89 | Nanzhao was "a go-between" | ⚠️ unhedged | As SC3. "Go-between" is our interpretation. | **S4**. "Had long been a threat" also corrects scene 88's hint that the raids began only in 832. |
+| SC5 | 96 | "One leading historian finds no firm sign that any Pyu city was violently overthrown" | ⚠️ (attribution unconfirmed) | The sentence is Wikipedia's own. W-PYU cites it to Cooler 2002; W-Pagan cites Aung-Thwin 2005 pp. 36–37, possibly only for the next sentence. Aung-Thwin's text could not be reached (OAPEN refused). Moore p. 10 (re-read) gives a citable alternative: "later building and donation at Halin and Sriksetra demonstrate continued occupation of both cities". | **S5** |
+| SC6 | 105 | "By the thirteenth century, the Pyu had merged into the Burmese-speaking population" | ⚠️ hedged ("historians say"), so not blocking | Two historians, both via Wikipedia (neither book opened):<br>- Myint-U 2006 pp. 51–52 (W-PYU): "assumed the Burman ethnicity";<br>- Lieberman 2003 pp. 114–115 (W-Pagan): "came to identify themselves as Burmans by the early 13th century".<br><br>Moore fn 1 records a possible Pyu inscription of 1287–98. | **S6** (recommended: "largely") |
+| SC7 | FB post | "By the 13th century they had merged into the kingdom of Bagan" | ⚠️ | Misstates SC6: the Pyu lands were in Bagan's kingdom from the 11th century (T07). The 13th-century claim is about identity, and the post does not attribute it. | **S11** |
+| SC8 | Carousel 8 | "They became part of Bagan's story" | ✅ (OPINION) | T07, T11 | — |
+| SC9 | 101 | A 1102 inscription names Pyu (Tircul) dancers | Narration ✅; on-screen "Mranma" ⚠️ | Moore p. 7 (re-read): "the 1102 AD palace inscription of Kyanzittha, where Tircul, Bamar and Mon dancing is described (Blagden and Duroiselle 1921)". Blagden 1923 gives "ca. 1102"; a Kyoto paper gives 1101 (search). The inscription is in Old Mon, so "Mranma" (the Old Burmese form) is not its word. | **S7** (on screen only). Optional: "around 1102". |
+| SC10 | 67 | Bagan "rose in the eleventh century" | ✅ | Anawrahta, 1044 (T07); W-Pagan: the Pagan Empire was founded in the mid-11th century. Scene 97 covers the earlier settlement. | — |
+| SC11 | 2 | "Taller than a ten-storey building" | ✅ (our arithmetic) | Bawbawgyi is "almost 47 m" and Payama 42 m (Irrawaddy 2018); W-BBG gives 46.63 m. Ten storeys at 3–3.5 m each is about 30–35 m. | Change the tag to ESTIMATE; the line stays |
+| SC12 | Short 2, line 5 | "Scholars could read its Burmese and its Pali. The Pyu text was a mystery." | ✅ | Blagden, *JRAS* 1911: "the hitherto undeciphered fourth text", worked out by comparing it with "the corresponding Pāli, Burmese and Talaing versions" (search); W-MYZ | — |
+| SC13 | Short 2, line 8 | The voice says tå, hni, ho as "tah, nee, hoe" | ⚠️ | The written forms are ✅ (Luce 1985 via W-PYUL), but Miyake reconstructs them differently. No source gives their sounds, and "nee" drops the h of *hni*. | **S9** (show the forms on screen only) |
+| SC14 | Short 3, line 6 | "Temples" inside the walls | ⚠️ | Inside the walls, confirmed:<br>- the palace (Phase 2 map; Moore);<br>- the Khin Ba stupa, "inside the ramparts" (W-SK);<br>- a Chinese report of "more than a hundred Buddhist assembly halls" (Moore p. 8, Wheatley);<br>- fields (Moore p. 3).<br><br>Whether the Bebe and Lemyethna temples stand inside could not be confirmed. | **S10** (English only; ဘုရားတွေ already fits) |
+| SC15 | Short 1, line 2 | "They came from the Pyu city-states" | ⚠️ | One ruler sent the mission: Becker, "sent by the Pyu king"; Galloway p. 70, "tribute missions". | **S8** |
+| SC16 | 108 | "It is now the year 1388" | ✅ until Myanmar New Year, mid-April 2027 | Myanmar state media; Myanmar Embassy, New Delhi (§1) | **S12** only if published after that |
+
+### Everything else ✅ (grouped)
+
+| # | Lines | Claims | Independent source | Fix |
+|---|---|---|---|---|
+| G1 | 10–21 | Locator; the Irrawaddy runs to the Andaman Sea; dry zone; "about 2,000 years ago"; network of city-states; UNESCO 2014, Myanmar's first site, plural "Pyu Kingdoms", 200 BCE–900 CE; walled cities working by the early centuries CE; Óc Eo by the 1st–2nd c.; "earliest, not the only"; Angkor 802 (conventional) | §1; fixes 3, 4, 9, 14; UNESCO (search); Hudson 2018; Manguin and Yamagata; NLA | — |
+| G2 | 27–37 | Halin over about 4,000 years; standing stones (attributed); Beikthano "Vishnu City", among the oldest excavated, dated 1st–4th c. (Moore p. 11), plan like Nagarjunakonda's; Sri Ksetra the largest of the three; "Field of Glory"; round circuit, curved gates; stupas outside the walls; 46 m and about 1,500 years old "by most estimates" | French Ministry page (search); Pryce 2024; Moore; Aung Thaw; Irrawaddy 2018 | — |
+| G3 | 40–53 | Water works; the four Cambridge phases (attributed); working canals and tanks (UNESCO 2014); iron, beads, rising-sun coins; who first made the coins is debated; finger-marked bricks and the Moore quote (exact, re-read); *Man Shu* on dress (exact, Moore p. 8); cremation; HMA 53 = 464 urns; the 1911 urns and Hari Vikrama | As in rows L01–L12, S09, S15, S16 | — |
+| G4 | 55–66 | Buddhism by about the 4th c.; Indic religion before the 5th c.; UNESCO's "first permanent foothold in Southeast Asia" (exact, search of the list page); Vishnu; Khin Ba 1926–27, the reliquary and gold leaves; Pali; the leaves' date debated, among the oldest Pali texts; the Maunggun plates in the British Library; "absolutely no taking of life" (*Man Shu*, exact, Moore p. 8); walls 2–5 m thick; Sri Ksetra's shrines and stupas as forerunners of Bagan's (attributed) | As in rows R01–R10, A06 | — |
+| G5 | 70–84, 86–88 | 15–19 km²; more than ten times the walled city of Bagan; the reveal; no full ranking exists; the hook payoff; the trade route; India; Brahmi; the Galloway quote (exact, re-read); first Chinese mention in the late 4th c. (Galloway p. 70); Xuanzang and Yijing; early 802; a royal envoy; 35 musicians; 12 Buddhist songs in an Indian language; arched harps; the 802 coincidence; the raid 30 years later | Fixes 2, 6–8, 10; Becker; Moore; Galloway | — |
+| G6 | 90–95, 97–100, 102–104, 107, 109–110 | The 832 raid and 3,000+ captives; which city is debated; the c. 863 writer, the quote, "not for the Pyu world"; Halin lived in long after; Otein Taung 650–830; the debate over when Burmese speakers arrived; Anawrahta 1044; Bagan reused Pyu farms and legends (attributed); the Myazedi, 1113, four languages, Kyansittha; found in the 1880s, the key to Pyu, still partly understood; 638, credited to the Pyu; "in our view"; "often" | Fixes 1, 5, 12; rows T01–T12, L14 | — |
+| G7 | The Shorts' other lines; carousel 1–7; captions | The Shorts' lines as the documentary lines they reuse. S1 lines 7–8 follow Moore p. 8 ("Pyu or Mon performers", Luce). All 16 owner crops carry the §4a captions word for word; Thiha the Traveller's credit and watermark are kept; the Cambridge maps are redrawn and credited. No human remains are shown. "Stone bas-relief of stupa.jpg" is from the Khin Ba mound (W-SK caption). | As above | Carry-over items, not script blockers:<br>- re-read the Commons licences (HTTP 429 at the research stage);<br>- owner credits and permissions (§6.2);<br>- keep "probably from Sri Ksetra" on the Sailko bronze. |
+
+### Exact replacement lines
+
+Phrase widths were measured with PIL at 125 px, using `pipeline/fonts/NotoSansMyanmar-Bold.ttf`, with Latin runs measured at full Inter Bold width. **Every phrase is 2,000 px or less (widest 1,665 px).** The ။ count matches the English sentence count in every replacement.
+
+**S1. Scene 25** (ATTRIBUTED; on-screen source line "Hudson 2005"; drop the French-report source line and its date)
+- EN: Halin lies beside salty hot springs, and archaeologists think salt helped make it rich.
+- MY: `ဟန်လင်းဟာ | ဆားငန်တဲ့ | ရေပူစမ်းတွေ အနီးမှာ | တည်ရှိပြီး | ဆားက ဟန်လင်းကို | ချမ်းသာအောင် | ကူညီခဲ့တယ်လို့ | ရှေးဟောင်းသုတေသီတွေက | ယူဆကြပါတယ်။` (max 1,466 px)
+
+**S2. Scene 26** (on screen: "94 new dates", with no "(12 before)")
+- EN: Between 2017 and 2020, a French archaeological team excavated at Halin and added ninety-four new radiocarbon dates.
+- say: Between twenty seventeen and twenty twenty, a French archaeological team excavated at Halin and added ninety-four new radiocarbon dates.
+- MY: `၂၀၁၇ ကနေ ၂၀၂၀ အတွင်း | ပြင်သစ် ရှေးဟောင်းသုတေသန | အဖွဲ့ တစ်ဖွဲ့က | ဟန်လင်းမှာ | တူးဖော်ပြီး | ရေဒီယိုကာဗွန် ရက်စွဲ အသစ် | ၉၄ ခုကို | ထပ်ဖြည့်ခဲ့ပါတယ်။` (max 1,650 px)
+
+**S3. Scene 85**
+- EN: Chang'an lay more than two thousand kilometres away, in a straight line. Chinese records say the embassy came through Nanzhao, a powerful kingdom based in what is now Yunnan, in south-west China.
+- MY: `Chang'an ဟာ | မျဉ်းဖြောင့် တိုင်းရင် | ကီလိုမီတာ | နှစ်ထောင်ကျော် | ဝေးပါတယ်။ | ဒီ သံတမန်အဖွဲ့ဟာ | တရုတ် အနောက်တောင်ပိုင်း၊ | ယနေ့ ယူနန် ဖြစ်နေတဲ့ | နေရာကို အခြေစိုက်တဲ့ | အင်အားကြီး နိုင်ငံ | Nanzhao ကို ဖြတ်ပြီး | လာခဲ့တယ်လို့ | တရုတ် မှတ်တမ်းတွေက | ဆိုပါတယ်။` (max 1,470 px)
+
+**S4. Scene 89** (ATTRIBUTED)
+- EN: Nanzhao had long been a threat. Chinese records say its raids into Pyu lands began in the 750s or 760s.
+- say: Nanzhao had long been a threat. Chinese records say its raids into Pyu lands began in the seven fifties or seven sixties.
+- MY: `Nanzhao ဟာ | ကြာမြင့်စွာကတည်းက | ခြိမ်းခြောက်မှု တစ်ခု | ဖြစ်ခဲ့ပါတယ်။ | သူတို့ရဲ့ | ပျူ မြေတွေထဲ | စီးနင်းတိုက်ခိုက်မှုတွေဟာ | ၇၅၀ ပြည့်လွန် ဒါမှမဟုတ် | ၇၆၀ ပြည့်လွန်နှစ်တွေမှာ | စတင်ခဲ့တယ်လို့ | တရုတ် မှတ်တမ်းတွေက | ဆိုပါတယ်။` (max 1,372 px)
+
+**S5. Scene 96** (ATTRIBUTED; on-screen source line "Elizabeth Moore, 2004")
+- EN: One archaeologist notes that later buildings and donations show people still lived at Sri Ksetra too.
+- MY: `နောက်ပိုင်း အဆောက်အအုံတွေနဲ့ | အလှူတွေက | သရေခေတ္တရာမှာလည်း | လူတွေ ဆက်နေထိုင်ခဲ့တာကို | ပြသတယ်လို့ | ရှေးဟောင်းသုတေသီ | တစ်ဦးက | ဆိုပါတယ်။` (max 1,665 px)
+
+**S6. Scene 105** (recommended; ATTRIBUTED)
+- EN: Historians say that by the thirteenth century, the Pyu had largely merged into the Burmese-speaking population.
+- MY: `၁၃ ရာစု ရောက်တဲ့အခါ | ပျူတွေဟာ | မြန်မာစကား ပြောတဲ့ | လူထုထဲ | အများအားဖြင့် | ပေါင်းစည်း သွားခဲ့ပြီလို့ | သမိုင်းပညာရှင်တွေက | ဆိုပါတယ်။` (max 1,233 px)
+
+**S7. Scene 101, on screen only** (narration unchanged): replace the note about "Mranma" with "The same inscription also mentions Burmese and Mon dancing." Source line: Kyanzittha's palace inscription, c. 1102 (Blagden & Duroiselle 1921, via Moore 2004).
+
+**S8. Short 1, line 2**
+- EN: They came from a Pyu city-state in what is now Myanmar, in Southeast Asia, between India and China.
+- MY: `သူတို့ဟာ | အိန္ဒိယနဲ့ တရုတ်ကြား၊ | အရှေ့တောင်အာရှက | ယနေ့ မြန်မာနိုင်ငံ | ဖြစ်နေတဲ့ နေရာက | ပျူ မြို့ပြနိုင်ငံ တစ်ခုကနေ | လာခဲ့ကြတာပါ။` (max 1,443 px)
+
+**S9. Short 2, line 8** (on screen: **tå · hni · ho**, "as reconstructed by G.H. Luce"; nothing spoken in Pyu)
+- EN: Scholars have since rebuilt some Pyu words. G.H. Luce reconstructed the numbers one, two and three, shown here.
+- say: Scholars have since rebuilt some Pyu words. G. H. Luce reconstructed the numbers one, two and three, shown here.
+- MY: `အဲဒီကစပြီး | ပညာရှင်တွေဟာ | ပျူ စကားလုံး တချို့ကို | ပြန်လည် | ဖော်ထုတ်ခဲ့ကြပါတယ်။ | G.H. Luce က | တစ်၊ နှစ်၊ သုံး ဆိုတဲ့ | ဂဏန်းတွေကို | ပြန်လည် ဖော်ထုတ်ခဲ့ပြီး | ဒီမှာ ပြထားပါတယ်။` (max 1,264 px)
+- Drop the pronunciation row for tå, hni, ho; nothing needs to go into `channel.json`.
+
+**S10. Short 3, line 6**
+- EN: Inside were a palace, Buddhist monuments, water tanks, canals and rice fields.
+- MY (unchanged): `မြို့ရိုးအတွင်းမှာ | နန်းတော်၊ ဘုရားတွေ၊ | ရေကန်တွေ၊ | တူးမြောင်းတွေနဲ့ | စပါးခင်းတွေ | ရှိခဲ့ပါတယ်။` (max 1,108 px)
+
+**S11. FB post, fourth sentence**
+- EN: By the 13th century, historians say, they had largely merged into the Burmese-speaking population of Bagan's kingdom, and yet Myanmar still counts its years with a calendar scholars credit to them.
+
+**S12. Scene 108, only if published on or after Myanmar New Year (Thingyan), mid-April 2027**
+- EN: By that count, it is now the year 1389.
+- say: By that count, it is now the year thirteen eighty-nine.
+- MY: `အဲဒီ ရေတွက်ပုံအရ | အခု | မြန်မာ သက္ကရာဇ် | ၁၃၈၉ | ဖြစ်ပါတယ်။` (max 987 px)
+- On screen: "ME 1389".
+
+### Script-stage counts
+
+| | ✅ | ⚠️ | ❌ | Units |
+|---|---|---|---|---|
+| Documentary (113 lines) | 106 | 7 (narration: 25, 85, 89, 96, 105; on screen only: 26, 101) | 0 | 113 |
+| Shorts (34 lines) | 31 | 3 (S1 line 2, S2 line 8, S3 line 6) | 0 | 34 |
+| Carousel (8) and FB post (1) | 8 | 1 (FB post) | 0 | 9 |
+| **Total** | **145** | **11** | **0** | **156** |
+
+**FAIL** until S1–S5 and S8–S10 are applied (they are unhedged or undated in the narration). S6, S7 and S11 are strongly recommended. S12 depends on the publication date. Once these lines are applied, the script is cleared for production: re-check only the changed lines.
+
+#### Sources added at this stage
+- French Ministry of Culture, "Myanmar/Burma – 4,000 years ago" (Halin, MAFM 2017–2020; via search): https://archeologie.culture.gouv.fr/en/halin
+- Pryce et al. 2024 (abstracts): https://researchonline.jcu.edu.au/82072/ · https://discovery.ucl.ac.uk/id/eprint/10187330
+- MERAL (Myanmar university papers on Halin; via search): https://meral.edu.mm/record/391/files/Typological%20Investigation%20of%20Neolithic%20Evidences%20from%20Halin.pdf
+- Blagden 1911, "A preliminary study of the fourth text of the Myazedi inscriptions", *JRAS* (via search): https://resolve.cambridge.org/core/journals/journal-of-the-royal-asiatic-society/article/x-a-preliminary-study-of-the-fourth-text-of-the-myazedi-inscriptions/36C23BEC9BA759F7F9275714A821D2D8
+- Kyoto University paper on the palace inscription and the earliest ethnic names (via search): https://repository.kulib.kyoto-u.ac.jp/dspace/bitstream/2433/173908/1/rob010_0001.pdf
+- Moore 2004 pp. 7–10 and Galloway 2010 pp. 70–71 (local text, re-read)
+- Wikipedia raw text (used only to find sources): *Pyu city-states*, *Pagan Kingdom*, *Early Pagan Kingdom*, *Sri Ksetra kingdom*, *Hanlin, Burma*
+- Refused or unreachable at this stage: library.oapen.org (Aung-Thwin 2005); archeologie.culture.gouv.fr (DNS); zh.wikisource.org

@@ -883,6 +883,23 @@ Fact-checking agent, first pass, 29 Dec 2026. Full table and fixes in `FACTCHECK
 | H03 Halin 1960s dates | figure | Moore p. 13 (NZ894–898) | ✅ |
 | Owner photos (19 files) | location | Viewed; marker text read | 4 confirmed (marker, Bawbawgyi, Cambridge maps, Oeintaung display subject); 4 probable; 10 unknown; plus the collage parent. No human remains |
 
+**Script stage (second pass, 29 Dec 2026).** `SCRIPT-DRAFT.md` and `lines.py`. **Verdict: FAIL until fixes S1–S5 and S8–S10 in
+`FACTCHECK.md` are applied: 145 ✅, 11 ⚠️, 0 ❌ out of 156 lines.**
+
+| Item | Type (name / date / figure / location / quote) | Verified against | Result |
+|---|---|---|---|
+| Scene 25: Halin salt "still made" | location / date | French Ministry of Culture Halin page (no mention of salt); MERAL papers (undated) | ⚠️ no dated source; S1 |
+| Scene 26: 2017–2020 digs, 94 dates | date / figure | French Ministry page; Pryce 2024 | ✅; "(12 before)" ⚠️, drop it |
+| Scenes 85 and 89: the route through Nanzhao; "go-between" | location | Moore p. 8 only | ⚠️ hedge it (S3); drop "go-between" (S4) |
+| Scene 96: the "violent overthrow" line attributed to one historian | quote | W-PYU cites Cooler; W-Pagan cites Aung-Thwin; the book was not reachable | ⚠️ use Moore p. 10 instead (S5) |
+| Scene 105 / FB post: merged by the 13th century | date | Myint-U 2006 and Lieberman 2003 (both via Wikipedia) | ⚠️ hedged; add "largely" (S6, S11) |
+| Scene 101: 1102 inscription, Tircul dancers | date / quote | Moore p. 7; Blagden 1923 (c. 1102) | ✅; on-screen "Mranma" ⚠️ (S7) |
+| Scene 72: reveal attribution | quote | Stargardt et al. 2015 (via W-SK); excavations "led by Janice Stargardt" | ✅ exact |
+| Short 2, line 5: Burmese and Pali readable, Pyu not | name | Blagden 1911, *JRAS* | ✅ |
+| Short 2, line 8: spoken tå, hni, ho | quote | No source for the sounds | ⚠️ on screen only (S9) |
+| Short 3, line 6: temples inside the walls | location | W-SK (Khin Ba inside the ramparts); Moore p. 8 | ⚠️ "Buddhist monuments" (S10) |
+| Scene 108: ME 1388 | date | §1 | ✅ until mid-April 2027 (S12) |
+
 ## Claims most likely to be used (handoff to the Fact-checking agent)
 
 Priority order. "Open" = what to check.
