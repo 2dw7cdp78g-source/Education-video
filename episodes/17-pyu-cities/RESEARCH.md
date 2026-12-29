@@ -856,11 +856,32 @@ Stone Jars" (S16, L10).
 
 ## 5. Fact-check log
 
-*(left for the Fact-checking agent; see `FACTCHECK.md`)*
+Fact-checking agent, first pass, 29 Dec 2026. Full table and fixes in `FACTCHECK.md`. **Verdict: FAIL (research stage):
+86 ✅, 41 ⚠️, 5 ❌ out of 132 rows.**
 
 | Item | Type (name / date / figure / location / quote) | Verified against | Result |
 |---|---|---|---|
-| | | | |
+| A03 UNESCO inscription, 22 Jun 2014, Doha, 38 COM 8B.28, criteria ii–iv; first Myanmar WH site | date / name | UNESCO news 1158 and decision 6114 (search); Inquirer (AFP); Irrawaddy | ✅ |
+| A02 / A05 / A06 UNESCO wording ("Pyu Kingdoms … 200 BC and AD 900"; "first historically-documented Buddhist urban civilization") | quote | UNESCO list page en/es/ja (search) | ✅ attributed; use UNESCO's plural "Kingdoms" |
+| A07 "190 BCE" | date | Hudson's calibrated ranges (190 BCE–260 CE) via Stargardt 2016 notes | ✅ attributed; it is the lower end of a range |
+| S02 Sri Ksetra area | figure | Moore table (1,477 ha); Cambridge / *Antiquity* (1,857 ha); 1,847 ha not found | ✅ "about 15–19 km²"; drop 1,847 |
+| S03 "largest SE Asian city before Angkor" | quote | Cambridge-authored paper (search) | ✅ attributed only |
+| X02 walled cities working by the early centuries CE | date | Hudson 2018 abstract | ✅ |
+| C06 / C07 802 embassy: 35 musicians, 12 Buddhist songs | figure / date | Becker (JSTOR copy); JAMIS 1987 (Twitchett & Christie) | ✅; "New Year's Day" = Chinese New Year ⚠️; envoy's name unconfirmed ⚠️ |
+| T01 832 raid, "over three thousand", "Such is the end of their people" | quote / figure | Moore p. 9 (full Luce quote); *Man Shu* Chinese text (search) | Record ✅; refers to the captives' descendants, written c. 863. Cold open and Reveal 3 framing ❌ |
+| T03 Halin "until c. 870" | date | Moore p. 13: NZ898 cal. 420–870 AD; Pryce 2024 | ⚠️ over-precise; say "long after the raid" |
+| T09 Myazedi 1113, four languages; MoW 2015 | date / name | Coedès p. 158 (via W-MYZ); Irrawaddy Oct 2015; UNESCO MoW nomination | ✅ (ME 474 = 1112/13) |
+| L14 epoch 22 Mar 638; ME 1388 | date | W-Burmese calendar; Frasch 2024; Myanmar state media, Apr 2026 | ✅; 1388 until mid-April 2027 |
+| T05 Otein Taung 650–830 | date | Hudson et al. 2001 abstract | ✅ |
+| T07 Anawrahta 1044 | date | Inscriptionally verified accession (W-Anawrahta); channel episode 8 | ✅ |
+| X03 Óc Eo bone date 78–234 cal CE | date / location | Changmai et al. 2022; Lipson et al. 2018: the bone is from Angkor Borei, Cambodia | ❌ wrong site; Funan's Chinese records begin mid-3rd c. ⚠️ |
+| X01 Angkor 802 | date | National Library of Australia; W-KE | ✅ conventional |
+| Reveal 2 "more than 3,000 km" to Chang'an | figure | Great-circle distance Pyay–Xi'an ≈ 2,190 km | ❌ say "more than 2,000 km" |
+| First mention: Irrawaddy "to the Bay of Bengal" | location | W-Irrawaddy River: empties into the Andaman Sea | ❌ |
+| R05 Maunggun plates | date / location | BL catalogue Or 5340 A: 5th–6th c.; *Epigraphia Indica* vol. 5 | ⚠️ "5th–6th century"; no script name |
+| S17 Bawbawgyi ~46 m; Payama 42 m | figure | Irrawaddy travel 2018 ("almost 47 m"; 42 m) | ✅ |
+| H03 Halin 1960s dates | figure | Moore p. 13 (NZ894–898) | ✅ |
+| Owner photos (19 files) | location | Viewed; marker text read | 4 confirmed (marker, Bawbawgyi, Cambridge maps, Oeintaung display subject); 4 probable; 10 unknown; plus the collage parent. No human remains |
 
 ## Claims most likely to be used (handoff to the Fact-checking agent)
 
