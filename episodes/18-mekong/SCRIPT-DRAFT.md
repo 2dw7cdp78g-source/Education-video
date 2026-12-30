@@ -5,7 +5,7 @@ Storytelling agent (`rbs-storytelling`) · 30 Dec 2026 · inputs: `BRIEF.md` (th
 `docs/BRAND.md`, `docs/FORMAT.md`, `docs/ENGINE.md`, `analytics/LEARNINGS.md`, `GLOSSARY.md`,
 `research/shorts-ideas/FORMULA.md`. House style: episode 17.
 
-**Status: Owner approved 30 Dec 2026; analytics changes (30 Dec) applied, changed lines awaiting re-check.** Defaults kept
+**Status: Owner approved 30 Dec 2026; analytics changes (30 Dec) applied, changed lines re-checked: PASS (re-check 2, 30 Dec 2026).** Defaults kept
 at approval: the Xayaburi comparison, the Thai fisher, four Burmese terms. Script-stage fact-check: PASS (fixes S1–S6
 applied and re-checked, 30 Dec 2026). The analytics changes are listed in "Analytics changes applied (30 Dec 2026)"; only
 those lines need the re-check. All 31 research-stage

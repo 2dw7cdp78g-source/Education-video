@@ -927,3 +927,46 @@ Sources added:
 - https://www.cnbc.com/2018/05/17/study-says-china-backed-dam-would-destroy-mekong.html
 
 All were reached via search summaries.
+
+---
+
+# Re-check 2 (30 Dec 2026)
+
+Fact-checking agent · input: the "Analytics changes applied (30 Dec 2026)" table in `SCRIPT-DRAFT.md`, plus `lines.py`.
+
+## Verdict: **PASS**
+
+- **Sync:** `lines.py` matches the draft for all 140 entries (108 documentary + 32 Short), compared by script.
+  - The ။ count equals the English sentence count on every line, and every line with digits has a `say` form (S2-2 has
+    "twenty nineteen").
+  - The new Burmese phrases measure 1,939 px or less.
+  - Old 106/107 are now 107/108, with the text unchanged.
+- **S2-1 and S2-2 ✅.**
+  - "A muddy river in Asia turned blue." carries no date. S2-2 then dates it: "That was the Mekong in late 2019." That matches P12
+    (NASA EO: first reported in northern Thailand in **November 2019**, then spread; VOA; RFA; NatGeo) and scene 54.
+  - It is consistent with the NASA pair (Landsat 8, 27 Jan 2015 vs 25 Jan 2020). The 2020 image shows the river still blue-green
+    after it turned in late 2019.
+  - **Condition:** if Short 2 shows the NASA pair, it must carry scene 54's caption with both dates, never "late 2019" as the
+    image date.
+  - S2-2's second sentence is the checked F25 wording (fix 26).
+  - The Burmese ("အဲဒါက ၂၀၁၉ နှောင်းပိုင်းက | မဲခေါင်မြစ်ပါ။" …) says the same and adds nothing.
+- **CTA (S1-11, S2-11, S3-10, new scene 106) ✅.**
+  - The English is the wording BLUEPRINT §5 and FORMAT §2.2 prescribe. It makes no factual claim.
+  - The Burmese "အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။" ("subscribe to get more unheard stories of Southeast
+    Asia") is a CTA only. It adds no fact, number or hedge change.
+  - The questions before it are unchanged. Scene 106 sits after the answer and the 60% line, so it does not interrupt any evidence.
+- **Scene 4, on screen ✅.** A graphic flow arrow over `tonlesap_stilts.png` illustrates K02 (the reversal), which scene 4 states.
+  The photo keeps its caption, and the arrow is plainly a graphic, not archival.
+- **Title and thumbnails ✅.**
+  - **"Who Controls the Mekong?"** is a question the film answers (scenes 7, 100, 104).
+  - **"WHO CONTROLS IT?"** works the same way.
+  - **"ONLY 4 SIGNED"** is F16, P03 and W02.
+  - **"UPSTREAM POWER"** is not misleading. It is true in both senses the film shows: hydropower, and the timing power of
+    upstream storage (Chapter 2, "China's Upstream Advantage"; C04, C06; scene 24, OPINION). It claims power, not control, and names
+    no country. Paired with the title, it hints at the part of the answer the film confirms (scene 100: "China holds the most
+    stored water"), while the film's full answer is "no single country".
+  - **Keep it that way:** no China flag or "CHINA" text on the thumbnail, and no "controls" or "turned off the tap" wording in the
+    upload text.
+
+**Counts:** 151 ✅ of 151 units (the new scene 106 is the only unit added). Cleared for production. The carry-overs listed in the
+script-stage check still apply.
