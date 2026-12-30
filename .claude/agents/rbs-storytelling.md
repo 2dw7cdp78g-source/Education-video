@@ -65,6 +65,10 @@ announces a topic or gives away the answer, rewrite it.
 - **Payoff:** answer the question you opened with.
 - **Ending:** one line to remember, then a question that invites comments. Take no side on contested issues unless
   the user asks; label the user's own views as opinion.
+- **Shorts CTA** (`docs/FORMAT.md` §2.2): after the question, one specific spoken line that also goes on the end
+  card as `short_cta`, e.g. "Subscribe for more untold stories from Southeast Asia." Not a generic "Full story on
+  RBS". Give it a Burmese line and count it inside the 75 s. Promise "part two" only when it is scripted and
+  scheduled.
 
 ## Lengths (the fixed package in `docs/FORMAT.md`)
 - YouTube documentary: 8–15 min, with chapters. Each chapter opens and closes its own small loop.

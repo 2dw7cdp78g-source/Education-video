@@ -212,7 +212,7 @@ the runtime.
 - **0–2 s:** the global hook, on screen and spoken.
 - **2–10 s:** the minimum context (where, who), with a map.
 - **Body:** the evidence beats, one new visual every 1–2 s (TikTok) or 2–3 s (Reels).
-- **Ending:** the reveal or a question, plus "full story on RBS".
+- **Ending:** the reveal or a question, then a specific spoken and on-screen CTA, e.g. "Subscribe for more untold stories from Southeast Asia" (see FORMAT.md §2.2; owner, 30 Dec 2026).
 
 ### Script format (`SCRIPT-DRAFT.md`)
 | # | Time | English narration | Burmese subtitle | On screen | Evidence label | Source (research row) |
@@ -318,7 +318,7 @@ places or events appears.
   5. The visuals note: which images are archival (with credits) and which are AI reconstructions.
   6. "Narration: AI voice." Byline. Series playlist link.
 - **Tags:** 10–15 real search phrases, from broad to specific. **Hashtags:** 3–5.
-- **Thumbnails:** 2–4 large words, one strong real image, readable at phone size, no shock imagery; a main version plus 2 variants for A/B testing.
+- **Thumbnails:** 1–3 large words where possible (4 at most; the owner's chosen text wins), one strong real image, readable at phone size, no shock imagery; a main version plus 2 variants for A/B testing.
 - **Playlists:** every video belongs to a series (e.g. "Myanmar's Overlooked History", "Peoples of Myanmar",
   "Myanmar and the World"). End screens point to the next video.
 - **Per-platform packaging:** see [FORMAT.md](FORMAT.md).

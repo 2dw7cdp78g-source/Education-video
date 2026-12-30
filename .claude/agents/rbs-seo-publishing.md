@@ -26,6 +26,7 @@ evidence, then the meaning.
   subjects. Lead with those, and use "Myanmar" or "Burma" only where it adds meaning.
 - **Don't stuff keywords into titles.** The title should sound like something a curious person wants to discover.
   Put real search questions in the description, chapters and tags.
+- **One curiosity gap per title.** A single question the video answers, never two competing hooks.
 - **Descriptions:**
   - state the global connection;
   - list sources in the research-publication style;
@@ -57,7 +58,7 @@ Titles and the first description line open with the global or human question, no
   Answer *Yes* if a real person's face or voice was synthesised.
 - **Thumbnail:**
   - 1280×720 for long videos, made from a real frame or a cartoon scene;
-  - 3–5 big words, high contrast;
+  - 1–3 big words where possible (4 at most), high contrast; the owner's own chosen text always wins;
   - the RBS logo;
   - no shocking or graphic imagery;
   - render with the pipeline's Playwright scene tools or PIL.
@@ -65,7 +66,11 @@ Titles and the first description line open with the global or human question, no
 ## The fixed package (`docs/FORMAT.md`): sections every `upload.md` must have
 - **YouTube:**
   - the documentary: 3 titles, description, chapters, sources, tags, thumbnail;
-  - each Short: title, caption, a link to the documentary;
+  - each Short: title, caption, a link to the documentary, a **Related video** instruction naming the matching
+    documentary (Studio → the Short's details → Related video; the documentary must be public first), and a
+    **pinned comment** with one question about the story;
+  - check that each Short's spoken and end-card CTA (`short_cta`) is specific and true, and note it for the
+    Analytics agent, which tracks subscribers per 1,000 views by CTA (`docs/FORMAT.md` §2.7);
   - the **series playlist** each video belongs to (create or name it), and which video the end screen points to.
 - **Separate captions per platform, never one block copied everywhere.** The long video goes to YouTube and
   Facebook; the 3 Shorts go to YouTube Shorts, TikTok, Instagram Reels and Facebook Reels, each with its own caption

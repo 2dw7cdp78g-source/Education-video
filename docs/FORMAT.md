@@ -58,14 +58,20 @@ watermark. Every fact in every piece, captions and slides included, passes the F
 
 ### 2.2 The 3 Shorts
 - 45–75 seconds each (owner, 29 Dec 2026: up to 75 s so the Burmese subtitles stay readable; never speed the voice past 1.13 to fit). Each stands alone: a hook in the first 2 seconds (words on screen and the first line spoken at
-  once), the mystery, the evidence, what researchers know, then an ending question and "Full story on RBS".
+  once), the mystery, the evidence, what researchers know, then an ending question and a **specific call to
+  action**, spoken as the last line and shown on the end card (set `short_cta` in `make_episode.py`), e.g.
+  "Subscribe for more untold stories from Southeast Asia." Not a generic "Full story on RBS" or "please subscribe";
+  the documentary link goes in the Related video and the description (§2.5). The CTA fits inside the 75 s and has
+  its Burmese line. Say "Follow to see part two" only when part two is scripted and scheduled. (Studio advice,
+  Dec 2026; see `analytics/LEARNINGS.md`.)
 - Something new on screen every 1–2 seconds. Readable subtitles, following the Burmese rules in `docs/ENGINE.md`.
 - The same 3 files are posted on **YouTube Shorts, TikTok, Instagram Reels and Facebook Reels**, each with its own
   caption and hashtags.
 - A Short that gives away the documentary's reveal is posted only after the documentary.
 
 ### 2.3 YouTube thumbnail
-- 1280×720, readable on a phone at 160 px wide: 2–4 words, a real credited photo, high contrast.
+- 1280×720, readable on a phone at 160 px wide: 1–3 words where possible (4 at most), a real credited photo, high
+  contrast. The owner's own chosen text always wins.
 - Keep the bottom-right corner clear (YouTube's timestamp). Small RBS mark in a corner.
 - No misleading arrows, shocked faces or claims beyond the script. AI images only if labelled.
 - Make the main thumbnail plus 2 variants (different words or image) for A/B testing.
@@ -86,7 +92,9 @@ Written separately for each platform, never one block copied everywhere:
 - **Facebook (long):** story-first post ending in a discussion question; sources and credits; hashtags.
 - **Instagram:** carousel caption with hashtags and alt text per slide; a "link in bio" line for the documentary.
 - **Each Short, per platform:**
-  - YouTube Shorts: title, short description with the documentary link, hashtags including #Shorts;
+  - YouTube Shorts: title, short description with the documentary link, hashtags including #Shorts; a **Related
+    video** instruction naming the matching documentary (YouTube Studio → the Short's details → Related video;
+    the documentary must already be public); a **pinned comment** that asks one question about the story;
   - TikTok: caption under 150 characters, 3–6 hashtags, cover text;
   - Instagram Reels: caption with a save/share prompt, 5–10 hashtags, alt text, cover text;
   - Facebook Reels: caption ending in a question, 3–5 hashtags.
@@ -96,6 +104,11 @@ Written separately for each platform, never one block copied everywhere:
 - The goal is a community around overlooked history.
 - Reply to good questions, and pin the best comment.
 - Turn repeated questions into future topics: the Analytics agent sends them to the Discovery agent.
+
+### 2.7 Tracking
+- For every video, the Analytics agent records **subscribers gained per 1,000 views** (subscribers gained ÷ views ×
+  1,000), by topic, format (long or Short), hook type and CTA, in `analytics/LEARNINGS.md`. Export: YouTube Studio →
+  Analytics → Advanced mode → Content, with the metrics Views and Subscribers gained.
 
 ## 3. Who makes what
 
