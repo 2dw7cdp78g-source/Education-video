@@ -643,3 +643,237 @@ Quotes:
   https://phys.org/news/2024-03-vietnam-farmers-struggle-fresh-drought.html
 
 **Read directly.** Commons API metadata for six files (section 4a). Episode 16's `FACTCHECK.md` (G01, L07).
+
+---
+
+# Script-stage check (30 Dec 2026)
+
+Fact-checking agent · 30 Dec 2026 · input: `SCRIPT-DRAFT.md` and `lines.py` (both 30 Dec 2026), checked against `RESEARCH.md`
+and the research-stage pass above.
+
+## Verdict: **FAIL** (script stage). **PASS once S1 and S2 are applied word for word.** S3 is strongly recommended; S4–S6 are small on-screen and label fixes
+
+**150 text units checked:**
+- 107 documentary lines;
+- 32 Short lines;
+- 9 carousel slides (8, plus the "before" version of slide 6);
+- the FB post;
+- the title and the three thumbnails (one unit).
+
+Results: **142 ✅, 4 ⚠️, 4 ❌.** On-screen chips, source lines, captions and the Commons list were checked too.
+
+**Why FAIL.**
+- **One fact has gone out of date, in four places (❌).** "China has built 11 large dams" (scene 22, Short 3 line 4, carousel 3,
+  FB post) was true in 2019. Since the Tuoba dam came into service in 2024, the count is **12**: Stimson's own July 2026 article on
+  the Lao–Myanmar deal says "19 Mekong mainstream dams — 12 of which are now fully operational"; ISEAS (2025/29) and Mongabay
+  (March 2026) also give 12. My research-stage row C02 and fix 13 are wrong on this point and are superseded by S1.
+- **Scene 83 overstates its source (⚠️).** The SCMP's words are "more political stunt than power plan, critics say": a comparison,
+  from critics the paper quotes. The draft has critics "in" the paper calling it "a political stunt" outright (S2).
+
+After the fixes, re-check only the changed lines.
+
+**Mechanical checks: all pass.**
+- `lines.py` matches the draft tables for all 139 entries (107 + 32): English, `say` form and Burmese (compared by script).
+- The ။ count equals the English sentence count on every line. Every line with digits has a `say` form.
+- The Burmese has no brackets or dashes, except the hyphen inside the sourced term မဲခေါင်-လန်ချန်း.
+- Scenes 73–74 match episode 15's scenes 52 and 93a and the BLUEPRINT current-government line, word for word.
+
+**Burmese spot-check (about 45 lines, including every number, hedge and quote).** Numbers, dates and certainty match the English.
+"About", "up to", "yet", "according to", "one study", "model estimates", "would" and "in our view" are all kept. No facts are added.
+One accepted narrowing:
+- scene 101 renders "what reaches them" as ရောက်လာတဲ့ ရေ ("the water that reaches them").
+
+  This is true, but narrower; ရောက်လာတဲ့ အရာတွေ is the exact sense if the owner prefers.
+
+**Hooks and the reveal.** Every tease is paid off, and every payoff is true:
+- scene 1 → scenes 100 and 104;
+- scene 4's sinking delta → scenes 63–64 (pumping, not dams);
+- scene 5 → scene 54;
+- scene 6 → scenes 86–88 and 102;
+- scene 7 → scene 100;
+- scene 8 → scenes 78–79. Myanmar's 3% is the smallest share on both the MRC and the EC figures, so "the country with the
+  smallest share" holds.
+
+The reveal sequence (scenes 76–84) is sound:
+- the date, the companies, "up to 2,790 MW", the 34 months, "not authorised" and the rules gap all match the sources;
+- "a total surprise" is Eyler's;
+- scene 84 matches Stimson's "the dam's largest impacts will be the trapping of sediment and the blocking of fish migration".
+
+Two exceptions: scene 83 (S2) and the "lower Mekong" wording of scene 78 (S3).
+
+**Balance rule.** Every causal line was checked:
+- scenes 4, 24–26, 33, 46–47, 54–64, 67, 72, 84, 92–98 and 100–104;
+- Short 1 line 9, and Short 2 lines 7–11.
+
+None makes dams the only cause. Rain is put first wherever the river commission put it first (46, 94–97; Short 1 line 9). Scene 4's
+montage ("giant dams store water … a delta is sinking") sets facts side by side without claiming a link, and scene 63 gives
+pumping as the cause of the sinking. Scenes 92–97 weight the evidence as the sources do: the river commission's finding is the
+main one, and the US-funded study's claim is DISPUTED. There is no false equivalence.
+
+**Accessibility and fairness.**
+- The first sentence has no Myanmar term. The global frame (UN-Water) comes in scene 11.
+- Every term and body is explained at first mention: basin, MRC, flood pulse, hydropower, run-of-river, delta, sediment,
+  dialogue partner, LMC, Stimson, IUCN, NPR, VOA, UN-Water and El Niño.
+- The governing-body line is current. Min Aung Hlaing was elected president on 3 Apr 2026 and sworn in on 10 Apr (Al Jazeera;
+  AA; Nation Thailand). No report found shows a change through late December 2026.
+- "Beforehand" holds: Human Rights Watch (16 Nov 2025: polls "would not be free, fair"), the UN Special Rapporteur (Oct 2025: "a
+  sham") and the High Commissioner (Türk) all spoke before the first poll on 28 Dec 2025.
+- All private people are anonymous. The companies are not named. There is no disaster imagery.
+
+### The 11 "Lines still open"
+
+| # | Line | Result |
+|---|---|---|
+| 1 | M01 "about 3%" (68; Short 3; carousel 6) | ✅ MRC 2005 (24,000 of 795,000 km²; MRC flood report and "about the Mekong" pages, archived) and Open Development Mekong ("Myanmar (3 percent)"). The EC basin table gives 27,581 km² (labelled 4%), so "about 3%" with "by the river commission's figures" is the right form. Short 3 and carousel 6 may stay unhedged. |
+| 2 | F32 "funded through a US government programme" (92) | ✅ Reuters/Thomson Reuters Foundation (Apr 2020): "funding from the U.S. State Department's Lower Mekong Initiative"; RFA: "US-Funded Study". The report (Basist & Williams, 10 Apr 2020) carries the Lower Mekong Initiative branding (ODM record). The programme's name on screen is wrong (S4). |
+| 3 | Fix 28, the current-government line (74) | ✅ See "Accessibility and fairness". Re-check if publication slips past a change of office. |
+| 4 | "Since the 1990s … 11 large dams" (22) | "Since the 1990s" ✅ (Manwan, the first, opened in the mid-1990s). **"11" ❌: it is now 12** (S1). |
+| 5 | "Laos has no coastline" (30) | ✅ Laos is the only landlocked country in Southeast Asia (CIA World Factbook; any atlas). |
+| 6 | "More than twice the capacity of Xayaburi" (77) | ✅ 2,790 ÷ 1,285 = **2.17**, so "more than twice" is right (the draft's "≈ 2.2" is a fair rounding). Both inputs are checked (M14; L05). The ESTIMATE · ESTABLISHED tag is right. |
+| 7 | SCMP "political stunt" (83) | ⚠️ It is the paper's standfirst, reporting critics: "A joint study for a 2,790MW hydropower project is more political stunt than power plan, critics say" (two search summaries; RESEARCH M15). It is critics quoted by the paper, not "critics in" it, and a comparison, not a label (S2). |
+| 8 | "Its authors said the dams made the drought worse" (92) | ✅ Now there is a verbatim source too. Basist, quoted by Reuters and RFA (Apr 2020): the dams "didn't directly cause the drought, but they compounded it." "Made … worse" is a faithful paraphrase. |
+| 9 | "Since 2020 … from two stations" (27) | ✅ C10: the agreement of 22 Oct 2020; Yunjinghong and Manan. |
+| 10 | NASA pair (54) | ✅ Landsat 8 (OLI), **27 Jan 2015 and 25 Jan 2020**, near Huay Xai, Laos. Images by Lauren Dauphin, using USGS Landsat data; story by Kasha Patel. The page now also lives at science.nasa.gov. The caption wording is fine (S5 adds the credit). |
+| 11 | Stimson quote (95) | ✅ Stimson says the river commission's report gives "compelling evidence that a severe lack of rainfall between 2019 and 2021 was the core driver of low annual flows". "Agreed" is fair, and quoting only the end is exact. |
+
+### The 31 research-stage fixes
+
+All 31 are applied as the draft's table says. Checked line by line:
+- Fix 1 (reveal) ✅. Scenes 74–76 give "during a state visit by Myanmar's president".
+- Fixes 2–12 ✅.
+- Fix 13: applied as written, but superseded by S1 (12 dams).
+- Fixes 14–31 ✅. Fixes 14, 25 and 29 are add-backs only. Fix 30: no not-re-checked row is in the narration; R02's "Tibetan
+  Plateau" is general reference. Fix 31: one label slip, scene 60 (S6).
+
+Add-backs: the wording is sound, but each still needs its status re-check before it goes back in (W04 on treaties.un.org; L08;
+P16; N03 title).
+
+### Flagged lines
+
+| # | Line (scene) | Claim | Verdict | Independent source | Suggested fix |
+|---|---|---|---|---|---|
+| SC1 | 22 (and on screen) | "China has built 11 large dams on its stretch" | ❌ outdated | Stimson, Jul 2026 ("19 Mekong mainstream dams — 12 of which are now fully operational"); ISEAS Perspective 2025/29 (a cascade of 12); Mongabay commentary, Mar 2026 (12 mainstream dams); Circle of Blue 2025 (MDM: "China's 12 dams"); *The Diplomat*, Jul 2024 (Tuoba began filling Feb 2024) | **S1** |
+| SC2 | Short 3, line 4 | Same | ❌ | As SC1 | **S1** |
+| SC3 | Carousel 3 | Same | ❌ | As SC1 | **S1** |
+| SC4 | FB post | Same | ❌ | As SC1 | **S1** |
+| SC5 | 83 | "Some critics in … the SCMP called it a political stunt" | ⚠️ overstated | SCMP standfirst (two search summaries): "more political stunt than power plan, critics say"; RESEARCH M15 | **S2** |
+| SC6 | 78 (the reveal) | "larger than any other dam built or now planned on the lower Mekong" (ATTRIBUTED) | ⚠️ true as attributed, but it clashes with scene 107 | The comparison holds: no built or planned mainstream dam outside China comes near 2,790 MW (Sambor's current design is 2,600; Ban Koum about 1,872; Luang Prabang 1,460).<br><br>But the **site is on the Myanmar–Laos reach, above the Golden Triangle** (Stimson: "somewhere above the Golden Triangle"). By the MRC's own geography, the lower basin begins at the Golden Triangle (MRC 2005; scene 107 says so). The MRC's 24% "upper basin" is China's 21% plus Myanmar's 3% (R07).<br><br>So the film would put the dam both inside and outside the "lower Mekong". SCMP's "downstream Mekong's biggest dam yet" supports a wording with no such clash. | **S3** (strongly recommended) |
+| SC7 | Short 3, line 7 | Same | ⚠️ | As SC6 | **S3** |
+| SC8 | 92 (on screen only) | "funded through the US–Lower Mekong Initiative (per the study's credits)" | Narration ✅; the name on screen ⚠️ | Reuters/TRF, RFA, ODM record: the programme is the **Lower Mekong Initiative** (US State Department). There is no "US–" in its name. | **S4** |
+| SC9 | 54 (on screen) | NASA caption | ✅ | NASA EO 146209 (and the science.nasa.gov copy), IBTimes | **S5** (credit; drop "re-confirm") |
+| SC10 | 60 (label) | Sand-mining estimate tagged ESTIMATE | ✅ claim; label ⚠️ | Fix 31 asks for ATTRIBUTED on V10 | **S6** |
+
+### Everything else ✅ (grouped)
+
+| # | Lines | Claims | Independent source | Fix |
+|---|---|---|---|---|
+| G1 | 1–20 | Hook ("shaped"); millions along the river; six countries; dams store water, a river reverses, a delta sinks; blue river in late 2019; four of six signed; UN-Water 60%; basin definition; Tibetan Plateau to the sea in Vietnam; Lancang; Myanmar first mention (BLUEPRINT); 65 million live in the lower basin, "most rely on it in some way" (MRC 2016; MRC 2010); MRC set up 1995 by four; flood pulse; six needs (OPINION); Myanmar teaser | R01, R06, R06b, F01, F16, F25, F26, W05; UN-Water; MRC; OECD | — |
+| G2 | 21, 23–29 | Yunnan; Xiaowan and Nuozhadu about half of active storage; timing power (OPINION); Räsänen 2017; China's stated benefit (ATTRIBUTED); data from 2002, year-round from 2020; Stimson/IUCN June 2026 on dam-operation data | C03, C04, C06, C09–C11, C13 | — |
+| G3 | 30–37 | Landlocked; "battery", most exported; hydropower defined; Xayaburi first lower-mainstream dam (2019), run-of-river "can still block", 1,285 MW, Thai builder, Thai banks, EGAT about 95%; CSG-majority grid company, 25-year concession; VOA fisher 2021 (exact) | L02, L05, L09, F28, Q02 | — |
+| G4 | 38–49 | Tonle Sap reverses; largest freshwater lake in Southeast Asia; wet- and dry-season mechanics; about three-quarters of animal protein (2013); late reversals 2019 and 2020; lowest inflow 2020 and 2021 (58% and 51%, on screen); NPR paraphrase (22 lb on screen); rain first (DISPUTED); five pressures; 2020 moratorium, reaffirmed 2023 | K01, K02, K07, K08, K10, K12, Q03, Q05 | — |
+| G5 | 50–59, 61–67 | Delta defined; about half the rice, nine in ten exports; 0.82 m; sediment defined; the blue-green river in late 2019, less sediment; "a worrying sign" (VOA); cause DISPUTED; developer's denial; "nearly all … could be trapped" (models); Darby 1981–2005, storms; 1.1 cm/yr and >2.5 cm (model), faster than the sea, not the only cause; 2020: five provinces, up to about 110 km; "most extensive in 90 years" (UNDP's words, on screen); "The river is dead." (Al Jazeera 2020) | V01, V04, V05, V07–V10, V12, V13, P12, F18, Q06 | — |
+| G6 | 68–77, 79–82, 84–85 | 3% (MRC); Shan State; about 235 km; 1896 (on screen); dialogue partner since 1996; arsenic in the Kok, Sai and Mekong (PCD, Mar 2026), the Ruak not marked; link to mining (ATTRIBUTED); 2021 coup; 2025–26 elections and the April 2026 presidency; state visit, July 2026; companies' deal to study; up to 2,790 MW, more than twice Xayaburi; payoff; "a total surprise"; 34 months, no site, design or buyer, construction not authorised; Myanmar not bound; Stimson's expected impacts; the rules question (OPINION) | M01, M03, M05, M08, M13–M15, F29, F33; §1 rows 1 and 7; BLUEPRINT | — |
+| G7 | 86–91, 93–98 | "Reasonable and equitable"; Chiang Rai, 5 Apr 1995; consult, no veto; China and Myanmar never signed; a Chinese official on dialogue status; LMC launched 2016 with all five; both views (OPINION); 2019 lows at some stations; Reuters depth (on screen); China's rejection and the Tsinghua/IWHR study; the river commission's "not the primary driver" ("storages … are not the primary driver of low flows to the LMB"); Stimson's "core driver"; "made the dry years worse" (DISPUTED); "both can be true" (OPINION) | W01, W02, P02–P05, P08–P11, C13, Q10, Q11 | — |
+| G8 | 99–107 | No single country controls the river (OPINION, answering the title); China's storage and data; Laos sells, Thailand buys; four of six, no veto; the three voices recalled; line to remember (OPINION); 60%; the Golden Triangle, where the lower basin begins | F04, C04, C11, L05, W01, W02, W05, M16 | — |
+| G9 | The Shorts' other lines; carousel 1–2, 4–8; title; thumbnails; captions | As the documentary lines they reuse. Short 1 line 7 names the MRC in full. Short 2 line 8's "new" is right for 2019. Carousel 6 uses fix 1's wording. The FB post's other sentences are ✅. Title ✅; "ONLY 4 SIGNED" ✅. Owner-photo captions follow §4b word for word. | As above | Carry-over items, not script blockers:<br>- owner permissions and credits (§6.3);<br>- the full site name for `delta_cracked_field.png`;<br>- faces in *Kampong Khleang Village.jpg*;<br>- Commons rows not re-read;<br>- Burmese terms for owner approval (§6.4) |
+
+### Exact replacement lines
+
+Phrase widths were measured with PIL at 125 px, using `pipeline/fonts/NotoSansMyanmar-Bold.ttf`, with Latin runs measured at full
+Inter Bold width. **Every phrase is 2,000 px or less (widest 1,966 px).** The ။ count matches the English sentence count in every
+replacement.
+
+**S1. The Chinese dam count: 11 → 12 (required; four places plus on screen)**
+- **Scene 22:**
+  - EN: Since the 1990s, China has built 12 large dams on its stretch of the river, according to the Mekong Dam Monitor, a project
+    that tracks the river's dams.
+  - say: Since the nineteen nineties, China has built twelve large dams on its stretch of the river, according to the Mekong Dam
+    Monitor, a project that tracks the river's dams.
+  - MY: `၁၉၉၀ ပြည့်လွန်နှစ်တွေ ကစပြီး | တရုတ်ဟာ | သူ့ဘက်က မြစ်ပိုင်းမှာ | ရေကာတာကြီး ၁၂ ခု | ဆောက်ခဲ့ပြီလို့ | မြစ်ပေါ်က ရေကာတာတွေကို | စောင့်ကြည့်တဲ့ | Mekong Dam Monitor | စီမံကိန်းက | ဆိုပါတယ်။`
+    (max 1,680 px)
+  - On screen: **12 large dams** · "Manwan · mid-1990s, then eleven more". Use the Stimson/MDM list of 12, including Tuoba; not
+    Ganlanba. Source line: Stimson Center (Mekong Dam Monitor), 2026.
+- **Short 3, line 4:**
+  - EN: China and Myanmar, also called Burma, never signed. China has built 12 large dams on its stretch of the river.
+  - say: China and Myanmar, also called Burma, never signed. China has built twelve large dams on its stretch of the river.
+  - MY: `တရုတ်နဲ့ ဗမာပြည်လို့လည်း | ခေါ်တဲ့ မြန်မာ | လက်မှတ် မထိုးခဲ့ပါဘူး။ | တရုတ်က သူ့ဘက် မြစ်ပိုင်းမှာ | ရေကာတာကြီး ၁၂ ခု ဆောက်ပြီ။` (max 1,730 px)
+- **Carousel 3:** China has built 12 large dams on its stretch. Two hold about half the basin's usable storage. Dams move water from
+  the wet season to the dry.
+- **FB post:** "China has built 12 large dams on its stretch."
+- **Also:** the photo table's "Chapter 2 (11 dams)" becomes "(12 dams)". The fixes table's row 13 now reads "12 (Stimson 2026;
+  supersedes fix 13)".
+
+**S2. Scene 83 (required; OPINION)**
+- EN: Critics quoted by the Hong Kong newspaper the South China Morning Post said it was more a political stunt than a power plan.
+- MY: `Hong Kong သတင်းစာ | South China Morning Post က | ကိုးကားတဲ့ | ဝေဖန်သူတွေကတော့ | ဒါဟာ | လျှပ်စစ် စီမံကိန်းထက် | နိုင်ငံရေး ပြကွက် | ပိုဆန်တယ်လို့ | ဆိုကြပါတယ်။` (max 1,844 px)
+- On screen: OPINION tag. Source line: "Critics quoted in the *South China Morning Post*, 2026". Delete the fact-check note.
+- Update the optional-cuts row for scene 83 to match. It is 23 words, about 2 s longer.
+
+**S3. Scene 78 and Short 3, line 7 (strongly recommended; ATTRIBUTED)**
+- **Scene 78:**
+  - EN: According to analysts, it would be larger than any other dam built or now planned on the Mekong downstream of China.
+  - MY: `လေ့လာသုံးသပ်သူတွေရဲ့ | အဆိုအရ | ဒါဟာ | တရုတ်ရဲ့ မြစ်အောက်ဘက်က | မဲခေါင်မြစ်ပေါ်မှာ | ဆောက်ပြီးသား | ဒါမှမဟုတ် | အခု စီစဉ်ထားတဲ့ | တခြား ဘယ်ရေကာတာထက်မဆို | ပိုကြီးပါလိမ့်မယ်။` (max 1,726 px)
+- **Short 3, line 7:**
+  - EN: as scene 78.
+  - MY: `လေ့လာသုံးသပ်သူတွေ အဆိုအရ | ဒါဟာ တရုတ်ရဲ့ မြစ်အောက်ဘက် | မဲခေါင်မြစ်ပေါ်မှာ ဆောက်ပြီးသား | ဒါမှမဟုတ် စီစဉ်ထားတဲ့ | ဘယ်ရေကာတာထက်မဆို ပိုကြီးမယ်။` (max 1,966 px)
+- **On screen, scene 78:**
+  - **Larger than any other dam built or now planned on the Mekong downstream of China**;
+  - the attribution line: "according to analysts: *Bangkok Post*; *South China Morning Post*; Brian Eyler, Stimson Center, July
+    2026";
+  - the comparison bars use **current** designs: Sambor 2,600 MW, never the 1994 3,300 MW proposal.
+- **Elsewhere:** change "lower Mekong" to "Mekong downstream of China" in the draft's "In ten lines" item 4 and in "The reveal"
+  section.
+- **If the owner keeps "lower Mekong" instead:** cut ", and where the lower Mekong basin begins" from scene 107 and its Burmese, so
+  the film does not contradict itself.
+
+**S4. Scene 92, on screen only:** "Funded through the Lower Mekong Initiative, a US State Department programme (Reuters, April
+2020)". This replaces "US–Lower Mekong Initiative (per the study's credits)".
+
+**S5. Scene 54, on screen only:** "Landsat 8, 27 January 2015 and 25 January 2020, near Huay Xai, Laos. Images: Lauren Dauphin,
+NASA Earth Observatory, using USGS Landsat data". Drop "(re-confirm)".
+
+**S6. Scene 60, label only:** ESTIMATE → **ATTRIBUTED · ESTIMATE**, as fix 31 asks for V10. The spoken words stay.
+
+### Script-stage counts
+
+| | ✅ | ⚠️ | ❌ | Units |
+|---|---|---|---|---|
+| Documentary (107 lines) | 103 | 3 (78, 83; 92 on screen only) | 1 (22) | 107 |
+| Shorts (32 lines) | 30 | 1 (Short 3 line 7) | 1 (Short 3 line 4) | 32 |
+| Carousel (9, including the "before" slide 6), FB post (1), title and thumbnails (1) | 9 | 0 | 2 (carousel 3; FB post) | 11 |
+| **Total** | **142** | **4** | **4** | **150** |
+
+Scene 54 and scene 60 count as ✅. Their fixes, S5 and S6, are on-screen credit and label only.
+
+**FAIL** until S1 (the four ❌) and S2 (the overstated SCMP line) are applied. S3 is strongly recommended because it is the reveal.
+S4–S6 are small. Once S1 and S2 are in, the script is cleared for production. Re-check only the changed lines, plus the current
+government line if publication slips.
+
+#### Sources added at this stage (all via search summaries; no page or PDF opened)
+- The Chinese dam count:
+  - Stimson, Jul 2026: https://www.stimson.org/2026/new-mekong-mainstream-dam-announcement-raises-eyebrows/ (mirror:
+    https://fishbio.com/news/new-mekong-mainstream-dam-announcement-raises-eyebrows/)
+  - ISEAS Perspective 2025/29 (search listing only): https://iseas.edu.sg/wp-content/uploads/2025/03/ISEAS_Perspective_2025_29.pdf
+  - Mongabay, Mar 2026: https://news.mongabay.com/2026/03/the-promise-and-perils-of-the-1995-mekong-river-agreement-commentary/
+  - Circle of Blue, 2025: https://www.circleofblue.org/2025/technology/the-mekong-dam-monitor-tracks-a-river-under-pressure/
+  - *The Diplomat*, Jul 2024: https://thediplomat.com/2024/07/the-intensifying-impacts-of-upstream-dams-on-the-mekong
+- SCMP: https://scmp.com/week-asia/health-environment/article/3361456/myanmar-and-laos-plan-downstream-mekongs-biggest-dam-yet
+- Eyes on Earth funding and the Basist quote:
+  - RFA: https://www.rfa.org/english/news/china/mekong-drought-04132020190929.html
+  - Thomson Reuters Foundation: https://smartwatermagazine.com/news/thomson-reuters-foundation/chinese-dams-held-back-mekong-waters-during-drought-study-finds
+  - *Japan Times*/Reuters: https://japantimes.co.jp/news/2020/04/14/asia-pacific/chinese-dams-held-back-mekong-river-drought-study
+  - ODM report record: https://data.opendevelopmentmekong.net/dataset/f6c50f2b-a30f-49e6-a779-3c3c30143e29
+- NASA:
+  - https://earthobservatory.nasa.gov/images/146209/mekong-turns-from-brown-to-blue-green
+  - https://science.nasa.gov/earth/earth-observatory/mekong-turns-from-brown-to-blue-green-146209
+- Basin share and the upper/lower split:
+  - MRC (archived): https://archive.iwlearn.net/mrcmekong.org/about_mekong/about_mekong.htm and
+    https://archive.iwlearn.net/mrcmekong.org/flood_report/2005/the_flood1.htm
+  - Open Development Mekong: https://opendevelopmentmekong.net/topics/the-mekong/
+  - EC table: https://capacity4dev.europa.eu/groups/hhlawaid/info/mekong-143_en
+- Myanmar's government:
+  - Al Jazeera, 3 and 10 Apr 2026: https://www.aljazeera.com/news/2026/4/3/myanmars-coup-leader-elected-president-by-pro-military-parliament ·
+    https://www.aljazeera.com/news/2026/4/10/myanmars-coup-leader-min-aung-hlaing-sworn-in-as-president
+  - Human Rights Watch, 16 Nov 2025: https://www.hrw.org/news/2025/11/16/myanmar-elections-a-fraudulent-claim-for-credibility
+  - UN News, Jan 2026: https://news.un.org/en/story/2026/01/1166729
+- Not used: one Stimson summary again gave "roughly 180 km" for the border reach. It stays unconfirmed (M03 keeps about 235 km).

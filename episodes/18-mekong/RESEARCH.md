@@ -896,6 +896,18 @@ Research-stage verdict: **FAIL** (9 ❌; 78 ✅, 86 ⚠️ of 173 rows). The she
 | Q06 Al Jazeera farmer | quote | Al Jazeera 22 Apr 2020 | ✅ "The river is dead." (Bến Tre; anonymous) |
 | Commons licences (6 files) | licence / date | Commons API | ✅ as listed in the sheet |
 
+*Script-stage pass, 30 Dec 2026 (`FACTCHECK.md`, "Script-stage check"): **FAIL** until S1–S2; 142 ✅, 4 ⚠️, 4 ❌ of 150 units.*
+
+| Item | Type (name / date / figure / location / quote) | Verified against | Result |
+|---|---|---|---|
+| C02 Chinese dams (re-check) | figure | Stimson Jul 2026 ("12 of which are now fully operational"); ISEAS 2025/29; Mongabay Mar 2026; Circle of Blue 2025; Tuoba filled 2024 (*The Diplomat*) | ❌ "11" is out of date: **12** (S1; supersedes the C02 row above and fix 13) |
+| M15 SCMP "stunt" | quote / wording | SCMP standfirst (two summaries) | ⚠️ "more political stunt than power plan, critics say": critics quoted by the paper (S2) |
+| M14 "lower Mekong" | location | MRC 2005 (lower basin begins at the Golden Triangle; upper basin = China + Myanmar, 24%); Stimson (site "above the Golden Triangle"); SCMP ("downstream Mekong") | ⚠️ say "on the Mekong downstream of China" (S3) |
+| M01 Myanmar 3% | figure | MRC 2005 (archived); Open Development Mekong; EC table (4%) | ✅ "about 3%, by the river commission's figures" |
+| P06 funding / Basist | name / quote | Reuters/TRF; RFA; ODM report record | ✅ Lower Mekong Initiative (US State Dept); "didn't directly cause the drought, but they compounded it" |
+| F30 NASA pair | date / location | NASA EO 146209; science.nasa.gov copy | ✅ Landsat 8, 27 Jan 2015 and 25 Jan 2020, near Huay Xai |
+| F29 Myanmar's government | name / date | Al Jazeera 3 and 10 Apr 2026; HRW 16 Nov 2025; UN News Jan 2026 | ✅ president since April 2026; no change found through Dec 2026 |
+
 ## Claims most likely to be used (handoff to the Fact-checking agent)
 
 In expected script order. **(P)** marks a priority check.

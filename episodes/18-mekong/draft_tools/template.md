@@ -5,8 +5,9 @@ Storytelling agent (`rbs-storytelling`) · 30 Dec 2026 · inputs: `BRIEF.md` (th
 `docs/BRAND.md`, `docs/FORMAT.md`, `docs/ENGINE.md`, `analytics/LEARNINGS.md`, `GLOSSARY.md`,
 `research/shorts-ideas/FORMULA.md`. House style: episode 17.
 
-**Status: Draft for owner approval.** It has not been fact-checked at script stage. All 31 research-stage fixes are
-applied (see "FACTCHECK fixes applied"). `lines.py` matches this file line for line ({{NDOC}} documentary entries and
+**Status: Draft for owner approval. Script-stage fact-check: fixes S1–S6 applied, awaiting re-check.** All 31 research-stage
+fixes are applied (see "FACTCHECK fixes applied"; fix 13 is superseded by S1), and so are the script-stage fixes S1–S6,
+word for word (see "Script-stage fixes applied"). `lines.py` matches this file line for line ({{NDOC}} documentary entries and
 {{NSHORT}} Short entries; both files are generated from one source and checked by script). `VISUALS.md`, `story.py`
 and `make_episode.py` are not written: they come after the owner approves this draft.
 
@@ -21,8 +22,7 @@ and `make_episode.py` are not written: they come after the owner approves this d
    the comment question in scene {{N:LINE+2}}.
 4. **Reveal:** scene {{N:REVEAL}}, at **{{T:REVEAL}} of {{TOT10}} at speed 1.0 ({{P:REVEAL}}%)**, about {{T12:REVEAL}}
    at voice speed 1.12. In July 2026, companies from Laos and Myanmar agreed to study a dam of up to 2,790 megawatts on
-   their border river. "According to analysts", it would be larger than any other dam built or now planned on the lower
-   Mekong. It is only a study, and Myanmar is not bound by the 1995 rules (fix 1, word for word in substance).
+   their border river. "According to analysts", it would be larger than any other dam built or now planned on the Mekong downstream of China. It is only a study, and Myanmar is not bound by the 1995 rules (fix 1, word for word in substance).
 5. **Other turns:** the river that turns blue (scene {{N:BLUE}}, {{P:BLUE}}%), the lake that fills backwards (Chapter 4),
    and the 2019 blame fight, where the river commission and even the dam monitor put rain first (scene {{N:RAIN}},
    {{P:RAIN}}%).
@@ -31,7 +31,7 @@ and `make_episode.py` are not written: they come after the owner approves this d
    DISPUTED or OPINION.
 7. **Length:** **{{WORDS}} words** ({{SPOKEN}} as spoken), {{NDOC}} scenes, the owner's 8 chapters: **{{TOT10}} at
    speed 1.0, {{TOT110}} at 1.10, {{TOT112}} at 1.12, {{TOT113}} at 1.13.** That is under 14 minutes at voice speed 1.12–1.13.
-   Four optional cuts (about 25 s) bring it under 14:00 at 1.10.
+   Four optional cuts (about 27 s) bring it under 14:00 at 1.10.
 8. **Shorts:**
    - "The River That Flows Backwards": {{S1A}}–{{S1B}} s;
    - "Why Did the Mekong Turn Blue?": {{S2A}}–{{S2B}} s;
@@ -146,7 +146,7 @@ All three Short hooks open without a Myanmar term:
 - **What** (fix 1, split into short sentences, scenes {{N:C6DEAL}}–{{N:C6RULES}}): "During the visit, companies from the
   two countries signed a deal to study a dam on the stretch of the Mekong that forms their border. The figure in the
   deal: up to 2,790 megawatts. That is more than twice the capacity of Xayaburi… **According to analysts, it would be
-  larger than any other dam built or now planned on the lower Mekong.** … But it is only a study, planned to take 34
+  larger than any other dam built or now planned on the Mekong downstream of China.** … But it is only a study, planned to take 34
   months. There is no site, no design and no buyer yet. And Myanmar is not bound by the 1995 rules that Laos signed."
 - **Where:** the key line is **scene {{N:REVEAL}}, at {{T:REVEAL}} of {{TOT10}} ({{P:REVEAL}}%)**, inside BLUEPRINT's
   60–80%. It sits near the end of Chapter 6, "Myanmar: The Overlooked Upstream Connection", after the viewer has seen
@@ -162,7 +162,7 @@ All three Short hooks open without a Myanmar term:
   - "According to analysts" is spoken, and the on-screen line names them (Brian Eyler, Stimson Center; *Bangkok
     Post*). The tag is ATTRIBUTED.
   - Never "the first dam to span two countries" and never "the largest ever proposed" (fix 1, FACTCHECK row 24 ❌).
-  - "It is only a study", "no site, no design and no buyer", and the critics' "political stunt" (OPINION) follow at
+  - "It is only a study", "no site, no design and no buyer", and the critics' "more a political stunt than a power plan" (OPINION) follow at
     once.
   - No site pin on the map; the Commons border photo is captioned 2025 and never implied to show the site.
   - The companies are not named (default 3).
@@ -259,7 +259,7 @@ use the "before" version of slide 6 below.
 |---|---|---|---|---|
 | 1 (cover) | **WHO CONTROLS THE MEKONG?** | One river. Six countries. About 65 million people in its lower basin. Swipe to see who shapes it. | — | river_high.png, a thin river line; "Photographer unknown" |
 | 2 (map) | **Six countries, six needs** | China and Laos want electricity. Thailand buys Lao power. Cambodia wants fish. Vietnam needs fresh water and mud for its rice. | OPINION (our summary) | Basin map from the Tibetan Plateau to the sea, six countries labelled; Myanmar "(Burma)" |
-| 3 (upstream) | **The upstream advantage** | China has built 11 large dams on its stretch. Two hold about half the basin's usable storage. Dams move water from the wet season to the dry. | ESTABLISHED | Dam dots on the Lancang; Mekong Dam Monitor; Räsänen et al. 2017 |
+| 3 (upstream) | **The upstream advantage** | China has built 12 large dams on its stretch. Two hold about half the basin's usable storage. Dams move water from the wet season to the dry. | ESTABLISHED | Dam dots on the Lancang; Mekong Dam Monitor; Räsänen et al. 2017 |
 | 4 (the lake) | **The lake that fills backwards** | Each wet season, Cambodia's Tonle Sap River reverses to fill the lake. In 2020 and 2021, inflow was the lowest the river commission had recorded. Causes are disputed. | ESTABLISHED · DISPUTED | Arrows up the river; MRC |
 | 5 (the delta) | **A delta under pressure** | Vietnam's Mekong Delta grows about half its rice. It averages 82 cm above sea level, and model estimates say it sinks about 1 cm a year from groundwater pumping. | ESTABLISHED · ESTIMATE | delta_rice_harvest.png; Minderhoud et al. 2017, 2019 |
 | 6 (Myanmar, after the documentary) | **The overlooked upstream country** | Myanmar holds about 3% of the basin and about 235 km of border river with Laos. 2026: Laos and Myanmar agree to study a giant dam on their border river. Only a study so far. | ESTIMATE · ESTABLISHED | Border reach as a double line; no site pin |
@@ -272,7 +272,7 @@ use the "before" version of slide 6 below.
 ## Facebook discussion post
 
 > The Mekong flows from the Tibetan Plateau in China through six countries to the sea in Vietnam. About 65 million
-> people live in its lower basin, according to the Mekong River Commission. China has built 11 large dams on its
+> people live in its lower basin, according to the Mekong River Commission. China has built 12 large dams on its
 > stretch. Laos exports most of its electricity, and Thailand buys
 > about 95% of the power from Xayaburi, Laos's first dam on the main river. Cambodia's fish and Vietnam's rice depend on the river's yearly
 > flood and its mud. But the 1995 rules for sharing it bind only four of the six countries, and none of them has a
@@ -294,7 +294,7 @@ unknown". No static photo stays more than 5 s (LEARNINGS): each gets a slow move
 |---|---|---|---|
 | river_high.png | 1; carousel 1 | "The Mekong at high water. Photographer unknown" | Pair with the next; never "the same year" |
 | river_low_sandbars.png | 2, Chapter 1 flood pulse, Chapter 7 2019 | "The same place, another season. Photo via VOV" | No date |
-| china_dam_aerial.png | 4, Chapter 2 (11 dams) | "A Chinese dam on the upper Mekong (Lancang). Photo via rts.ch" | Never named (not Jinghong) |
+| china_dam_aerial.png | 4, Chapter 2 (12 dams) | "A Chinese dam on the upper Mekong (Lancang). Photo via rts.ch" | Never named (not Jinghong) |
 | dam_laos_aerial.png | Chapter 3 (Xayaburi figures) | "A dam on the Mekong mainstream in Laos. Photographer unknown" | Never named (probably Xayaburi, not confirmed) |
 | xayaburi_dam.png | Chapter 3 (Xayaburi opens) | "Xayaburi dam. Photo via VietNamNet" | — |
 | tonlesap_stilts.png | 4, Chapter 4 (lake drains) | "Stilt houses on the Tonle Sap at low water. Photographer unknown" | — |
@@ -423,7 +423,7 @@ These are the lines where the Burmese had to choose a wording; please read them 
 | 10 | Chapter 3 | "A company majority-owned by China Southern Power Grid… 25-year concession". The 90% is not used. |
 | 11 | Chapter 1 | "About 65 million people live in the river's lower basin, according to the Mekong River Commission. Most of them rely on the river in some way." Never "depend". |
 | 12 | Scene 1; scene {{N:ANSWER}}–{{N:ANSWER+2}} | "Shaped"; "No single country does… the rules bind only four of the six". |
-| 13 | Scene {{N:C2DAMS}} | "China has built 11 large dams on its stretch of the river" (Mekong Dam Monitor). |
+| 13 | Scene {{N:C2DAMS}}; Short 3 line 4; carousel 3; FB post | 12 (Stimson 2026; supersedes fix 13). |
 | 14 | Add-back only | "Don Sahong began operating in early 2020" (cut for length). |
 | 15 | Scenes {{N:RAIN}}–{{N:BOTH}} | The MRC finding first, Stimson agreeing, then "researchers who track the dams say the dams still made the dry years worse". No 9.3%, no Basist quote, DISPUTED. |
 | 16 | Scene {{N:EYES-1}} | "The lowest levels the river commission had recorded at some stations". |
@@ -445,19 +445,30 @@ These are the lines where the Burmese had to choose a wording; please read them 
 
 ---
 
+## Script-stage fixes applied (FACTCHECK "Script-stage check", 30 Dec 2026)
+
+| Fix | Lines changed | What changed |
+|---|---|---|
+| S1 | Scene {{N:C2DAMS}} (English, say, Burmese, on screen); Short 3 line 4; carousel 3; FB post; photo table; fixes row 13 | 11 → **12** large dams (Tuoba, 2024). On screen: Manwan, then eleven more, from the Stimson/MDM list of 12 (not Ganlanba). |
+| S2 | Scene {{N:CRITICS}} (English, Burmese, on screen); optional-cuts row | "Critics quoted by the Hong Kong newspaper the South China Morning Post said it was more a political stunt than a power plan." The fact-check note on screen is deleted. |
+| S3 (recommended option taken) | Scene {{N:REVEAL}} (English, Burmese, on screen); Short 3 line 7; "In ten lines" item 4; "The reveal" | "lower Mekong" → "**the Mekong downstream of China**". Bars use current designs: Sambor **2,600 MW** (never the 1994 3,300 MW), Ban Koum about 1,872, Luang Prabang 1,460, Xayaburi 1,285. Scene {{N:LINE+3}} keeps "where the lower Mekong basin begins", which no longer clashes. |
+| S4 | Scene {{N:EYES}} (on screen only) | "Funded through the Lower Mekong Initiative, a US State Department programme (Reuters, April 2020)". |
+| S5 | Scene {{N:BLUE}} (on screen only) | "Landsat 8, 27 January 2015 and 25 January 2020, near Huay Xai, Laos. Images: Lauren Dauphin, NASA Earth Observatory, using USGS Landsat data"; "re-confirm" dropped. |
+| S6 | Scene {{N:BLUE+6}} (label only) | ESTIMATE → ATTRIBUTED · ESTIMATE. |
+
 ## Lines still open (for the Fact-checking agent)
 
 1. **M01, "about 3%" of the basin** (scene {{N:SHAN}}; Short 3; carousel 6): spoken with "by the river commission's
    figures". Please re-check the MRC source.
-2. **F32, "a study funded through a US government programme"** (scene {{N:EYES}}): the US–Lower Mekong Initiative
-   credit. Re-check.
+2. **F32, "a study funded through a US government programme"** (scene {{N:EYES}}): the Lower Mekong Initiative, a US
+   State Department programme. ✅ at script stage (on-screen name fixed by S4).
 3. **Fix 28, the current-government line:** re-check at lock, as BLUEPRINT asks.
-4. **"Since the 1990s, China has built 11 large dams"** (scene {{N:C2DAMS}}): joins C01 (Manwan, mid-1990s) and C02
-   (11 dams). Please confirm the join.
+4. **"Since the 1990s, China has built 12 large dams"** (scene {{N:C2DAMS}}): "since the 1990s" ✅; the count is now 12
+   (S1, applied).
 5. **"Laos has no coastline"** (Chapter 3): general reference, no research row.
 6. **"More than twice the capacity of Xayaburi"** (scene {{N:TWICE}}): our arithmetic (default 5).
-7. **"Some critics in the… South China Morning Post called it a political stunt"** (scene {{N:CRITICS}}): confirm whether
-   "political stunt" is the paper's framing or a quoted critic's, and adjust "critics in" if needed.
+7. **SCMP line** (scene {{N:CRITICS}}): now "Critics quoted by… said it was more a political stunt than a power plan"
+   (S2, applied).
 8. **"Its authors said the dams made the drought worse"** (scene {{N:EYES}}): a paraphrase of the Eyes on Earth
    finding, not a quote (FACTCHECK §1 row 8a: Basist's "compounded" has no verbatim source).
 9. **"Since 2020, China has shared water-level data… from two stations"** (Chapter 2): C10 says from 22 Oct 2020.

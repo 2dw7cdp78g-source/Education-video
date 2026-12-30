@@ -6,7 +6,7 @@ from check import words, sentences, width
 
 ANCH = {"C4A": "Every year, one river in Cambodia stops", "C4END": "So are the fish disappearing?",
         "C5STORMS": "Third, the weather.", "C7RULES": "So what are the rules?", "C7VETO": "A country planning a dam",
-        "C2DAMS": "Since the 1990s, China has built 11", "C6SHARE": "Remember Myanmar?", "C6BORDER": "Small, but not unimportant.",
+        "C2DAMS": "Since the 1990s, China has built 12", "C6SHARE": "Remember Myanmar?", "C6BORDER": "Small, but not unimportant.",
         "C6DEAL": "During the visit, companies", "C6RULES": "And Myanmar is not bound", "STUDY": "But it is only a study",
         "TWICE": "The figure in the deal", "EYLER": "Brian Eyler", "PAYOFF": "So that was 2026",
         "ANSWER": "No single country does.", "ARSENIC": "Myanmar also feeds", "COUP": "Then there is politics.",
@@ -14,7 +14,7 @@ ANCH = {"C4A": "Every year, one river in Cambodia stops", "C4END": "So are the f
         "BOTH": "So both can be true.", "SINK": "And there is a fourth problem", "DELTA82": "But it is very low.",
         "LAKE": "In 2020 and 2021, the flow into the lake", "MYFIRST": "In China it is called the Lancang.",
         "MYLOC": "Myanmar is a country in Southeast Asia", "SHAN": "Remember Myanmar?", "UNW": "According to UN-Water",
-        "EYES": "In 2020, a study funded", "LMC": "In 2016, China launched", "CRITICS": "Some critics in the Hong",
+        "EYES": "In 2020, a study funded", "LMC": "In 2016, China launched", "CRITICS": "Critics quoted by the Hong",
         "RULESQ": "It raises a question the 1995"}
 NUM = {}
 for i, r in enumerate(S, 1):
@@ -58,8 +58,8 @@ for x in SHORTS:
 def q(x): return repr(x) if x is not None else "None"
 L = ['"""Narration for Episode 18, THE RIVER THAT CONNECTS SIX COUNTRIES (Who Controls the Mekong?): generated from',
      'SCRIPT-DRAFT.md (30 Dec 2026).', '',
-     'Status: DRAFT for the owner. Not approved, not fact-checked at script stage. Do not build from these lines until the owner',
-     'approves the draft and the Fact-checking agent passes it. Keep this file identical to SCRIPT-DRAFT.md: change the draft first,',
+     'Status: Draft for owner approval. Script-stage fact-check: fixes S1–S6 applied, awaiting re-check. Do not build from these',
+     'lines until the owner approves the draft and the Fact-checking agent passes the re-check. Keep this file identical to SCRIPT-DRAFT.md: change the draft first,',
      'then this file.', '',
      'LINES: one entry per documentary scene number: (English, spoken form or None, Burmese with hand-broken phrases "|").',
      "SHORT_LINES: the three Shorts, keyed 'S<short>-<line>'.", '"""', '', 'LINES = {']
@@ -109,7 +109,7 @@ print({k: (NUM[k], mm(T[NUM[k]]), f"{100*T[NUM[k]]/TOT:.0f}%") for k in ("REVEAL
 # ---- optional cuts and add-backs (second pass: fills {{OPTCUTS}} and {{ADDBACK}} in the written file)
 import data_doc_v1src as V1, data_doc_v2src as V2, data_doc_v3src as V3
 OPT = [("Who runs the wires", "Chapter 3's link between Laos and China. No later line depends on it."),
-       ("Some critics in the Hong", "The SCMP \"stunt\" view. The reveal then has no sceptical voice except \"only a study\"."),
+       ("Critics quoted by the Hong", "The SCMP \"stunt\" view. The reveal then has no sceptical voice except \"only a study\"."),
        ("And the fight over blame", "The data-transparency close of Chapter 7. Scene {{N:ANSWER}}'s \"much of the information\" then has less set-up."),
        ("Three suspects, all real", "A 3-second beat; the three cards still sit side by side on screen.")]
 rows = ["| Scene | English | Words | Saves (at 1.10) | What is lost |", "|---|---|---|---|---|"]
