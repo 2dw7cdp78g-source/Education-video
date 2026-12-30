@@ -1,8 +1,9 @@
 """Narration for Episode 18, THE RIVER THAT CONNECTS SIX COUNTRIES (Who Controls the Mekong?): generated from
 SCRIPT-DRAFT.md (30 Dec 2026).
 
-Status: Owner approved 30 Dec 2026 (defaults kept: Xayaburi comparison, Thai fisher, four Burmese terms). Script-stage fact-check: PASS (fixes S1–S6 applied and re-checked, 30 Dec 2026). Do not build from these
-lines until the owner approves the draft and the Fact-checking agent passes the re-check. Keep this file identical to SCRIPT-DRAFT.md: change the draft first,
+Status: Owner approved 30 Dec 2026; analytics changes (30 Dec) applied, changed lines awaiting re-check.
+(Defaults kept: Xayaburi comparison, Thai fisher, four Burmese terms. Script-stage fact-check PASS for S1-S6, 30 Dec 2026.)
+Do not build until the Fact-checking agent passes the changed lines. Keep this file identical to SCRIPT-DRAFT.md: change the draft first,
 then this file.
 
 LINES: one entry per documentary scene number: (English, spoken form or None, Burmese with hand-broken phrases "|").
@@ -325,10 +326,13 @@ LINES = {
     '105': ("And with about 60% of the world's fresh water flowing through shared river basins, the Mekong's question belongs to all of us.",
            "And with about sixty percent of the world's fresh water flowing through shared river basins, the Mekong's question belongs to all of us.",
            'ကမ္ဘာ့ ရေချိုရဲ့ | ၆၀ ရာခိုင်နှုန်းလောက်ဟာ | မျှဝေထားတဲ့ | မြစ်ဝှမ်းတွေကို | ဖြတ်စီးနေတာမို့ | မဲခေါင်မြစ်ရဲ့ မေးခွန်းဟာ | ကျွန်တော်တို့ | အားလုံးရဲ့ | မေးခွန်းပါ။'),
-    '106': ('Can six countries with six different needs share one river fairly? Tell us what you think in the comments.',
+    '106': ('Subscribe for more untold stories from Southeast Asia.',
+           None,
+           'အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။'),
+    '107': ('Can six countries with six different needs share one river fairly? Tell us what you think in the comments.',
            None,
            'လိုအပ်ချက် ခြောက်မျိုး | ကွဲပြားတဲ့ | နိုင်ငံ ခြောက်ခုဟာ | မြစ် တစ်စင်းကို | တရားမျှတစွာ | မျှဝေနိုင်မလား။ | မှတ်ချက်မှာ | ပြောပြပေးပါ။'),
-    '107': ('Watch next: the Golden Triangle, where Myanmar, Laos and Thailand meet on this same river, and where the lower Mekong basin begins.',
+    '108': ('Watch next: the Golden Triangle, where Myanmar, Laos and Thailand meet on this same river, and where the lower Mekong basin begins.',
            None,
            'နောက်ထပ် | ဒီ မြစ်ပေါ်မှာပဲ | မြန်မာ၊ လာအိုနဲ့ ထိုင်း | ဆုံရာ၊ | မဲခေါင်မြစ် | အောက်ပိုင်းဝှမ်း | စတင်ရာ | ရွှေတြိဂံ အကြောင်း | ကြည့်ပါ။'),
 }
@@ -370,15 +374,15 @@ SHORT_LINES = {
     'S1-10': ('Scientists say the fish face many pressures, from overfishing and dams to sand mining and a changing climate.',
               None,
               'ငါး အလွန်အကျွံ ဖမ်းမှု၊ ရေကာတာ၊ | သဲတူးမှုနဲ့ ရာသီဥတု ပြောင်းလဲမှု | စတဲ့ ဖိအား အများအပြားကို | ငါးတွေ ရင်ဆိုင်နေရတယ်လို့ | သိပ္ပံပညာရှင်တွေက ဆိုပါတယ်။'),
-    'S1-11': ('If the river that fills this lake keeps changing, who should decide its future? Full story on RBS.',
+    'S1-11': ('If the river that fills this lake keeps changing, who should decide its future? Subscribe for more untold stories from Southeast Asia.',
               None,
-              'ဒီကန်ကို ဖြည့်ပေးတဲ့ မြစ် | ဆက်ပြောင်းလဲနေရင် | သူ့ အနာဂတ်ကို | ဘယ်သူ ဆုံးဖြတ်သင့်သလဲ။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။'),
-    'S2-1': ('In late 2019, a muddy river in Asia turned blue.',
-              'In late twenty nineteen, a muddy river in Asia turned blue.',
-              '၂၀၁၉ နှောင်းပိုင်းမှာ | အာရှက ရွှံ့နောက်တဲ့ မြစ်တစ်စင်း | အပြာရောင် ပြောင်းသွားတယ်။'),
-    'S2-2': ('It was the Mekong, which flows from the Tibetan Plateau in China through six countries to the sea in Vietnam.',
+              'ဒီကန်ကို ဖြည့်ပေးတဲ့ မြစ် | ဆက်ပြောင်းလဲနေရင် | သူ့ အနာဂတ်ကို | ဘယ်သူ ဆုံးဖြတ်သင့်သလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။'),
+    'S2-1': ('A muddy river in Asia turned blue.',
               None,
-              'အဲဒါက | တရုတ်က Tibetan Plateau ကနေ | နိုင်ငံ ခြောက်ခုကို ဖြတ်ပြီး | ဗီယက်နမ်က ပင်လယ်ထဲ | စီးဝင်တဲ့ မဲခေါင်မြစ်ပါ။'),
+              'အာရှက ရွှံ့နောက်တဲ့ မြစ်တစ်စင်း | အပြာရောင် ပြောင်းသွားတယ်။'),
+    'S2-2': ('That was the Mekong in late 2019. It flows from the Tibetan Plateau in China through six countries to the sea in Vietnam.',
+              'That was the Mekong in late twenty nineteen. It flows from the Tibetan Plateau in China through six countries to the sea in Vietnam.',
+              'အဲဒါက ၂၀၁၉ နှောင်းပိုင်းက | မဲခေါင်မြစ်ပါ။ | တရုတ်က Tibetan Plateau ကနေ | နိုင်ငံ ခြောက်ခုကို ဖြတ်ပြီး | ဗီယက်နမ်က ပင်လယ်ထဲ | စီးဝင်ပါတယ်။'),
     'S2-3': ('In northern Thailand, its brown water turned blue-green, because it carried much less sediment: mud and sand.',
               None,
               'ထိုင်း မြောက်ပိုင်းမှာ | နုန်း၊ ဆိုလိုတာက ရွှံ့နဲ့ သဲ | အများကြီး နည်းသွားလို့ | အညိုရောင် ရေဟာ | အပြာ အစိမ်းရောင် ဖြစ်သွားတယ်။'),
@@ -403,9 +407,9 @@ SHORT_LINES = {
     'S2-10': ('One study even found that most of the drop from 1981 to 2005 came from changing storms, not dams.',
               'One study even found that most of the drop from nineteen eighty-one to two thousand and five came from changing storms, not dams.',
               'လေ့လာချက် တစ်ခုကဆိုရင် | ၁၉၈၁ ကနေ ၂၀၀၅ အတွင်း | လျော့ကျမှု အများစုဟာ | ရေကာတာ မဟုတ်ဘဲ | မုန်တိုင်းကြောင့်လို့ တွေ့ခဲ့တယ်။'),
-    'S2-11': ('A beautiful river, and a warning with no single cause. When a shared river changes, who should answer for it? Full story on RBS.',
+    'S2-11': ('A beautiful river, and a warning with no single cause. When a shared river changes, who should answer for it? Subscribe for more untold stories from Southeast Asia.',
               None,
-              'လှပတဲ့ မြစ်၊ | အကြောင်းရင်း တစ်ခုတည်း မရှိတဲ့ | သတိပေးချက်။ | မျှဝေသုံးတဲ့ မြစ် ပြောင်းရင် | ဘယ်သူ တာဝန်ယူသင့်သလဲ။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။'),
+              'လှပတဲ့ မြစ်၊ | အကြောင်းရင်း တစ်ခုတည်း မရှိတဲ့ | သတိပေးချက်။ | မျှဝေသုံးတဲ့ မြစ် ပြောင်းရင် | ဘယ်သူ တာဝန်ယူသင့်သလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။'),
     'S3-1': ('Six countries share this river. Only four of them signed the rules for sharing it.',
               None,
               'နိုင်ငံ ခြောက်ခု | ဒီမြစ်ကို မျှဝေသုံးပါတယ်။ | စည်းမျဉ်းကိုတော့ | လေးနိုင်ငံပဲ | လက်မှတ်ထိုးထားပါတယ်။'),
@@ -433,7 +437,7 @@ SHORT_LINES = {
     'S3-9': ('But Myanmar is not bound by the 1995 rules that Laos signed.',
               'But Myanmar is not bound by the nineteen ninety-five rules that Laos signed.',
               'ဒါပေမဲ့ မြန်မာဟာ | လာအို လက်မှတ်ထိုးတဲ့ | ၁၉၉၅ စည်းမျဉ်းတွေနဲ့ | မချည်နှောင်ထားပါဘူး။'),
-    'S3-10': ('How do you share a river when the rules cover only part of it? Full story on RBS.',
+    'S3-10': ('How do you share a river when the rules cover only part of it? Subscribe for more untold stories from Southeast Asia.',
               None,
-              'စည်းမျဉ်းက မြစ်ရဲ့ | တစ်စိတ်တစ်ပိုင်းကိုပဲ | လွှမ်းခြုံရင် | မြစ်ကို ဘယ်လို မျှဝေမလဲ။ | ဇာတ်လမ်း အပြည့်အစုံကို | RBS မှာ ကြည့်ပါ။'),
+              'စည်းမျဉ်းက မြစ်ရဲ့ | တစ်စိတ်တစ်ပိုင်းကိုပဲ | လွှမ်းခြုံရင် | မြစ်ကို ဘယ်လို မျှဝေမလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။'),
 }

@@ -58,8 +58,9 @@ for x in SHORTS:
 def q(x): return repr(x) if x is not None else "None"
 L = ['"""Narration for Episode 18, THE RIVER THAT CONNECTS SIX COUNTRIES (Who Controls the Mekong?): generated from',
      'SCRIPT-DRAFT.md (30 Dec 2026).', '',
-     'Status: Owner approved 30 Dec 2026 (defaults kept: Xayaburi comparison, Thai fisher, four Burmese terms). Script-stage fact-check: PASS (fixes S1–S6 applied and re-checked, 30 Dec 2026). Do not build from these',
-     'lines until the owner approves the draft and the Fact-checking agent passes the re-check. Keep this file identical to SCRIPT-DRAFT.md: change the draft first,',
+     'Status: Owner approved 30 Dec 2026; analytics changes (30 Dec) applied, changed lines awaiting re-check.',
+     '(Defaults kept: Xayaburi comparison, Thai fisher, four Burmese terms. Script-stage fact-check PASS for S1-S6, 30 Dec 2026.)',
+     'Do not build until the Fact-checking agent passes the changed lines. Keep this file identical to SCRIPT-DRAFT.md: change the draft first,',
      'then this file.', '',
      'LINES: one entry per documentary scene number: (English, spoken form or None, Burmese with hand-broken phrases "|").',
      "SHORT_LINES: the three Shorts, keyed 'S<short>-<line>'.", '"""', '', 'LINES = {']

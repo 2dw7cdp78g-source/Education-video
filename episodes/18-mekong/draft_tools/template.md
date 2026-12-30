@@ -5,7 +5,10 @@ Storytelling agent (`rbs-storytelling`) · 30 Dec 2026 · inputs: `BRIEF.md` (th
 `docs/BRAND.md`, `docs/FORMAT.md`, `docs/ENGINE.md`, `analytics/LEARNINGS.md`, `GLOSSARY.md`,
 `research/shorts-ideas/FORMULA.md`. House style: episode 17.
 
-**Status: Owner approved 30 Dec 2026 (defaults kept: Xayaburi comparison, Thai fisher, four Burmese terms). Script-stage fact-check: PASS (fixes S1–S6 applied and re-checked, 30 Dec 2026).** All 31 research-stage
+**Status: Owner approved 30 Dec 2026; analytics changes (30 Dec) applied, changed lines awaiting re-check.** Defaults kept
+at approval: the Xayaburi comparison, the Thai fisher, four Burmese terms. Script-stage fact-check: PASS (fixes S1–S6
+applied and re-checked, 30 Dec 2026). The analytics changes are listed in "Analytics changes applied (30 Dec 2026)"; only
+those lines need the re-check. All 31 research-stage
 fixes are applied (see "FACTCHECK fixes applied"; fix 13 is superseded by S1), and so are the script-stage fixes S1–S6,
 word for word (see "Script-stage fixes applied"). `lines.py` matches this file line for line ({{NDOC}} documentary entries and
 {{NSHORT}} Short entries; both files are generated from one source and checked by script). `VISUALS.md`, `story.py`
@@ -13,13 +16,14 @@ and `make_episode.py` are not written: they come after the owner approves this d
 
 ## In ten lines
 
-1. **Title:** "THE RIVER THAT CONNECTS SIX COUNTRIES: Who Controls the Mekong?" The film asks the title's question in
+1. **Title:** "Who Controls the Mekong?" (primary, one curiosity gap; analytics change 4). The owner's long title, "THE RIVER
+   THAT CONNECTS SIX COUNTRIES: Who Controls the Mekong?", is the alternative. The film asks the title's question in
    scene {{N:TEASE-1}} and answers it in scene {{N:ANSWER}}: **no single country does** (fix 12).
 2. **Hook:** the owner's line with one word changed, "controlled" → "shaped" (fix 12). It is scene 1, from 0 s. Its
    first sentence has no Myanmar term. "Myanmar" first appears in scene {{N:MYFIRST}} ({{T:MYFIRST}}), with "also called
    Burma", a locator map and the BLUEPRINT first mention.
 3. **Main question (the owner's):** "Can six countries share one river when they have six different interests?" It is
-   the comment question in scene {{N:LINE+2}}.
+   the comment question in scene {{N:QUESTION}}.
 4. **Reveal:** scene {{N:REVEAL}}, at **{{T:REVEAL}} of {{TOT10}} at speed 1.0 ({{P:REVEAL}}%)**, about {{T12:REVEAL}}
    at voice speed 1.12. In July 2026, companies from Laos and Myanmar agreed to study a dam of up to 2,790 megawatts on
    their border river. "According to analysts", it would be larger than any other dam built or now planned on the Mekong downstream of China. It is only a study, and Myanmar is not bound by the 1995 rules (fix 1, word for word in substance).
@@ -45,6 +49,8 @@ and `make_episode.py` are not written: they come after the owner approves this d
 10. **Ending:**
     - the line to remember (OPINION, labelled): "In our view, no one controls the Mekong alone. Every country on it
       shapes it, and everyone downstream lives with the result.";
+    - one specific CTA, after the answer and before the question (scene {{N:CTA}}): "Subscribe for more untold stories from
+      Southeast Asia." There is no mid-roll subscribe line;
     - the comment question: "Can six countries with six different needs share one river fairly?";
     - watch next: episode 16, "The Golden Triangle" (the one-line link).
 
@@ -102,23 +108,24 @@ the fixes and sections in `FACTCHECK.md` whose wording is used. "F##" are FACTCH
 
 ## Title and thumbnails
 
-**"THE RIVER THAT CONNECTS SIX COUNTRIES: Who Controls the Mekong?"** (the owner's title and alternative, combined).
+**Primary YouTube title: "Who Controls the Mekong?"** One curiosity gap, as the YouTube Studio analysis asks (long-form
+click-through 3.15%). **Alternative (the owner's long title):** "THE RIVER THAT CONNECTS SIX COUNTRIES: Who Controls the
+Mekong?"
 
 - **The risk** (fix 12): "Who controls…?" invites the answer "China". The evidence says no single country controls the
   river: China holds the most stored water and much of the data, Laos and Thailand trade its power, and the rules bind
   only four of the six.
 - **The fix is inside the film:** scene 7 asks the question, scene {{N:ANSWER}} answers it ("No single country does"),
   and scene {{N:LINE}} is the line to remember.
-- **Alternates for A/B tests:** "Who Controls the Mekong?" on its own; "One River, Six Countries: The Fight Over the
-  Mekong" (softer).
+- **Other alternate for A/B tests:** "One River, Six Countries: The Fight Over the Mekong" (softer).
 
-**Thumbnail text** (3 words or fewer is best; BRAND):
+**Thumbnail text** (1–3 words; analytics change 4):
 
 | | Text | Image idea |
 |---|---|---|
-| **Main** | **WHO CONTROLS THE MEKONG?** | river_high.png or the Nuozhadu Commons photo, a thin river line across six small unlabelled flags |
-| B | **ONE RIVER. SIX COUNTRIES.** | The basin map, six colours, no labels |
-| C | **ONLY 4 SIGNED** | The basin map with China and Myanmar greyed out (post-reveal safe: it does not show the dam) |
+| **A (main)** | **WHO CONTROLS IT?** | river_high.png or the Nuozhadu Commons photo, a thin river line across six small unlabelled flags |
+| B | **ONLY 4 SIGNED** | The basin map with China and Myanmar greyed out (safe before the reveal: it does not show the dam) |
+| C (my pick) | **UPSTREAM POWER** | The Lancang dam dots glowing above a pale lower river. It names Chapter 2's idea, the one the answer turns on (storage and timing), without naming a country or claiming control. Alternative C: **RIVER RUNS BACKWARDS** (the Tonle Sap; striking, but it sells Chapter 4 rather than the film's question). |
 
 ---
 
@@ -136,7 +143,7 @@ Laos–Myanmar study.
 
 All three Short hooks open without a Myanmar term:
 - Short 1: "Every year, this river stops, and flows backwards."
-- Short 2: "In late 2019, a muddy river in Asia turned blue."
+- Short 2: "A muddy river in Asia turned blue." (7 words; the date moves to line 2)
 - Short 3: "Six countries share this river. Only four of them signed the rules for sharing it."
 
 ---
@@ -233,7 +240,8 @@ re-check shown before it goes back in.
 ## Shorts cut list
 
 All three follow `research/shorts-ideas/FORMULA.md`: a 2-second hook with no Myanmar term, minimum context with a map,
-evidence beats, what researchers know (with the dispute where there is one), then a question and "Full story on RBS".
+evidence beats, what researchers know (with the dispute where there is one), then a question and the CTA "Subscribe for more untold stories from Southeast Asia" (analytics change 1; it
+replaces "Full story on RBS").
 Each stands alone. The same three files go to YouTube Shorts, TikTok, Instagram Reels and Facebook Reels.
 
 | Short | Built from | Gives away the reveal? | Length (1.13 / 1.10) |
@@ -350,6 +358,7 @@ Sai and Ruak; the Myanmar–Laos border reach as a double line.
 | megawatt | မဂ္ဂါဝပ် | Common word | — |
 | dialogue partner | ဆွေးနွေးဖက် | Descriptive, mine | Please check |
 | the Mekong River Commission | "Mekong River Commission \| အတိုကောက် MRC", then MRC or ကော်မရှင် | Latin (no sourced Burmese form) | FACTCHECK §6.4 |
+| "Subscribe for more untold stories from Southeast Asia" (the CTA) | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ \| ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။ | Mine, for owner review | Literally "Subscribe to get more of Southeast Asia's unheard stories." စာရင်းသွင်း is YouTube's own Burmese label for Subscribe. Two phrases (1,731 and 1,834 px). A version with the English word ("Subscribe လုပ်ပါ") is wider and would need three phrases. |
 | UN, UNESCO, UN-Water | ကုလသမဂ္ဂ; UNESCO and UN Water in Latin | Earlier episodes | "UN Water" drops the hyphen in Burmese only |
 | **Stay in Latin letters** | Tonle Sap, Xayaburi, Xiaowan, Nuozhadu, Lancang, Manwan, Nong Khai, Bến Tre, Kok, Sai, Tibetan Plateau, Hun Manet, Aalto, Finland, Stimson Center, IUCN, NPR, Voice of America, Al Jazeera, Mekong Dam Monitor, China Southern Power Grid, Brian Eyler, El Niño, Human Rights Watch, South China Morning Post, Hong Kong, Nature, Cửu Long | No sourced Burmese spelling | Never invented (ENGINE Burmese rules) |
 
@@ -401,7 +410,7 @@ These are the lines where the Burmese had to choose a wording; please read them 
 - [x] **Suffering is not sensationalised.** No disaster imagery; faces are blurred or wide; "the river is dead" is the
   farmer's own words, said once and recalled once.
 - [x] **The ending explains why it matters globally, and asks an open question.** Scene {{N:LINE+1}} returns to the
-  60% of the world's fresh water in shared basins; scene {{N:LINE+2}} asks the owner's question.
+  60% of the world's fresh water in shared basins; scene {{N:QUESTION}} asks the owner's question.
 - [x] **The Burmese lines match the English.** The ။ count matches on every line; no English in brackets; no
   em-dashes; ကျွန်တော်; phrases within 2,000 px. Checked by script.
 
@@ -445,13 +454,42 @@ These are the lines where the Burmese had to choose a wording; please read them 
 
 ---
 
+## Analytics changes applied (30 Dec 2026)
+
+From the YouTube Studio analysis the owner asked us to follow (relayed by the coordinator). Facts are unchanged; only
+wording, order of words in Short 2's opening, the CTA and the titles changed.
+
+1. **Shorts endings:** each Short keeps its ending question, then says and shows "Subscribe for more untold stories
+   from Southeast Asia." Short 3's CTA adds nothing beyond the reveal it already gives. Each Short also asks for
+   YouTube's Related video link to the documentary.
+2. **Shorts first 2 seconds:** Short 1 ("Every year, this river stops, and flows backwards.", 8 words) and Short 3
+   ("Six countries share this river.", 5 words) already open on a striking claim. Short 2 is tightened to "A muddy river
+   in Asia turned blue." (7 words); "late 2019" moves into line 2.
+3. **Documentary retention:** no reorder was needed. At voice speed 1.12 the before/after river runs from 0:00 to about
+   0:15, the reversed Tonle Sap arrives at about 0:21 (scene 4's on-screen note now asks for the flow arrow turning
+   around), the blue river at 0:25 and the 2026 surprise is promised at about 0:36 (scene 8). One CTA is added at scene
+   106, after the answer and the global line and before the comment question; there is no mid-roll subscribe.
+4. **Titles:** primary title "Who Controls the Mekong?"; the owner's long title is the alternative; thumbnails A "WHO
+   CONTROLS IT?", B "ONLY 4 SIGNED", C "UPSTREAM POWER" (see "Title and thumbnails").
+
+| Line id | Change | Old (English / Burmese) | New (English / Burmese) |
+|---|---|---|---|
+| S1-11 | CTA replaces "Full story on RBS" | If the river that fills this lake keeps changing, who should decide its future? Full story on RBS.<br>ဒီကန်ကို ဖြည့်ပေးတဲ့ မြစ် \| ဆက်ပြောင်းလဲနေရင် \| သူ့ အနာဂတ်ကို \| ဘယ်သူ ဆုံးဖြတ်သင့်သလဲ။ \| ဇာတ်လမ်း အပြည့်အစုံကို \| RBS မှာ ကြည့်ပါ။ | If the river that fills this lake keeps changing, who should decide its future? Subscribe for more untold stories from Southeast Asia.<br>ဒီကန်ကို ဖြည့်ပေးတဲ့ မြစ် \| ဆက်ပြောင်းလဲနေရင် \| သူ့ အနာဂတ်ကို \| ဘယ်သူ ဆုံးဖြတ်သင့်သလဲ။ \| အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ \| ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။ |
+| S2-1 | Hook tightened | In late 2019, a muddy river in Asia turned blue.<br>၂၀၁၉ နှောင်းပိုင်းမှာ \| အာရှက ရွှံ့နောက်တဲ့ မြစ်တစ်စင်း \| အပြာရောင် ပြောင်းသွားတယ်။ | A muddy river in Asia turned blue.<br>အာရှက ရွှံ့နောက်တဲ့ မြစ်တစ်စင်း \| အပြာရောင် ပြောင်းသွားတယ်။ |
+| S2-2 | Hook tightened | It was the Mekong, which flows from the Tibetan Plateau in China through six countries to the sea in Vietnam.<br>အဲဒါက \| တရုတ်က Tibetan Plateau ကနေ \| နိုင်ငံ ခြောက်ခုကို ဖြတ်ပြီး \| ဗီယက်နမ်က ပင်လယ်ထဲ \| စီးဝင်တဲ့ မဲခေါင်မြစ်ပါ။ | That was the Mekong in late 2019. It flows from the Tibetan Plateau in China through six countries to the sea in Vietnam.<br>အဲဒါက ၂၀၁၉ နှောင်းပိုင်းက \| မဲခေါင်မြစ်ပါ။ \| တရုတ်က Tibetan Plateau ကနေ \| နိုင်ငံ ခြောက်ခုကို ဖြတ်ပြီး \| ဗီယက်နမ်က ပင်လယ်ထဲ \| စီးဝင်ပါတယ်။ |
+| S2-11 | CTA replaces "Full story on RBS" | A beautiful river, and a warning with no single cause. When a shared river changes, who should answer for it? Full story on RBS.<br>လှပတဲ့ မြစ်၊ \| အကြောင်းရင်း တစ်ခုတည်း မရှိတဲ့ \| သတိပေးချက်။ \| မျှဝေသုံးတဲ့ မြစ် ပြောင်းရင် \| ဘယ်သူ တာဝန်ယူသင့်သလဲ။ \| ဇာတ်လမ်း အပြည့်အစုံကို \| RBS မှာ ကြည့်ပါ။ | A beautiful river, and a warning with no single cause. When a shared river changes, who should answer for it? Subscribe for more untold stories from Southeast Asia.<br>လှပတဲ့ မြစ်၊ \| အကြောင်းရင်း တစ်ခုတည်း မရှိတဲ့ \| သတိပေးချက်။ \| မျှဝေသုံးတဲ့ မြစ် ပြောင်းရင် \| ဘယ်သူ တာဝန်ယူသင့်သလဲ။ \| အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ \| ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။ |
+| S3-10 | CTA replaces "Full story on RBS" | How do you share a river when the rules cover only part of it? Full story on RBS.<br>စည်းမျဉ်းက မြစ်ရဲ့ \| တစ်စိတ်တစ်ပိုင်းကိုပဲ \| လွှမ်းခြုံရင် \| မြစ်ကို ဘယ်လို မျှဝေမလဲ။ \| ဇာတ်လမ်း အပြည့်အစုံကို \| RBS မှာ ကြည့်ပါ။ | How do you share a river when the rules cover only part of it? Subscribe for more untold stories from Southeast Asia.<br>စည်းမျဉ်းက မြစ်ရဲ့ \| တစ်စိတ်တစ်ပိုင်းကိုပဲ \| လွှမ်းခြုံရင် \| မြစ်ကို ဘယ်လို မျှဝေမလဲ။ \| အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ \| ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။ |
+| 106 (new) | CTA added after the answer, before the question | — | Subscribe for more untold stories from Southeast Asia.<br>အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ \| ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။ |
+| 107, 108 | Renumbered only (were 106, 107); text unchanged | Can six countries with six different needs share one river f… / Watch next: the Golden Triangle, where M… | same text |
+| 4 | On screen only | Three fast cuts, 2 s each, unlabelled: china_dam_aerial.png (caption "A Chinese dam on the upper Mekong (Lancang). Photo via rts.ch"), tonlesap_stilts.png, delta_sunrise.png. | Three fast cuts, 2 s each, unlabelled: china_dam_aerial.png (caption "A Chinese dam on the upper Mekong (Lancang). Photo via rts.ch"); tonlesap_stilts.png with an animated flow arrow that stops and turns around (the reversed Tonle Sap, the strongest image cue, inside the first 30 s); delta_sunrise.png. |
+
 ## Script-stage fixes applied (FACTCHECK "Script-stage check", 30 Dec 2026)
 
 | Fix | Lines changed | What changed |
 |---|---|---|
 | S1 | Scene {{N:C2DAMS}} (English, say, Burmese, on screen); Short 3 line 4; carousel 3; FB post; photo table; fixes row 13 | 11 → **12** large dams (Tuoba, 2024). On screen: Manwan, then eleven more, from the Stimson/MDM list of 12 (not Ganlanba). |
 | S2 | Scene {{N:CRITICS}} (English, Burmese, on screen); optional-cuts row | "Critics quoted by the Hong Kong newspaper the South China Morning Post said it was more a political stunt than a power plan." The fact-check note on screen is deleted. |
-| S3 (recommended option taken) | Scene {{N:REVEAL}} (English, Burmese, on screen); Short 3 line 7; "In ten lines" item 4; "The reveal" | "lower Mekong" → "**the Mekong downstream of China**". Bars use current designs: Sambor **2,600 MW** (never the 1994 3,300 MW), Ban Koum about 1,872, Luang Prabang 1,460, Xayaburi 1,285. Scene {{N:LINE+3}} keeps "where the lower Mekong basin begins", which no longer clashes. |
+| S3 (recommended option taken) | Scene {{N:REVEAL}} (English, Burmese, on screen); Short 3 line 7; "In ten lines" item 4; "The reveal" | "lower Mekong" → "**the Mekong downstream of China**". Bars use current designs: Sambor **2,600 MW** (never the 1994 3,300 MW), Ban Koum about 1,872, Luang Prabang 1,460, Xayaburi 1,285. Scene {{N:NEXT}} keeps "where the lower Mekong basin begins", which no longer clashes. |
 | S4 | Scene {{N:EYES}} (on screen only) | "Funded through the Lower Mekong Initiative, a US State Department programme (Reuters, April 2020)". |
 | S5 | Scene {{N:BLUE}} (on screen only) | "Landsat 8, 27 January 2015 and 25 January 2020, near Huay Xai, Laos. Images: Lauren Dauphin, NASA Earth Observatory, using USGS Landsat data"; "re-confirm" dropped. |
 | S6 | Scene {{N:BLUE+6}} (label only) | ESTIMATE → ATTRIBUTED · ESTIMATE. |
