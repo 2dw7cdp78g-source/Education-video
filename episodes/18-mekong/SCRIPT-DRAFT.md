@@ -5,7 +5,7 @@ Storytelling agent (`rbs-storytelling`) · 30 Dec 2026 · inputs: `BRIEF.md` (th
 `docs/BRAND.md`, `docs/FORMAT.md`, `docs/ENGINE.md`, `analytics/LEARNINGS.md`, `GLOSSARY.md`,
 `research/shorts-ideas/FORMULA.md`. House style: episode 17.
 
-**Status: Draft for owner approval. Script-stage fact-check: PASS (fixes S1–S6 applied and re-checked, 30 Dec 2026).** All 31 research-stage
+**Status: Owner approved 30 Dec 2026 (defaults kept: Xayaburi comparison, Thai fisher, four Burmese terms). Script-stage fact-check: PASS (fixes S1–S6 applied and re-checked, 30 Dec 2026).** All 31 research-stage
 fixes are applied (see "FACTCHECK fixes applied"; fix 13 is superseded by S1), and so are the script-stage fixes S1–S6,
 word for word (see "Script-stage fixes applied"). `lines.py` matches this file line for line (107 documentary entries and
 32 Short entries; both files are generated from one source and checked by script). `VISUALS.md`, `story.py`
