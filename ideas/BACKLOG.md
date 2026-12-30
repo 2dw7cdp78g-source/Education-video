@@ -5,6 +5,18 @@ Topics the channel has already made are listed in `episodes/`. Earlier Shorts id
 
 <!-- new pitches go below this line -->
 
+## 2026-12-30
+
+### THE RIVER THAT CONNECTS SIX COUNTRIES (both) **[GREENLIT by owner → `episodes/18-mekong`]**
+- Alternative YouTube title (owner): "Who Controls the Mekong?" · thumbnail text "WHO CONTROLS THE MEKONG?".
+- Global/human question it opens with (owner's hook): "Imagine waking up one morning to discover that the river feeding your farm, your fishing grounds, and your community is being controlled by decisions made hundreds or thousands of kilometres upstream." When a river belongs to everyone, who decides?
+- The hidden reveal (research candidates, verified or attributed): the "overlooked" country may host the lower Mekong's biggest dam: in July 2026 Myanmar (about 3% of the basin, not bound by the 1995 Mekong Agreement) and Laos agreed to study a dam of up to 2,790 MW on their ~235 km border river. Balance twist: dams move water from the wet season to the dry season rather than simply taking it, and the river commission's own report says failed rains were the main driver of the 2019–21 low flows; the delta is sinking faster from groundwater pumping than the sea is rising. Visual twist: in 2019 the river turned blue because it had lost its sediment.
+- Series playlist: Myanmar and the World (follows ep16 Golden Triangle; the Mekong tripoint links the two)
+- Structure (owner): 12–15 min documentary in 8 chapters: 1. The River of Six Nations · 2. China's Upstream Advantage · 3. Laos: The Battery of Southeast Asia · 4. Cambodia: The Disappearing Fish? · 5. Vietnam: A Delta Under Pressure · 6. Myanmar: The Overlooked Upstream Connection · 7. The Politics of Water · 8. Who Owns a River That Belongs to Everyone? Owner's rule: dams are not the only explanation; climate, rainfall, irrigation, sand mining and downstream development also matter. Shorts (research proposal, 45–75 s): "The River That Runs Backwards" · "Why Did the Mekong Turn Blue?" · "Myanmar's Hidden Stretch of the Mekong" (post after the documentary).
+- Why (owner): a global, regional story (six countries, about 65 million people in the lower basin, the US–China rivalry) where Myanmar is a small but real part; draws geopolitics, environment, climate and Southeast Asia audiences; strongly visual and map-driven.
+- Scorecard (after research): Global 5×4 · Story 4×4 · Research 4×3 · Overlooked 3×3 · Visual 5×2 · Search 4×2 · Community 4×1 · Series 4×1 = 83/100 · Gates: Safety ✓ (private people in published reporting kept anonymous; no victim imagery for the 2018 Xe Pian–Xe Namnoy collapse; identifiable faces in owner photos blurred or wide) · Sources ✓ (MRC reports and the 1995 Agreement, 1896 Anglo-French Declaration, peer-reviewed hydrology (Räsänen, Darby, Kondolf, Hackney, Eslami, Minderhoud), Stimson/Eyes on Earth, PRC MFA, Reuters/AFP/NPR; MRC, Stimson and most news hosts were blocked during research, so Fact-check must confirm against originals) · Fairness ✓ (the 2019–20 drought dispute shown with all three answers: Eyes on Earth, China/Tsinghua, MRC; sediment loss given three causes; no "China turned off the tap" or "water wars" claims; Myanmar's role kept modest)
+- Sensitivities: US–China framing and attribution of blame; Myanmar's military-led government and the 2026 dam deal (describe as a study, attribute "stunt" views); rare-earth mining in Wa-controlled Shan State; ethnic Vietnamese on the Tonle Sap; third-party owner photos need credits or permission, and two dam photos are not securely identified.
+
 ## 2026-12-29
 
 ### THE LOST CIVILIZATION OF MYANMAR: The Ancient Cities That History Almost Forgot (both) **[GREENLIT by owner → `episodes/17-pyu-cities`]**
