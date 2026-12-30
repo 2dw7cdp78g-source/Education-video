@@ -861,11 +861,40 @@ Cover "Who controls the Mekong?" · map of six countries + shares · China's cas
 
 ## 5. Fact-check log
 
-*Left for the Fact-checking agent (`rbs-fact-check`). Full table in `FACTCHECK.md`.*
+*Filled in by the Fact-checking agent (`rbs-fact-check`), first pass, 30 Dec 2026. Full table and fixes in `FACTCHECK.md`.
+Research-stage verdict: **FAIL** (9 ❌; 78 ✅, 86 ⚠️ of 173 rows). The sheet is fit for scripting once fixes 1–6 are applied.*
 
 | Item | Type (name / date / figure / location / quote) | Verified against | Result |
 |---|---|---|---|
-| | | | |
+| M14 Lao–Myanmar dam study | date / figure / names | *The Star* 6 & 8 Jul 2026; Energy Global; Gridwatch; GNLM via Nation; Stimson; SCMP; *Bangkok Post* | ✅ 4 Jul 2026, Vientiane; companies Phongsupthavy Group and Primus Sapphire Power; up to 2,790 MW; 34-month study |
+| M14 "largest proposed on the lower Mekong" | figure | Sambor 3,300 MW (1994 proposal); Eyler; *Bangkok Post* | ❌ as "ever/yet proposed"; ✅ as "larger than any other dam built or now planned" (attributed) |
+| M14 "first to span two countries" | claim | Pak Chom and Ban Koum "trans-border" projects (RFA, BenarNews 2020) | ❌ drop |
+| R06 65 million | figure / wording | MRC BDS 2016; OECD; *Phnom Penh Post* | ✅ "live in" the LMB; ⚠️ never "depend on" |
+| C02 Chinese dams | figure | Reuters 2019; Stimson 2019; ISEAS; MDM | ✅ 11 large mainstream dams |
+| C04 storage | figure | MDM 2022–23; Stimson/IUCN 2026 | ✅ ~50% of the basin's active storage |
+| C06 Räsänen 2017 | finding | Aalto; ScienceDaily; MRC low-flow report | ✅ |
+| C10 data deal | date | Reuters/Yahoo; PreventionWeb; *The Diplomat* | ✅ 22 Oct 2020; Yunjinghong and Manan |
+| C12 1995 boat | anecdote | NatGeo (different version: trip scrapped) | ⚠️ drop |
+| L05 Xayaburi | date / figure | CK Power via Bangkok Post and Nation; World Bank PPP | ✅ 29 Oct 2019; 1,285 MW; 95% to EGAT |
+| L07 Don Sahong | date / figure | Reuters 8 Jan 2020; Mega First | ⚠️ "began operating early 2020"; COD Oct 2020; 325 MW since 2024 |
+| K08 Tonle Sap | dates | Stimson 2019; Reuters 2020; MRC via UCAN | ✅ late 2019 and 2020; ⚠️ record lows are 2020–21, not 2019 |
+| K07 protein | figure | IFReDI 2013 via WorldFish; *Frontiers* 2021 | ✅ ~76% of animal protein (2013) |
+| K12 Cambodia's dams | status | *The Star* 2020; VOA; *The Diplomat* 2023 | ❌ moratorium to 2030, not "cancelled" |
+| V01 / V04 / V05 | figures | Vietnamese outlets; Minderhoud 2019 and 2017 abstracts | ✅ ~50% / >90%; 0.82 m; 1.1 cm/yr (model) |
+| Reveal 2 "ten times faster" | figure | Minderhoud 2017 vs current sea-level rise | ❌ say "faster" |
+| V08 / V10 / V11 | figures | Darby, Hackney and Eslami abstracts | ✅ attributed; drop Eslami's "2–3 m" |
+| M03 / M05 border | figure / date | CIA archive; London Gazette 26701; FRUS 1896 d113 | ✅ about 235 km; 15 Jan 1896 |
+| M13 arsenic | location / figure | Thai PCD via Nation (Mar 2026); Mongabay; NPR; Al Jazeera | ✅ Kok, Sai, Mekong over the limit; ⚠️ the Ruak was within it in Mar 2026 |
+| P09 MRC low-flow report | quote | Water Power Magazine; UCAN; PreventionWeb | ✅ "not the primary driver" |
+| P10 9.3% | figure | MDM findings (11% for 2021) | ⚠️ not found; no % in narration |
+| P12 blue Mekong | date | NASA EO; NatGeo; RFA; VOA | ✅ Nov 2019; ❌ NASA image dates are Jan 2015 / Jan 2020 |
+| P14–P16 Funan Techo | dates | *The Star*/Reuters 12 Apr 2026; BHRRC; Mongabay | ✅ Section II 11 Apr 2026; Section I stalled |
+| N01 / N03 / N04 | dates | PRC MFA; CGTN; VNA; MAE | ✅ 23 Mar, 4 Nov, 20 Nov 2026 |
+| W04 / W05 | treaty / figure | IISD; SIWI; IWRA 2023; UN-Water | ⚠️ re-check treaties.un.org; "60% of freshwater flows" |
+| Q02 VOA Thai fisher | quote | VOA (c. Apr 2021) | ✅ anonymous |
+| Q03 NPR Cambodian fisher | quote | NPR 9 Nov 2019 (22 lb, a third) | ❌ paraphrase only |
+| Q06 Al Jazeera farmer | quote | Al Jazeera 22 Apr 2020 | ✅ "The river is dead." (Bến Tre; anonymous) |
+| Commons licences (6 files) | licence / date | Commons API | ✅ as listed in the sheet |
 
 ## Claims most likely to be used (handoff to the Fact-checking agent)
 
