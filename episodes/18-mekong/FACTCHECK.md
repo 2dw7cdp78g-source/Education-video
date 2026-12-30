@@ -877,3 +877,53 @@ government line if publication slips.
   - Human Rights Watch, 16 Nov 2025: https://www.hrw.org/news/2025/11/16/myanmar-elections-a-fraudulent-claim-for-credibility
   - UN News, Jan 2026: https://news.un.org/en/story/2026/01/1166729
 - Not used: one Stimson summary again gave "roughly 180 km" for the border reach. It stays unconfirmed (M03 keeps about 235 km).
+
+---
+
+# Re-check (30 Dec 2026)
+
+Fact-checking agent · input: the S1–S6 changes in `SCRIPT-DRAFT.md` and `lines.py`.
+
+## Verdict: **PASS**
+
+All six fixes are applied word for word, and no new error was introduced.
+- **Sync:** `lines.py` still matches the draft for all 139 entries (English, `say` and Burmese; compared by script). The ။ count equals
+  the English sentence count on every line, and every line with digits has a `say` form.
+- **S1 ✅.** "12 large dams" (`say` "twelve"; Burmese ၁၂) now appears in scene 22, Short 3 line 4, carousel 3, the FB post and the
+  photo table. No "11 dams" is left. The on-screen list is Manwan plus eleven, with Tuoba in and Ganlanba out, from the Stimson/MDM
+  list of 12, as S1 asked.
+- **S2 ✅.** Scene 83 and its optional-cuts row now read "Critics quoted by … said it was more a political stunt than a power plan".
+  The OPINION tag and the source line are right.
+- **S3 ✅.**
+  - Scene 78, Short 3 line 7, "In ten lines" item 4 and "The reveal" all say "on the Mekong downstream of China". No "lower Mekong"
+    is left in the reveal.
+  - Scene 107's "where the lower Mekong basin begins" no longer clashes with the reveal.
+  - The bars are checked:
+    - Sambor **2,600 MW** (current design; Wikipedia's *Sambor Dam*, Cornell/CNBC 2018, Power Technology);
+    - Ban Koum **about 1,872 MW** (Hobo Maps, 26 × 72 MW; Global Energy Monitor; Power Technology);
+    - Luang Prabang **1,460 MW** (MRC via RESEARCH L08; Global Energy Monitor; the *Mekong River Basin Hydropower* table; older
+      MRC figure 1,410);
+    - Xayaburi 1,285 MW (L05).
+
+    All are below 2,790 MW.
+  - Optional: label the Sambor bar "on hold to 2030", to match scene 48.
+- **S4 ✅.** The scene 92 on-screen line names the Lower Mekong Initiative, a US State Department programme.
+- **S5 ✅.** The scene 54 caption reads 27 Jan 2015 and 25 Jan 2020, near Huay Xai, with the Lauren Dauphin, NASA EO and USGS credit.
+- **S6 ✅.** Scene 60 is tagged ATTRIBUTED · ESTIMATE.
+
+**Counts after the re-check: 150 ✅, 0 ⚠️, 0 ❌ of 150 units.**
+
+The script is cleared for production. Not script blockers:
+- the carry-overs listed under G9 above (permissions, one site name, faces, Commons rows, Burmese terms);
+- re-check the current-government line if publication slips;
+- re-check each add-back's status before it goes back in.
+
+Sources added:
+- https://hobomaps.com/BanKoumDamInfo.html
+- https://www.gem.wiki/Ban_Koum_hydroelectric_plant
+- https://gem.wiki/Luang_Prabang_hydroelectric_plant
+- https://www.power-technology.com/marketdata/power-plant-profile-ban-koum-dam-laos/
+- https://en.wikipedia.org/wiki/Sambor_Dam (source finder)
+- https://www.cnbc.com/2018/05/17/study-says-china-backed-dam-would-destroy-mekong.html
+
+All were reached via search summaries.

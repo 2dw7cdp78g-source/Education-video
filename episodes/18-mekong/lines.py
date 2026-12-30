@@ -1,7 +1,7 @@
 """Narration for Episode 18, THE RIVER THAT CONNECTS SIX COUNTRIES (Who Controls the Mekong?): generated from
 SCRIPT-DRAFT.md (30 Dec 2026).
 
-Status: Draft for owner approval. Script-stage fact-check: fixes S1–S6 applied, awaiting re-check. Do not build from these
+Status: Draft for owner approval. Script-stage fact-check: PASS (fixes S1–S6 applied and re-checked, 30 Dec 2026). Do not build from these
 lines until the owner approves the draft and the Fact-checking agent passes the re-check. Keep this file identical to SCRIPT-DRAFT.md: change the draft first,
 then this file.
 
