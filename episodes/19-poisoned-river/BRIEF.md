@@ -65,9 +65,15 @@ Reuse those facts, and keep this episode consistent with them.
 | riverbank_boat.png | Two people by a blue fishing boat on a flooded brown river | fm91 ("ประมงเชียง…": fisheries, Chiang…) | Faces partly visible; use wide |
 | river_town_aerial.png | Aerial of a brown river winding past a town and hills | detik ("Ancaman…") | Unidentified; generic caption |
 | officials_sampling.png | Two Thai water officials taking samples by a lake | dwr.go.th (Thai Department of Water Resources) | Officials' faces visible: blur or use wide |
-| farmer_silhouette.png | Silhouette of a farmer in a straw hat standing in a river | none ("Young adu…", stock) | Silhouette; fine. Stock, not from the region: label it |
 | open_pit_mine.png | Large open-pit mine with green pools | rfa.org ("Residents…") | Location unknown: generic "a mine in Myanmar" only if the article confirms |
-| mine_valley_kachin.png | Mine terraces with plastic-lined pits in a mountain valley | asianews ("缅甸 克钦…" = Myanmar, **Kachin**) | **Kachin State**, not the Kok/Sai basin; never caption it as a source of Thailand's pollution |
-| stock_scientist.png | A scientist in a hazmat suit sampling a stream | none ("Scientist e…", stock) | Stock photo, not from Myanmar or Thailand; label it "Stock image", or don't use it |
+| mine_valley_kachin.png | Mine terraces with plastic-lined pits in a mountain valley | asianews ("缅甸 克钦…" = Myanmar, **Kachin**) | **Owner, 31 Dec:** show it only as an example, captioned e.g. "Example image: a mine in Kachin State, Myanmar (not in the Kok basin)". Never present it as a source of Thailand's pollution |
 
-Credit as "Photo via <site>" where a site is shown, otherwise "Photographer unknown"; stock images get "Stock image".
+Credit as "Photo via <site>" where a site is shown, otherwise "Photographer unknown".
+
+## Owner photo decisions (31 Dec 2026)
+- **Example images:** photos whose exact place isn't confirmed (above all the Kachin mine) carry an on-screen "Example image" label. The
+  upload description adds one line saying some photos are examples only.
+- **No stock photos:** the two stock images (farmer silhouette, hazmat scientist) were removed and must not be used. Use
+  labelled RBS illustrations instead where a scene needs one.
+- **Faces:** blur recognisable faces lightly, enough that no one can be identified, without hiding the scene. This applies
+  to fishers_boat, officials_sampling, sampling_boat, riverbank_boat and sediment_sampling as needed.
