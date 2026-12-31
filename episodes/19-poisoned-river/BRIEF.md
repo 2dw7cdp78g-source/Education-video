@@ -55,7 +55,7 @@ Reuse those facts, and keep this episode consistent with them.
 
 | File | What it shows | Source shown on the screenshot | Notes |
 |---|---|---|---|
-| river_aerial_dusk.png | Aerial of a river between dry fields at dusk, hills behind | none ("Aerial view…", stock-like) | River unidentified (possibly the Kok); generic caption |
+| river_aerial_dusk.png | Aerial of a river between dry fields at dusk, hills behind | none ("Aerial view…", stock-like) | **Do not use** unless the owner confirms it is not a stock photo (owner rule: no stock photos) |
 | mine_satellite.png | Satellite view of a mine camp with blue roofs beside a brown river | shanh… (Shan Herald) "Satellite im…", Google imagery | Credit "Image via Shan Herald Agency for News · Google imagery"; location per the article only if confirmed |
 | sampling_boat.png | Officials taking a water sample from a boat on a muddy river | Thai PBS ("ทำไม? สาร…") | Faces in profile, partly visible |
 | riverside_farm.png | Bamboo-staked riverside vegetable plots, one worker | SCMP ("Southeast…") | Worker small, face not visible |
