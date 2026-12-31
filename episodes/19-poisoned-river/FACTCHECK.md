@@ -822,3 +822,64 @@ production. Re-check the current-government line and the scene 91, 97 and 98 sta
 - No book, thesis or PDF was opened (the USIP PDF is cited from a search listing).
 - No personal details were sent.
 - Scripts were run with `python3 -I` from the scratchpad: the sync, number, hedge and `say`-diff checks, and the width measurement.
+
+---
+
+# Script re-check (31 Dec 2026)
+
+Fact-checking agent · input: the "Script-stage fixes applied" section of `SCRIPT-DRAFT.md`, plus `lines.py`. Only the changed lines
+were checked:
+- scenes 2, 4, 19, 26, 38, 40, 42, 48, 49, 50, 54, 56, 67, 72, 79, 85 and 105;
+- Short lines S1-2, S2-2, S2-9, S3-1 (with its on-screen hook), S3-2, S3-3, S3-6, S3-8 and S3-9;
+- carousel slide 6 ("before" version) and the photo table.
+
+## Verdict: **PASS**
+
+All of S1–S15 are applied word for word, and no new error was introduced. One on-screen word is left over (R1 below); it changes no
+claim.
+
+**Mechanical checks.**
+- **Sync:** `lines.py` matches the draft for all 139 entries (108 + 31): English, `say` and Burmese, compared by script.
+- **Sentence marks:** the ။ count equals the English sentence count on every line.
+- **Spoken forms:** every line with digits has a `say` form.
+- **Numbers:** every figure in the English appears in the Burmese.
+- **English against `say`:** a word-by-word diff now differs only in numbers and letter-spelled abbreviations (AFP, UN). Scene 40's
+  spoken form is fixed.
+- **Widths:** every changed Burmese phrase is 2,000 px or less. S3-6's merged phrase "Sai က ပိုလျှံ အာဆင်းနစ်ရဲ့" sits on a line whose
+  widest phrase is still the existing 1,989 px "ရွှေ ဒါမှမဟုတ် ကန့်ဓာတ်ပါ သတ္တုရိုင်း". The meaning is unchanged ("of the Sai's excess
+  arsenic").
+- **Hedges:** the hedge check finds no lost hedge. Short 3 line 9 now has အထူး ("special").
+
+**Fix by fix.**
+
+| Fix | Lines | Result |
+|---|---|---|
+| S1 | 26 | ✅ English, `say` and Burmese as given; tag UNCERTAIN · ATTRIBUTED; cards 32 / 33 / 50 with their sources; no "17" card |
+| S2 | 38 | ✅ "above the limit … but not in the smaller streams"; on screen "side streams: within it"; source line PCD, Apr 2025, via The Nation |
+| S3 | 40 | ✅ the spoken form says "some groundwater in northern Thailand" |
+| S4 | 50 | ✅ the mid-2025 rain line; the 0.008 mg/L point is deleted (no "0.008" left in either file); source line Nation, 2025 (Wipha) |
+| S5 | 79; S3-8 | ✅ "the researchers recommended inspecting two gold-mining areas first"; on screen "(researchers' recommendation)"; no "Thai officials have named" left |
+| S6 | 85 (and the summaries in "In ten lines" 6 and "The reveal") | ✅ "The minerals Mongabay named were others … not rare earths or gold"; on screen "Not shown to come from the Kok or Sai mines"; no "separate trade" or "mined along the Kok" left |
+| S7 | S3-1 and its on-screen hook | ✅ "Most early reports … pointed more to another"; on screen "Blamed *one* kind of mine. Fingerprints pointed *more* to another." |
+| S8 | S2-9 | ✅ "well water"; "but has not published them"; UNCERTAIN · DISPUTED |
+| S9 | S3-9 (Burmese) | ✅ အထူး ထိန်းချုပ်မှု မရှိဘဲ |
+| S10 | Carousel 6 ("before") | ✅ "Some mining land on the Kok…"; "At the end of 2026…"; ATTRIBUTED · UNCERTAIN |
+| S11 | 4, 19, 42, 48, 54; the photo table | ✅ "Example image" labels and generic places. "Chiang Rai province" is dropped from riverbank_boat (scene 16's province names refer to the river, not a photo). Light blur on all five people photos. The Kachin caption is unchanged |
+| S12 | 56 | ✅ source line "Reuters, 1 Dec 2026"; the narration says "told the news agency Reuters" and the Burmese says "Reuters သတင်းဌာနကို", which agree; the farmer stays unnamed |
+| S13 | 48, 54 | ✅ "reported" in English, `say` and Burmese (တွေ့ရှိကြောင်း ဖော်ပြခဲ့ / ရလဒ်တွေကို ထုတ်ပြန်ခဲ့); on screen "sampled Mar 2026 · reported Apr 2026" |
+| S14 | 2, 49, 105; S1-2, S2-2, S3-2 | ✅ "arsenic, a poison"; "Mongabay, an environmental news site"; "UN-Water, which coordinates the United Nations' work on water" (the Burmese is episode 18's); "also called Burma" in all three Shorts, rendered ဗမာပြည်လို့လည်း ခေါ်တဲ့ |
+| S15 | 67, 72, 105; S3-3 | ✅ scene 67's source line is "USIP; Frontier Myanmar"; scenes 72 and 105 are tagged ATTRIBUTED · ESTIMATE; S3-3 now opens "Reports point to two kinds of mines upstream" and matches its ATTRIBUTED tag. **R1:** scene 72's "On screen" cell still says "ESTIMATE tag". Make it "ATTRIBUTED · ESTIMATE tag" to match the tag column. It is a label only and not a blocker |
+
+**Counts after the re-check: 150 ✅, 0 ⚠️, 0 ❌ of 150 units.**
+
+The script is cleared for production.
+
+Carry-overs, not script blockers:
+- **R1:** one on-screen label word in scene 72.
+- **For the owner:** confirm the Burmese wording ကန့်ဓာတ်ပါ သတ္တုရိုင်း ("sulphide ore") and ငါးခူ ("catfish").
+- **Photos:**
+  - licences are unknown for every screenshot;
+  - the agency names for `sediment_sampling.png` and `fishers_boat.png`, and the site name for `confluence_aerial.png`, are still
+    missing;
+  - the description must carry the "Some photos are examples only" line.
+- **If publication slips into 2027:** re-check the status lines in scenes 62, 83, 91, 97 and 98.

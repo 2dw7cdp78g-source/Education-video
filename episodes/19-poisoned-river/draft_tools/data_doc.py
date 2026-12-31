@@ -528,7 +528,7 @@ S = [
   "In 2023, Myanmar supplied about 98% of the heavy rare-earth oxides that China imported, according to Global Witness, an investigative group.",
   "In twenty twenty-three, Myanmar supplied about ninety-eight percent of the heavy rare-earth oxides that China imported, according to Global Witness, an investigative group.",
   "Global Witness ဆိုတဲ့ | စုံစမ်းစစ်ဆေးရေး | အဖွဲ့ရဲ့ | အဆိုအရ | ၂၀၂၃ မှာ | တရုတ် တင်သွင်းခဲ့တဲ့ | အလေး ရှားပါးမြေသတ္တု | အောက်ဆိုဒ်တွေရဲ့ | ၉၈ ရာခိုင်နှုန်းလောက်ကို | မြန်မာက | ပေးသွင်းခဲ့ပါတယ်။",
-  "**≈98% of China's heavy rare-earth oxide imports · 2023** (never \"98% of China's rare earths\"). ESTIMATE tag. Source line: Global Witness, 2024 (Chinese customs data).",
+  "**≈98% of China's heavy rare-earth oxide imports · 2023** (never \"98% of China's rare earths\"). ATTRIBUTED · ESTIMATE tag. Source line: Global Witness, 2024 (Chinese customs data).",
   "ATTRIBUTED · ESTIMATE",
   "G01; FACTCHECK §1 row 4c; fix 13"),
  ("ch7", None,
