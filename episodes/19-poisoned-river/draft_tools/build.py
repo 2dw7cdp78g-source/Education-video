@@ -12,13 +12,13 @@ from check import words, sentences, width
 ANCH = {"MAP": "Where Myanmar, Laos and Thailand meet", "DOWN": "Downstream, these rivers bring", "REUTERS": "In June 2025, Reuters reported",
         "COUNT": "Even the number of mines", "WHO": "Over many years, drinking water", "STREAMS": "Weeks later, Thailand's pollution agency",
         "NATURAL": "But arsenic also occurs naturally", "MAR26": "In March 2026, Thailand's pollution agency", "RUAK": "That time, the Ruak",
-        "KOKPEAK": "On the Kok, most tests", "AFP": "Mongabay and the news agency AFP", "SEASON": "Readings rise and fall",
+        "KOKPEAK": "On the Kok, most tests", "AFP": "Mongabay, an environmental news site", "SEASON": "Readings rise and fall",
         "WATER": "In Mae Sai, much of the tap water", "FARMER": "Farmers felt it too.", "EXPOSED": "Officials have not established",
         "MARCH": "In mid-2026, more than 600", "KACHIN": "In Kachin State", "UWSA": "The United Wa State Army is",
         "WA2": "In 2025, Reuters reported that it was protecting", "SUM": "So the mines sit in hills", "GW": "In 2023, Myanmar supplied about 98%",
         "HEARD": "So the story most people heard", "LOOKED": "But in late 2026, the same lead", "EST": "These are estimates for areas upstream",
-        "PRIOR": "Even so, Thai officials have named", "GOLDWHERE": "And where does that gold go?", "CHEM": "Until 30 November 2026",
-        "CTRL": "Since then, Thailand has put", "OTHER": "These were other minerals", "IMPORTER": "One importer told Mongabay",
+        "PRIOR": "Even so, the researchers recommended", "GOLDWHERE": "And where does that gold go?", "CHEM": "Until 30 November 2026",
+        "CTRL": "Since then, Thailand has put", "OTHER": "The minerals Mongabay named", "IMPORTER": "One importer told Mongabay",
         "MRC26": "The Mekong River Commission is more cautious.", "AUG": "In August 2026, Thailand signed", "DROP": "According to Mongabay, which saw both",
         "MYTESTS": "Myanmar says its own tests, from 2022", "CHINA": "China's foreign ministry said", "SIX": "Myanmar agreed to a joint review",
         "STOPPED": "At the end of 2026, no mine", "APP": "And in the 1941 case", "UNW": "And about 60% of the world's",
@@ -92,10 +92,10 @@ allph = [p.strip() for r in S for p in r[4].split("|")]
 shph = [p.strip() for x in SHORTS for l in x["lines"] for p in l[3].split("|")]
 sl = [words(s) for r in S for s in sentences(r[2])]
 widest = max(allph + shph, key=width)
-OPT = [("Mongabay and the news agency AFP", "The \"first time in Thailand's Mekong\" framing. The sediment number stays."),
-       ("Readings rise and fall", "The seasonal caveat (single source). Chapter 4 then reads as rising only."),
-       ("Farmers felt it too.", "The only farmer. H01 is not yet fact-checked (\"Lines still open\")."),
-       ("In mid-2026, more than 600", "The protest march. H06 is not yet fact-checked."),
+OPT = [("Mongabay, an environmental news site", "The \"first time in Thailand's Mekong\" framing. The sediment number stays."),
+       ("Readings rise and fall", "The seasonal caveat (rain dilutes the Kok; the Sai stays above). Chapter 4 then reads as rising only."),
+       ("Farmers felt it too.", "The only farmer (H01; verified at script stage, Reuters 1 Dec 2026)."),
+       ("In mid-2026, more than 600", "The protest march (H06; verified at script stage)."),
        ("One importer told Mongabay", "The \"never learn which mines\" detail of the twist.")]
 rows2 = ["| Scene | English | Spoken words | Saves (at 1.11) | What is lost |", "|---|---|---|---|---|"]
 tw = 0

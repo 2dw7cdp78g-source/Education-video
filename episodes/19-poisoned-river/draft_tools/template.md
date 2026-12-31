@@ -5,8 +5,9 @@ Storytelling agent (`rbs-storytelling`) · 31 Dec 2026 · inputs: `BRIEF.md` (th
 `docs/BRAND.md`, `docs/FORMAT.md`, `docs/ENGINE.md`, `analytics/LEARNINGS.md`, `GLOSSARY.md`,
 `research/shorts-ideas/FORMULA.md`. House style and tooling: episode 18.
 
-**Status: DRAFT for the owner. Not approved. Not yet fact-checked at script stage.** All 23 research-stage fixes are
-applied or deliberately left out, as listed in "FACTCHECK fixes applied". `lines.py` matches this file line for line
+**Status: DRAFT for the owner. Not approved. Script-stage fixes S1–S15 applied; changed lines awaiting re-check.** The
+script-stage fixes (FACTCHECK "Script stage (31 Dec 2026)") are listed in "Script-stage fixes applied", with the changed
+scene and line ids. All 23 research-stage fixes are applied or deliberately left out, as listed in "FACTCHECK fixes applied". `lines.py` matches this file line for line
 ({{NDOC}} documentary entries and {{NSHORT}} Short entries). Both files are generated from one source
 (`draft_tools/data_doc.py`, `draft_tools/data_shorts.py`) by `draft_tools/build.py`, after `draft_tools/check.py --events`
 has checked them. `VISUALS.md`, `story.py`, `make_episode.py` and the Shorts folder `episodes/shorts-14-poisoned-river/`
@@ -14,8 +15,8 @@ are not written: they come after the owner approves this draft.
 
 ## In ten lines
 
-1. **The question:** what happens when mining for the minerals the world needs is linked to arsenic in the water flowing
-   toward your home? And who is responsible when the poison crosses a border (scene {{N:HOOKQ}}, scene {{N:TAPS+5}})?
+1. **The question:** what happens when mining for the minerals the world needs is linked to arsenic, a poison, in the water
+   flowing toward your home? And who is responsible when the poison crosses a border (scene {{N:HOOKQ}}, scene {{N:TAPS+5}})?
 2. **Global first:** scene 1 says "Millions of people in Southeast Asia depend on rivers that begin in another country."
    No Myanmar term in the first sentence. "Myanmar, also called Burma" first appears in scene {{N:TAPS}} ({{T:TAPS}}), with
    a quick locator; the BLUEPRINT locator line is scene {{N:MYLOC}} ({{T:MYLOC}}).
@@ -34,8 +35,9 @@ are not written: they come after the owner approves this draft.
    **both** rivers: about two-thirds in the Sai, about half or more in the Kok. Attributed, model estimates, for areas
    upstream, not single mines. Never "two rivers, two poisons" (fix 1).
 6. **Twist:** Thailand was part of the chain (scenes {{N:TWIST}}–{{N:IMPORTER}}): four leaching chemicals left Thai border
-   districts without special controls until 30 November 2026, and more than 50 Thai-registered firms import other
-   Myanmar minerals (tin, tungsten, antimony), kept separate from the Kok and Sai mines.
+   districts without special controls until 30 November 2026, and more than 50 Thai-registered firms import
+   minerals from Myanmar. The minerals Mongabay named were others (tin, tungsten, antimony), not rare earths or gold,
+   and are not shown to come from the Kok or Sai mines (S6).
 7. **Ending:** 1941 Trail Smelter (scenes {{N:TRAIL}}–{{N:TRAIL+1}}) and 1972 Stockholm (scene {{N:STOCKHOLM}}) are separate
    sentences and separate cards; then OPINION "what happens when the mines sit in areas the state does not fully
    control?"; the line to remember; the owner's bigger question; the CTA; watch next.
@@ -66,7 +68,7 @@ These follow the brief and the fact-check. Each can be reversed with one line fr
 | 5 | **The shared-control claim is the Shan human rights group's** (the Shan Human Rights Foundation, named on screen), and the Wa line is Reuters' (four sources). No company is named (F18). | Scenes {{N:WA}}–{{N:WA2}} |
 | 6 | **Myanmar's head of state** gets the BLUEPRINT current-government first mention, word for word from episode 18 (line 74) (fix 18). Re-check at lock. | Scenes {{N:COUP}}–{{N:PRES}} |
 | 7 | **Burmese terms:** episode 18's အာဆင်းနစ် (arsenic), episode 12's ရှားပါးမြေသတ္တု (rare earths), river and Thai place names in Latin letters (fix 19). Alternatives are listed in "Terms for owner approval". | Every Burmese line |
-| 8 | **Two lines not yet fact-checked are kept, attributed:** the chilli farmer (scene {{N:FARMER}}) and the march (scene {{N:MARCH}}). Both are in "Optional cuts" if the fact-checker cannot confirm them. | Chapter 5 |
+| 8 | **Two Chapter 5 lines are kept, attributed:** the chilli farmer (scene {{N:FARMER}}) and the march (scene {{N:MARCH}}). The script-stage fact-check has since verified both ("Keep both"; the farmer's source is Reuters, 1 Dec 2026). Both are still in "Optional cuts" if the owner prefers to drop them. | Chapter 5 |
 | 9 | **Posting order.** Shorts 1 and 2 can go out any time. Short 3, carousel slide 6 and the full Facebook post go after the documentary, because they give away the reveal. | Shorts, carousel, FB |
 | 10 | **Cut for length (on screen only, or out):** the November halt request at Tachileik (on screen, scene {{N:MYTESTS}}), the 6,269 people screened (on screen, scene {{N:URINE}}), bottled water (H04), heavy rare earths explained, "the chain runs through many hands". | Chapters 5, 7, 8 |
 
@@ -83,7 +85,7 @@ These follow the brief and the fact-check. Each can be reversed with one line fr
 | First Myanmar term | None in scene 1 or 2. "Myanmar, also called Burma" is in scene {{N:TAPS}} ({{T:TAPS}}), with a quick locator on screen; the BLUEPRINT locator line is scene {{N:MYLOC}}. Shan State is explained in scene {{N:SHAN}}; Kachin State in scene {{N:KACHIN}}; the United Wa State Army in scene {{N:UWSA}}. |
 | Series | Myanmar and the World. The end screen points to episode 18 ("Who Controls the Mekong?"), the river these three flow into. |
 | Burmese | Every narrated line: {{NDOC}} documentary lines and {{NSHORT}} Short lines. **{{PHR}} subtitle phrases ({{DOCPH}} documentary, {{SHPH}} Shorts); {{MYW}} space-separated Burmese words in the documentary.** The widest phrase is **{{WIDEPX}} px** ("{{WIDE}}"). Every phrase is within 2,000 px, measured with PIL at 125 px Noto Sans Myanmar Bold; Latin runs with Inter Bold at 125 px. The ။ count matches the English sentence count on every line. No brackets, no dashes, no English parentheticals. ကျွန်တော်တို့ is used for first person. |
-| Burmese timing | Simulated with the pipeline's own `_timed_my` and `_balance_cross` (`check.py --events`). Documentary, episode 18's settings (chunk 30, min 2.0 s, pack 1,600 px, scale 1.6) at 1.10–1.12: **median about 2.6 s, shortest about 1.8 s, none under 1.5 s**, the same as episode 18 (2.61–2.66 s). Shorts, shorts-13's settings (chunk 22, min 2.0 s, cap 50, pack 950 px, scale 2.3) at 1.13: **median 2.0 s each; at most one event under 1.5 s per Short** (episode 18's Shorts: 0–2). |
+| Burmese timing | Simulated with the pipeline's own `_timed_my` and `_balance_cross` (`check.py --events`). Documentary, episode 18's settings (chunk 30, min 2.0 s, pack 1,600 px, scale 1.6) at 1.10–1.12: **median about 2.6 s, shortest about 1.6 s, none under 1.5 s**, the same as episode 18 (2.61–2.66 s). Shorts, shorts-13's settings (chunk 22, min 2.0 s, cap 50, pack 950 px, scale 2.3) at 1.13: **median 2.0 s each; none under 1.5 s** (shortest 1.51–1.63 s; episode 18's Shorts had 0–2 under 1.5 s). |
 | Shorts Burmese | Short 1: {{S1PH}} phrases over {{S1L}} lines; Short 2: {{S2PH}} over {{S2L}}; Short 3: {{S3PH}} over {{S3L}}. About 5–6 phrases a line, with short endings (တယ်). |
 
 **Burmese in the tables.** Phrase breaks are written `\|` inside tables, because a bare `|` would end the Markdown
@@ -135,7 +137,7 @@ point more to gold than to rare earths, in both rivers, as area estimates.
 
 | | Hook (first 2 s / first 30 s) | Question it opens | What it keeps back | Check |
 |---|---|---|---|---|
-| **A (CHOSEN; FACTCHECK §6 "Opening question")** | "Millions of people in Southeast Asia depend on rivers that begin in another country. What happens when mining for the minerals the world needs is linked to arsenic in the water flowing toward your home?" Then the taps in Mae Sai, 30×, 20,000+ households, 33 suspected sites, Myanmar's denial, "So where is the poison really coming from?" and the fingerprint tease. | Which minerals? Where is the poison from? Who is responsible? What did the fingerprints show? | Which kind of mining matches the arsenic (scene {{N:REVEAL}}); who can be held responsible (Chapter 8) | **Creates a question:** yes. **Keeps the answer back:** yes; "the minerals the world needs" names neither rare earths nor gold, and the tease names no metal. **No Myanmar term in the first sentence:** yes (Myanmar first comes in scene {{N:TAPS}}). |
+| **A (CHOSEN; FACTCHECK §6 "Opening question")** | "Millions of people in Southeast Asia depend on rivers that begin in another country. What happens when mining for the minerals the world needs is linked to arsenic, a poison, in the water flowing toward your home?" Then the taps in Mae Sai, 30×, 20,000+ households, 33 suspected sites, Myanmar's denial, "So where is the poison really coming from?" and the fingerprint tease. | Which minerals? Where is the poison from? Who is responsible? What did the fingerprints show? | Which kind of mining matches the arsenic (scene {{N:REVEAL}}); who can be held responsible (Chapter 8) | **Creates a question:** yes. **Keeps the answer back:** yes; "the minerals the world needs" names neither rare earths nor gold, and the tease names no metal. **No Myanmar term in the first sentence:** yes (Myanmar first comes in scene {{N:TAPS}}). |
 | A2 (owner's war, kept, F01 wording) | "Millions of people in Southeast Asia depend on rivers that begin in another country, some of them in a war zone." Then scene 2 as in A. | The same, plus: which war? | The same | Yes / yes. 20 words. Keeps the owner's "war" in FACTCHECK F01's suggested wording. Adds a stake but points to Chapter 6 early. |
 | B (Short 1's hook) | "Why were the taps turned off in 14 villages?" | Why? Where? | Where the arsenic comes from; who is responsible | Yes / yes. Strongest stake (a real cut-off), best for the Short. As the film's first line it would start in Thailand rather than with the global question. |
 | C (Short 2's hook) | "This river tests positive for arsenic. But whose arsenic is it?" | Whose? | The suspects and the fingerprints | Yes / yes. Sharp, but it asks the reveal's question so directly that the reveal must then carry the whole film. |
@@ -143,7 +145,7 @@ point more to gold than to rare earths, in both rivers, as area estimates.
 All three Short hooks open without a Myanmar term:
 - Short 1: "Why were the taps turned off in 14 villages?"
 - Short 2: "This river tests positive for arsenic. But whose arsenic is it?"
-- Short 3: "Most people blamed one kind of mine. The chemical fingerprints pointed to another."
+- Short 3: "Most early reports blamed one kind of mine. The latest chemical fingerprints pointed more to another." (S7)
 
 ---
 
@@ -176,8 +178,8 @@ All three Short hooks open without a Myanmar term:
 
 **The twist** (FACTCHECK §6 "Twist"; scenes {{N:TWIST}}–{{N:IMPORTER}}): "There is one more twist. Thailand was also part
 of the chain." Then the chemical controls (fix 11: "controls", not a ban; no share by country), the 50+ Thai-registered
-importers (fix 12: "minerals from Myanmar"), and scene {{N:OTHER}}: "These were other minerals, such as tin, tungsten
-and antimony, not the rare earths or gold mined along the Kok and the Sai."
+importers (fix 12: "minerals from Myanmar"), and scene {{N:OTHER}}: "The minerals Mongabay named were others, such as tin,
+tungsten and antimony, not rare earths or gold." On screen: "Not shown to come from the Kok or Sai mines" (S6).
 
 ---
 
@@ -272,7 +274,7 @@ use the "before" version of slide 6.
 | 4 (people) | **What it means for people** | Taps cut in 14 villages. Ten kinds of riverbed animals above safety limits. Officials have not linked any illness to the rivers so far. | MEASURED · UNCERTAIN | Drawn icons (Illustration) |
 | 5 (suspected) | **What is suspected** | Thailand lists 33 suspected mining sites upstream. Myanmar says its own tests were within national limits, but has not published them. | ATTRIBUTED · DISPUTED | Two-column card |
 | 6 (after the documentary) | **Not only rare earths** | Late-2026 Thai research: gold or sulphide-ore mining matched about two-thirds of the extra arsenic in the Sai, about half or more in the Kok. Area estimates, not single mines. | ATTRIBUTED | Two bars, Sai and Kok |
-| 6 (before version) | **Who can stop a mine?** | The hills are under shared control, according to a Shan human rights group. No one has published samples from the mines themselves. | ATTRIBUTED · UNCERTAIN | Hatched map, no site pins |
+| 6 (before version) | **Who can stop a mine?** | Some mining land on the Kok is under shared control, according to a Shan human rights group. At the end of 2026, no one had published samples from the mines themselves. | ATTRIBUTED · UNCERTAIN | Hatched map, no site pins |
 | 7 (sources) | **Sources** | Thai Pollution Control Department · Thai Ministry of Public Health · Thai Department of Fisheries · Mekong River Commission · WHO · Reuters · AFP · Mongabay · The Nation · Global Witness · Shan Human Rights Foundation | — | Plain list; "Some photos are examples only" |
 | 8 (save/share) | **Can a country protect its water when the pollution starts beyond its borders?** | A test shows what is in the water. Proving where it came from takes longer. Tell us what you think. Save and share. | OPINION | Full story on RBS · logo |
 
@@ -303,14 +305,14 @@ Director plans the exact use in `VISUALS.md`; this is which lines want which pho
 | File | Scene(s) | Caption | Rule |
 |---|---|---|---|
 | river_town_aerial.png | 1 | "Example image: a river town in mainland Southeast Asia · Photo via detik" | **Example image** label; no place named |
-| sampling_boat.png | 4 | "Officials sampling river water, northern Thailand · Photo via Thai PBS" | **Light face blur** |
+| sampling_boat.png | 4 | "Example image: officials sampling river water · Photo via Thai PBS" | **Example image**; **light face blur** (S11) |
 | mine_satellite.png | 6, {{N:REUTERS}}; thumbnail A; carousel 1 | "Example image: satellite view of a mining camp beside a river · Image via Shan Herald Agency for News · Google imagery" | **Example image**; no site marked as a polluter |
 | confluence_aerial.png | {{N:MAP+5}} | "Example image: a tributary meeting a larger river · Photo via <Thai site, full name to confirm>" | **Example image**; never named as the Ruak or Kok mouth unless confirmed |
-| riverbank_boat.png | {{N:DOWN}} | "A fishing boat on a flooded river, Chiang Rai province · Photo via fm91" | Wide; **light face blur** |
-| officials_sampling.png | {{N:MRC-1}} (Chapter 4 opens) | "Thai water officials taking samples · Photo via the Thai Department of Water Resources" | **Light face blur** |
-| sediment_sampling.png | {{N:SEDIMENT}} | "Researchers sampling riverbed mud, northern Thailand · Photo via <agency>" | Faces mostly away; **light blur** if any face shows |
+| riverbank_boat.png | {{N:DOWN}} | "Example image: a fishing boat on a flooded river, northern Thailand · Photo via fm91" | **Example image**; wide; **light face blur**; no province unless the fm91 page confirms it (S11) |
+| officials_sampling.png | {{N:MRC-1}} (Chapter 4 opens) | "Example image: Thai water officials taking samples · Photo via the Thai Department of Water Resources" | **Example image**; **light face blur** (S11) |
+| sediment_sampling.png | {{N:SEDIMENT}} | "Example image: researchers sampling riverbed mud · Photo via <agency>" | **Example image**; faces mostly away; **light blur** if any face shows (S11) |
 | riverside_farm.png | {{N:FISH-2}} (Chapter 5 opens), {{N:FARMER}} | "Example image: riverside vegetable plots, northern Thailand · Photo via SCMP" | **Example image**; with the farmer line, add "Not the person quoted" |
-| fishers_boat.png | {{N:FISH}} | "Fishers on a river in northern Thailand · Photo via <agency>" | Wide; **light face blur** (identifiable adults) |
+| fishers_boat.png | {{N:FISH}} | "Example image: fishers on a river in Thailand · Photo via <agency>" | **Example image**; wide; **light face blur** (identifiable adults) (S11) |
 | mine_valley_kachin.png | {{N:KACHIN}} only | "Example image: a mine in Kachin State, Myanmar (not in the Kok basin) · Photo via AsiaNews" | Owner's caption; never next to the Kok or Sai map; never presented as a source of Thailand's pollution |
 
 **Not used:** river_aerial_dusk.png (on hold: possibly stock; owner rule); open_pit_mine.png (RFA; probably a Hpakant
@@ -337,7 +339,8 @@ site pins); Guilin; Trail, British Columbia.
 | rare earths | ရှားပါးမြေသတ္တု | Episode 12 | Alternative: မြေရှားဒြပ်စင်များ. Same rule |
 | the Kok, the Sai, the Ruak | Kok, Sai, Ruak (Latin) | Episode 18 | Alternatives: ကော့မြစ် / ရောက်မြစ် (FACTCHECK §7.1). No sourced Burmese spelling for the Sai was found |
 | Mae Sai, Chiang Mai, Chiang Rai, Chiang Saen, Guilin, Stockholm, Trail | Latin | No sourced Burmese spelling used | Common Burmese forms exist for some (e.g. ချင်းမိုင်); say if you want them |
-| Tachileik | တာချီလိတ် | Common Burmese name | — |
+| Tachileik | တာချီလိတ် | my.wikipedia form | — |
+| catfish | ငါးခူ | Common word | Usually means the walking catfish; a general word for catfish may be more exact (scene {{N:FISH}}) |
 | sulphide ore | ကန့်ဓာတ်ပါ သတ္တုရိုင်း | Descriptive, mine ("sulphur-bearing ore") | Please check |
 | the United Wa State Army | United Wa State Army (Latin) | Episode 12's Burmese name (ဝ ပြည်သွေးစည်းညီညွတ်ရေး တပ်မတော်) measures 2,160 px, over the 2,000 px line, and cannot be broken inside a name | Owner choice: keep Latin, or allow the Burmese name with a smaller font for that phrase |
 | the Shan Human Rights Foundation | ရှမ်း လူ့အခွင့်အရေး အဖွဲ့ တစ်ခု ("a Shan human rights group") | Descriptive, as in the English narration | The full name is on screen in English |
@@ -360,7 +363,10 @@ site pins); Guilin; Trail, British Columbia.
    and reused at the reveal.
 4. **Scene {{N:CHINA}} (China's quote).** The quoted words keep their quotation marks in Burmese and end with
    "လို့ ပြောပါတယ်", so they read as China's words.
-5. **Scenes {{N:OPQ}} and {{N:LINE}} (OPINION).** Both open with ကျွန်တော်တို့ အမြင်မှာ ("in our view"), so the opinion is
+5. **Scene {{N:FISH}} ("some catfish").** ငါးခူ usually means the walking catfish. The Fisheries list has pangasius, yellow
+   mystus and sheatfish, so a general word for catfish may be more exact (FACTCHECK script stage; minor). Please give the
+   word you prefer, or keep ငါးခူ.
+6. **Scenes {{N:OPQ}} and {{N:LINE}} (OPINION).** Both open with ကျွန်တော်တို့ အမြင်မှာ ("in our view"), so the opinion is
    labelled in Burmese too.
 
 ---
@@ -376,7 +382,7 @@ site pins); Guilin; Trail, British Columbia.
 | Kok pollution-control zone | not used | If gazetted, it could be one on-screen line in Chapter 8 |
 | Head of state | {{N:PRES}} | BLUEPRINT current-government line (fix 18) |
 | UN-Water 60% | {{N:UNW}} | Reused from episode 18 (W05); confirm the current UN-Water wording |
-| The Kok "just below the limit" (late Dec) | {{N:SEASON}} | Single source; newer readings may change it |
+| Seasonal readings | {{N:SEASON}} | The unconfirmed late-December Kok reading is gone (S4); the line now uses the PCD's 2025 rain finding |
 
 ---
 
@@ -398,7 +404,7 @@ site pins); Guilin; Trail, British Columbia.
   "reports say", "Thailand suspects… Myanmar says", "these are estimates", "no one had published", "in our view".
 - [x] **Counterarguments are included where they really exist. No false equivalence.** Myanmar's position (scenes
   {{N:SUSPECTS}}, {{N:MYTESTS}}), the MRC's caution (scene {{N:MRC26}}), natural arsenic in some groundwater (scene
-  {{N:NATURAL}}, "wells, not rivers"; fix 17), the falling late-December reading (scene {{N:SEASON}}). Myanmar's
+  {{N:NATURAL}}, "wells, not rivers"; fix 17), readings that fall after rain in the Kok while the Sai stays above (scene {{N:SEASON}}). Myanmar's
   unpublished tests are never weighed equally with published Thai measurements: the narration says they are unpublished.
 - [x] **No invented quotes, scenes or statistics.** One quote (China's foreign ministry, ✅ words only). The farmer is
   anonymous and attributed. No mine, company or person is named as a polluter.
@@ -406,7 +412,7 @@ site pins); Guilin; Trail, British Columbia.
   how they were exposed, and have not linked any illness to the rivers so far" (fixes 9 and 16).
 - [x] **The ending explains why it matters globally, and asks an open question.** Scene {{N:UNW}}: about 60% of the
   world's fresh water flows through shared basins; scene {{N:QUESTION}} asks the owner's bigger question.
-- [x] **The Burmese lines match the English.** The ။ count matches on every line; no English in brackets; no dashes;
+- [x] **The Burmese lines match the English.** (Script stage: one lost hedge restored, Short 3 line 9, S9.) The ။ count matches on every line; no English in brackets; no dashes;
   ကျွန်တော်တို့; phrases within 2,000 px. Checked by script.
 
 ---
@@ -426,7 +432,7 @@ site pins); Guilin; Trail, British Columbia.
 | 9 | Scenes {{N:URINE}}–{{N:EXPOSED}} | "Officials have not established how they were exposed" |
 | 10 | Scene {{N:CHINA}} | No "highly concerned"; the "abide by local laws and regulations" quote kept |
 | 11 | Scenes {{N:CHEM}}–{{N:CTRL}}; Short 3 line 9 | "without special controls" / "export controls"; no share by country |
-| 12 | Scenes {{N:FIRMS}}–{{N:OTHER}} | "minerals from Myanmar"; then "other minerals… not the rare earths or gold mined along the Kok and the Sai" |
+| 12 | Scenes {{N:FIRMS}}–{{N:OTHER}} | "minerals from Myanmar"; then "The minerals Mongabay named were others… not rare earths or gold" (S6) |
 | 13 | Scene {{N:GW}} | "heavy rare-earth oxides… according to Global Witness" |
 | 14 | — | The AECT paper is not cited |
 | 15 | Title section | Default subtitle "Linked to"; question form and owner's original listed |
@@ -441,25 +447,35 @@ site pins); Guilin; Trail, British Columbia.
 
 ---
 
-## Lines still open (for the Fact-checking agent)
+## Script-stage fixes applied (FACTCHECK "Script stage (31 Dec 2026)")
 
-These lines use research rows that FACTCHECK did not check one by one, or general science:
+S1–S12 (required) and S13–S15 (recommended) are applied word for word, including the `say` forms and Burmese given in
+the fact-check. **Only these lines changed; please re-check only them.**
 
-1. **"Downstream, these rivers bring water for homes, fields, fish and river tourism"** (scene {{N:DOWN}}): R05, R07, H01–H02.
-2. **Arsenic science** (scenes 29 and {{N:LIMIT+2}}–36): invisible in water; how leaching and sulphide ores release it (M11,
-   U01, U06).
-3. **S02, "none in the smaller streams that feed it"** (scene {{N:STREAMS}}), and our reading "That pointed upstream"
-   (OPINION, scene {{N:STREAMS+1}}).
-4. **H01, the chilli farmer and US$1,180** (scene {{N:FARMER}}): Reuters, 2 Dec 2026; AFP, 1 Dec 2026.
-5. **H06, the 600+ march** (scene {{N:MARCH}}): Mongabay, 8 Jun 2026; dates 31 May–5 Jun on screen.
-6. **"About 80% back by 9 November"** (scene {{N:WATER}}, on screen only).
-7. **"Even the number of mines is uncertain… 17, 32 or 33 sites"** (scene {{N:COUNT}}): M07, M10.
-8. **UN-Water, about 60%** (scene {{N:UNW}}): reused from episode 18 (W05).
-9. **"No mine had been confirmed as stopped"** (scene {{N:STOPPED}}): M08; re-check at lock.
-10. **The Kok bar ranges on screen** (scene {{N:REVEAL+1}}: "gold / sulphide ore ≈ 50–61%") and the Sai's 67–68%: confirm
-    against The Nation (40073812) before `VISUALS.md`.
-11. **The Shorts,** which were rewritten to stand alone (Short 3 lines 5–8 restate the reveal; Short 1 line 6 "much of the
-    supply was back within days").
+| Fix | Changed (scene / Short line) | What changed |
+|---|---|---|
+| S1 | Scene {{N:COUNT}} | New English, `say`, Burmese; three cards 32 / 33 / 50 (no 17); tag UNCERTAIN · ATTRIBUTED |
+| S2 | Scene {{N:STREAMS}} | "found arsenic above the limit in the main river, but not in the smaller streams"; Burmese; card "side streams: within it"; source line with The Nation, 13 May 2025 |
+| S3 | Scene {{N:NATURAL}} (`say` only) | Spoken "some groundwater in northern Thailand", matching the subtitle |
+| S4 | Scene {{N:SEASON}} | Mid-2025 rain line (Kok lower, Sai still above); Burmese; the 0.008 mg/L · 28 Dec point deleted; new source line |
+| S5 | Scene {{N:PRIOR}}; Short 3 line 8 | "the researchers recommended inspecting two gold-mining areas first"; Burmese; on screen "researchers' recommendation" |
+| S6 | Scene {{N:OTHER}}; "In ten lines" item 6; the twist paragraph; fixes table row 12 | "The minerals Mongabay named were others…"; Burmese; on screen "Not shown to come from the Kok or Sai mines" |
+| S7 | Short 3 line 1 and its on-screen hook; hook list | "Most early reports blamed one kind of mine. The latest chemical fingerprints pointed more to another." |
+| S8 | Short 2 line 9 | "some northern Thai well water"; "but has not published them"; Burmese |
+| S9 | Short 3 line 9 (Burmese only) | အထူး ထိန်းချုပ်မှု မရှိဘဲ ("without special controls") restored |
+| S10 | Carousel slide 6 ("before") | "Some mining land on the Kok…"; "At the end of 2026, no one had published…" |
+| S11 | Scenes 4, {{N:DOWN}}, {{N:MRC-1}}, {{N:SEDIMENT}}, {{N:FISH}} (on screen); photo table | "Example image" label and generic places; "Chiang Rai province" dropped |
+| S12 | Scene {{N:FARMER}} | Source line "Reuters, 1 Dec 2026" (AFP dropped). The optional narration change is taken: "told the news agency Reuters" (`say` and Burmese Reuters သတင်းဌာနကို) |
+| S13 | Scenes {{N:SEDIMENT}} and {{N:FISH}} | "Thailand's pollution agency reported…" (on screen "sampled Mar 2026 · reported Apr 2026"); "the fisheries department reported tests…"; `say` and Burmese |
+| S14 | Scene 2; scene {{N:AFP}}; scene {{N:UNW}}; Short 1 line 2, Short 2 line 2, Short 3 line 2 | "arsenic, a poison"; "Mongabay, an environmental news site"; "UN-Water, which coordinates the United Nations' work on water"; "Myanmar, also called Burma" in each Short; `say` and Burmese |
+| S15 | Scenes {{N:GW}} and {{N:UNW}} (tag ATTRIBUTED · ESTIMATE); scene {{N:UWSA}} (source line USIP; Frontier Myanmar); Short 3 line 3 | Labels and source lines; Short 3 line 3 reworded "Reports point to two kinds of mines upstream…" |
+| (mine) | Short 3 line 6, Burmese only | To lift the one sub-1.5 s subtitle event: "Sai မြစ်မှာ \| ပိုလျှံ အာဆင်းနစ်ရဲ့" became one phrase, "Sai က ပိုလျှံ အာဆင်းနစ်ရဲ့" (1,918 px). Same meaning ("of the Sai's extra arsenic"); please check the wording |
+
+**Changed ids, for the re-check:** scenes 2, 4, 19, {{N:COUNT}}, {{N:STREAMS}}, {{N:NATURAL}}, {{N:MRC-1}}, {{N:SEDIMENT}}, {{N:AFP}}, {{N:SEASON}}, {{N:FISH}}, {{N:FARMER}}, {{N:UWSA}}, {{N:GW}}, {{N:PRIOR}}, {{N:OTHER}}, {{N:UNW}};
+Shorts S1-2, S2-2, S2-9, S3-1 (and its on-screen hook), S3-2, S3-3, S3-6 (Burmese), S3-8, S3-9 (Burmese); carousel
+slide 6 ("before"); the photo table.
+
+The research-stage "Lines still open" were all resolved by the script-stage check (FACTCHECK "The 11 Lines still open").
 
 ---
 
@@ -467,10 +483,9 @@ These lines use research rows that FACTCHECK did not check one by one, or genera
 
 1. **Owner:** please approve or change the defaults above, choose the subtitle, the Burmese terms (arsenic, rare earths,
    river and Thai place names, sulphide ore, the United Wa State Army), the thumbnail text, and whether to keep the two
-   unchecked Chapter 5 lines.
-2. **Fact-checking agent** (after approval): the script-stage check on `SCRIPT-DRAFT.md` and `lines.py`: every narrated
-   line against its source row and fix; the 11 open lines; the Shorts; the carousel and Facebook text; and the
-   re-check-at-lock items.
+   two Chapter 5 lines (now verified).
+2. **Fact-checking agent:** re-check only the changed lines listed in "Script-stage fixes applied" (scenes, Short lines,
+   on-screen items, carousel slide 6 "before"), then the re-check-at-lock items if publication slips into 2027.
 3. **Creative Director:** `VISUALS.md` from the "On screen" column and the photo table.
 4. **Storytelling (me), after approval:** `make_episode.py` for the documentary and the Shorts folder
    `episodes/shorts-14-poisoned-river/`, following episode 18 and shorts-13.
