@@ -1,6 +1,6 @@
 # Research sheet: THE POISONED RIVER: How Myanmar's Mining Industry Is Contaminating Thailand's Water
 
-Episode 19 · Research agent (`rbs-research`) · compiled 31 Dec 2026 · status: **ready for the Fact-checking agent (first pass)**
+Episode 19 · Research agent (`rbs-research`) · compiled 31 Dec 2026 · status: **fact-checked, first pass (FAIL at the research stage; see `FACTCHECK.md`)**
 
 Owner's brief: `episodes/19-poisoned-river/BRIEF.md`. Built from `docs/RESEARCH-TEMPLATE.md`, in the format of
 `episodes/18-mekong/RESEARCH.md`. This sheet reuses episode 18 row **M13** (and its FACTCHECK §1 row 7c), episode 16 rows
@@ -506,7 +506,36 @@ Residents stay anonymous.
 
 ## 5. Fact-check log
 
-*(left for the Fact-checking agent: `FACTCHECK.md`)*
+*Filled in by the Fact-checking agent (`rbs-fact-check`), first pass, 31 Dec 2026. Full table and fixes in `FACTCHECK.md`.
+Research-stage verdict: **FAIL** (3 ❌; 23 ✅, 29 ⚠️ of 55 distinct claims). The sheet is fit for scripting once fixes 1–3 are applied
+and every ⚠️ row keeps its hedge.*
+
+| Item | Type (name / date / figure / location / quote) | Verified against | Result |
+|---|---|---|---|
+| B1 Mongabay "30 Dec" | date / label | Search: the review's title and URL (2026/12) exist | ⚠️ a year-end review, not an investigation; the 30 Dec date, author and quote are not confirmed |
+| B2 / S16 Mae Sai | figure / location | Al Jazeera 18 Nov; Nation 40073283; Chiang Rai Times; Reuters/AFP | ✅ 14 villages, "more than 20,000 households, the government said", ~30× in the river water at the plant; ⚠️ "lost access" (supply partly restored by 9 Nov) |
+| B3 / A10 33 sites | date / names | Reuters (Kitco) 29 Dec; Nation 40075130, 40075174; The Star 28 Dec; Khaosod 27 Dec | ✅ the event; ⚠️ the day: Min Aung Hlaing 27 Dec (Nation/Star) or "Monday" 28 Dec (Reuters); Li Qiang 28 Dec |
+| A06 Tachileik, 30 Nov | date / position | Nation 40074099; The Star | ✅ "declined to commit"; Myanmar: 2022–26 readings within **national** limits; new: a Shan minister acknowledged one Nov Sai sample above the WHO guideline (⚠️ single chain) |
+| S04 MRC, 3 Jun 2025 | figure | Laotian Times; Bangkok Tribune; Irrawaddy; BHRRC | ✅ 4 of 5 sites, up to 0.025 mg/L |
+| S07 / S12 Ruak | figure / date | Nation 40064048; Reuters 1–2 Dec 2026 (NST, bdnews24) | ✅ within the standard in Mar 2026; above at multiple points in Aug 2026. Episode 18's narration needs no change |
+| S13–S17 Sai | figure | Chiang Rai Times (0.30); Al Jazeera (25×); Reuters (30×) | ✅ "about 25–30 times"; ⚠️ 0.25 (PCD via Mongabay) and 0.284 not seen |
+| S18 Kok peak 0.131 | figure | Nation 40074431 only | ⚠️ single chain; attribute it |
+| S08 sediment | figure | Mongabay May 2026; AFP 16 Jun 2026 | ✅ 73–296 mg/kg; >33 dangerous |
+| S21 10 species | figure | Nation 40073840; ANN; Nature World News | ✅; the contaminant is not named |
+| S24 31 of 549 | figure | Nation 40073734; Chiang Rai Times; Reuters; Khaosod | ✅; exposure route not established |
+| S11 AECT paper | citation | DOI search; doi.org refused | ⚠️ not found; don't cite |
+| T01 Kok 60–70% rare earths | figure | SBS / Diplomat (2025); Nation 40073812 and Thai Examiner (Nov–Dec 2026) | ❌ outdated: 2026 arsenic estimate is rare earths 39–50%, gold/sulphide 50–61% |
+| T02 Sai ~68% gold | figure | Nation 40073812; Thai Examiner; Al Jazeera 18 Nov | ✅ 67–68% gold/sulphide, 32–33% rare earths (model, areas only) |
+| A08 China | quote | Anadolu 26 Nov; Global Times 25 Nov; Nature World News | ✅ "always asks Chinese enterprises overseas to abide by local laws and regulations…"; ⚠️ "highly concerned" → "pays close attention" |
+| G05 50+ Thai firms | figure | Mongabay Oct 2026; ua.news; ASEAN Now | ✅; the minerals are not rare earths or gold |
+| G06 chemicals | date / figure | Nation 40074123; The Star 1 Dec; Pattaya Mail | ✅ controls (not a ban) on 4 chemicals in 15 districts from 30 Nov 2026 |
+| G01 98% | figure | Asialink (Unimelb) citing Global Witness; GW press release (41,700 t) | ✅ attributed to Global Witness |
+| S23 / U01 groundwater | figure | Nation 40073595; Chiang Rai Times | ✅ 9 of 133, believed natural (groundwater only) |
+| L01 / L02 law | quote | UNEP LEAP; Cambridge; trans-lex | ✅ quotes; ❌ Reveal 3 merges 1941 with 1972's "jurisdiction or control" |
+| C01 control | wording | Reuters 29 Dec; SHRF | ❌ "does not control" → "does not fully control" |
+| Head of state | name / title | Episode 18 line 74; BLUEPRINT §1; Reuters 29 Dec | ✅ use the BLUEPRINT first mention |
+| Burmese terms | spelling | en.wikipedia langlinks (Arsenic → စိန်ဖြူ re-confirmed) | ⚠️ Wikipedia titles only; episode 18 used အာဆင်းနစ်, episode 12 used ရှားပါးမြေသတ္တု; the owner decides, then GLOSSARY |
+| P02 open pit | location | RFA 28 Dec 2018, file "myanmar-jade-mine-kachin-state-oct4-2015" | ⚠️ very probably a Hpakant jade mine (likely AFP); don't use it |
 
 ---
 
