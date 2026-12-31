@@ -13,6 +13,7 @@ an illustration, never as a satellite photo.
 Run:  python3 episodes/18-mekong/draw_art.py      (writes art/*.svg)
 """
 import base64
+import re
 import math
 import random
 from pathlib import Path
@@ -398,7 +399,7 @@ def tonlesap(name, out):
     b += T(580, 340, 40, "Tonle Sap lake", LIGHT, "middle") + T(1120, 470, 28, "Tonle Sap River", LIGHT, "middle")
     b += T(1560, 300, 36, "Mekong", WATER, "start")
     b += T(1550, 700, 24, "to the sea", MUTED, "start")
-    b += T(1880, 60, 22, "schematic, not to scale", MUTED, "end")
+    b += T(1550, 745, 22, "schematic, not to scale", MUTED, "start")
     svg(name, 1920, 1080, b)
 
 
@@ -545,20 +546,35 @@ def six_pins_signed():
 
 def thumb_upstream():
     """Thumbnail C (fact-check condition 2): dam dots glowing on a dark upper river above a pale lower river. No flag, no
-    country name, no "control", no tap. The title sits on the right; the bottom-right stays clear."""
+    country name, no "control", no tap. The title sits on the left (the key-art gradient), so the river runs down the right
+    half; it leaves the frame at the bottom well left of the corner, which stays clear for YouTube's duration badge."""
     W, H = 1280, 720
-    b = f"<defs><radialGradient id='gl'><stop offset='0' stop-color='{POWER}' stop-opacity='.95'/><stop offset='1' stop-color='{POWER}' stop-opacity='0'/></radialGradient>" \
-        f"<linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#0a0d12'/><stop offset='1' stop-color='#16202a'/></linearGradient></defs>"
+    b = f"<defs><radialGradient id='gl'><stop offset='0' stop-color='{POWER}' stop-opacity='1'/><stop offset='1' stop-color='{POWER}' stop-opacity='0'/></radialGradient>" \
+        f"<linearGradient id='sky' x1='0' y1='0' x2='0' y2='1'><stop offset='0' stop-color='#0a0d12'/><stop offset='1' stop-color='#1a2631'/></linearGradient></defs>"
     b += f"<rect width='{W}' height='{H}' fill='url(#sky)'/>"
-    b += "<path d='M0,0 L560,0 L520,120 L420,90 L360,210 L260,170 L180,300 L0,260 Z' fill='#1f2833'/>"
-    up = [(150, -20), (210, 80), (180, 170), (260, 250), (240, 330), (320, 400)]
-    lo = [(320, 400), (380, 470), (360, 560), (450, 640), (520, 740)]
-    b += P(smooth(up), "#2c4a5e", 30) + P(smooth(up), "#3c6a85", 16)
-    b += P(smooth(lo), "#7fb6cc", 40) + P(smooth(lo), "#cdeaf3", 22)
-    rng = [(205, 40), (205, 70), (200, 100), (192, 130), (186, 160), (200, 190), (225, 215), (250, 245), (255, 275), (248, 305), (260, 340), (295, 375)]
-    for x, y in rng:
-        b += f"<circle cx='{x}' cy='{y}' r='34' fill='url(#gl)'/><circle cx='{x}' cy='{y}' r='9' fill='#fff6d0'/>"
+    b += "<path d='M560,0 L1280,0 L1280,250 L1180,200 L1100,300 L1010,230 L930,330 L820,260 L700,330 L560,220 Z' fill='#202a35'/>"
+    up = [(960, -20), (1010, 70), (980, 160), (1050, 240), (1030, 320), (1000, 400)]
+    lo = [(1000, 400), (960, 470), (990, 560), (930, 650), (900, 740)]
+    b += P(smooth(up), "#2c4a5e", 34) + P(smooth(up), "#3c6a85", 18)
+    b += P(smooth(lo), "#7fb6cc", 46) + P(smooth(lo), "#d6eff7", 26)
+    import itertools
+    path = up
+    dots = []
+    for i in range(12):   # 12 dots spaced along the upper river (positions schematic)
+        t = (i + .5) / 12 * (len(path) - 1)
+        k = min(int(t), len(path) - 2); f = t - k
+        dots.append((path[k][0] + (path[k + 1][0] - path[k][0]) * f, path[k][1] + (path[k + 1][1] - path[k][1]) * f))
+    for x, y in dots:
+        b += f"<circle cx='{x:.0f}' cy='{y:.0f}' r='40' fill='url(#gl)' opacity='.9'/><circle cx='{x:.0f}' cy='{y:.0f}' r='11' fill='#fff6d0'/>"
     svg("thumb_upstream", W, H, b)
+
+
+def carousel_pad(src, name, W=1080, H=700, box=(90, 150, 900, 520)):
+    """A carousel copy of a drawing, placed lower and smaller so the slide header and the RBS mark stay clear."""
+    inner = ART[src].replace("<svg xmlns='http://www.w3.org/2000/svg' ", f"<svg x='{box[0]}' y='{box[1]}' width='{box[2]}' height='{box[3]}' "
+                             "preserveAspectRatio='xMidYMid meet' ", 1)
+    inner = re.sub(r"(viewBox='[^']*') width='\d+' height='\d+'>", r"\1>", inner, count=1)   # no duplicate size attributes
+    ART[name] = f"<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 {W} {H}' width='{W}' height='{H}'>{inner}</svg>"
 
 
 def main():
@@ -595,8 +611,13 @@ def main():
     doodle_river()
     six_pins_signed()
     thumb_upstream()
-    for k, v in ART.items():
-        (OUT / f"{k}.svg").write_text(v, encoding="utf-8")
+    carousel_pad("flow_chart_after", "car_flow")
+    carousel_pad("tonlesap_reversal", "car_reversal")
+    carousel_pad("six_pins_signed", "car_pins", box=(330, 30, 460, 460))
+    for k, v in ART.items():   # write only what changed, so cached video segments keep their file stamps
+        f = OUT / f"{k}.svg"
+        if not f.exists() or f.read_text(encoding="utf-8") != v:
+            f.write_text(v, encoding="utf-8")
     print(f"{len(ART)} drawings written to {OUT}")
 
 

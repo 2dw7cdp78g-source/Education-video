@@ -49,7 +49,7 @@ MAP = str((HERE.parent / "14-135-races" / "map").resolve())   # z8 relief of epi
 WARN = []                                                     # robustness warnings (python3 story.py prints them)
 
 # ---------------------------------------------------------------- places (lon, lat), VISUALS §5.2 (approximate; Fact-check confirms)
-PLATEAU = (93.5, 33.0)
+PLATEAU = (93.5, 31.0)
 XIAOWAN, MANWAN, DACHAOSHAN = (100.09, 24.70), (100.45, 24.62), (100.37, 24.03)
 NUOZHADU, JINGHONG = (100.42, 22.65), (100.78, 22.00)
 TRI_CN, TRI_TH = (101.15, 21.14), (100.08, 20.35)        # China-Myanmar-Laos and Myanmar-Laos-Thailand (Golden Triangle) tripoints
@@ -428,6 +428,7 @@ def stamp(p, text, at, color=WATER, **kw):
 
 
 QUOTE = 70
+ACCENT = "#B9791F"     # the doodles' highlight: deep amber instead of the doodle theme's red (no red in this film)
 ILL = {"reconstruction": "illustration"}
 GRAPHIC = "graphic · not a photo"
 # G11: the NASA pair could not be fetched (nasa.gov is not reachable here and Commons has no copy), so the blue river is an RBS
@@ -440,7 +441,7 @@ def ribbons(at, v=False):
     """The brown -> blue-green ribbon pair (Illustration): the same drawn reach, then the blue-green version wipes in."""
     return [art("ribbon_brown", caption=RIBBON_CAP, **ILL), art("ribbon_blue", at=at, cut="wipe", caption=RIBBON_CAP, **ILL)]
 MAPSRC = "Map: RBS · borders and rivers: Natural Earth"
-BASIN = [93.0, 8.0, 110.0, 34.0]          # the whole river, source to sea (flat map focus)
+BASIN = [88.0, 5.0, 114.0, 34.5]          # the whole river, source to sea (flat map focus)
 LOWER = [99.0, 8.3, 109.5, 22.5]          # the lower basin
 DELTA = [104.3, 8.4, 107.2, 11.4]
 LAKE = [102.6, 10.8, 106.6, 14.2]
@@ -502,9 +503,9 @@ def c_twin(l):
 
 def c_six(l):
     return story([big("One river · *six* countries", size=104)], [l],
-                 overlays=[img("river_line", 0, 120, 560, 1680),
-                           *[img("pin_white", f"@Six countries+{i * .18:.2f}", 220 + i * 260, 500, 90) for i in range(6)],
-                           ov("chip", "six different needs", "@different needs", x=120, y=680, size=34)])
+                 overlays=[img("river_line", 0, 120, 640, 1680),
+                           *[img("pin_white", f"@Six countries+{i * .18:.2f}", 220 + i * 260, 590, 90) for i in range(6)],
+                           ov("chip", "six different needs", "@different needs", x=120, y=200, size=34)])
 
 
 def c_contrast(l):
@@ -525,10 +526,10 @@ def c_blue(l):
 
 def c_signed(l):
     return story([big("Only *4* of 6 signed", size=110)], [l],
-                 overlays=[img("river_line", 0, 120, 560, 1680),
-                           *[img("pin_white" if i >= 2 else "pin_grey", 0, 220 + i * 260, 500, 90) for i in range(6)],
-                           *[img("ring_white", f"@four of+{(i - 2) * .2:.1f}", 205 + i * 260, 485, 120) for i in range(2, 6)],
-                           ov("chip", "the rules for sharing it", "@rules", x=120, y=680, size=34)])
+                 overlays=[img("river_line", 0, 120, 640, 1680),
+                           *[img("pin_white" if i >= 2 else "pin_grey", 0, 220 + i * 260, 590, 90) for i in range(6)],
+                           *[img("ring_white", f"@four of+{(i - 2) * .2:.1f}", 205 + i * 260, 572, 120) for i in range(2, 6)],
+                           ov("chip", "the rules for sharing it", "@rules", x=120, y=200, size=34)])
 
 
 def c_title(l):
@@ -591,23 +592,23 @@ SCENES = cold_open()
 
 # ------------------------------------------------------------ Promise
 SCENES += [
-    {"type": "stick", "theme": "doodle", "sky": "paper", "ground": 760, "paper": True, **ILL, "title": "Source to *sea*",
-     "items": [{"k": "man", "pose": "stand", "x": 520 + i * 420, "y": 700, "s": .9, "at": a, "c": c, "acc": ["hat"], "faceless": True}
+    {"type": "stick", "theme": "doodle", "sky": "paper", "ground": 640, "paper": True, "accent": ACCENT, **ILL, "title": "Source to *sea*",
+     "items": [{"k": "man", "pose": "stand", "x": 520 + i * 420, "y": 620, "s": .9, "at": a, "c": c, "acc": ["hat"], "faceless": True}
                for i, (c, a) in enumerate(((TH, "@a fisher in Thailand"), (KH, "@a fisher in Cambodia"), (VN, "@rice farmer")))]
-              + [{"k": "chip", "text": t, "x": 520 + i * 420, "y": 470, "at": a, "c": "#ffffff"}
+              + [{"k": "chip", "text": t, "x": 520 + i * 420, "y": 420, "at": a, "c": "#ffffff"}
                  for i, (t, a) in enumerate((("fisher · Thailand", "@a fisher in Thailand"), ("fisher · Cambodia", "@a fisher in Cambodia"),
                                               ("rice farmer · Vietnam", "@rice farmer")))]
-              + [{"k": "chip", "text": "names withheld · words from news reports", "x": 960, "y": 860, "at": "@published news", "c": "#ffffff"}],
-     "overlays": [img("doodle_river", 0, 80, 760, 1760),
-                  img("icon_fish", "@a fisher in Thailand", 600, 760, 90), img("icon_fish", "@a fisher in Cambodia", 1020, 760, 90),
-                  img("icon_rice", "@rice farmer", 1440, 760, 90)],
+              + [{"k": "chip", "text": "names withheld · words from news reports", "x": 760, "y": 320, "at": "@published news", "c": "#ffffff"}],
+     "overlays": [img("doodle_river", 0, 80, 650, 1760),
+                  img("icon_fish", "@a fisher in Thailand", 600, 560, 80), img("icon_fish", "@a fisher in Cambodia", 1020, 560, 80),
+                  img("icon_rice", "@rice farmer", 1440, 540, 80)],
      "lines": [L("We will follow the river", evidence="ATTRIBUTED", source="Voice of America 2021 · NPR 2019 · Al Jazeera 2020")],
      "chapter_label": "Promise"},
-    {"type": "stick", "theme": "doodle", "sky": "paper", "ground": 760, "paper": True, **ILL, "title": "Who is to *blame*?",
-     "items": [{"k": "scales", "x": 960, "y": 520, "s": 1.6, "at": 0.2},
-               {"k": "chip", "text": "dams?", "x": 640, "y": 380, "at": "@who is to blame", "c": "#ffffff"},
-               {"k": "chip", "text": "rain? climate?", "x": 1280, "y": 380, "at": "@who is to blame+0.4", "c": "#ffffff"}],
-     "overlays": [ov("chip", "coming up · the 2026 surprise", "@#0+0.4", x=110, y=640, size=30, color=GOLD),
+    {"type": "stick", "theme": "doodle", "sky": "paper", "ground": 640, "paper": True, "accent": ACCENT, **ILL, "title": "Who is to *blame*?",
+     "items": [{"k": "scales", "x": 960, "y": 630, "s": 1.5, "at": 0.2},
+               {"k": "chip", "text": "dams?", "x": 600, "y": 450, "at": "@who is to blame", "c": "#ffffff"},
+               {"k": "chip", "text": "rain? climate?", "x": 1320, "y": 450, "at": "@who is to blame+0.4", "c": "#ffffff"}],
+     "overlays": [ov("chip", "coming up · the 2026 surprise", "@#0+0.4", x=110, y=660, size=30, color=GOLD),
                   ov("chip", "coming up · why the river turned blue", "@#0+1.6", x=110, y=700, size=28)],
      "lines": [L("And we will weigh the evidence", evidence="DISPUTED", source="MRC 2021 · Stimson Center · Aalto University (Chapter 7)")]},
 ]
@@ -674,7 +675,7 @@ SCENES += [
 
 # ------------------------------------------------------------ Chapter 2: China's Upstream Advantage
 SCENES += [
-    terrain([[101.0, 22.0, 0.14, 0, 0], [100.2, 24.5, 0.30, 20, 0], [100.2, 24.0, 0.34, 28, 0]],
+    terrain([[100.0, 23.0, 0.34, 10, 0], [100.2, 24.5, 0.38, 20, 0], [100.2, 24.0, 0.42, 28, 0]],
             [L("At the top of the river", evidence="ESTABLISHED", source=MAPSRC + " · elevation: AWS Terrain Tiles"),
              L("Since the 1990s, China has built 12", evidence="ESTABLISHED", source="Mekong Dam Monitor (Stimson Center), 2022–23")],
             cam_t=[0, "@Yunnan", "@#1+2"], dim=.25, dim_others=False, label_scale=1.3,
@@ -914,13 +915,13 @@ SCENES += [
             countries={"Myanmar": MM, "Laos": LA, "Thailand": TH, "China": CN}, countries_at="@#0+0.4", country_opacity=.16,
             states={"Shan": MM},
             rivers=[{"name": "Mekong", "at": 0, "width": 7, "color": WATER}],
-            routes=[dict(_BORDER_ROUTE, at="@two hundred")],
-            labels=[tl((98.6, 21.4), "Shan State", "@Shan State", k=.6), tl((101.3, 20.4), "Laos", "@#1", kind="town", k=1.0),
+            routes=[dict(_BORDER_ROUTE, at="@two hundred", mask_id=1801)],
+            labels=[tl((98.6, 21.4), "Shan State", "@Shan State", k=.6), tl((102.3, 20.4), "Laos", "@#1", kind="town", k=1.0),
                     tl(TRI_TH, "Golden Triangle", "@#1+1.4", kind="town", k=.8)],
             overlays=chapter_ov(6, "Myanmar's Hidden *Corner*")
-                     + [ov("text", "≈ *3%*", "@three percent", x=64, y=600, size=110, out="@#1"),
-                        ov("text", "≈ *235 km* of border river", "@#1", x=64, y=600, size=72),
-                        ov("note", "border reach approximate", "@two hundred+0.6", x=64, y=700, size=22)],
+                     + [ov("text", "≈ *3%*", "@three percent", x=64, y=170, size=110, out="@#1"),
+                        ov("text", "≈ *235 km* of border river", "@#1", x=64, y=190, size=72),
+                        ov("note", "border reach approximate", "@two hundred+0.6", x=64, y=290, size=22)],
             chapter_label="Myanmar's Hidden Corner"),
     (reel([com("border_2025")], [L("Myanmar is not a member", evidence="ESTABLISHED", source="MRC (dialogue partners since 1996)")],
           overlays=[ov("chip", "not a member", "@not a member", x=64, y=160, size=32),
@@ -947,7 +948,7 @@ SCENES += [
     story([value("April 2026", label="the former coup leader becomes president")],
           [L("In 2025 and 2026, the military held elections", evidence="ESTABLISHED (elections held; presidency)",
              source="UN Special Rapporteur Tom Andrews · UN High Commissioner Volker Türk · Human Rights Watch, Oct–Nov 2025")],
-          overlays=[ov("tag", "warned beforehand: could not be free or fair", "@could not be free", tag="ATTRIBUTED", x=120, y=600, size=28)]),
+          overlays=[ov("tag", "warned beforehand: could not be free or fair", "@could not be free", tag="ATTRIBUTED", x=120, y=700, size=28)]),
     {"type": "world", "focus": [94, 12, 110, 26], "zoom": 1.04, "hex": True, "highlight": {"Myanmar": MM, "Laos": LA},
      "arcs": [{"from": list(NAYPYITAW), "to": list(VIENTIANE), "color": "#F3EEE4", "at": "@state visit"}],
      "markers": [wm(NAYPYITAW, "Naypyitaw", MM, 0.3), wm(VIENTIANE, "Vientiane", LA, "@to Laos")],
@@ -958,7 +959,7 @@ SCENES += [
             cam_t=[0, "@#0+3"], dim=.25, dim_others=False, label_scale=1.3,
             countries={"Myanmar": MM, "Laos": LA}, country_opacity=.16,
             rivers=[{"name": "Mekong", "at": 0, "width": 7, "color": WATER}],
-            routes=[dict(_BORDER_ROUTE, at="@forms their border", color=GOLD)],
+            routes=[dict(_BORDER_ROUTE, at="@forms their border", color=GOLD, mask_id=1802)],
             overlays=[ov("chip", "4 July 2026", "@#0+0.4", x=64, y=520, size=32),
                       ov("text", "A deal to *study* a dam", "@study a dam", x=64, y=600, size=76),
                       ov("note", "no site chosen: the whole border reach is marked", "@forms their border+0.6", x=64, y=700, size=22)]),
@@ -968,7 +969,8 @@ SCENES += [
                "at": "@up to"},
               {"label": "Xayaburi (Laos)", "value": 1285, "display": "1,285 MW · operating since 2019", "color": POWER,
                "at": "@capacity of Xayaburi"}],
-     "callout": {"text": "more than 2×", "note": "our arithmetic: 2,790 ÷ 1,285 ≈ 2.2", "bar": 0, "at": "@more than twice"},
+     "overlays": [ov("text", "*more than 2×*", "@more than twice", x=600, y=560, size=96),   # (the bars callout's leader line crossed the text)
+                  ov("note", "our arithmetic: 2,790 ÷ 1,285 ≈ 2.2", "@more than twice+0.5", x=604, y=690, size=26)],
      "lines": [L("The figure in the deal", evidence="ESTABLISHED", source="KPL · SCMP, July 2026 · Xayaburi: CH. Karnchang")]},
     # THE REVEAL (VISUALS §9.2): the claim, attributed, then five bars grow in the 2.0 s pause; one bell
     {"type": "bars", "kicker": "Mainstream dams outside China · current designs", "scale_note": "To scale",
@@ -982,14 +984,16 @@ SCENES += [
                "at": "@downstream of China+2.15"},
               {"label": "Xayaburi (Laos)", "value": 1285, "display": "1,285 MW · operating since 2019", "color": POWER,
                "at": "@downstream of China+2.4"}],
-     "overlays": [ov("text", "according to *analysts*", "@#0", x=110, y=150, size=60, out="@downstream of China+1.4"),
+     "rows_at": "@downstream of China+1.3",   # the empty tracks stay hidden behind the quote
+     "overlays": [
+                  ov("text", "according to *analysts*", "@#0", x=110, y=150, size=60, out="@downstream of China+1.4"),
                   ov("text", "Larger than any other dam *built or now planned* on the Mekong downstream of China", "@larger",
                      x=110, y=240, size=60, out="@downstream of China+1.4"),
                   ov("note", "Bangkok Post · South China Morning Post · Brian Eyler, Stimson Center · July 2026", "@larger+0.6",
                      x=110, y=560, size=24, out="@downstream of China+1.4"),
                   ov("note", "Analysts: larger than any other dam built or planned downstream of China", "@downstream of China+1.4",
                      x=110, y=96, size=30),
-                  ov("chip", "from the country with ≈3% of the basin", "@#1+0.6", x=1150, y=650, size=28, color=GOLD),
+                  ov("chip", "from the country with ≈3% of the basin", "@#1+0.6", x=1440, y=330, size=28, color=GOLD),
                   img("envelope_open", "@#1", 1500, 120, 220)],
      "lines": [L("According to analysts, it would be larger", evidence="ATTRIBUTED",
                  source="Bangkok Post · SCMP · Brian Eyler, Stimson Center, July 2026", pause=2.0, bell="end"),
@@ -1065,11 +1069,11 @@ SCENES += [
               {"tag": "ATTRIBUTED", "text": "Stimson Center: lack of rain “the core driver”", "at": "@core driver"}],
      "lines": [L("Then the river commission studied", evidence="ATTRIBUTED", source="MRC low-flow study, 2021"),
                L("The Stimson Center, which monitors", evidence="ATTRIBUTED", source="Stimson Center, 2021")]},
-    {"type": "stick", "theme": "doodle", "sky": "paper", "ground": 760, "paper": True, **ILL, "title": "Both can be *true*",
-     "items": [{"k": "scales", "x": 960, "y": 520, "s": 1.6, "at": 0.2},
-               {"k": "chip", "text": "dams made dry years worse", "x": 960, "y": 300, "at": "@still made", "c": "#ffffff"},
-               {"k": "chip", "text": "the rain failed", "x": 620, "y": 380, "at": "@rain failed", "c": "#ffffff"},
-               {"k": "chip", "text": "the dams shaped the rest", "x": 1300, "y": 380, "at": "@dams shaped", "c": "#ffffff"}],
+    {"type": "stick", "theme": "doodle", "sky": "paper", "ground": 640, "paper": True, "accent": ACCENT, **ILL, "title": "Both can be *true*",
+     "items": [{"k": "scales", "x": 960, "y": 630, "s": 1.5, "at": 0.2},
+               {"k": "chip", "text": "dams made dry years worse", "x": 760, "y": 340, "at": "@still made", "c": "#ffffff"},
+               {"k": "chip", "text": "the rain failed", "x": 520, "y": 470, "at": "@rain failed", "c": "#ffffff"},
+               {"k": "chip", "text": "the dams shaped the rest", "x": 1380, "y": 470, "at": "@dams shaped", "c": "#ffffff"}],
      "lines": [L("But researchers who track the dams", evidence="DISPUTED", source="Aalto University · Mekong Dam Monitor"),
                L("So both can be true", evidence="OPINION", source="our reading", pause=0.8)]},
     story([big("Without shared *data*…", size=110)], [L("And the fight over blame", evidence="OPINION", source="our reading")],
@@ -1088,14 +1092,14 @@ SCENES += [
                    ov("chip", "Thailand: buys it", "@Thailand buys", x=110, y=320, size=30, color=TH),
                    ov("chip", "Cambodia · Vietnam: live with what reaches them", "@live with", x=110, y=380, size=30, color=KH),
                    ov("chip", "rules: 4 of 6 · no veto", "@#2", x=110, y=440, size=30, color=GOLD)]),
-    {"type": "stick", "theme": "doodle", "sky": "paper", "ground": 760, "paper": True, **ILL, "title": "No treaty *signed*",
-     "items": [{"k": "man", "pose": "stand", "x": 520 + i * 420, "y": 700, "s": .9, "at": 0.2 + i * .3, "c": c, "acc": ["hat"], "faceless": True}
+    {"type": "stick", "theme": "doodle", "sky": "paper", "ground": 640, "paper": True, "accent": ACCENT, **ILL, "title": "No treaty *signed*",
+     "items": [{"k": "man", "pose": "stand", "x": 520 + i * 420, "y": 620, "s": .9, "at": 0.2 + i * .3, "c": c, "acc": ["hat"], "faceless": True}
                for i, c in enumerate((TH, KH, VN))]
-              + [{"k": "chip", "text": t, "x": 520 + i * 420, "y": 470, "at": a, "c": "#ffffff"}
+              + [{"k": "chip", "text": t, "x": 520 + i * 420, "y": 420, "at": a, "c": "#ffffff"}
                  for i, (t, a) in enumerate((("“enough is enough”", "@enough is enough"), ("catch fallen", "@catch had fallen"),
                                               ("“the river is dead”", "@river is dead")))],
-     "overlays": [img("doodle_river", 0, 80, 760, 1760),
-                  ov("note", "VOA 2021 · NPR 2019 · Al Jazeera 2020 · names withheld", 0.6, x=110, y=950, size=22)],
+     "overlays": [img("doodle_river", 0, 80, 650, 1760),
+                  ov("note", "VOA 2021 · NPR 2019 · Al Jazeera 2020 · names withheld", 0.6, x=110, y=300, size=24)],
      "lines": [L("And the three people we met", evidence="ATTRIBUTED", source="Voice of America 2021 · NPR 2019 · Al Jazeera 2020",
                  pause=1.0)]},
     reel([own("river_high", zoom=[1.0, 1.05]), own("delta_sunrise", at="@everyone downstream")],
@@ -1215,7 +1219,7 @@ S1_BEATS = [
     ("A fisher on the lake told NPR", lambda l: story([quote("About a *third* of the year before",
         "a fisher on the Tonle Sap · NPR, 2019 · paraphrase · name withheld", label="paraphrase")],
         [_ev(l, "ATTRIBUTED", "NPR, 9 Nov 2019")], qsize=64,
-        overlays=[img("voice_cambodia", 0.2, 340, 1000, 400, label="illustration", label_at=(0, -56))])),
+        overlays=[img("voice_cambodia", 0.2, 410, 860, 260, label="illustration", label_at=(0, -50))])),
     ("Why? The commission blamed", lambda l: {"type": "versus", "vs": False, "topic": "Why?", "at": [0.2, "@Others"],
         "card_h": 420, "head_colors": [RAIN, DAMC],
         "left": {"head": "River commission", "text": "low *rainfall* first", "text_size": 50},
@@ -1247,7 +1251,7 @@ S2_BEATS = [
         overlays=[ov("chip", "mud builds the delta", "@builds", y=250, size=38),
                   ov("text", "≈ *½* of the rice", "@half", y=330, x=240, size=96)])),
     ("And the delta is low", lambda l: {"type": "view", "overlays": [
-        img("ruler_82", 0.3, 290, 450, 500, label="illustration", label_at=(0, -56)),
+        img("ruler_82", 0.3, 290, 520, 500, label="illustration", label_at=(0, -56)),
         ov("text", "*82 cm*", "@eighty-two", y=250, x=330, size=150)], "lines": [_ev(l, "ESTABLISHED", "Minderhoud et al. 2019")]}),
     ("So what turned the river blue", lambda l: {"type": "versus", "vs": False, "topic": "Why *blue*?", "at": [0.2, "@Others"],
         "card_h": 420, "head_colors": [DAMC, RAIN],
@@ -1282,7 +1286,7 @@ S3_BEATS = [
     ("Myanmar holds only about", lambda l: terrain([[100.5, 20.8, 0.30, 10, 0], [100.6, 20.8, 0.5, 28, 0]],
         [_ev(l, "ESTABLISHED", "MRC 2005 · CIA World Factbook")], cam_t=[0, "@border"], dim=.25, dim_others=False, label_scale=1.5,
         countries={"Myanmar": MM, "Laos": LA}, countries_at=0.2, country_opacity=.18,
-        rivers=[{"name": "Mekong", "at": 0, "width": 7, "color": WATER}], routes=[dict(_BORDER_ROUTE, at="@border")],
+        rivers=[{"name": "Mekong", "at": 0, "width": 7, "color": WATER}], routes=[dict(_BORDER_ROUTE, at="@border", mask_id=1803)],
         overlays=[ov("text", "≈ *3%*", "@three percent", y=250, x=380, size=130, out="@two hundred"),
                   ov("text", "*235 km* border", "@two hundred", y=250, x=200, size=100)])),
     ("In July 2026, companies", lambda l: {"type": "bars", "title": "*2,790* MW", "kicker": "a study, July 2026",
@@ -1290,8 +1294,8 @@ S3_BEATS = [
         "bars": [{"label": "Laos–Myanmar study", "value": 2790, "display": "up to 2,790 MW · STUDY ONLY", "color": "grey", "at": "@up to"},
                  {"label": "Xayaburi (Laos)", "value": 1285, "display": "1,285 MW", "color": POWER, "at": "@megawatts"}],
         "lines": [_ev(l, "ESTABLISHED", "KPL · The Star · Stimson, July 2026")]}),
-    ("According to analysts", lambda l: {"type": "bars", "kicker": "mainstream dams outside China", "rows_top": 520,
-        "evidence_pos": "top", "evidence_top": 350,
+    ("According to analysts", lambda l: {"type": "bars", "kicker": "mainstream dams outside China", "rows_top": 380,
+        "evidence_pos": "top", "evidence_top": 1110, "evidence_src_w": 880,   # five rows need the height: the rail goes under them
         "bars": [{"label": "Laos–Myanmar study", "value": 2790, "display": "≤2,790 · STUDY ONLY", "color": "grey", "at": 0.3},
                  {"label": "Sambor", "value": 2600, "display": "2,600 · on hold to 2030", "color": "slate", "at": 0.55},
                  {"label": "Ban Koum", "value": 1872, "display": "≈1,872 · planned", "color": "slate", "at": 0.8},
@@ -1308,8 +1312,8 @@ S3_BEATS = [
         "left": {"head": "Laos", "text": "*inside*", "text_size": 60}, "right": {"head": "Myanmar", "text": "*outside*", "text_size": 60},
         "lines": [_ev(l, "ESTABLISHED", "1995 Mekong Agreement")]}),
 ]
-SHORT3 = short_scenes(3, lambda l: _hook_reel([art("six_pins_signed"), own("xayaburi_dam", v=True, at=1.6, cut="whip")],
-                                              "*6* countries · only *4* signed", l),
+SHORT3 = short_scenes(3, lambda l: _hook_reel([art("six_pins_signed", size="70%", pos="center 40%", zoom=[1.0, 1.03], **ILL), own("xayaburi_dam", v=True, at=1.6, cut="whip")],
+                                              "6 countries · only *4* signed", l),
                       S3_BEATS, "Who makes the rules for a *shared* river?")
 
 SHORTS = [
@@ -1317,7 +1321,7 @@ SHORTS = [
      "scenes": SHORT1, "endcard_title": "Who Controls the Mekong?"},
     {"id": "short-blue", "title": "Why Did the Mekong Turn Blue?", "hook": "A muddy river turned *blue*",
      "scenes": SHORT2, "endcard_title": "Who Controls the Mekong?"},
-    {"id": "short-four-signed", "title": "Six Countries. Only Four Signed the Rules.", "hook": "*6* countries · only *4* signed",
+    {"id": "short-four-signed", "title": "Six Countries. Only Four Signed the Rules.", "hook": "6 countries · only *4* signed",
      "scenes": SHORT3, "endcard_title": "Who Controls the Mekong?", "after_documentary": True},
 ]
 
@@ -1394,20 +1398,21 @@ STILLS = {
                  "country_hl": dict(TINTS), "country_opacity": .3},
          "caption": "From the Tibetan Plateau to the sea in Vietnam: China, Myanmar, Laos, Thailand, Cambodia, Vietnam.",
          "evidence": "ESTABLISHED", "source": "MRC 2005 · " + MAPSRC},
-        {"layout": "fact", "photo": ART + "flow_chart_after.svg", "fit": True, "photo_h": 700,
+        {"layout": "fact", "photo": ART + "car_flow.svg", "fit": True, "photo_h": 700, "reconstruction": "illustration",
          "title": "Not less water: water at other *times*", "size": 70,
          "body": "China's 12 large dams hold the most stored water. A study found they raise dry-season flow and cut wet-season flow.",
          "evidence": "ESTABLISHED", "source": "Mekong Dam Monitor · Räsänen et al. 2017 (Aalto University)"},
-        {"layout": "fact", "photo": ART + "tonlesap_reversal.svg", "fit": True, "photo_h": 700, "reconstruction": "illustration",
+        {"layout": "fact", "photo": ART + "car_reversal.svg", "fit": True, "photo_h": 700, "reconstruction": "illustration",
          "title": "A river that runs *backwards*", "size": 70,
          "body": "Each wet season the Mekong pushes water up the Tonle Sap River into Southeast Asia's largest lake. "
                  "In 2019 and 2020 the reversal came late.",
          "evidence": "ESTABLISHED", "source": "MRC 2005 · Stimson 2019 · Reuters 2020"},
-        {"layout": "numbers", "title": "The delta's *numbers*", "items": [
-            {"value": "≈½", "label": "of Vietnam's rice"}, {"value": "82 cm", "label": "average height above sea level"},
-            {"value": "≈110 km", "label": "salt water inland, 2020"}],
+        {"layout": "numbers", "title": "The delta's *numbers*", "rows": [
+            {"value": "≈½", "label": "of Vietnam's rice (GSO)", "tag": "ESTABLISHED"},
+            {"value": "82 cm", "label": "average height above sea level (Minderhoud et al. 2019)", "tag": "ESTABLISHED"},
+            {"value": "≈110 km", "label": "how far salt water reached inland, 2020", "tag": "ESTABLISHED"}],
          "evidence": "ESTABLISHED", "source": "GSO · Minderhoud et al. 2019 · Viet Nam News 2020"},
-        {"layout": "fact", "photo": ART + "six_pins_signed.svg", "fit": True, "photo_h": 600,
+        {"layout": "fact", "photo": ART + "car_pins.svg", "fit": True, "photo_h": 640, "reconstruction": "illustration",
          "title": "Only *4* of 6 signed the rules", "size": 70,
          "body": "The 1995 Mekong Agreement binds Cambodia, Laos, Thailand and Vietnam: consult, but no veto. China and Myanmar "
                  "are dialogue partners. In July 2026 a Laos–Myanmar deal agreed to STUDY a dam of up to 2,790 MW on their border river.",

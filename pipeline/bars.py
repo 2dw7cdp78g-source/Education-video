@@ -239,6 +239,11 @@ def scene_bars(s, v, state):
   animation: cring 1.4s ease-out var(--at) infinite; opacity:0; }}
 @keyframes cring {{ 0% {{ transform:scale(.6); opacity:1; }} 100% {{ transform:scale(2.6); opacity:0; }} }}
 </style>"""
+    if s.get("rows_at") is not None:   # ep18 (opt-in): empty tracks, labels and scale note stay hidden until rows_at
+        ra = float(s["rows_at"]) - t0
+        return (css + "<div class='bbg'></div>" + title
+                + f"<div style='position:absolute;inset:0;animation:brws .35s ease {ra:.2f}s both'>{gridh}{''.join(rows)}{scale_note}</div>"
+                + "<style>@keyframes brws { from { opacity:0; } }</style>" + callout)
     return css + "<div class='bbg'></div>" + title + gridh + "".join(rows) + callout + scale_note
 
 

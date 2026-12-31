@@ -197,7 +197,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/river_line.svg",
      "at": 0,
      "x": 120,
-     "y": 560,
+     "y": 640,
      "w": 1680,
      "frame": false
     },
@@ -206,7 +206,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_white.svg",
      "at": "@Six countries+0.00",
      "x": 220,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -215,7 +215,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_white.svg",
      "at": "@Six countries+0.18",
      "x": 480,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -224,7 +224,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_white.svg",
      "at": "@Six countries+0.36",
      "x": 740,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -233,7 +233,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_white.svg",
      "at": "@Six countries+0.54",
      "x": 1000,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -242,7 +242,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_white.svg",
      "at": "@Six countries+0.72",
      "x": 1260,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -251,7 +251,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_white.svg",
      "at": "@Six countries+0.90",
      "x": 1520,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -260,7 +260,7 @@
      "text": "six different needs",
      "at": "@different needs",
      "x": 120,
-     "y": 680,
+     "y": 200,
      "size": 34
     }
    ]
@@ -425,7 +425,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/river_line.svg",
      "at": 0,
      "x": 120,
-     "y": 560,
+     "y": 640,
      "w": 1680,
      "frame": false
     },
@@ -434,7 +434,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_grey.svg",
      "at": 0,
      "x": 220,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -443,7 +443,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_grey.svg",
      "at": 0,
      "x": 480,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -452,7 +452,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_white.svg",
      "at": 0,
      "x": 740,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -461,7 +461,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_white.svg",
      "at": 0,
      "x": 1000,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -470,7 +470,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_white.svg",
      "at": 0,
      "x": 1260,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -479,7 +479,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/pin_white.svg",
      "at": 0,
      "x": 1520,
-     "y": 500,
+     "y": 590,
      "w": 90,
      "frame": false
     },
@@ -488,7 +488,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/ring_white.svg",
      "at": "@four of+0.0",
      "x": 725,
-     "y": 485,
+     "y": 572,
      "w": 120,
      "frame": false
     },
@@ -497,7 +497,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/ring_white.svg",
      "at": "@four of+0.2",
      "x": 985,
-     "y": 485,
+     "y": 572,
      "w": 120,
      "frame": false
     },
@@ -506,7 +506,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/ring_white.svg",
      "at": "@four of+0.4",
      "x": 1245,
-     "y": 485,
+     "y": 572,
      "w": 120,
      "frame": false
     },
@@ -515,7 +515,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/ring_white.svg",
      "at": "@four of+0.6",
      "x": 1505,
-     "y": 485,
+     "y": 572,
      "w": 120,
      "frame": false
     },
@@ -524,7 +524,7 @@
      "text": "the rules for sharing it",
      "at": "@rules",
      "x": 120,
-     "y": 680,
+     "y": 200,
      "size": 34
     }
    ]
@@ -614,8 +614,9 @@
    "type": "stick",
    "theme": "doodle",
    "sky": "paper",
-   "ground": 760,
+   "ground": 640,
    "paper": true,
+   "accent": "#B9791F",
    "reconstruction": "illustration",
    "title": "Source to *sea*",
    "items": [
@@ -623,7 +624,7 @@
      "k": "man",
      "pose": "stand",
      "x": 520,
-     "y": 700,
+     "y": 620,
      "s": 0.9,
      "at": "@a fisher in Thailand",
      "c": "#E5A0B8",
@@ -636,7 +637,7 @@
      "k": "man",
      "pose": "stand",
      "x": 940,
-     "y": 700,
+     "y": 620,
      "s": 0.9,
      "at": "@a fisher in Cambodia",
      "c": "#5FB3A1",
@@ -649,7 +650,7 @@
      "k": "man",
      "pose": "stand",
      "x": 1360,
-     "y": 700,
+     "y": 620,
      "s": 0.9,
      "at": "@rice farmer",
      "c": "#A8C66C",
@@ -662,7 +663,7 @@
      "k": "chip",
      "text": "fisher · Thailand",
      "x": 520,
-     "y": 470,
+     "y": 420,
      "at": "@a fisher in Thailand",
      "c": "#ffffff"
     },
@@ -670,7 +671,7 @@
      "k": "chip",
      "text": "fisher · Cambodia",
      "x": 940,
-     "y": 470,
+     "y": 420,
      "at": "@a fisher in Cambodia",
      "c": "#ffffff"
     },
@@ -678,15 +679,15 @@
      "k": "chip",
      "text": "rice farmer · Vietnam",
      "x": 1360,
-     "y": 470,
+     "y": 420,
      "at": "@rice farmer",
      "c": "#ffffff"
     },
     {
      "k": "chip",
      "text": "names withheld · words from news reports",
-     "x": 960,
-     "y": 860,
+     "x": 760,
+     "y": 320,
      "at": "@published news",
      "c": "#ffffff"
     }
@@ -697,7 +698,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/doodle_river.svg",
      "at": 0,
      "x": 80,
-     "y": 760,
+     "y": 650,
      "w": 1760,
      "frame": false
     },
@@ -706,8 +707,8 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/icon_fish.svg",
      "at": "@a fisher in Thailand",
      "x": 600,
-     "y": 760,
-     "w": 90,
+     "y": 560,
+     "w": 80,
      "frame": false
     },
     {
@@ -715,8 +716,8 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/icon_fish.svg",
      "at": "@a fisher in Cambodia",
      "x": 1020,
-     "y": 760,
-     "w": 90,
+     "y": 560,
+     "w": 80,
      "frame": false
     },
     {
@@ -724,8 +725,8 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/icon_rice.svg",
      "at": "@rice farmer",
      "x": 1440,
-     "y": 760,
-     "w": 90,
+     "y": 540,
+     "w": 80,
      "frame": false
     },
     {
@@ -753,31 +754,32 @@
    "type": "stick",
    "theme": "doodle",
    "sky": "paper",
-   "ground": 760,
+   "ground": 640,
    "paper": true,
+   "accent": "#B9791F",
    "reconstruction": "illustration",
    "title": "Who is to *blame*?",
    "items": [
     {
      "k": "scales",
      "x": 960,
-     "y": 520,
-     "s": 1.6,
+     "y": 630,
+     "s": 1.5,
      "at": 0.2
     },
     {
      "k": "chip",
      "text": "dams?",
-     "x": 640,
-     "y": 380,
+     "x": 600,
+     "y": 450,
      "at": "@who is to blame",
      "c": "#ffffff"
     },
     {
      "k": "chip",
      "text": "rain? climate?",
-     "x": 1280,
-     "y": 380,
+     "x": 1320,
+     "y": 450,
      "at": "@who is to blame+0.4",
      "c": "#ffffff"
     }
@@ -788,7 +790,7 @@
      "text": "coming up · the 2026 surprise",
      "at": "@#0+0.4",
      "x": 110,
-     "y": 640,
+     "y": 660,
      "size": 30,
      "color": "#E3B04B"
     },
@@ -973,10 +975,10 @@
   {
    "type": "map",
    "focus": [
-    93.0,
-    8.0,
-    110.0,
-    34.0
+    88.0,
+    5.0,
+    114.0,
+    34.5
    ],
    "labels": false,
    "neighbours": true,
@@ -1007,7 +1009,7 @@
    "markers": [
     {
      "lon": 93.5,
-     "lat": 33.0,
+     "lat": 31.0,
      "name": "Tibetan Plateau",
      "color": "#8C98A4",
      "at": "@Tibetan Plateau"
@@ -1508,23 +1510,23 @@
    "map": "/home/user/Education-video/episodes/14-135-races/map",
    "cam": [
     [
-     101.0,
-     22.0,
-     0.14,
-     0,
+     100.0,
+     23.0,
+     0.34,
+     10,
      0
     ],
     [
      100.2,
      24.5,
-     0.3,
+     0.38,
      20,
      0
     ],
     [
      100.2,
      24.0,
-     0.34,
+     0.42,
      28,
      0
     ]
@@ -1770,15 +1772,13 @@
    "first_trans": false,
    "shots": [
     {
-     "src": "/home/user/Education-video/episodes/18-mekong/images/o_china_dam_aerial.jpg",
+     "src": "/home/user/Education-video/episodes/18-mekong/images/c_nuozhadu.jpg",
      "fit": true,
-     "size": "auto 61%",
-     "pos": "50% 45%",
      "zoom": [
       1.0,
       1.05
      ],
-     "caption": "A hydropower dam on the upper Mekong (Lancang), China · Photo via rts.ch"
+     "caption": "Nuozhadu Dam, Yunnan, 2024 · Photo: CaiDie / CC BY-SA 4.0 (Wikimedia Commons)"
     }
    ],
    "lines": [
@@ -4387,7 +4387,8 @@
      ],
      "color": "#C9A66B",
      "dash": false,
-     "at": "@two hundred"
+     "at": "@two hundred",
+     "mask_id": 1801
     }
    ],
    "labels": [
@@ -4400,7 +4401,7 @@
      "k": 0.6
     },
     {
-     "lon": 101.3,
+     "lon": 102.3,
      "lat": 20.4,
      "text": "Laos",
      "at": "@#1",
@@ -4440,7 +4441,7 @@
      "text": "≈ *3%*",
      "at": "@three percent",
      "x": 64,
-     "y": 600,
+     "y": 170,
      "size": 110,
      "out": "@#1"
     },
@@ -4449,7 +4450,7 @@
      "text": "≈ *235 km* of border river",
      "at": "@#1",
      "x": 64,
-     "y": 600,
+     "y": 190,
      "size": 72
     },
     {
@@ -4457,7 +4458,7 @@
      "text": "border reach approximate",
      "at": "@two hundred+0.6",
      "x": 64,
-     "y": 700,
+     "y": 290,
      "size": 22
     },
     {
@@ -4473,12 +4474,17 @@
    "chapter_label": "Myanmar's Hidden Corner"
   },
   {
-   "type": "story",
-   "items": [
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
     {
-     "big": "Dialogue *partner*",
-     "small": "invited to talk · not bound by the treaty",
-     "size": 110
+     "src": "/home/user/Education-video/episodes/18-mekong/images/c_border_2025.jpg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "The Mekong on the Myanmar–Laos border, 2025 · Photo: EmeraldRange / CC0 (Wikimedia Commons)"
     }
    ],
    "lines": [
@@ -4496,16 +4502,16 @@
      "kind": "chip",
      "text": "not a member",
      "at": "@not a member",
-     "x": 120,
-     "y": 600,
+     "x": 64,
+     "y": 160,
      "size": 32
     },
     {
      "kind": "chip",
-     "text": "since 1996, like China",
+     "text": "dialogue partner since 1996, like China",
      "at": "@like China",
-     "x": 120,
-     "y": 660,
+     "x": 64,
+     "y": 220,
      "size": 32
     },
     {
@@ -4713,7 +4719,7 @@
      "at": "@could not be free",
      "tag": "ATTRIBUTED",
      "x": 120,
-     "y": 600,
+     "y": 700,
      "size": 28
     },
     {
@@ -4877,7 +4883,8 @@
      ],
      "color": "#E3B04B",
      "dash": false,
-     "at": "@forms their border"
+     "at": "@forms their border",
+     "mask_id": 1802
     }
    ],
    "overlays": [
@@ -4937,23 +4944,23 @@
      "at": "@capacity of Xayaburi"
     }
    ],
-   "callout": {
-    "text": "more than 2×",
-    "note": "our arithmetic: 2,790 ÷ 1,285 ≈ 2.2",
-    "bar": 0,
-    "at": "@more than twice"
-   },
-   "lines": [
-    {
-     "en": "The figure in the deal: up to 2,790 megawatts. That is more than twice the capacity of Xayaburi, the Lao dam we saw earlier.",
-     "my": "သဘောတူစာချုပ်ထဲက ကိန်းဂဏန်းကတော့ ၂,၇၉၀ မဂ္ဂါဝပ် အထိပါ။ ဒါဟာ အရင်က ကျွန်တော်တို့ တွေ့ခဲ့တဲ့ လာအို ရေကာတာ Xayaburi ရဲ့ စွမ်းအားထက် နှစ်ဆကျော် ကြီးပါတယ်။",
-     "my_split": "သဘောတူစာချုပ်ထဲက | ကိန်းဂဏန်းကတော့ | ၂,၇၉၀ မဂ္ဂါဝပ် | အထိပါ။ | ဒါဟာ | အရင်က ကျွန်တော်တို့ | တွေ့ခဲ့တဲ့ | လာအို ရေကာတာ | Xayaburi ရဲ့ | စွမ်းအားထက် | နှစ်ဆကျော် | ကြီးပါတယ်။",
-     "say": "The figure in the deal: up to two thousand seven hundred and ninety megawatts. That is more than twice the capacity of Sigh-yah-boo-ree, the Lao dam we saw earlier.",
-     "evidence": "ESTABLISHED",
-     "source": "KPL · SCMP, July 2026 · Xayaburi: CH. Karnchang"
-    }
-   ],
    "overlays": [
+    {
+     "kind": "text",
+     "text": "*more than 2×*",
+     "at": "@more than twice",
+     "x": 600,
+     "y": 560,
+     "size": 96
+    },
+    {
+     "kind": "note",
+     "text": "our arithmetic: 2,790 ÷ 1,285 ≈ 2.2",
+     "at": "@more than twice+0.5",
+     "x": 604,
+     "y": 690,
+     "size": 26
+    },
     {
      "kind": "chip",
      "text": "2026",
@@ -4962,6 +4969,16 @@
      "y": 176,
      "size": 22,
      "color": "#E3B04B"
+    }
+   ],
+   "lines": [
+    {
+     "en": "The figure in the deal: up to 2,790 megawatts. That is more than twice the capacity of Xayaburi, the Lao dam we saw earlier.",
+     "my": "သဘောတူစာချုပ်ထဲက ကိန်းဂဏန်းကတော့ ၂,၇၉၀ မဂ္ဂါဝပ် အထိပါ။ ဒါဟာ အရင်က ကျွန်တော်တို့ တွေ့ခဲ့တဲ့ လာအို ရေကာတာ Xayaburi ရဲ့ စွမ်းအားထက် နှစ်ဆကျော် ကြီးပါတယ်။",
+     "my_split": "သဘောတူစာချုပ်ထဲက | ကိန်းဂဏန်းကတော့ | ၂,၇၉၀ မဂ္ဂါဝပ် | အထိပါ။ | ဒါဟာ | အရင်က ကျွန်တော်တို့ | တွေ့ခဲ့တဲ့ | လာအို ရေကာတာ | Xayaburi ရဲ့ | စွမ်းအားထက် | နှစ်ဆကျော် | ကြီးပါတယ်။",
+     "say": "The figure in the deal: up to two thousand seven hundred and ninety megawatts. That is more than twice the capacity of Sigh-yah-boo-ree, the Lao dam we saw earlier.",
+     "evidence": "ESTABLISHED",
+     "source": "KPL · SCMP, July 2026 · Xayaburi: CH. Karnchang"
     }
    ]
   },
@@ -5006,6 +5023,7 @@
      "at": "@downstream of China+2.4"
     }
    ],
+   "rows_at": "@downstream of China+1.3",
    "overlays": [
     {
      "kind": "text",
@@ -5046,8 +5064,8 @@
      "kind": "chip",
      "text": "from the country with ≈3% of the basin",
      "at": "@#1+0.6",
-     "x": 1150,
-     "y": 650,
+     "x": 1440,
+     "y": 330,
      "size": 28,
      "color": "#E3B04B"
     },
@@ -5192,10 +5210,10 @@
   {
    "type": "map",
    "focus": [
-    93.0,
-    8.0,
-    110.0,
-    34.0
+    88.0,
+    5.0,
+    114.0,
+    34.5
    ],
    "labels": false,
    "neighbours": true,
@@ -5453,10 +5471,10 @@
   {
    "type": "map",
    "focus": [
-    93.0,
-    8.0,
-    110.0,
-    34.0
+    88.0,
+    5.0,
+    114.0,
+    34.5
    ],
    "labels": false,
    "neighbours": true,
@@ -5732,39 +5750,40 @@
    "type": "stick",
    "theme": "doodle",
    "sky": "paper",
-   "ground": 760,
+   "ground": 640,
    "paper": true,
+   "accent": "#B9791F",
    "reconstruction": "illustration",
    "title": "Both can be *true*",
    "items": [
     {
      "k": "scales",
      "x": 960,
-     "y": 520,
-     "s": 1.6,
+     "y": 630,
+     "s": 1.5,
      "at": 0.2
     },
     {
      "k": "chip",
      "text": "dams made dry years worse",
-     "x": 960,
-     "y": 300,
+     "x": 760,
+     "y": 340,
      "at": "@still made",
      "c": "#ffffff"
     },
     {
      "k": "chip",
      "text": "the rain failed",
-     "x": 620,
-     "y": 380,
+     "x": 520,
+     "y": 470,
      "at": "@rain failed",
      "c": "#ffffff"
     },
     {
      "k": "chip",
      "text": "the dams shaped the rest",
-     "x": 1300,
-     "y": 380,
+     "x": 1380,
+     "y": 470,
      "at": "@dams shaped",
      "c": "#ffffff"
     }
@@ -5847,10 +5866,10 @@
   {
    "type": "map",
    "focus": [
-    93.0,
-    8.0,
-    110.0,
-    34.0
+    88.0,
+    5.0,
+    114.0,
+    34.5
    ],
    "labels": false,
    "neighbours": true,
@@ -5941,8 +5960,9 @@
    "type": "stick",
    "theme": "doodle",
    "sky": "paper",
-   "ground": 760,
+   "ground": 640,
    "paper": true,
+   "accent": "#B9791F",
    "reconstruction": "illustration",
    "title": "No treaty *signed*",
    "items": [
@@ -5950,7 +5970,7 @@
      "k": "man",
      "pose": "stand",
      "x": 520,
-     "y": 700,
+     "y": 620,
      "s": 0.9,
      "at": 0.2,
      "c": "#E5A0B8",
@@ -5963,7 +5983,7 @@
      "k": "man",
      "pose": "stand",
      "x": 940,
-     "y": 700,
+     "y": 620,
      "s": 0.9,
      "at": 0.5,
      "c": "#5FB3A1",
@@ -5976,7 +5996,7 @@
      "k": "man",
      "pose": "stand",
      "x": 1360,
-     "y": 700,
+     "y": 620,
      "s": 0.9,
      "at": 0.8,
      "c": "#A8C66C",
@@ -5989,7 +6009,7 @@
      "k": "chip",
      "text": "“enough is enough”",
      "x": 520,
-     "y": 470,
+     "y": 420,
      "at": "@enough is enough",
      "c": "#ffffff"
     },
@@ -5997,7 +6017,7 @@
      "k": "chip",
      "text": "catch fallen",
      "x": 940,
-     "y": 470,
+     "y": 420,
      "at": "@catch had fallen",
      "c": "#ffffff"
     },
@@ -6005,7 +6025,7 @@
      "k": "chip",
      "text": "“the river is dead”",
      "x": 1360,
-     "y": 470,
+     "y": 420,
      "at": "@river is dead",
      "c": "#ffffff"
     }
@@ -6016,7 +6036,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/doodle_river.svg",
      "at": 0,
      "x": 80,
-     "y": 760,
+     "y": 650,
      "w": 1760,
      "frame": false
     },
@@ -6025,8 +6045,8 @@
      "text": "VOA 2021 · NPR 2019 · Al Jazeera 2020 · names withheld",
      "at": 0.6,
      "x": 110,
-     "y": 950,
-     "size": 22
+     "y": 300,
+     "size": 24
     }
    ],
    "lines": [
@@ -6346,10 +6366,10 @@
     "size": 76,
     "map": {
      "focus": [
-      93.0,
-      8.0,
-      110.0,
-      34.0
+      88.0,
+      5.0,
+      114.0,
+      34.5
      ],
      "labels": false,
      "neighbours": true,
@@ -6373,9 +6393,10 @@
    },
    {
     "layout": "fact",
-    "photo": "/home/user/Education-video/episodes/18-mekong/art/flow_chart_after.svg",
+    "photo": "/home/user/Education-video/episodes/18-mekong/art/car_flow.svg",
     "fit": true,
     "photo_h": 700,
+    "reconstruction": "illustration",
     "title": "Not less water: water at other *times*",
     "size": 70,
     "body": "China's 12 large dams hold the most stored water. A study found they raise dry-season flow and cut wet-season flow.",
@@ -6384,7 +6405,7 @@
    },
    {
     "layout": "fact",
-    "photo": "/home/user/Education-video/episodes/18-mekong/art/tonlesap_reversal.svg",
+    "photo": "/home/user/Education-video/episodes/18-mekong/art/car_reversal.svg",
     "fit": true,
     "photo_h": 700,
     "reconstruction": "illustration",
@@ -6397,18 +6418,21 @@
    {
     "layout": "numbers",
     "title": "The delta's *numbers*",
-    "items": [
+    "rows": [
      {
       "value": "≈½",
-      "label": "of Vietnam's rice"
+      "label": "of Vietnam's rice (GSO)",
+      "tag": "ESTABLISHED"
      },
      {
       "value": "82 cm",
-      "label": "average height above sea level"
+      "label": "average height above sea level (Minderhoud et al. 2019)",
+      "tag": "ESTABLISHED"
      },
      {
       "value": "≈110 km",
-      "label": "salt water inland, 2020"
+      "label": "how far salt water reached inland, 2020",
+      "tag": "ESTABLISHED"
      }
     ],
     "evidence": "ESTABLISHED",
@@ -6416,9 +6440,10 @@
    },
    {
     "layout": "fact",
-    "photo": "/home/user/Education-video/episodes/18-mekong/art/six_pins_signed.svg",
+    "photo": "/home/user/Education-video/episodes/18-mekong/art/car_pins.svg",
     "fit": true,
-    "photo_h": 600,
+    "photo_h": 640,
+    "reconstruction": "illustration",
     "title": "Only *4* of 6 signed the rules",
     "size": 70,
     "body": "The 1995 Mekong Agreement binds Cambodia, Laos, Thailand and Vietnam: consult, but no veto. China and Myanmar are dialogue partners. In July 2026 a Laos–Myanmar deal agreed to STUDY a dam of up to 2,790 MW on their border river.",

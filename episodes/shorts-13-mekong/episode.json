@@ -441,6 +441,8 @@
      "source": "Stimson 2019 · Reuters 2020 · MRC"
     }
    ],
+   "evidence_pos": "top",
+   "evidence_top": 400,
    "hook_pill": true
   },
   {
@@ -468,14 +470,14 @@
      "kind": "img",
      "src": "/home/user/Education-video/episodes/18-mekong/art/voice_cambodia.svg",
      "at": 0.2,
-     "x": 340,
-     "y": 1000,
-     "w": 400,
+     "x": 410,
+     "y": 860,
+     "w": 260,
      "frame": false,
      "label": "illustration",
      "label_at": [
       0,
-      -56
+      -50
      ]
     }
    ],
@@ -680,10 +682,10 @@
   {
    "type": "map",
    "focus": [
-    93.0,
-    8.0,
-    110.0,
-    34.0
+    88.0,
+    5.0,
+    114.0,
+    34.5
    ],
    "labels": false,
    "neighbours": true,
@@ -713,7 +715,7 @@
    "markers": [
     {
      "lon": 93.5,
-     "lat": 33.0,
+     "lat": 31.0,
      "name": "Tibetan Plateau",
      "color": "#8C98A4",
      "at": "@Tibetan"
@@ -878,7 +880,7 @@
      "src": "/home/user/Education-video/episodes/18-mekong/art/ruler_82.svg",
      "at": 0.3,
      "x": 290,
-     "y": 450,
+     "y": 520,
      "w": 500,
      "frame": false,
      "label": "illustration",
@@ -907,7 +909,7 @@
     }
    ],
    "evidence_pos": "top",
-   "evidence_top": 360,
+   "evidence_top": 395,
    "evidence_src_w": 880,
    "hook_pill": true
   },
@@ -1014,6 +1016,8 @@
      "source": "Kondolf 2014 · Hackney 2020 · Darby 2016"
     }
    ],
+   "evidence_pos": "top",
+   "evidence_top": 400,
    "hook_pill": true
   },
   {
@@ -1077,8 +1081,11 @@
      "fit": true,
      "zoom": [
       1.0,
-      1.04
-     ]
+      1.03
+     ],
+     "size": "70%",
+     "pos": "center 40%",
+     "reconstruction": "illustration"
     },
     {
      "src": "/home/user/Education-video/episodes/18-mekong/images/o_xayaburi_dam.jpg",
@@ -1106,7 +1113,7 @@
    "overlays": [
     {
      "kind": "text",
-     "text": "*6* countries · only *4* signed",
+     "text": "6 countries · only *4* signed",
      "at": -0.6,
      "pos": "title",
      "size": 104
@@ -1116,10 +1123,10 @@
   {
    "type": "map",
    "focus": [
-    93.0,
-    8.0,
-    110.0,
-    34.0
+    88.0,
+    5.0,
+    114.0,
+    34.5
    ],
    "labels": false,
    "neighbours": true,
@@ -1149,7 +1156,7 @@
    "markers": [
     {
      "lon": 93.5,
-     "lat": 33.0,
+     "lat": 31.0,
      "name": "Tibetan Plateau",
      "color": "#8C98A4",
      "at": "@Tibetan"
@@ -1176,10 +1183,10 @@
   {
    "type": "map",
    "focus": [
-    93.0,
-    8.0,
-    110.0,
-    34.0
+    88.0,
+    5.0,
+    114.0,
+    34.5
    ],
    "labels": false,
    "neighbours": true,
@@ -1227,10 +1234,10 @@
   {
    "type": "map",
    "focus": [
-    93.0,
-    8.0,
-    110.0,
-    34.0
+    88.0,
+    5.0,
+    114.0,
+    34.5
    ],
    "labels": false,
    "neighbours": true,
@@ -1354,7 +1361,8 @@
      ],
      "color": "#C9A66B",
      "dash": false,
-     "at": "@border"
+     "at": "@border",
+     "mask_id": 1803
     }
    ],
    "overlays": [
@@ -1417,9 +1425,10 @@
   {
    "type": "bars",
    "kicker": "mainstream dams outside China",
-   "rows_top": 520,
+   "rows_top": 380,
    "evidence_pos": "top",
-   "evidence_top": 350,
+   "evidence_top": 1110,
+   "evidence_src_w": 880,
    "bars": [
     {
      "label": "Laos–Myanmar study",
@@ -1508,6 +1517,8 @@
      "source": "KPL · Gridwatch, July 2026"
     }
    ],
+   "evidence_pos": "top",
+   "evidence_top": 400,
    "hook_pill": true
   },
   {
@@ -1637,7 +1648,7 @@
   {
    "id": "short-four-signed",
    "title": "Six Countries. Only Four Signed the Rules.",
-   "hook": "*6* countries · only *4* signed",
+   "hook": "6 countries · only *4* signed",
    "scenes": [
     22,
     23,

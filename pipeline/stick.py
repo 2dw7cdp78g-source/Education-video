@@ -381,6 +381,8 @@ def scene_stick(s, v, state):
         css += (f"<style>.fade {{ background:#FBF5EA !important; }} .pexit {{ position:absolute; inset:0; z-index:79; background:#FBF5EA; "
                 f"opacity:0; animation: pexit .45s ease-in {sd - .45 - t0:.3f}s both; }} @keyframes pexit {{ from {{ opacity:0; }} to {{ opacity:1; }} }}</style>"
                 "<div class='pexit'></div>")
+    if s.get("accent"):   # ep18 (opt-in): the doodle's red highlight in another colour (no red in that film)
+        css = css.replace("#ef4b5a", s["accent"])
     return (css + "<div class='stage2'><div class='paper'></div><div class='cam'>" + split + ground + "".join(out) + "</div>" + title + "</div>")
 
 

@@ -446,10 +446,11 @@ def _terrain_extras(s, meta, t0):
         col = C.get(r.get("color", "gold"), r.get("color", C["gold"]))
         d = line_d(r["coords"])
         dash = " stroke-dasharray='22 16'" if r.get("dash") else ""
-        out.append(f"<mask id='trm{id(r) % 99991}' maskUnits='userSpaceOnUse'><path d='{d}' pathLength='1' fill='none' stroke='#fff' stroke-width='40' "
+        mid = r.get("mask_id") or id(r) % 99991   # ep18 (opt-in): a fixed id keeps the HTML, and so the cached segment, stable
+        out.append(f"<mask id='trm{mid}' maskUnits='userSpaceOnUse'><path d='{d}' pathLength='1' fill='none' stroke='#fff' stroke-width='40' "
                    f"style='{drawn(r.get('at', 0), r.get('dur', 1.6))}'/></mask>"
                    f"<path d='{d}' fill='none' stroke='{col}' stroke-width='{r.get('width', 9)}' stroke-linecap='round' stroke-linejoin='round'{dash} "
-                   f"mask='url(#trm{id(r) % 99991})'/>")
+                   f"mask='url(#trm{mid})'/>")
     if s.get("outline"):
         o = s["outline"]
         col = C.get(o.get("color", "gold"), o.get("color", C["gold"]))

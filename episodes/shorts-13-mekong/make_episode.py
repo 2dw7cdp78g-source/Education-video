@@ -39,8 +39,11 @@ def place_rail(sc):
         sc.setdefault("card_top", 520)
     elif sc["type"] == "view":
         sc.setdefault("evidence_pos", "top")
-        sc.setdefault("evidence_top", 360)
+        sc.setdefault("evidence_top", 395)   # below the view's big title
         sc.setdefault("evidence_src_w", 880)
+    elif sc["type"] == "board":    # rows start at y 520: the rail goes in one row between the title and the rows
+        sc.setdefault("evidence_pos", "top")
+        sc.setdefault("evidence_top", 400)
     elif sc["type"] in ("story", "world", "terrain"):
         sc.setdefault("evidence_top", 1000)
 
