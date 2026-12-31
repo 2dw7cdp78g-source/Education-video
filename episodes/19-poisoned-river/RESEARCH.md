@@ -537,6 +537,26 @@ and every ⚠️ row keeps its hedge.*
 | Burmese terms | spelling | en.wikipedia langlinks (Arsenic → စိန်ဖြူ re-confirmed) | ⚠️ Wikipedia titles only; episode 18 used အာဆင်းနစ်, episode 12 used ရှားပါးမြေသတ္တု; the owner decides, then GLOSSARY |
 | P02 open pit | location | RFA 28 Dec 2018, file "myanmar-jade-mine-kachin-state-oct4-2015" | ⚠️ very probably a Hpakant jade mine (likely AFP); don't use it |
 
+*Script stage, 31 Dec 2026 (Fact-checking agent). Full table and replacement lines in `FACTCHECK.md`, "Script stage (31 Dec 2026)".
+Verdict: **FAIL** until S1–S12 are applied (133 ✅, 16 ⚠️, 1 ❌ of 150 units).*
+
+| Item | Type | Verified against | Result |
+|---|---|---|---|
+| M07 / M10 mine counts (scene 26) | figure | Nation 40074431; Nature World News; Nation 40074789, 40074817; AP; Reuters 29 Dec | ❌ "Different documents list 17, 32 or 33" is wrong: 17 and 32 are from one study (17 = linked to turbidity). Use 32 confirmed → 50 to be examined (S1) |
+| S02 tributaries (scene 38) | figure | Nation 40049935, 40050712; Chiang Rai Times (Jun 2025) | ⚠️ "no contamination" / "within standards" in tributaries, not "none" (S2) |
+| S19 Kok 0.008 on 28 Dec (scene 50) | figure / date | three searches; no second source | ⚠️ not found again; replace with the PCD's 2025 rain-dilution finding (Nation 40055086) (S4) |
+| "Two gold-mining areas first" (scene 79) | attribution | Nation 40073968, 40073812 | ⚠️ the researchers' recommendation, not officials'; officials later named five priority mines (Nation 40074817) (S5) |
+| G05 minerals (scene 85) | scope | Mongabay Oct 2026; ASEAN Now | ⚠️ the list "includes" six minerals and the data may be incomplete; supersedes this sheet's "not rare earths or gold" as a firm claim (S6) |
+| T02 ranges (scenes 76–77) | figure | Nation 40073968, 40073812; Thai Examiner | ✅ Sai 67–68 / 32–33; Kok 50–61 / 39–50; Tanapon Phenrat "of TSRI" per The Nation |
+| H01 chilli farmer (scene 56) | figure / quote | Reuters 1 Dec (The Star, Internazionale, Financial Express, bdnews24); Khaosod 3 Dec | ✅ US$1,180 well; price 13 baht vs 120; no AFP version found (S12) |
+| H06 march (scene 59) | figure / date | Mongabay 8 Jun; Pattaya Mail; Prachatai; BHRRC | ✅ 600+, six days, arrived 5 Jun |
+| B2 supply restored (scene 53) | date | Nation 40073283; Chiang Rai Times | ✅ 60% on 5 Nov, ~80% next day, normal on 10 Nov; the Mae Sai plant draws on the Sai |
+| S08 sediment date (scene 48) | date | MGR Online; AFP (The Star) | ✅ sampled March, announced April 2026 (S13, recommended) |
+| U06 / M11 science (scenes 29, 35–36) | science | NIEHS; Mass. EPHT; USGS 70027522; USGS Lava Cap | ✅ |
+| C06 UWSA largest (scene 67) | figure | USIP; Frontier Myanmar; PRIO | ✅ |
+| UN-Water 60% (scene 105) | figure | unwater.org/node/66 | ✅ |
+| Re-check at lock (31 Dec) | status | Xinhua; Pattaya Mail; Nation 40075130, 40074789; Khaosod 12 and 18 Dec; Al Jazeera 23–24 Dec | ✅ joint sampling not yet started; no mine confirmed stopped; no mine samples published; chemical controls still in force; Min Aung Hlaing president; China has not backed a halt |
+
 ---
 
 ## Global connection
