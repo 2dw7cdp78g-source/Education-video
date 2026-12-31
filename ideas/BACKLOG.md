@@ -5,6 +5,49 @@ Topics the channel has already made are listed in `episodes/`. Earlier Shorts id
 
 <!-- new pitches go below this line -->
 
+## 2026-12-31
+
+### THE POISONED RIVER: How Myanmar's Mining Industry Is Contaminating Thailand's Water (both) **[owner brief → `episodes/19-poisoned-river`]**
+- **Opening question (owner's hook):** "Millions of people depend on rivers they never knew were connected to a war. But what happens
+  when the minerals powering the global economy begin contaminating the water flowing into your home?" Bigger question: can a country
+  protect its water when the source of the pollution lies beyond its borders?
+- **Hook fact (MEASURED):** in November 2026 the tap water was cut off in 14 villages of Mae Sai, Thailand's northernmost town. The
+  waterworks had found arsenic at about 30 times the limit, and the government says more than 20,000 households live there. The
+  river, the Sai, is itself the border with Myanmar.
+- **The hidden reveal (research candidates):**
+  - **Two rivers, two poisons (ATTRIBUTED).** Thai researchers' chemical fingerprints link the Kok's arsenic mostly to rare-earth
+    mining (60–70%), but the Sai's mostly to gold or sulphide-ore mining (~68%).
+  - **Twist (ESTABLISHED + ATTRIBUTED).** Thailand was part of the chain: Thai border districts could export the leaching chemicals
+    until 30 Nov 2026, and more than 50 Thai firms imported Myanmar's minerals for re-export to China.
+  - **Meaning.** The 1941 Trail Smelter principle and Stockholm's "jurisdiction or control" meet a state that does not control its
+    own territory.
+- **Brief corrections:**
+  - the "30 Dec Mongabay investigation" is a year-end review (date to confirm);
+  - the 20,000 households were tap-water suspensions in one district (Mae Sai), with trucked water;
+  - the 33-site report ✅, handed over in Guilin on 27–28 Dec 2026 to Min Aung Hlaing and Li Qiang.
+- **Series playlist:** Myanmar and the World (follows ep18 Mekong and ep16 Golden Triangle; links to ep12 tin and rare earths).
+- **Structure (owner):** 8 chapters: The River · The Mines · The Invisible Poison · Across the Border · The Human Cost · The Conflict
+  Economy · The Global Supply Chain · Who Is Responsible?
+  - **Owner's rule:** keep confirmed measurements, suspected sources and scientific uncertainty apart, and label each.
+  - **Shorts (research proposal):** "The Day the Taps Were Turned Off" · "Two Rivers, Two Poisons" (post after the documentary) ·
+    "Your EV Magnet's Long Journey".
+- **Scorecard (after research):** Global 5×4 · Story 5×4 · Research 4×3 · Overlooked 4×3 · Visual 4×2 · Search 4×2 · Community 5×1 ·
+  Series 5×1 = **90/100**.
+- **Gates:**
+  - **Safety ✓:** no company or person named as a polluter; the UWSA appears only "according to" the sources; residents anonymous;
+    light blur on faces in the owner's photos; no stock photos; the Kachin photo shown only as a labelled "Example image".
+  - **Sources ✓:** Thai PCD/MRC/Fisheries/Public Health data, a 2026 peer-reviewed paper (*Arch. Environ. Contam. Toxicol.*),
+    Reuters/AFP/AP/NPR, Mongabay, Stimson, Global Witness, IEA. Every news and government host was blocked during research, so all
+    quotes are search-returned and Fact-check must confirm them.
+  - **Fairness ✓:** Myanmar's and China's positions are given with their evidence; natural arsenic and seasonal variation are shown
+    as genuine uncertainty; the published readings are not generalised to "every mine, every river".
+- **Sensitivities:**
+  - attribution to individual mines is not proven;
+  - Wa / UWSA and Chinese-company allegations;
+  - children's health claims from 2025 are disputed;
+  - the 2026 governing body (the BLUEPRINT line);
+  - the Kachin and RFA photos are not from the Kok basin.
+
 ## 2026-12-30
 
 ### THE RIVER THAT CONNECTS SIX COUNTRIES (both) **[GREENLIT by owner → `episodes/18-mekong`]**
