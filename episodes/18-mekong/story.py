@@ -108,8 +108,9 @@ OCAP = {
 OCREDIT = {"river_low_sandbars": "Photo via VOV", "china_dam_aerial": "Photo via rts.ch", "xayaburi_dam": "Photo via VietNamNet",
            "fisher_net": "Photo via seasia", "delta_sunrise": "Photo via visitsaigon", "delta_rice_harvest": "Photo via baovanhoa",
            "delta_islands": "Photo via Vietnam News", "delta_dry_canal": "Photo via moitruong",
-           # G18: the screenshot shows only "vietnam…": the owner supplies the full site; make_episode.check_files stops on "[owner to"
-           "delta_cracked_field_crop": "Photo via [owner to supply: full site name]"}
+           # G18 (caller decision, 30 Dec 2026): the site name on the screenshot is not legible ("vietnam…"), so the default
+           # credit "Photographer unknown" applies (OCREDIT_DEFAULT)
+           }
 OCREDIT_DEFAULT = "Photographer unknown"
 NOT_ON_SCREEN = {"fish_trader_boat", "delta_cracked_field"}    # identifiable faces: only the _fb / _crop derivatives (G7)
 # background-size for a contained crop at about 1:1 in 16:9 (height / 1080); 9:16: full width
@@ -429,6 +430,15 @@ def stamp(p, text, at, color=WATER, **kw):
 QUOTE = 70
 ILL = {"reconstruction": "illustration"}
 GRAPHIC = "graphic · not a photo"
+# G11: the NASA pair could not be fetched (nasa.gov is not reachable here and Commons has no copy), so the blue river is an RBS
+# illustration of the colour change, labelled Illustration and captioned with the fact-check wording (both image dates)
+RIBBON_CAP = ("Illustration of the colour change in NASA's Landsat 8 images, 27 Jan 2015 and 25 Jan 2020, near Huay Xai, Laos "
+              "(Lauren Dauphin, NASA Earth Observatory, using USGS Landsat data) · not a satellite photo")
+
+
+def ribbons(at, v=False):
+    """The brown -> blue-green ribbon pair (Illustration): the same drawn reach, then the blue-green version wipes in."""
+    return [art("ribbon_brown", caption=RIBBON_CAP, **ILL), art("ribbon_blue", at=at, cut="wipe", caption=RIBBON_CAP, **ILL)]
 MAPSRC = "Map: RBS · borders and rivers: Natural Earth"
 BASIN = [93.0, 8.0, 110.0, 34.0]          # the whole river, source to sea (flat map focus)
 LOWER = [99.0, 8.3, 109.5, 22.5]          # the lower basin
@@ -508,9 +518,9 @@ def c_contrast(l):
 
 
 def c_blue(l):
-    sh = [nasa_pair()] if NASA else [art("ribbon_brown"), art("ribbon_blue", at="@turned blue", cut="wipe")]
-    return reel(sh, [l], overlays=[ov("text", "Muddy → *blue*", "@turned blue", x=64, y=160, size=90),
-                                   ov("note", "satellite images" if NASA else GRAPHIC, "@turned blue+0.4", x=64, y=290, size=24)])
+    sh = [nasa_pair()] if NASA else ribbons("@turned blue")
+    return reel(sh, [l], overlays=[ov("text", "Muddy → *blue*", "@turned blue", x=64, y=160, size=90)]
+                + ([ov("note", "satellite images", "@turned blue+0.4", x=64, y=290, size=24)] if NASA else []))
 
 
 def c_signed(l):
@@ -582,7 +592,7 @@ SCENES = cold_open()
 # ------------------------------------------------------------ Promise
 SCENES += [
     {"type": "stick", "theme": "doodle", "sky": "paper", "ground": 760, "paper": True, **ILL, "title": "Source to *sea*",
-     "items": [{"k": "man", "pose": "stand", "x": 520 + i * 420, "y": 700, "s": .9, "at": a, "c": c, "hat": True}
+     "items": [{"k": "man", "pose": "stand", "x": 520 + i * 420, "y": 700, "s": .9, "at": a, "c": c, "acc": ["hat"], "faceless": True}
                for i, (c, a) in enumerate(((TH, "@a fisher in Thailand"), (KH, "@a fisher in Cambodia"), (VN, "@rice farmer")))]
               + [{"k": "chip", "text": t, "x": 520 + i * 420, "y": 470, "at": a, "c": "#ffffff"}
                  for i, (t, a) in enumerate((("fisher · Thailand", "@a fisher in Thailand"), ("fisher · Cambodia", "@a fisher in Cambodia"),
@@ -829,11 +839,11 @@ SCENES += [
          [L("And it needs mud", evidence="ESTABLISHED")],
          overlays=[ov("text", "*Sediment*", "@sediment", x=64, y=160, size=96, color=SEDI),
                    ov("note", "the mud and sand that builds the land", "@mud and sand", x=64, y=280, size=30)]),
-    reel([nasa_pair()] if NASA else [art("ribbon_brown"), art("ribbon_blue", at="@blue-green", cut="wipe")],
+    reel([nasa_pair()] if NASA else ribbons("@blue-green"),
          [L("In late 2019, far upstream", evidence="ESTABLISHED", source="NASA Earth Observatory 2019 · National Geographic 2020")],
          overlays=[ov("text", "Brown → *blue-green*", "@blue-green", x=64, y=160, size=80, color=BLUEG),
                    ov("chip", "less sediment", "@much less", x=64, y=280, size=34)]
-                  + ([] if NASA else [ov("note", GRAPHIC, 0.4, x=64, y=700, size=22)])),
+),
     story([big("Beautiful. A *bad* sign.", size=110)], [L("It looked beautiful", evidence="ATTRIBUTED",
                                                           source="experts quoted by National Geographic 2020 · RFA 2019")]),
     {"type": "versus", "vs": False, "topic": "Why *blue*?", "at": [0.3, "@Others pointed"], "card_h": 330,
@@ -925,7 +935,7 @@ SCENES += [
      "routes": [{"from": KOK[0], "to": KOK[-1], "color": WATER, "at": "@the Kok", "arrow": True, "travel": True, "bend": .12},
                 {"from": SAI[0], "to": RUAK[-1], "color": WATER, "at": "@the Sai", "arrow": True, "travel": True, "bend": .05}],
      "markers": [mk(CHIANGRAI, "Chiang Rai", TH, at="@Thai government"), mk(TACHILEIK, "Mae Sai · Tachileik", GREY, at="@the Sai"),
-                 mk(TRI_TH, "", GOLD, at="@Mekong itself", icon="warn")],
+                 mk(TRI_TH, "", GOLD, at="@Mekong itself", icon=ART + "icon_warn.svg", icon_w=70)],
      "overlays": [ov("text", "*Arsenic* above safe limits", "@arsenic", x=110, y=200, size=64),
                   ov("chip", "Kok · Sai · points on the Mekong", "@the Kok", x=110, y=320, size=30),
                   ov("tag", "linked to unregulated mining upstream", "@#1", tag="ATTRIBUTED", x=110, y=390, size=28),
@@ -1079,7 +1089,7 @@ SCENES += [
                    ov("chip", "Cambodia · Vietnam: live with what reaches them", "@live with", x=110, y=380, size=30, color=KH),
                    ov("chip", "rules: 4 of 6 · no veto", "@#2", x=110, y=440, size=30, color=GOLD)]),
     {"type": "stick", "theme": "doodle", "sky": "paper", "ground": 760, "paper": True, **ILL, "title": "No treaty *signed*",
-     "items": [{"k": "man", "pose": "stand", "x": 520 + i * 420, "y": 700, "s": .9, "at": 0.2 + i * .3, "c": c, "hat": True}
+     "items": [{"k": "man", "pose": "stand", "x": 520 + i * 420, "y": 700, "s": .9, "at": 0.2 + i * .3, "c": c, "acc": ["hat"], "faceless": True}
                for i, c in enumerate((TH, KH, VN))]
               + [{"k": "chip", "text": t, "x": 520 + i * 420, "y": 470, "at": a, "c": "#ffffff"}
                  for i, (t, a) in enumerate((("“enough is enough”", "@enough is enough"), ("catch fallen", "@catch had fallen"),
@@ -1221,16 +1231,15 @@ SHORT1 = short_scenes(1, lambda l: _hook_reel([art("tonlesap_reversal", **ILL), 
                       S1_BEATS, "A lake that fills *backwards*")
 
 # --- Short 2: "Why Did the Mekong Turn Blue?" (any time). The hook line has no date; the NASA pair always shows both dates.
-_S2_BLUE = [nasa_pair(v=True)] if NASA else [art("ribbon_brown"), art("ribbon_blue", at=1.0, cut="wipe")]
+_S2_BLUE = [nasa_pair(v=True)] if NASA else ribbons(1.0, v=True)
 S2_BEATS = [
     ("That was the Mekong", lambda l: _sv(BASIN, _ev(l, "ESTABLISHED", "NASA Earth Observatory 2019 · " + MAPSRC),
         markers=[mk(PLATEAU, "Tibetan Plateau", GREY, at="@Tibetan"), mk(SEA_MOUTH, "the sea", WATER, at="@sea in Vietnam")],
         overlays=[ov("chip", "late 2019", "@late", y=250, x=380, size=40),
                   ov("text", "*6* countries", "@six countries", y=330, x=300, size=110)])),
-    ("In northern Thailand", lambda l: reel([art("ribbon_brown"), art("ribbon_blue", at="@blue-green", cut="wipe")],
+    ("In northern Thailand", lambda l: reel(ribbons("@blue-green", v=True),
         [_ev(l, "ESTABLISHED", "NASA Earth Observatory 2019")],
-        overlays=[ov("chip", "less sediment: mud and sand", "@much less", y=250, size=38),
-                  ov("note", GRAPHIC, 0.4, y=330, x=380, size=24)])),
+        overlays=[ov("chip", "less sediment: mud and sand", "@much less", y=250, size=38)])),
     ("It looked beautiful", lambda l: story([big("Beautiful. A *bad* sign.", size=110)],
         [_ev(l, "ATTRIBUTED", "experts quoted by NatGeo 2020")])),
     ("Why? Downstream in Vietnam", lambda l: reel([own("delta_islands", v=True), own("delta_rice_harvest", v=True, at="@half")],

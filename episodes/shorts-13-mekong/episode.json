@@ -1,0 +1,1690 @@
+{
+ "id": "shorts-13-mekong",
+ "title": "Shorts pack 13: Who Controls the Mekong?",
+ "channel_html": "Research Based Story <b>· RBS</b>",
+ "theme": "mekong",
+ "evidence_style": "rail",
+ "author_intro": false,
+ "standard_outro": false,
+ "short_endcard_kicker": "Research Based Story",
+ "short_cta": "Subscribe for more untold stories from Southeast Asia",
+ "short_endcard_len": 2.0,
+ "music": {
+  "style": "orchestral",
+  "level_lufs": -29
+ },
+ "subtitle_pop": true,
+ "subtitle_my_bold": true,
+ "subtitle_my_pop": false,
+ "subtitle_my_box": false,
+ "subtitle_chunk": 22,
+ "subtitle_en_chunk": 30,
+ "subtitle_my_min": 2.0,
+ "subtitle_my_cap": 50,
+ "subtitle_my_latin_scale": 0.64,
+ "subtitle_my_pack": 950,
+ "subtitle_my_cross": 0.7,
+ "subtitle_scale": 1.25,
+ "subtitle_my_scale": 2.3,
+ "subtitle_v_margins": [
+  606,
+  400
+ ],
+ "subtitle_my_top": 1338,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.13,
+  "gap_scale": 0.5,
+  "lead": 0.2,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/art/tonlesap_reversal.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "reconstruction": "illustration"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_tonlesap_stilts.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.03
+     ],
+     "caption": "Stilt houses on the Tonle Sap at low water · Photographer unknown",
+     "at": 1.4,
+     "cut": "whip"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Every year, this river stops, and flows backwards.",
+     "my": "နှစ်တိုင်း ဒီမြစ်ဟာ ရပ်တန့်သွားပြီး ပြောင်းပြန် စီးဆင်းပါတယ်။",
+     "my_split": "နှစ်တိုင်း | ဒီမြစ်ဟာ ရပ်တန့်သွားပြီး | ပြောင်းပြန် စီးဆင်းပါတယ်။"
+    }
+   ],
+   "cut_in": true,
+   "hook_pill": true,
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "This river flows *backwards*",
+     "at": -0.6,
+     "pos": "title",
+     "size": 104
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    99.0,
+    8.3,
+    109.5,
+    22.5
+   ],
+   "labels": false,
+   "neighbours": true,
+   "rivers": [
+    "Mekong"
+   ],
+   "river_color": "#6FC3DF",
+   "country_hl": {
+    "Cambodia": "#5FB3A1",
+    "Laos": "#B9A3E8",
+    "Thailand": "#E5A0B8",
+    "Vietnam": "#A8C66C"
+   },
+   "country_opacity": 0.22,
+   "lines": [
+    {
+     "en": "It is the Tonle Sap River in Cambodia, in Southeast Asia.",
+     "my": "အရှေ့တောင်အာရှ၊ ကမ္ဘောဒီးယားက Tonle Sap မြစ်ပါ။",
+     "my_split": "အရှေ့တောင်အာရှ၊ | ကမ္ဘောဒီးယားက | Tonle Sap မြစ်ပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "Map: RBS · borders and rivers: Natural Earth",
+     "say": "It is the Ton-lay Sahp River in Cambodia, in Southeast Asia."
+    }
+   ],
+   "markers": [
+    {
+     "lon": 104.05,
+     "lat": 12.85,
+     "name": "Tonle Sap",
+     "color": "#6FC3DF",
+     "at": "@Tonle Sap"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "Cambodia",
+     "at": "@Cambodia",
+     "y": 250,
+     "x": 380,
+     "size": 44
+    },
+    {
+     "kind": "chip",
+     "text": "Southeast Asia",
+     "at": "@Southeast Asia",
+     "y": 330,
+     "x": 350,
+     "size": 36
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "map",
+   "focus": [
+    102.6,
+    10.8,
+    106.6,
+    14.2
+   ],
+   "labels": false,
+   "neighbours": true,
+   "rivers": [
+    "Mekong"
+   ],
+   "river_color": "#6FC3DF",
+   "country_hl": {
+    "China": "#8FA3D9",
+    "Myanmar": "#C9A66B",
+    "Laos": "#B9A3E8",
+    "Thailand": "#E5A0B8",
+    "Cambodia": "#5FB3A1",
+    "Vietnam": "#A8C66C"
+   },
+   "country_opacity": 0.22,
+   "lines": [
+    {
+     "en": "In the rainy season, the Mekong rises so high that it pushes water up this river, the wrong way.",
+     "my": "မိုးရာသီမှာ မဲခေါင်မြစ် ရေတက်လာပြီး ဒီမြစ်ထဲကို ရေကို ပြောင်းပြန် တွန်းပို့ပါတယ်။",
+     "my_split": "မိုးရာသီမှာ | မဲခေါင်မြစ် ရေတက်လာပြီး | ဒီမြစ်ထဲကို | ရေကို ပြောင်းပြန် | တွန်းပို့ပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "MRC 2005",
+     "say": "In the rainy season, the May-kong rises so high that it pushes water up this river, the wrong way."
+    }
+   ],
+   "routes": [
+    {
+     "from": [
+      104.92,
+      11.56
+     ],
+     "to": [
+      104.05,
+      12.85
+     ],
+     "color": "#6FC3DF",
+     "at": "@pushes water",
+     "arrow": true,
+     "travel": true,
+     "bend": 0.1
+    }
+   ],
+   "markers": [
+    {
+     "lon": 104.92,
+     "lat": 11.56,
+     "name": "Phnom Penh",
+     "color": "#5FB3A1",
+     "at": 0.3
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "rainy season",
+     "at": 0.2,
+     "y": 250,
+     "x": 380,
+     "size": 36
+    },
+    {
+     "kind": "text",
+     "text": "The *wrong* way",
+     "at": "@wrong way",
+     "y": 330,
+     "x": 200,
+     "size": 100
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "map",
+   "focus": [
+    102.6,
+    10.8,
+    106.6,
+    14.2
+   ],
+   "labels": false,
+   "neighbours": true,
+   "rivers": [
+    "Mekong"
+   ],
+   "river_color": "#6FC3DF",
+   "country_hl": {
+    "China": "#8FA3D9",
+    "Myanmar": "#C9A66B",
+    "Laos": "#B9A3E8",
+    "Thailand": "#E5A0B8",
+    "Cambodia": "#5FB3A1",
+    "Vietnam": "#A8C66C"
+   },
+   "country_opacity": 0.22,
+   "lines": [
+    {
+     "en": "The water fills the Tonle Sap, the largest freshwater lake in Southeast Asia, and floods the forests around it.",
+     "my": "ရေဟာ အရှေ့တောင်အာရှရဲ့ အကြီးဆုံး ရေချိုကန် Tonle Sap ကို ဖြည့်ပြီး ပတ်ပတ်လည် သစ်တောတွေကို ရေလွှမ်းစေပါတယ်။",
+     "my_split": "ရေဟာ အရှေ့တောင်အာရှရဲ့ | အကြီးဆုံး ရေချိုကန် | Tonle Sap ကို ဖြည့်ပြီး | ပတ်ပတ်လည် သစ်တောတွေကို | ရေလွှမ်းစေပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Khmer Times 2018 · UNESCO 2021",
+     "say": "The water fills the Ton-lay Sahp, the largest freshwater lake in Southeast Asia, and floods the forests around it."
+    }
+   ],
+   "areas": [
+    {
+     "center": [
+      104.05,
+      12.85
+     ],
+     "r_km": 45,
+     "color": "#6FC3DF",
+     "label": null,
+     "at": 0,
+     "out": "@fills"
+    },
+    {
+     "center": [
+      104.05,
+      12.85
+     ],
+     "r_km": 85,
+     "color": "#6FC3DF",
+     "label": "not to scale",
+     "at": "@fills"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "The *largest* lake",
+     "at": "@largest",
+     "y": 250,
+     "x": 200,
+     "size": 96
+    },
+    {
+     "kind": "chip",
+     "text": "floods the forests",
+     "at": "@floods",
+     "y": 380,
+     "x": 300,
+     "size": 34
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/art/tonlesap_reversal_out.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "reconstruction": "illustration"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_tonlesap_stilts.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.03
+     ],
+     "caption": "Stilt houses on the Tonle Sap at low water · Photographer unknown",
+     "at": "@drains back"
+    }
+   ],
+   "lines": [
+    {
+     "en": "When the Mekong falls, the flow turns around and the lake drains back.",
+     "my": "မဲခေါင်မြစ် ရေကျတော့ စီးကြောင်း ပြန်လှည့်ပြီး ကန်ရေ ပြန်စီးထွက်သွားပါတယ်။",
+     "my_split": "မဲခေါင်မြစ် ရေကျတော့ | စီးကြောင်း ပြန်လှည့်ပြီး | ကန်ရေ | ပြန်စီးထွက်သွားပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "MRC 2005",
+     "say": "When the May-kong falls, the flow turns around and the lake drains back."
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "dry season: out again",
+     "at": "@turns around",
+     "y": 250,
+     "size": 40
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_fisher_net.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "A fisher casting a net · Photo via seasia"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_fish_trader_boat_fb.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "Carrying fish by longboat · face blurred · Photographer unknown",
+     "at": "@three-quarters"
+    }
+   ],
+   "lines": [
+    {
+     "en": "A 2013 survey found that fish and other water animals give Cambodians about three-quarters of their animal protein.",
+     "my": "၂၀၁၃ စစ်တမ်းအရ ကမ္ဘောဒီးယားသားတွေရဲ့ တိရစ္ဆာန် ပရိုတင်း လေးပုံသုံးပုံလောက်ကို ငါးနဲ့ ရေနေသတ္တဝါတွေက ပေးပါတယ်။",
+     "my_split": "၂၀၁၃ စစ်တမ်းအရ | ကမ္ဘောဒီးယားသားတွေရဲ့ | တိရစ္ဆာန် ပရိုတင်း | လေးပုံသုံးပုံလောက်ကို | ငါးနဲ့ ရေနေသတ္တဝါတွေက | ပေးပါတယ်။",
+     "say": "A twenty thirteen survey found that fish and other water animals give Cambodians about three-quarters of their animal protein.",
+     "evidence": "ESTIMATE",
+     "source": "2013 survey, via SEAFDEC · IFReDI"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "≈ *3/4*",
+     "at": "@three-quarters",
+     "y": 250,
+     "x": 330,
+     "size": 150,
+     "color": "#7FD3B0"
+    },
+    {
+     "kind": "chip",
+     "text": "of Cambodians' animal protein",
+     "at": "@three-quarters+0.4",
+     "y": 420,
+     "size": 34
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "board",
+   "title": "Came *late*",
+   "rows": [
+    {
+     "tag": "ESTABLISHED",
+     "text": "2019 · late",
+     "at": "@in twenty nineteen"
+    },
+    {
+     "tag": "ESTABLISHED",
+     "text": "2020 · late again",
+     "at": "@and twenty twenty,"
+    },
+    {
+     "tag": "ESTABLISHED",
+     "text": "2020–21 · lowest inflow on record",
+     "at": "@lowest"
+    }
+   ],
+   "lines": [
+    {
+     "en": "But in 2019 and 2020, the reversal came late. In 2020 and 2021, the flow into the lake was the lowest the Mekong River Commission had recorded.",
+     "my": "ဒါပေမဲ့ ၂၀၁၉ နဲ့ ၂၀၂၀ မှာ ပြောင်းပြန်စီးတာ နောက်ကျတယ်။ ၂၀၂၀ နဲ့ ၂၀၂၁ မှာ ကန်ထဲ စီးဝင်ရေဟာ Mekong River Commission မှတ်တမ်းထဲမှာ အနည်းဆုံး ဖြစ်ခဲ့ပါတယ်။",
+     "my_split": "ဒါပေမဲ့ ၂၀၁၉ နဲ့ ၂၀၂၀ မှာ | ပြောင်းပြန်စီးတာ နောက်ကျတယ်။ | ၂၀၂၀ နဲ့ ၂၀၂၁ မှာ | ကန်ထဲ စီးဝင်ရေဟာ | Mekong River Commission | မှတ်တမ်းထဲမှာ | အနည်းဆုံး ဖြစ်ခဲ့ပါတယ်။",
+     "say": "But in twenty nineteen and twenty twenty, the reversal came late. In twenty twenty and twenty twenty-one, the flow into the lake was the lowest the May-kong River Commission had recorded.",
+     "evidence": "ESTABLISHED",
+     "source": "Stimson 2019 · Reuters 2020 · MRC"
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "quote": "About a *third* of the year before",
+     "who": "a fisher on the Tonle Sap · NPR, 2019 · paraphrase · name withheld",
+     "label": "paraphrase"
+    }
+   ],
+   "lines": [
+    {
+     "en": "A fisher on the lake told NPR in 2019 that he now caught about a third of what he had a year before.",
+     "my": "ကန်က ငါးဖမ်းသမား တစ်ယောက်က တစ်နှစ်အရင်ကထက် သုံးပုံတစ်ပုံလောက်ပဲ ဖမ်းမိတော့တယ်လို့ ၂၀၁၉ မှာ NPR ကို ပြောပါတယ်။",
+     "my_split": "ကန်က ငါးဖမ်းသမား တစ်ယောက်က | တစ်နှစ်အရင်ကထက် | သုံးပုံတစ်ပုံလောက်ပဲ | ဖမ်းမိတော့တယ်လို့ | ၂၀၁၉ မှာ NPR ကို ပြောပါတယ်။",
+     "say": "A fisher on the lake told N.P.R. in twenty nineteen that he now caught about a third of what he had a year before.",
+     "evidence": "ATTRIBUTED",
+     "source": "NPR, 9 Nov 2019"
+    }
+   ],
+   "qsize": 64,
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/18-mekong/art/voice_cambodia.svg",
+     "at": 0.2,
+     "x": 340,
+     "y": 1000,
+     "w": 400,
+     "frame": false,
+     "label": "illustration",
+     "label_at": [
+      0,
+      -56
+     ]
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "versus",
+   "vs": false,
+   "topic": "Why?",
+   "at": [
+    0.2,
+    "@Others"
+   ],
+   "card_h": 420,
+   "head_colors": [
+    "#9FB8D0",
+    "#A7B3BF"
+   ],
+   "left": {
+    "head": "River commission",
+    "text": "low *rainfall* first",
+    "text_size": 50
+   },
+   "right": {
+    "head": "Others",
+    "text": "the *dams*",
+    "text_size": 50
+   },
+   "lines": [
+    {
+     "en": "Why? The commission blamed record-low rainfall first. Others also point to dams upstream.",
+     "my": "ဘာကြောင့်လဲ။ ကော်မရှင်က စံချိန်တင် မိုးနည်းမှုကို အဓိက ထောက်ပြတယ်။ တခြားသူတွေက မြစ်ညာ ရေကာတာကိုပါ ပြကြတယ်။",
+     "my_split": "ဘာကြောင့်လဲ။ | ကော်မရှင်က စံချိန်တင် | မိုးနည်းမှုကို အဓိက ထောက်ပြတယ်။ | တခြားသူတွေက | မြစ်ညာ ရေကာတာကိုပါ | ပြကြတယ်။",
+     "evidence": "DISPUTED",
+     "source": "MRC 2020 · Reuters · Stimson"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 410,
+   "card_top": 520,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_floating_village.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.03
+     ],
+     "caption": "A floating home on the Tonle Sap · Photographer unknown"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_fisher_net.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "A fisher casting a net · Photo via seasia",
+     "at": "@sand mining"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Scientists say the fish face many pressures, from overfishing and dams to sand mining and a changing climate.",
+     "my": "ငါး အလွန်အကျွံ ဖမ်းမှု၊ ရေကာတာ၊ သဲတူးမှုနဲ့ ရာသီဥတု ပြောင်းလဲမှု စတဲ့ ဖိအား အများအပြားကို ငါးတွေ ရင်ဆိုင်နေရတယ်လို့ သိပ္ပံပညာရှင်တွေက ဆိုပါတယ်။",
+     "my_split": "ငါး အလွန်အကျွံ ဖမ်းမှု၊ ရေကာတာ၊ | သဲတူးမှုနဲ့ ရာသီဥတု ပြောင်းလဲမှု | စတဲ့ ဖိအား အများအပြားကို | ငါးတွေ ရင်ဆိုင်နေရတယ်လို့ | သိပ္ပံပညာရှင်တွေက ဆိုပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "WWF · WCS · Chen et al. 2022"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "overfishing",
+     "at": "@overfishing",
+     "y": 250,
+     "size": 36
+    },
+    {
+     "kind": "chip",
+     "text": "dams",
+     "at": "@dams",
+     "y": 320,
+     "size": 36
+    },
+    {
+     "kind": "chip",
+     "text": "sand mining",
+     "at": "@sand mining",
+     "y": 390,
+     "size": 36
+    },
+    {
+     "kind": "chip",
+     "text": "climate",
+     "at": "@climate",
+     "y": 460,
+     "size": 36
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "A lake that fills *backwards*",
+     "small": "Subscribe for more untold stories from Southeast Asia",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "If the river that fills this lake keeps changing, who should decide its future? Subscribe for more untold stories from Southeast Asia.",
+     "my": "ဒီကန်ကို ဖြည့်ပေးတဲ့ မြစ် ဆက်ပြောင်းလဲနေရင် သူ့ အနာဂတ်ကို ဘယ်သူ ဆုံးဖြတ်သင့်သလဲ။ အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။",
+     "my_split": "ဒီကန်ကို ဖြည့်ပေးတဲ့ မြစ် | ဆက်ပြောင်းလဲနေရင် | သူ့ အနာဂတ်ကို | ဘယ်သူ ဆုံးဖြတ်သင့်သလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/18-mekong/art/icon_bell.svg",
+     "at": "@#0+0.4",
+     "x": 440,
+     "y": 1000,
+     "w": 200,
+     "frame": false
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/art/ribbon_brown.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "caption": "Illustration of the colour change in NASA's Landsat 8 images, 27 Jan 2015 and 25 Jan 2020, near Huay Xai, Laos (Lauren Dauphin, NASA Earth Observatory, using USGS Landsat data) · not a satellite photo",
+     "reconstruction": "illustration"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/art/ribbon_blue.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "at": 1.0,
+     "cut": "wipe",
+     "caption": "Illustration of the colour change in NASA's Landsat 8 images, 27 Jan 2015 and 25 Jan 2020, near Huay Xai, Laos (Lauren Dauphin, NASA Earth Observatory, using USGS Landsat data) · not a satellite photo",
+     "reconstruction": "illustration"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_river_low_sandbars.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "The same stretch at seasonal low water · Photo via VOV",
+     "at": 2.6,
+     "cut": "whip"
+    }
+   ],
+   "lines": [
+    {
+     "en": "A muddy river in Asia turned blue.",
+     "my": "အာရှက ရွှံ့နောက်တဲ့ မြစ်တစ်စင်း အပြာရောင် ပြောင်းသွားတယ်။",
+     "my_split": "အာရှက ရွှံ့နောက်တဲ့ မြစ်တစ်စင်း | အပြာရောင် ပြောင်းသွားတယ်။"
+    }
+   ],
+   "cut_in": true,
+   "hook_pill": true,
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "A muddy river turned *blue*",
+     "at": -0.6,
+     "pos": "title",
+     "size": 104
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    93.0,
+    8.0,
+    110.0,
+    34.0
+   ],
+   "labels": false,
+   "neighbours": true,
+   "rivers": [
+    "Mekong"
+   ],
+   "river_color": "#6FC3DF",
+   "country_hl": {
+    "China": "#8FA3D9",
+    "Myanmar": "#C9A66B",
+    "Laos": "#B9A3E8",
+    "Thailand": "#E5A0B8",
+    "Cambodia": "#5FB3A1",
+    "Vietnam": "#A8C66C"
+   },
+   "country_opacity": 0.22,
+   "lines": [
+    {
+     "en": "That was the Mekong in late 2019. It flows from the Tibetan Plateau in China through six countries to the sea in Vietnam.",
+     "my": "အဲဒါက ၂၀၁၉ နှောင်းပိုင်းက မဲခေါင်မြစ်ပါ။ တရုတ်က Tibetan Plateau ကနေ နိုင်ငံ ခြောက်ခုကို ဖြတ်ပြီး ဗီယက်နမ်က ပင်လယ်ထဲ စီးဝင်ပါတယ်။",
+     "my_split": "အဲဒါက ၂၀၁၉ နှောင်းပိုင်းက | မဲခေါင်မြစ်ပါ။ | တရုတ်က Tibetan Plateau ကနေ | နိုင်ငံ ခြောက်ခုကို ဖြတ်ပြီး | ဗီယက်နမ်က ပင်လယ်ထဲ | စီးဝင်ပါတယ်။",
+     "say": "That was the May-kong in late twenty nineteen. It flows from the Tibetan Plateau in China through six countries to the sea in Vietnam.",
+     "evidence": "ESTABLISHED",
+     "source": "NASA Earth Observatory 2019 · Map: RBS · borders and rivers: Natural Earth"
+    }
+   ],
+   "markers": [
+    {
+     "lon": 93.5,
+     "lat": 33.0,
+     "name": "Tibetan Plateau",
+     "color": "#8C98A4",
+     "at": "@Tibetan"
+    },
+    {
+     "lon": 106.75,
+     "lat": 9.65,
+     "name": "the sea",
+     "color": "#6FC3DF",
+     "at": "@sea in Vietnam"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "late 2019",
+     "at": "@late",
+     "y": 250,
+     "x": 380,
+     "size": 40
+    },
+    {
+     "kind": "text",
+     "text": "*6* countries",
+     "at": "@six countries",
+     "y": 330,
+     "x": 300,
+     "size": 110
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/art/ribbon_brown.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "caption": "Illustration of the colour change in NASA's Landsat 8 images, 27 Jan 2015 and 25 Jan 2020, near Huay Xai, Laos (Lauren Dauphin, NASA Earth Observatory, using USGS Landsat data) · not a satellite photo",
+     "reconstruction": "illustration"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/art/ribbon_blue.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "at": "@blue-green",
+     "cut": "wipe",
+     "caption": "Illustration of the colour change in NASA's Landsat 8 images, 27 Jan 2015 and 25 Jan 2020, near Huay Xai, Laos (Lauren Dauphin, NASA Earth Observatory, using USGS Landsat data) · not a satellite photo",
+     "reconstruction": "illustration"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In northern Thailand, its brown water turned blue-green, because it carried much less sediment: mud and sand.",
+     "my": "ထိုင်း မြောက်ပိုင်းမှာ နုန်း၊ ဆိုလိုတာက ရွှံ့နဲ့ သဲ အများကြီး နည်းသွားလို့ အညိုရောင် ရေဟာ အပြာ အစိမ်းရောင် ဖြစ်သွားတယ်။",
+     "my_split": "ထိုင်း မြောက်ပိုင်းမှာ | နုန်း၊ ဆိုလိုတာက ရွှံ့နဲ့ သဲ | အများကြီး နည်းသွားလို့ | အညိုရောင် ရေဟာ | အပြာ အစိမ်းရောင် ဖြစ်သွားတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "NASA Earth Observatory 2019"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "less sediment: mud and sand",
+     "at": "@much less",
+     "y": 250,
+     "size": 38
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Beautiful. A *bad* sign.",
+     "size": 110
+    }
+   ],
+   "lines": [
+    {
+     "en": "It looked beautiful. Experts warned it was a bad sign.",
+     "my": "လှပပုံ ပေါ်ပါတယ်။ ဒါပေမဲ့ မကောင်းတဲ့ လက္ခဏာလို့ ကျွမ်းကျင်သူတွေက သတိပေးခဲ့ကြပါတယ်။",
+     "my_split": "လှပပုံ ပေါ်ပါတယ်။ | ဒါပေမဲ့ မကောင်းတဲ့ လက္ခဏာလို့ | ကျွမ်းကျင်သူတွေက | သတိပေးခဲ့ကြပါတယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "experts quoted by NatGeo 2020"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_delta_islands.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "Islands and shrimp ponds at a river mouth, Trà Vinh (now part of Vĩnh Long province) · Photo via Vietnam News"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_delta_rice_harvest.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "Rice harvest in the Mekong Delta · Photo via baovanhoa",
+     "at": "@half"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Why? Downstream in Vietnam, that mud builds and feeds the Mekong Delta, which grows about half of Vietnam's rice.",
+     "my": "ဘာကြောင့်လဲ။ အောက်ပိုင်း ဗီယက်နမ်မှာ အဲဒီ ရွှံ့က ဗီယက်နမ် ဆန် တစ်ဝက်လောက် ထွက်တဲ့ မဲခေါင် မြစ်ဝကျွန်းပေါ်ကို တည်ဆောက်ပြီး မြေဩဇာ ပေးတယ်။",
+     "my_split": "ဘာကြောင့်လဲ။ | အောက်ပိုင်း ဗီယက်နမ်မှာ | အဲဒီ ရွှံ့က | ဗီယက်နမ် ဆန် တစ်ဝက်လောက် | ထွက်တဲ့ မဲခေါင် မြစ်ဝကျွန်းပေါ်ကို | တည်ဆောက်ပြီး | မြေဩဇာ ပေးတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Tuoi Tre 2026 · GSO",
+     "say": "Why? Downstream in Vietnam, that mud builds and feeds the May-kong Delta, which grows about half of Vietnam's rice."
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "mud builds the delta",
+     "at": "@builds",
+     "y": 250,
+     "size": 38
+    },
+    {
+     "kind": "text",
+     "text": "≈ *½* of the rice",
+     "at": "@half",
+     "y": 330,
+     "x": 240,
+     "size": 96
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/18-mekong/art/ruler_82.svg",
+     "at": 0.3,
+     "x": 290,
+     "y": 450,
+     "w": 500,
+     "frame": false,
+     "label": "illustration",
+     "label_at": [
+      0,
+      -56
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "*82 cm*",
+     "at": "@eighty-two",
+     "y": 250,
+     "x": 330,
+     "size": 150
+    }
+   ],
+   "lines": [
+    {
+     "en": "And the delta is low: on average, only 82 centimetres above sea level.",
+     "my": "မြစ်ဝကျွန်းပေါ်က နိမ့်ပါတယ်၊ ပျမ်းမျှ ပင်လယ်ရေ မျက်နှာပြင်ထက် ၈၂ စင်တီမီတာပဲ မြင့်ပါတယ်။",
+     "my_split": "မြစ်ဝကျွန်းပေါ်က နိမ့်ပါတယ်၊ | ပျမ်းမျှ ပင်လယ်ရေ | မျက်နှာပြင်ထက် | ၈၂ စင်တီမီတာပဲ မြင့်ပါတယ်။",
+     "say": "And the delta is low: on average, only eighty-two centimetres above sea level.",
+     "evidence": "ESTABLISHED",
+     "source": "Minderhoud et al. 2019"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 360,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "versus",
+   "vs": false,
+   "topic": "Why *blue*?",
+   "at": [
+    0.2,
+    "@Others"
+   ],
+   "card_h": 420,
+   "head_colors": [
+    "#A7B3BF",
+    "#9FB8D0"
+   ],
+   "left": {
+    "head": "Some",
+    "text": "sediment *trapped* by dams",
+    "text_size": 48
+   },
+   "right": {
+    "head": "Others",
+    "text": "*drought*, low water",
+    "text_size": 48
+   },
+   "lines": [
+    {
+     "en": "So what turned the river blue? Some blamed sediment trapped behind dams. Others pointed to the drought and low water that year.",
+     "my": "ဒါဆို မြစ်ကို ဘာက အပြာ ဖြစ်စေတာလဲ။ တချို့က ရေကာတာနောက်မှာ ပိတ်မိတဲ့ နုန်းကို အပြစ်တင်တယ်။ တချို့ကတော့ အဲဒီနှစ်ရဲ့ မိုးခေါင်မှုနဲ့ ရေနည်းမှုကို ပြတယ်။",
+     "my_split": "ဒါဆို မြစ်ကို ဘာက | အပြာ ဖြစ်စေတာလဲ။ | တချို့က ရေကာတာနောက်မှာ | ပိတ်မိတဲ့ နုန်းကို အပြစ်တင်တယ်။ | တချို့ကတော့ အဲဒီနှစ်ရဲ့ | မိုးခေါင်မှုနဲ့ ရေနည်းမှုကို ပြတယ်။",
+     "evidence": "DISPUTED",
+     "source": "Stimson · MRC · NatGeo 2020"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 410,
+   "card_top": 520,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_xayaburi_dam.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "Xayaburi dam, Laos · Photo via VietNamNet"
+    }
+   ],
+   "lines": [
+    {
+     "en": "The developer of Laos's new Xayaburi dam denied any role.",
+     "my": "လာအိုရဲ့ Xayaburi ရေကာတာ အသစ်ကို ဆောက်သူကတော့ ဘာမှ မပါဘူးလို့ ငြင်းပါတယ်။",
+     "my_split": "လာအိုရဲ့ | Xayaburi ရေကာတာ အသစ်ကို | ဆောက်သူကတော့ | ဘာမှ မပါဘူးလို့ ငြင်းပါတယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "RFA, 26 Dec 2019",
+     "say": "The developer of Laos's new Sigh-yah-boo-ree dam denied any role."
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "the developer: no role",
+     "at": "@denied",
+     "y": 250,
+     "size": 40
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "board",
+   "title": "The *suspects*",
+   "rows": [
+    {
+     "tag": "ESTIMATE",
+     "text": "dams",
+     "at": "@dams"
+    },
+    {
+     "tag": "ESTIMATE",
+     "text": "sand mining",
+     "at": "@sand mining"
+    },
+    {
+     "tag": "DISPUTED",
+     "text": "tropical storms",
+     "at": "@storms"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Over the longer term, studies point to several suspects for the delta's missing mud: dams, sand mining and changing tropical storms.",
+     "my": "ရေရှည်မှာ ပျောက်နေတဲ့ နုန်းအတွက် ရေကာတာ၊ သဲတူးမှုနဲ့ အပူပိုင်း မုန်တိုင်း ပြောင်းလဲမှုကို လေ့လာချက်တွေက ထောက်ပြတယ်။",
+     "my_split": "ရေရှည်မှာ | ပျောက်နေတဲ့ နုန်းအတွက် | ရေကာတာ၊ သဲတူးမှုနဲ့ | အပူပိုင်း မုန်တိုင်း ပြောင်းလဲမှုကို | လေ့လာချက်တွေက ထောက်ပြတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Kondolf 2014 · Hackney 2020 · Darby 2016"
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Storms, not *dams*?",
+     "small": "one study, Nature 2016 · 1981–2005 · disputed",
+     "size": 100
+    }
+   ],
+   "lines": [
+    {
+     "en": "One study even found that most of the drop from 1981 to 2005 came from changing storms, not dams.",
+     "my": "လေ့လာချက် တစ်ခုကဆိုရင် ၁၉၈၁ ကနေ ၂၀၀၅ အတွင်း လျော့ကျမှု အများစုဟာ ရေကာတာ မဟုတ်ဘဲ မုန်တိုင်းကြောင့်လို့ တွေ့ခဲ့တယ်။",
+     "my_split": "လေ့လာချက် တစ်ခုကဆိုရင် | ၁၉၈၁ ကနေ ၂၀၀၅ အတွင်း | လျော့ကျမှု အများစုဟာ | ရေကာတာ မဟုတ်ဘဲ | မုန်တိုင်းကြောင့်လို့ တွေ့ခဲ့တယ်။",
+     "say": "One study even found that most of the drop from nineteen eighty-one to two thousand and five came from changing storms, not dams.",
+     "evidence": "ATTRIBUTED",
+     "source": "Darby et al. 2016 (Nature)"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Beautiful, and a *warning*",
+     "small": "Subscribe for more untold stories from Southeast Asia",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "A beautiful river, and a warning with no single cause. When a shared river changes, who should answer for it? Subscribe for more untold stories from Southeast Asia.",
+     "my": "လှပတဲ့ မြစ်၊ အကြောင်းရင်း တစ်ခုတည်း မရှိတဲ့ သတိပေးချက်။ မျှဝေသုံးတဲ့ မြစ် ပြောင်းရင် ဘယ်သူ တာဝန်ယူသင့်သလဲ။ အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။",
+     "my_split": "လှပတဲ့ မြစ်၊ | အကြောင်းရင်း တစ်ခုတည်း မရှိတဲ့ | သတိပေးချက်။ | မျှဝေသုံးတဲ့ မြစ် ပြောင်းရင် | ဘယ်သူ တာဝန်ယူသင့်သလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/18-mekong/art/icon_bell.svg",
+     "at": "@#0+0.4",
+     "x": 440,
+     "y": 1000,
+     "w": 200,
+     "frame": false
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/art/six_pins_signed.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ]
+    },
+    {
+     "src": "/home/user/Education-video/episodes/18-mekong/images/o_xayaburi_dam.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "Xayaburi dam, Laos · Photo via VietNamNet",
+     "at": 1.6,
+     "cut": "whip"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Six countries share this river. Only four of them signed the rules for sharing it.",
+     "my": "နိုင်ငံ ခြောက်ခု ဒီမြစ်ကို မျှဝေသုံးပါတယ်။ စည်းမျဉ်းကိုတော့ လေးနိုင်ငံပဲ လက်မှတ်ထိုးထားပါတယ်။",
+     "my_split": "နိုင်ငံ ခြောက်ခု | ဒီမြစ်ကို မျှဝေသုံးပါတယ်။ | စည်းမျဉ်းကိုတော့ | လေးနိုင်ငံပဲ | လက်မှတ်ထိုးထားပါတယ်။"
+    }
+   ],
+   "cut_in": true,
+   "hook_pill": true,
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "*6* countries · only *4* signed",
+     "at": -0.6,
+     "pos": "title",
+     "size": 104
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    93.0,
+    8.0,
+    110.0,
+    34.0
+   ],
+   "labels": false,
+   "neighbours": true,
+   "rivers": [
+    "Mekong"
+   ],
+   "river_color": "#6FC3DF",
+   "country_hl": {
+    "China": "#8FA3D9",
+    "Myanmar": "#C9A66B",
+    "Laos": "#B9A3E8",
+    "Thailand": "#E5A0B8",
+    "Cambodia": "#5FB3A1",
+    "Vietnam": "#A8C66C"
+   },
+   "country_opacity": 0.22,
+   "lines": [
+    {
+     "en": "It is the Mekong, which flows from the Tibetan Plateau in China through six countries to the sea in Vietnam.",
+     "my": "အဲဒါက တရုတ်က Tibetan Plateau ကနေ နိုင်ငံ ခြောက်ခုကို ဖြတ်ပြီး ဗီယက်နမ်က ပင်လယ်ထဲ စီးဝင်တဲ့ မဲခေါင်မြစ်ပါ။",
+     "my_split": "အဲဒါက | တရုတ်က Tibetan Plateau ကနေ | နိုင်ငံ ခြောက်ခုကို ဖြတ်ပြီး | ဗီယက်နမ်က ပင်လယ်ထဲ | စီးဝင်တဲ့ မဲခေါင်မြစ်ပါ။",
+     "evidence": "ESTABLISHED",
+     "source": "Map: RBS · borders and rivers: Natural Earth",
+     "say": "It is the May-kong, which flows from the Tibetan Plateau in China through six countries to the sea in Vietnam."
+    }
+   ],
+   "markers": [
+    {
+     "lon": 93.5,
+     "lat": 33.0,
+     "name": "Tibetan Plateau",
+     "color": "#8C98A4",
+     "at": "@Tibetan"
+    },
+    {
+     "lon": 106.75,
+     "lat": 9.65,
+     "name": "the sea",
+     "color": "#6FC3DF",
+     "at": "@sea in Vietnam"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "Southeast Asia",
+     "at": 0.2,
+     "y": 250,
+     "size": 40
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "map",
+   "focus": [
+    93.0,
+    8.0,
+    110.0,
+    34.0
+   ],
+   "labels": false,
+   "neighbours": true,
+   "rivers": [
+    "Mekong"
+   ],
+   "river_color": "#6FC3DF",
+   "country_hl": {
+    "Laos": "#B9A3E8",
+    "Thailand": "#E5A0B8",
+    "Cambodia": "#5FB3A1",
+    "Vietnam": "#A8C66C"
+   },
+   "country_opacity": 0.22,
+   "lines": [
+    {
+     "en": "In 1995, Cambodia, Laos, Thailand and Vietnam signed the Mekong Agreement. Dam builders must consult the others, but no one has a veto.",
+     "my": "၁၉၉၅ မှာ ကမ္ဘောဒီးယား၊ လာအို၊ ထိုင်းနဲ့ ဗီယက်နမ်က မဲခေါင် သဘောတူစာချုပ် ချုပ်တယ်။ ရေကာတာ ဆောက်သူ တိုင်ပင်ရပေမဲ့ ဘယ်သူ့မှာမှ ဗီတို မရှိပါဘူး။",
+     "my_split": "၁၉၉၅ မှာ ကမ္ဘောဒီးယား၊ | လာအို၊ ထိုင်းနဲ့ ဗီယက်နမ်က | မဲခေါင် သဘောတူစာချုပ် ချုပ်တယ်။ | ရေကာတာ ဆောက်သူ | တိုင်ပင်ရပေမဲ့ | ဘယ်သူ့မှာမှ ဗီတို မရှိပါဘူး။",
+     "say": "In nineteen ninety-five, Cambodia, Laos, Thailand and Vietnam signed the May-kong Agreement. Dam builders must consult the others, but no one has a veto.",
+     "evidence": "ESTABLISHED",
+     "source": "1995 Mekong Agreement"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "*4* signed",
+     "at": "@signed",
+     "y": 250,
+     "x": 330,
+     "size": 120
+    },
+    {
+     "kind": "chip",
+     "text": "no veto",
+     "at": "@veto",
+     "y": 400,
+     "x": 400,
+     "size": 40
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "map",
+   "focus": [
+    93.0,
+    8.0,
+    110.0,
+    34.0
+   ],
+   "labels": false,
+   "neighbours": true,
+   "rivers": [
+    "Mekong"
+   ],
+   "river_color": "#6FC3DF",
+   "country_hl": {
+    "China": "#8C98A4",
+    "Myanmar": "#8C98A4",
+    "Laos": "#B9A3E8",
+    "Thailand": "#E5A0B8",
+    "Cambodia": "#5FB3A1",
+    "Vietnam": "#A8C66C"
+   },
+   "country_opacity": 0.22,
+   "lines": [
+    {
+     "en": "China and Myanmar, also called Burma, never signed. China has built 12 large dams on its stretch of the river.",
+     "my": "တရုတ်နဲ့ ဗမာပြည်လို့လည်း ခေါ်တဲ့ မြန်မာ လက်မှတ် မထိုးခဲ့ပါဘူး။ တရုတ်က သူ့ဘက် မြစ်ပိုင်းမှာ ရေကာတာကြီး ၁၂ ခု ဆောက်ပြီ။",
+     "my_split": "တရုတ်နဲ့ ဗမာပြည်လို့လည်း | ခေါ်တဲ့ မြန်မာ | လက်မှတ် မထိုးခဲ့ပါဘူး။ | တရုတ်က သူ့ဘက် မြစ်ပိုင်းမှာ | ရေကာတာကြီး ၁၂ ခု ဆောက်ပြီ။",
+     "say": "China and Myanmar, also called Burma, never signed. China has built twelve large dams on its stretch of the river.",
+     "evidence": "ESTABLISHED",
+     "source": "MRC · Mekong Dam Monitor"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "*Never* signed",
+     "at": "@never signed",
+     "y": 250,
+     "x": 240,
+     "size": 100
+    },
+    {
+     "kind": "chip",
+     "text": "China: 12 large dams",
+     "at": "@twelve",
+     "y": 400,
+     "x": 300,
+     "size": 36
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/14-135-races/map",
+   "cam": [
+    [
+     100.5,
+     20.8,
+     0.3,
+     10,
+     0
+    ],
+    [
+     100.6,
+     20.8,
+     0.5,
+     28,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Myanmar holds only about 3% of the basin, but for about 235 kilometres, the Mekong is its border with Laos.",
+     "my": "မြန်မာမှာ မြစ်ဝှမ်းရဲ့ ၃ ရာခိုင်နှုန်းလောက်ပဲ ရှိပေမဲ့ ကီလိုမီတာ ၂၃၅ လောက် မဲခေါင်မြစ်ဟာ လာအိုနဲ့ နယ်နိမိတ် ဖြစ်ပါတယ်။",
+     "my_split": "မြန်မာမှာ မြစ်ဝှမ်းရဲ့ | ၃ ရာခိုင်နှုန်းလောက်ပဲ ရှိပေမဲ့ | ကီလိုမီတာ ၂၃၅ လောက် | မဲခေါင်မြစ်ဟာ | လာအိုနဲ့ နယ်နိမိတ် ဖြစ်ပါတယ်။",
+     "say": "Myanmar holds only about three percent of the basin, but for about two hundred and thirty-five kilometres, the May-kong is its border with Laos.",
+     "evidence": "ESTABLISHED",
+     "source": "MRC 2005 · CIA World Factbook"
+    }
+   ],
+   "tilt_safe_out": true,
+   "cam_t": [
+    0,
+    "@border"
+   ],
+   "dim": 0.25,
+   "dim_others": false,
+   "label_scale": 1.5,
+   "countries": {
+    "Myanmar": "#C9A66B",
+    "Laos": "#B9A3E8"
+   },
+   "countries_at": 0.2,
+   "country_opacity": 0.18,
+   "rivers": [
+    {
+     "name": "Mekong",
+     "at": 0,
+     "width": 7,
+     "color": "#6FC3DF"
+    }
+   ],
+   "routes": [
+    {
+     "coords": [
+      [
+       101.15,
+       21.14
+      ],
+      [
+       100.85,
+       21.05
+      ],
+      [
+       100.55,
+       20.85
+      ],
+      [
+       100.3,
+       20.6
+      ],
+      [
+       100.08,
+       20.35
+      ]
+     ],
+     "color": "#C9A66B",
+     "dash": false,
+     "at": "@border"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "≈ *3%*",
+     "at": "@three percent",
+     "y": 250,
+     "x": 380,
+     "size": 130,
+     "out": "@two hundred"
+    },
+    {
+     "kind": "text",
+     "text": "*235 km* border",
+     "at": "@two hundred",
+     "y": 250,
+     "x": 200,
+     "size": 100
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "bars",
+   "title": "*2,790* MW",
+   "kicker": "a study, July 2026",
+   "rows_top": 480,
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "bars": [
+    {
+     "label": "Laos–Myanmar study",
+     "value": 2790,
+     "display": "up to 2,790 MW · STUDY ONLY",
+     "color": "grey",
+     "at": "@up to"
+    },
+    {
+     "label": "Xayaburi (Laos)",
+     "value": 1285,
+     "display": "1,285 MW",
+     "color": "#F2C94C",
+     "at": "@megawatts"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In July 2026, companies from Laos and Myanmar signed a deal to study a dam of up to 2,790 megawatts on that border river.",
+     "my": "၂၀၂၆ ဇူလိုင်မှာ လာအိုနဲ့ မြန်မာ ကုမ္ပဏီတွေက အဲဒီ နယ်စပ်မြစ်ပေါ် ၂,၇၉၀ မဂ္ဂါဝပ်အထိ ရေကာတာ လေ့လာဖို့ လက်မှတ်ထိုးခဲ့တယ်။",
+     "my_split": "၂၀၂၆ ဇူလိုင်မှာ | လာအိုနဲ့ မြန်မာ ကုမ္ပဏီတွေက | အဲဒီ နယ်စပ်မြစ်ပေါ် | ၂,၇၉၀ မဂ္ဂါဝပ်အထိ ရေကာတာ | လေ့လာဖို့ လက်မှတ်ထိုးခဲ့တယ်။",
+     "say": "In July twenty twenty-six, companies from Laos and Myanmar signed a deal to study a dam of up to two thousand seven hundred and ninety megawatts on that border river.",
+     "evidence": "ESTABLISHED",
+     "source": "KPL · The Star · Stimson, July 2026"
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "bars",
+   "kicker": "mainstream dams outside China",
+   "rows_top": 520,
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "bars": [
+    {
+     "label": "Laos–Myanmar study",
+     "value": 2790,
+     "display": "≤2,790 · STUDY ONLY",
+     "color": "grey",
+     "at": 0.3
+    },
+    {
+     "label": "Sambor",
+     "value": 2600,
+     "display": "2,600 · on hold to 2030",
+     "color": "slate",
+     "at": 0.55
+    },
+    {
+     "label": "Ban Koum",
+     "value": 1872,
+     "display": "≈1,872 · planned",
+     "color": "slate",
+     "at": 0.8
+    },
+    {
+     "label": "Luang Prabang",
+     "value": 1460,
+     "display": "1,460 · building",
+     "color": "slate",
+     "at": 1.05
+    },
+    {
+     "label": "Xayaburi",
+     "value": 1285,
+     "display": "1,285 · operating",
+     "color": "#F2C94C",
+     "at": 1.3
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "according to *analysts*",
+     "at": 0,
+     "y": 250,
+     "x": 200,
+     "size": 70
+    }
+   ],
+   "lines": [
+    {
+     "en": "According to analysts, it would be larger than any other dam built or now planned on the Mekong downstream of China.",
+     "my": "လေ့လာသုံးသပ်သူတွေ အဆိုအရ ဒါဟာ တရုတ်ရဲ့ မြစ်အောက်ဘက် မဲခေါင်မြစ်ပေါ်မှာ ဆောက်ပြီးသား ဒါမှမဟုတ် စီစဉ်ထားတဲ့ ဘယ်ရေကာတာထက်မဆို ပိုကြီးမယ်။",
+     "my_split": "လေ့လာသုံးသပ်သူတွေ အဆိုအရ | ဒါဟာ တရုတ်ရဲ့ မြစ်အောက်ဘက် | မဲခေါင်မြစ်ပေါ်မှာ ဆောက်ပြီးသား | ဒါမှမဟုတ် စီစဉ်ထားတဲ့ | ဘယ်ရေကာတာထက်မဆို ပိုကြီးမယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "Bangkok Post · SCMP · Stimson, July 2026",
+     "say": "According to analysts, it would be larger than any other dam built or now planned on the May-kong downstream of China."
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "board",
+   "title": "Only a *study*",
+   "rows": [
+    {
+     "tag": "ESTABLISHED",
+     "text": "no site",
+     "at": "@no site"
+    },
+    {
+     "tag": "ESTABLISHED",
+     "text": "no design",
+     "at": "@no design"
+    },
+    {
+     "tag": "ESTABLISHED",
+     "text": "no buyer",
+     "at": "@no buyer"
+    }
+   ],
+   "lines": [
+    {
+     "en": "It is only a study. There is no site, no design and no buyer yet.",
+     "my": "ဒါဟာ လေ့လာမှုသာ ဖြစ်ပါတယ်။ နေရာ၊ ဒီဇိုင်းနဲ့ ဝယ်ယူသူ မရှိသေးပါဘူး။",
+     "my_split": "ဒါဟာ လေ့လာမှုသာ ဖြစ်ပါတယ်။ | နေရာ၊ ဒီဇိုင်းနဲ့ | ဝယ်ယူသူ | မရှိသေးပါဘူး။",
+     "evidence": "ESTABLISHED",
+     "source": "KPL · Gridwatch, July 2026"
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "versus",
+   "vs": false,
+   "topic": "The *1995* rules",
+   "at": [
+    0.2,
+    "@not bound"
+   ],
+   "card_h": 420,
+   "head_colors": [
+    "#B9A3E8",
+    "#C9A66B"
+   ],
+   "left": {
+    "head": "Laos",
+    "text": "*inside*",
+    "text_size": 60
+   },
+   "right": {
+    "head": "Myanmar",
+    "text": "*outside*",
+    "text_size": 60
+   },
+   "lines": [
+    {
+     "en": "But Myanmar is not bound by the 1995 rules that Laos signed.",
+     "my": "ဒါပေမဲ့ မြန်မာဟာ လာအို လက်မှတ်ထိုးတဲ့ ၁၉၉၅ စည်းမျဉ်းတွေနဲ့ မချည်နှောင်ထားပါဘူး။",
+     "my_split": "ဒါပေမဲ့ မြန်မာဟာ | လာအို လက်မှတ်ထိုးတဲ့ | ၁၉၉၅ စည်းမျဉ်းတွေနဲ့ | မချည်နှောင်ထားပါဘူး။",
+     "say": "But Myanmar is not bound by the nineteen ninety-five rules that Laos signed.",
+     "evidence": "ESTABLISHED",
+     "source": "1995 Mekong Agreement"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 410,
+   "card_top": 520,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Who makes the rules for a *shared* river?",
+     "small": "Subscribe for more untold stories from Southeast Asia",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "How do you share a river when the rules cover only part of it? Subscribe for more untold stories from Southeast Asia.",
+     "my": "စည်းမျဉ်းက မြစ်ရဲ့ တစ်စိတ်တစ်ပိုင်းကိုပဲ လွှမ်းခြုံရင် မြစ်ကို ဘယ်လို မျှဝေမလဲ။ အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။",
+     "my_split": "စည်းမျဉ်းက မြစ်ရဲ့ | တစ်စိတ်တစ်ပိုင်းကိုပဲ | လွှမ်းခြုံရင် | မြစ်ကို ဘယ်လို မျှဝေမလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/18-mekong/art/icon_bell.svg",
+     "at": "@#0+0.4",
+     "x": 440,
+     "y": 1000,
+     "w": 200,
+     "frame": false
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-backwards",
+   "title": "The River That Flows Backwards",
+   "hook": "This river flows *backwards*",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "caption": "Every year, one river in Cambodia stops and flows the other way. Why does it matter? #Mekong #Cambodia #SoutheastAsia",
+   "hashtags": [
+    "#Mekong",
+    "#SoutheastAsia",
+    "#Myanmar",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "Who Controls the Mekong?",
+   "end_hold": 1.0
+  },
+  {
+   "id": "short-blue",
+   "title": "Why Did the Mekong Turn Blue?",
+   "hook": "A muddy river turned *blue*",
+   "scenes": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "caption": "In late 2019, the muddy Mekong turned blue-green. Beautiful, and a warning. #Mekong #Rivers #SoutheastAsia",
+   "hashtags": [
+    "#Mekong",
+    "#SoutheastAsia",
+    "#Myanmar",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "Who Controls the Mekong?",
+   "end_hold": 1.0
+  },
+  {
+   "id": "short-four-signed",
+   "title": "Six Countries. Only Four Signed the Rules.",
+   "hook": "*6* countries · only *4* signed",
+   "scenes": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31
+   ],
+   "caption": "Six countries share the Mekong. Only four signed its rules. #Mekong #Myanmar #SoutheastAsia",
+   "hashtags": [
+    "#Mekong",
+    "#SoutheastAsia",
+    "#Myanmar",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "Who Controls the Mekong?",
+   "end_hold": 1.0,
+   "after_documentary": true
+  }
+ ],
+ "sources": [
+  "Every claim and its source: episodes/18-mekong/FACTCHECK.md and RESEARCH.md."
+ ],
+ "upload": {
+  "titles": [
+   "Who Controls the Mekong? Three Shorts"
+  ],
+  "description": "Three standalone Shorts. See the Shorts section for each caption.",
+  "footer": "Narration: AI voice. Music: original. Photos: the owner's, captioned on screen. Maps and drawings: RBS.",
+  "tags": [
+   "Mekong",
+   "Tonle Sap",
+   "Mekong Delta",
+   "Myanmar",
+   "Laos",
+   "Southeast Asia",
+   "rivers",
+   "documentary"
+  ],
+  "hashtags": [
+   "#Mekong",
+   "#SoutheastAsia",
+   "#Myanmar"
+  ]
+ }
+}

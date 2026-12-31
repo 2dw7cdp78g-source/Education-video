@@ -82,8 +82,9 @@ def man(it, n):
             f"<g class='lim {legs}' style='--r:{ll}deg;transform-origin:50px 122px'><line x1='50' y1='122' x2='50' y2='194'/></g>"
             f"<g class='lim {legs}2' style='--r:{rl}deg;transform-origin:50px 122px'><line x1='50' y1='122' x2='50' y2='194'/></g>"
             "<line x1='50' y1='48' x2='50' y2='124'/>"
-            f"<circle cx='50' cy='28' r='20' fill='#fff'/><circle cx='43' cy='26' r='2.6' fill='{INK}' stroke='none'/>"
-            f"<circle cx='57' cy='26' r='2.6' fill='{INK}' stroke='none'/><path d='{mouth}' fill='none' stroke-width='3.5'/>")
+            + ("<circle cx='50' cy='28' r='20' fill='#fff'/>" if it.get("faceless") else   # ep18: no face at all (published voices)
+               f"<circle cx='50' cy='28' r='20' fill='#fff'/><circle cx='43' cy='26' r='2.6' fill='{INK}' stroke='none'/>"
+               f"<circle cx='57' cy='26' r='2.6' fill='{INK}' stroke='none'/><path d='{mouth}' fill='none' stroke-width='3.5'/>"))
     tilt = " transform='rotate(8 50 28)'" if pose == "sad" else ""
     return (f"<svg viewBox='-20 -30 140 232' width='140' height='232' class='{'bob' if pose in ('stand', 'hold', 'point', 'think', 'shrug', 'arms') else ''}' "
             f"style='--bd:{(n % 5) * .23:.2f}s'><g fill='none' stroke='{INK}' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'{tilt}>{body}</g>{acc}</svg>")

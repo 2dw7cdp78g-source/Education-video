@@ -1266,7 +1266,12 @@ def main():
                        "cta": ep.get("short_cta", "Full video on YouTube")}
             if ep.get("short_endcard_kicker"):
                 endcard["kicker"] = ep["short_endcard_kicker"]
-            sh_segs.append([-1, None, off, off + end_len, None])
+            if sh.get("end_hold") is not None:   # ep18 (opt-in): no separate end card; the last scene (the CTA card) is
+                end_len = float(sh["end_hold"])   # held end_hold seconds after the voice ends, so the Short stays within 75 s
+                last = max(i for i, sg in enumerate(sh_segs) if sg[0] == sh["scenes"][-1])
+                sh_segs[last][3] += end_len
+            else:
+                sh_segs.append([-1, None, off, off + end_len, None])
             n = len(parts)
             af = ";".join(f"[0:a]{p}[a{i}]" for i, p in enumerate(parts))
             af += ";" + "".join(f"[a{i}]" for i in range(n)) + f"concat=n={n}:v=0:a=1,apad=pad_dur={end_len}[aout]"

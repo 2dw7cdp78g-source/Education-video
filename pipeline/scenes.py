@@ -920,6 +920,12 @@ def _endcard_slots(s):
     if tag:
         import evidence as EV
         tagh = f"<div class='ectag'>{EV.tag_html(tag['tag'])}<span>{e(tag.get('text', ''))}</span></div>"
+    if "short" in sl:   # G16 (ep18): one long video (16:9) + one Short (a portrait 9:16 slot); no playlist slot
+        slots = (f"<div class='ecs' style='left:1000px;top:200px;width:560px;height:315px'><span><b>▶</b>{e(sl.get('video', 'Next video'))}</span></div>"
+                 f"<div class='ecs' style='left:1600px;top:160px;width:220px;height:391px'><span><b>▶</b>Short<br>{e(sl['short'])}</span></div>")
+    else:
+        slots = (f"<div class='ecs' style='left:1100px;top:170px;width:700px;height:394px'><span><b>▶</b>{e(sl.get('video', 'Next video'))}</span></div>"
+                 f"\n<div class='ecs' style='left:1100px;top:590px;width:700px;height:130px'><span><b>☰</b>{e(sl.get('playlist', 'Playlist'))}</span></div>")
     return f"""<style>
 .ecl {{ position:absolute; left:110px; top:180px; width:820px; display:flex; flex-direction:column; gap:26px; }}
 .eck {{ font-family:Fredoka,Inter,sans-serif; font-weight:700; font-size:30px; letter-spacing:.12em; text-transform:uppercase; color:{C['gold']}; }}
@@ -940,8 +946,7 @@ def _endcard_slots(s):
 @keyframes sfu2 {{ from {{ opacity:0; transform:translateY(26px); }} }}
 </style><div class='{"go" if CTX.get("enter") else ""}'><div class='ecl'><div class='eck'>{e(s.get('kicker', ''))}</div><div class='ect'>{title}</div>
 {tagh}<div class='ecc'>{e(s.get('cta', ''))}</div></div>
-<div class='ecs' style='left:1100px;top:170px;width:700px;height:394px'><span><b>▶</b>{e(sl.get('video', 'Next video'))}</span></div>
-<div class='ecs' style='left:1100px;top:590px;width:700px;height:130px'><span><b>☰</b>{e(sl.get('playlist', 'Playlist'))}</span></div></div>"""
+{slots}</div>"""
 
 
 def _blocks_html(b, v):
@@ -1545,6 +1550,14 @@ THEMES["pyu"]["css"] = _pyu + """
 /* Pyu: the flat map panel fades out on every side (the base mask leaves the middle of each edge hard) */
 .mapbox {{ -webkit-mask-image: radial-gradient(ellipse 50% 50% at 50% 50%, #000 74%, transparent 100%) !important; }}
 """
+
+# Episode 18 (VISUALS §2.2, gap G1): "mekong" is "pyu" plus the episode's fixed colour meanings (water, sediment, fish,
+# power, rain, salt, dams). No red anywhere in this film (no "villain" colour): the "red" key is an amber warning colour.
+THEMES["mekong"] = dict(THEMES["pyu"])
+THEMES["mekong"]["colors"] = dict(THEMES["pyu"]["colors"], **{
+    "red": "#E8A33D", "river": "#6FC3DF", "water": "#6FC3DF", "sediment": "#C8955A", "bluegreen": "#5FD0C8", "fish": "#7FD3B0",
+    "power": "#F2C94C", "rain": "#9FB8D0", "salt": "#F3EEE4", "dam": "#A7B3BF"})
+THEMES["mekong"]["art"] = dict(THEMES["pyu"]["art"], RED="#E8A33D")
 
 # ---------------------------------------------------------------- story: full-bleed photo, one beat per narration line
 def _swords(text, d0=0.0, step=0.07):
