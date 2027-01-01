@@ -1027,7 +1027,8 @@ def narrate_timeline(ep, scenes, ep_dir, out_dir, work, args, prefix=""):
         audio = out_dir / f"{prefix}narration_ai.wav"
         chapters = {i for i, sc in enumerate(scenes) if sc["type"] == "chapter"}
         key = hashlib.sha1(json.dumps([[l.get("say", l["en"]), l["scene"], l.get("pause", 0),
-                                         [l["clip"], os.path.getmtime(l["clip"]), l.get("clip_range")] if l.get("clip") else 0] for l in lines] + [ep["ai_voice"], sorted(chapters), "speech-segments-v1"]).encode()).hexdigest()
+                                         [l["clip"], os.path.getmtime(l["clip"]), l.get("clip_range")] if l.get("clip") else 0]
+                                        + ([l["max_pause"]] if l.get("max_pause") else []) for l in lines] + [ep["ai_voice"], sorted(chapters), "speech-segments-v1"]).encode()).hexdigest()
         cache = out_dir / f"{prefix}narration_ai.json"
         if audio.exists() and cache.exists() and json.loads(cache.read_text()).get("key") == key:
             c = json.loads(cache.read_text())

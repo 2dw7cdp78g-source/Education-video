@@ -455,7 +455,7 @@ def c_taps_off(l):
                 markers=[mk(MAESAI, "Mae Sai", TH, at="@Mae Sai")],
                 overlays=[ov("chip", "Nov 2026", "@November", x=110, y=200, size=34),
                           ov("text", "*14* villages · taps off", "@fourteen villages", x=110, y=260, size=76),
-                          ill("tap_off", "@turned off", 1420, 180, 300),
+                          ill("tap_off", "@turned off", 1060, 220, 300),   # Production QC: badge clear of the rail source
                           ov("chip", "Thailand", "@Thai town", x=110, y=400, size=32, color=TH),
                           ov("chip", "Myanmar (Burma)", "@also called Burma", x=110, y=460, size=32, color=MM),
                           ov("note", MAPSRC.split(" · elevation")[0] + " · borders: Natural Earth", "@#0+1", x=110, y=700, size=20)])
@@ -610,12 +610,12 @@ SCENES += [
     reel([art("sai_schematic", zoom=[1.0, 1.06], pos="30% 45%", **ILL)],
          [L("The Sai is the border itself", evidence="ESTABLISHED", source="Map: RBS · schematic, not to scale")],
          overlays=[ov("text", "The *border* itself", "@border itself", x=64, y=150, size=80, out="@Tachileik"),
-                   ov("chip", "north bank · Tachileik, Myanmar", "@Tachileik", x=1100, y=150, size=32, color=MM),
-                   ov("chip", "south bank · Mae Sai, Thailand", "@Mae Sai", x=1100, y=650, size=32, color=TH)]),
+                   ov("chip", "north bank · Tachileik, Myanmar", "@Tachileik", x=64, y=150, size=32, color=MM),   # QC: the title's place
+                   ov("chip", "south bank · Mae Sai, Thailand", "@Mae Sai", x=560, y=650, size=32, color=TH)], no_bookmark=True),
     reel([art("sai_schematic", zoom=[1.0, 1.05], pos="70% 45%", **ILL),
           own("confluence_aerial", at="@Ruak joins", cut="wipe")],
          [L("The Sai flows into the Ruak", evidence="ESTABLISHED", source="Map: RBS · schematic, not to scale")],
-         overlays=[ov("text", "Sai → Ruak → *Mekong*", "@flows into", x=64, y=150, size=76)]),
+         overlays=[ov("text", "Sai → Ruak → *Mekong*", "@flows into", x=64, y=150, size=76)], no_bookmark=True),
     reel([own("riverbank_boat_fb", zoom=[1.0, 1.05])],
          [L("Downstream, these rivers bring water", evidence="ESTABLISHED", source="Kok basin reports · The Star/ANN, Apr 2026")],
          overlays=[img("icon_tap", "@homes", 64, 160, 110), img("icon_field", "@fields", 190, 160, 110),
@@ -858,8 +858,8 @@ SCENES += [
     story([value("2025–26", label="elections held by the military", calm=True)],
           [L("In 2025 and 2026, the military held elections", evidence="ESTABLISHED (elections held; presidency)",
              source="UN Special Rapporteur · UN High Commissioner for Human Rights · Human Rights Watch")],
-          overlays=[tagov("ATTRIBUTED", "warned beforehand: could not be free or fair", "@could not be free", x=120, y=620),
-                    ov("chip", "April 2026: Min Aung Hlaing becomes president", "@In April", x=120, y=690, size=32)]),
+          overlays=[tagov("ATTRIBUTED", "warned beforehand: could not be free or fair", "@could not be free", x=120, y=662),   # QC: clear of the value label
+                    ov("chip", "April 2026: Min Aung Hlaing becomes president", "@In April", x=120, y=722, size=32)]),
     flat([90.5, 9.0, 103.5, 29.0], [L("According to Reuters, the army-backed", evidence="ATTRIBUTED", source="Reuters, 29 Dec 2026")],
          country_hl={"Myanmar": MM}, country_opacity=.3,
          overlays=[ov("text", "“does not have full control over *swathes of territory*”", "@does not have", x=110, y=200, size=58, w=900),
@@ -919,12 +919,13 @@ SCENES += [
     story([big("2025 · first estimate: Kok, mostly *rare earths*", size=90)],
           [L("In 2025, a first estimate by Thai researchers", evidence="ATTRIBUTED", source="Naresuan University team, via SBS and The Diplomat, 2025")],
           overlays=[ov("note", "heavy metals in general, not arsenic alone", "@linked most", x=120, y=660, size=26)]),
-    view("Late 2026: *arsenic alone*", [ill("envelope_sealed", 0.2, 1380, 160, 380), ill("jars", "@old river samples", 820, 330, 620),
+    view("Late 2026: *arsenic alone*", [ill("envelope_sealed", 0.2, 1460, 240, 340),   # QC: clear of the rail ill("jars", "@old river samples", 820, 330, 620),
                                        ov("chip", "Tanapon Phenrat · Thailand Science Research and Innovation (TSRI)", "@lead researcher", x=110, y=300, size=26),
                                        ov("chip", "2008–09: old", "@two thousand and eight", x=110, y=380, size=30),
                                        ov("chip", "2025–26: new", "@with new ones", x=110, y=440, size=30),
                                        ov("note", "thorium used as a marker", "@chemical fingerprints", x=110, y=520, size=24)],
-         [L("But in late 2026, the same lead researcher's", evidence="ATTRIBUTED", source="The Nation · Thai Examiner, 6 Dec 2026")], size=76),
+         [L("But in late 2026, the same lead researcher's", evidence="ATTRIBUTED", source="The Nation · Thai Examiner, 6 Dec 2026")], size=76,
+         no_bookmark=True),   # QC: the envelope itself is on screen; the chip would sit on it
     # THE REVEAL (VISUALS §9): the envelope opens; Sai rows grow on "two-thirds"; a soft bell at the end of the line and a
     # one-beat silence; then the Kok rows. Bar length = the middle of each reported range, on a 0-100% scale.
     {"type": "bars", "title": "What the fingerprints *matched*", "kicker": "share of the extra arsenic · model estimate",
@@ -1020,7 +1021,7 @@ SCENES += [
          overlays=[ov("text", "Terms of *Reference*", "@agreement", x=64, y=160, size=84),
                    ov("chip", "Aug 2026 · 3 years", "@three-year", x=64, y=280, size=32),
                    ov("chip", "joint water monitoring", "@joint water", x=64, y=340, size=32)]),
-    view("A plan *dropped*", [img("drafts", 0.2, 380, 60, 1500, out="@dropped"), img("drafts_struck", "@dropped", 380, 60, 1500),
+    view("A plan *dropped*", [img("drafts", 0.2, 760, 170, 1060, out="@dropped"), img("drafts_struck", "@dropped", 760, 170, 1060),   # QC: clear of title, chips, subtitles
                               ov("chip", "per Mongabay, which saw both drafts", "@saw both", x=110, y=600, size=30),
                               ov("chip", "at Myanmar's request", "@Myanmar's request", x=110, y=660, size=30)],
          [L("According to Mongabay, which saw both drafts", evidence="ATTRIBUTED", source="Mongabay, 17 Nov 2026 (single source)")], size=76,
@@ -1186,17 +1187,21 @@ S1_BEATS = [
                   ov("note", "river water at the plant · not tap water", "@local plant", y=420, x=150, size=32)])),
     ("The government says more than 20,000", lambda l: story([value("20,000+", label="households · government figure")],
         [_ev(l, "ESTABLISHED", "Thai government, Nov 2026")])),
-    ("The river is the Sai", lambda l: reel([art("sai_schematic_v", zoom=[1.0, 1.04], size="100% auto", pos="50% 72%", **ILL)],
-        [_ev(l, "ESTABLISHED", "Map: RBS · schematic, not to scale")],
+    # Production QC: the compact 1080x780 schematic sits at y 460-1240 (between the rail row and the subtitles); the rail goes
+    # in one row under the title, so it no longer covers TACHILEIK
+    ("The river is the Sai", lambda l: reel([art("sai_schematic_v", zoom=[1.0, 1.04], size="100% auto", pos="50% 40%", **ILL)],
+        [_ev(l, "ESTABLISHED", "Map: RBS · schematic, not to scale")], evidence_pos="top", evidence_top=380,
         overlays=[ov("text", "The *border* itself", "@border itself", y=250, x=240, size=96)])),
+    # Owner-side QC (1 Jan 2027): tap and truck moved down 100/80 px so the Illustration badge clears the source box
     ("Water trucks filled the gaps", lambda l: {"type": "view", "overlays": [
-        ill("tap_on", "@back", 390, 480, 300), img("icon_truck", 0.2, 420, 860, 240),
+        ill("tap_on", "@back", 390, 580, 300), img("icon_truck", 0.2, 420, 940, 240),
         ov("text", "Trucks · then taps *back*", 0.2, y=250, x=150, size=90)], "lines": [_ev(l, "ESTABLISHED", "The Nation · Reuters/AFP, Nov 2026")]}),
     ("But the tests kept coming back high", lambda l: _bars_v("The Sai: ≈*25–30×*", "November 2026",
         [dict(LIMIT_BAR), {"label": "Sai", "note": "Nov 2026", "value": 30, "display": "≈25–30×", "tag": "MEASURED", "color": SAIC,
                            "at": "@twenty-five"}],
         _ev(l, "MEASURED", "Al Jazeera · Reuters/AFP, Nov 2026"), scale_note="To scale · Sai bar: top of the range")),
-    ("On the nearby Kok River", lambda l: reel([own("fishers_boat_fb", v=True), art("animals_row_v", at="@ten kinds", cut="wipe", **ILL)],
+    ("On the nearby Kok River", lambda l: reel([own("fishers_boat_fb", v=True), art("animals_row_v", at="@ten kinds", cut="wipe", size="100% auto",
+                                                                                     pos="50% 40%", **ILL)],
         [_ev(l, "MEASURED", "Thai Department of Fisheries, 23 Nov 2026")],
         overlays=[ov("text", "*10* riverbed kinds", "@ten kinds", y=250, x=240, size=100),
                   ov("note", "toxins above safety limits · toxin not named", "@toxins", y=400, x=180, size=30)])),
@@ -1265,12 +1270,12 @@ S3_BEATS = [
     ("In the Sai, about two-thirds", lambda l: _bars_v("Sai: ≈*⅔* gold", "share of the extra arsenic · model estimate",
         [{"label": "gold / sulphide ore", "value": 67.5, "display": "≈67–68%", "tag": "ATTRIBUTED", "color": GOLDM, "at": "@two-thirds"},
          {"label": "rare earths", "value": 32.5, "display": "≈32–33%", "tag": "ATTRIBUTED", "color": RARE, "at": "@two-thirds+0.4"}],
-        _ev(l, "ATTRIBUTED", "Thai government-commissioned research, Nov 2026 (via The Nation)"), max=100,
+        _ev(l, "ATTRIBUTED", "Thai government-commissioned research, Nov 2026 (via The Nation)"), max=100, rows_top=590,
         scale_note="middle of each range · 0–100%", ref={"value": 50, "label": "half", "at": 0.2})),
     ("In the Kok, the gold signal", lambda l: _bars_v("Kok: *half* or more", "share of the extra arsenic · model estimate",
         [{"label": "gold / sulphide ore", "value": 55.5, "display": "≈50–61%", "tag": "ATTRIBUTED", "color": GOLDM, "at": 0.3},
          {"label": "rare earths", "value": 44.5, "display": "≈39–50%", "tag": "ATTRIBUTED", "color": RARE, "at": 0.7}],
-        _ev(l, "ATTRIBUTED", "The Nation, Nov–Dec 2026"), max=100,
+        _ev(l, "ATTRIBUTED", "The Nation, Nov–Dec 2026"), max=100, rows_top=590,
         scale_note="middle of each range · 0–100%", ref={"value": 50, "label": "half", "at": 0.2})),
     ("These are estimates for areas", lambda l: story([big("Areas, not single *mines*", small="inspect 2 gold-mining areas first", size=100)],
         [_ev(l, "UNCERTAIN", "The Nation, Nov 2026")])),
@@ -1292,6 +1297,8 @@ SHORTS = [
      "scenes": SHORT2, "endcard_title": "The Poisoned River"},
     {"id": "short-fingerprints", "title": "Not Only Rare Earths: What the Arsenic Fingerprints Showed",
      "hook": "Blamed *one* kind of mine. Fingerprints pointed *more* to another.",
+     "pill": "What the *fingerprints* showed",   # Production QC: the header pill (the 3-line hook covered every title)
+     "trim": {"max_pause": 0.3, "gap": -0.3},   # Production QC: 77.5 s -> under 75 s by pauses only (no words cut)
      "scenes": SHORT3, "endcard_title": "The Poisoned River", "after_documentary": True},
 ]
 
@@ -1311,7 +1318,7 @@ for _sc in SCENES:
         continue          # the envelope scene shows the envelope itself
     if _last in _ks:
         _on = False
-    if _on and _sc["type"] not in ("bars", "board", "stick"):
+    if _on and _sc["type"] not in ("bars", "board", "stick") and not _sc.pop("no_bookmark", False):   # QC: not over the schematic's Mekong label
         _sc.setdefault("overlays", []).append(ov("chip", "fingerprints", 0, x=1690, y=176, size=22, color=GOLD))
 
 
@@ -1366,7 +1373,7 @@ STILLS = {
         # C: the Sai as the border (schematic map), the words on the right over Thailand's side
         {"file": "thumbnail-c.jpg", "photo": ART + "thumb_border.svg", "fit": True, "pos": "50% 50%", "photo2": None,
          "title": _hi(_split2(THUMB["C"]), THUMB["C"].split()[-1]), "size": 130, "reconstruction": None,
-         "credit": "Map: RBS · schematic, not to scale"}]},
+         "credit": None}]},   # the credit is burned into thumb_border.svg bottom-left (the layout's vertical credit touches the logo)
     "carousel": {"series": "The Poisoned River", "slides": [
         {"layout": "cover", "photo": IMG + "o_mine_satellite.jpg", "title": "Whose *arsenic*?",
          "line": "In November 2026, taps were turned off in 14 Thai villages. The river came from across the border. Swipe for what is known.",

@@ -51,6 +51,8 @@ def narrate(lines, scene_of, chapter_scenes, cfg, out_wav):
         idx = np.where(np.abs(audio) > 0.01)[0]
         if len(idx):
             audio = audio[max(0, idx[0] - int(0.03 * sr)): idx[-1] + int(0.08 * sr)]
+        if l.get("max_pause"):   # ep19 Shorts (opt-in, per line): shorten long silences inside the line, never the words
+            audio = cap_pauses(audio, sr, float(l["max_pause"]))
         d = len(audio) / sr
         segs.append(speech_segments(audio, sr))
         if i + 1 < len(lines):
@@ -91,6 +93,32 @@ def load_clip(path, rng=None, sr=24000):
     cmd += ["-i", str(path), "-af", "highpass=f=80,afftdn=nf=-25,loudnorm=I=-17:TP=-2:LRA=9", "-ar", str(sr), "-ac", "1", "-f", "f32le", "-"]
     raw = subprocess.run(cmd, capture_output=True, check=True).stdout
     return np.frombuffer(raw, dtype=np.float32).copy()
+
+
+def cap_pauses(audio, sr, max_pause):
+    """Shorten every silence inside one spoken line to at most max_pause seconds (half kept on each side, 10 ms fades at
+    the joins). Only the quiet stretches between speech segments are cut; the speech itself is untouched."""
+    segs = speech_segments(audio, sr)
+    if len(segs) < 2:
+        return audio
+    out, pos, f = [], 0, int(0.01 * sr)
+    for (a0, b0), (a1, b1) in zip(segs, segs[1:]):
+        gap = a1 - b0
+        if gap <= max_pause:
+            continue
+        keep = max_pause / 2
+        cut0, cut1 = int((b0 + keep) * sr), int((a1 - keep) * sr)
+        piece = audio[pos:cut0].copy()
+        if len(piece) > f:
+            piece[-f:] *= np.linspace(1, 0, f, dtype=np.float32)
+        out.append(piece)
+        pos = cut1
+        nxt = audio[pos:pos + f].copy()
+        if len(nxt) == f:
+            audio = audio.copy()
+            audio[pos:pos + f] = nxt * np.linspace(0, 1, f, dtype=np.float32)
+    out.append(audio[pos:])
+    return np.concatenate(out).astype(np.float32)
 
 
 def speech_segments(audio, sr, frame=0.02, quiet=0.012, min_pause=0.12):

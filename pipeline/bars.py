@@ -189,7 +189,11 @@ def scene_bars(s, v, state):
                   f"<style>.bref {{ position:absolute; z-index:3; width:0; border-left:4px dashed {rf.get('color', '#FFFFFF')}; "
                   f"animation:bfade .5s ease-out var(--at) both; }} .bref span {{ position:absolute; top:-8px; left:12px; white-space:nowrap; "
                   f"font-family:Inter,sans-serif; font-weight:800; font-size:{24 if v else 21}px; letter-spacing:.06em; text-transform:uppercase; "
-                  f"color:{rf.get('color', '#FFFFFF')}; }}</style>")
+                  f"color:{rf.get('color', '#FFFFFF')}; }}"
+                  # Production (ep19 QC): the line runs under the bars (hidden inside a filled bar) and a value printed
+                  # beside a bar gets a dark backing, so the dashed line never crosses the numbers
+                  f".brow {{ z-index:4; }} .bval:not(.in) {{ background:#0c0e12; padding:4px 12px; border-radius:8px; }} "
+                  f".bnote {{ z-index:5; background:#0c0e12; padding:2px 8px; border-radius:6px; }}</style>")
     title = ""
     if s.get("title"):
         kick = f"<div class='bkick'>{e(s['kicker'])}</div>" if s.get("kicker") else ""

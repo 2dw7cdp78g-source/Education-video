@@ -73,7 +73,14 @@ for k, sh in enumerate(SHORTS, 1):
             sc["hook_pill"] = True
         idx.append(len(S))
         S.append(sc)
-    o = {"id": sh["id"], "title": SHORT_TITLES[k], "hook": sh["hook"], "scenes": idx, "caption": CAPTIONS[sh["id"]],
+    if sh.get("trim"):   # Production QC (Short 3 was 77.5 s): shorter pauses inside and between lines; every word is kept
+        for j, i in enumerate(idx):
+            for ln in S[i]["lines"]:
+                ln["max_pause"] = sh["trim"]["max_pause"]
+                if j < len(idx) - 1:
+                    ln["pause"] = ln.get("pause", 0) + sh["trim"]["gap"]
+    # the header pill: a short form where the hook is long (it is only the pill; the spoken hook and frame 0 are unchanged)
+    o = {"id": sh["id"], "title": SHORT_TITLES[k], "hook": sh.get("pill", sh["hook"]), "scenes": idx, "caption": CAPTIONS[sh["id"]],
          "hashtags": ["#Arsenic", "#Mekong", "#Myanmar", "#Thailand", "#ResearchBasedStory"],
          "endcard_title": sh.get("endcard_title", "The Poisoned River"), "end_hold": END_HOLD}
     if sh.get("after_documentary"):

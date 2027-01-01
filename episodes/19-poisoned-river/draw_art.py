@@ -347,7 +347,7 @@ def mud_section():
                  for x, y, r in ((300, 560, 9), (520, 600, 11), (700, 585, 8), (930, 620, 12), (1120, 600, 9), (1340, 615, 11),
                                  (1500, 590, 8), (1680, 560, 10), (820, 660, 7), (1240, 670, 8), (420, 640, 7)))
     b += T(960, 250, 34, "water", LIGHT, "middle") + T(960, 760, 34, "riverbed mud", LIGHT, "middle")
-    b += T(960, 820, 24, "dots: arsenic in the mud · drawn, not to scale", MUTED, "middle", extra="")
+    b += T(1880, 740, 24, "dots: arsenic in the mud · drawn, not to scale", MUTED, "end", extra="")   # QC: above the subtitles
     svg("mud_section", W, H, b)
 
 
@@ -522,7 +522,10 @@ def sai_schematic(name, W=1920, H=1080):
     b += T(W * .9, H * .22, 34, "Mekong", MEK, "end") + T(W * .84, H * (.86 if not v else .78), 26, "Golden Triangle", GOLD, "end")
     for x in (W * .12, W * .28, W * .5):
         b += arrow(x, ry - 2, x + 70, ry - 2, "#e8fff7", 5, 14)
-    b += T(W - 30, H - 26, 22, "schematic map · not to scale · RBS", MUTED, "end", extra="")
+    if W == 1080 and H < 1000:   # compact Short version: bottom-left, clear of the Mekong band
+        b += T(40, H - 26, 24, "schematic map · not to scale · RBS", MUTED, "start", extra="")
+    else:
+        b += T(W - 30, H - 26, 22, "schematic map · not to scale · RBS", MUTED, "end", extra="")
     svg(name, W, H, b)
 
 
@@ -605,9 +608,11 @@ def thumb_border():
     b += f"<rect x='0' y='0' width='{W}' height='{ry}' fill='{MM}' fill-opacity='.22'/><rect x='0' y='{ry}' width='{W}' height='{H - ry}' fill='{TH}' fill-opacity='.2'/>"
     sai = [(-20, ry + 10), (500, ry - 16), (1000, ry + 14), (1500, ry - 10), (1940, ry + 6)]
     b += P(smooth(sai), "#0f3b34", 90) + P(smooth(sai), SAI, 64) + P(smooth(sai), "#ffffff", 6, extra="stroke-dasharray='6 22' opacity='.9'")
-    b += T(1760, 380, 96, "TACHILEIK", LIGHT, "end") + T(1760, 460, 58, "MYANMAR", MM, "end")
-    b += T(1760, 760, 96, "MAE SAI", LIGHT, "end") + T(1760, 840, 58, "THAILAND", TH, "end")
-    b += T(1760, 640, 40, "the Sai River", SAI, "end")
+    # Production QC (1 Jan 2027): the town and country labels made the frame busy; only the river keeps a label, on the far right
+    # (well clear of the title, which ends at x ~1160 in this 1920 space), and the credit is burned in at the bottom, right of centre, past the title's dark gradient (the pipeline's
+    # vertical credit for this layout touches the logo; the bottom-right stays clear for YouTube's timestamp)
+    b += T(1840, 680, 64, "Sai", SAI, "end")
+    b += T(1560, 1040, 32, "Map: RBS · schematic map, not to scale", LIGHT, "end")
     svg("thumb_border", W, H, b)
 
 
@@ -694,14 +699,23 @@ def animals_row(name, W=1920, H=1080):
     b += P(f"M0,{H * .62:.0f} C{W * .3},{H * .58:.0f} {W * .7},{H * .66:.0f} {W},{H * .61:.0f}", MUDC, 10)
     names = ("icon_prawn", "icon_snail", "icon_mussel", "icon_catfish")
     labs = ("prawns", "snails", "mussels", "some catfish")
+    compact = W == 1080 and H < 1000   # Short 1 (Production QC): 1080x780, icons right of the left rail, all above the subtitles
+    if compact:
+        b = f"<rect width='{W}' height='{H}' fill='{BG}'/><rect x='0' y='{H * .5:.0f}' width='{W}' height='{H * .5:.0f}' fill='#5f4a2e'/>"
+        b += P(f"M0,{H * .5:.0f} C{W * .3},{H * .47:.0f} {W * .7},{H * .53:.0f} {W},{H * .49:.0f}", MUDC, 10)
     for i, (k, lab) in enumerate(zip(names, labs)):
+        if compact:
+            x, y, s = (W * .47 if i % 2 == 0 else W * .80) - 100, (40 if i < 2 else H * .5 + 30), 1.0
+            b += f"<g transform='translate({x:.0f},{y:.0f}) scale({s})'>{ART_ICONS[k]}</g>"
+            b += T(x + 100, y + 236, 34, lab, LIGHT, "middle")
+            continue
         if v:
             x, y, s = (W * .28 if i % 2 == 0 else W * .72) - 130, H * (.42 if i < 2 else .66) - 130, 1.3
         else:
             x, y, s = 190 + i * 420, H * .62 - 240, 1.3
         b += f"<g transform='translate({x:.0f},{y:.0f}) scale({s})'>{ART_ICONS[k]}</g>"
         b += T(x + 130, y + 300, 34, lab, LIGHT, "middle")
-    b += T(W / 2, H - 40, 22, "drawn icons · examples of riverbed kinds named in the reports", MUTED, "middle", extra="")
+    b += T(W / 2, H - (24 if compact else 40), 22, "drawn icons · examples of riverbed kinds named in the reports", MUTED, "middle", extra="")
     svg(name, W, H, b)
 
 
@@ -743,14 +757,14 @@ def main():
     drafts("drafts_struck", True)
     docs()
     sai_schematic("sai_schematic")
-    sai_schematic("sai_schematic_v", 1080, 1350)
+    sai_schematic("sai_schematic_v", 1080, 780)    # Short 1 (Production QC): short enough to sit between the rail row and the subtitles
     thumb_tap()
     rivers_map("rivers_map")
     rivers_map("rivers_map_halo", halo=True)
     rivers_map("rivers_map_v", 1080, 1200, bbox=(98.75, 19.55, 100.45, 21.1))
     thumb_border()
     animals_row("animals_row")
-    animals_row("animals_row_v", 1080, 1350)
+    animals_row("animals_row_v", 1080, 780)
     vertical_copies()
     car_people()
     car_versus()

@@ -232,7 +232,7 @@
       1.04
      ],
      "size": "100% auto",
-     "pos": "50% 72%",
+     "pos": "50% 40%",
      "reconstruction": "illustration"
     }
    ],
@@ -246,6 +246,8 @@
      "say": "The river is the Sigh. It is the border itself, and it rises in the hills of Myanmar's Shahn State."
     }
    ],
+   "evidence_pos": "top",
+   "evidence_top": 380,
    "overlays": [
     {
      "kind": "text",
@@ -266,7 +268,7 @@
      "src": "/home/user/Education-video/episodes/19-poisoned-river/art/tap_on.svg",
      "at": "@back",
      "x": 390,
-     "y": 480,
+     "y": 580,
      "w": 300,
      "frame": false,
      "label": "illustration",
@@ -280,7 +282,7 @@
      "src": "/home/user/Education-video/episodes/19-poisoned-river/art/icon_truck.svg",
      "at": 0.2,
      "x": 420,
-     "y": 860,
+     "y": 940,
      "w": 240,
      "frame": false
     },
@@ -371,6 +373,8 @@
      ],
      "at": "@ten kinds",
      "cut": "wipe",
+     "size": "100% auto",
+     "pos": "50% 40%",
      "reconstruction": "illustration"
     }
    ],
@@ -1066,7 +1070,9 @@
     {
      "en": "Most early reports blamed one kind of mine. The latest chemical fingerprints pointed more to another.",
      "my": "အစောပိုင်း သတင်း အများစုက သတ္တုတွင်း တစ်မျိုးကို အပြစ်တင်ခဲ့ကြတယ်။ နောက်ဆုံး ဓာတုဗေဒ လက်ဗွေရာက တခြား တစ်မျိုးကို ပိုပြီး ညွှန်ပြတယ်။",
-     "my_split": "အစောပိုင်း သတင်း အများစုက | သတ္တုတွင်း တစ်မျိုးကို | အပြစ်တင်ခဲ့ကြတယ်။ | နောက်ဆုံး ဓာတုဗေဒ လက်ဗွေရာက | တခြား တစ်မျိုးကို | ပိုပြီး ညွှန်ပြတယ်။"
+     "my_split": "အစောပိုင်း သတင်း အများစုက | သတ္တုတွင်း တစ်မျိုးကို | အပြစ်တင်ခဲ့ကြတယ်။ | နောက်ဆုံး ဓာတုဗေဒ လက်ဗွေရာက | တခြား တစ်မျိုးကို | ပိုပြီး ညွှန်ပြတယ်။",
+     "max_pause": 0.3,
+     "pause": -0.3
     }
    ],
    "cut_in": true,
@@ -1100,7 +1106,9 @@
      "my_split": "၂၀၂၅ ကစပြီး | ဗမာပြည်လို့လည်း ခေါ်တဲ့ | မြန်မာရဲ့ ရှမ်းပြည်နယ်ကနေ | ထိုင်း မြောက်ပိုင်းကို | စီးဝင်တဲ့ မြစ်တွေမှာ | ကန့်သတ်ချက် ကျော်တဲ့ | အာဆင်းနစ်ကို | ထိုင်း စမ်းသပ်မှုတွေက | တွေ့ခဲ့တယ်။",
      "say": "Since twenty twenty-five, Thai tests have found arsenic above the limit in rivers flowing from Shahn State in Myanmar, also called Burma, into northern Thailand.",
      "evidence": "MEASURED",
-     "source": "PCD · MRC, 2025–26"
+     "source": "PCD · MRC, 2025–26",
+     "max_pause": 0.3,
+     "pause": -0.3
     }
    ],
    "tilt_safe_out": true,
@@ -1295,7 +1303,9 @@
      "my": "မြစ်ညာမှာ သတ္တုတွင်း နှစ်မျိုး ရှိတယ်လို့ သတင်းတွေက ဆိုတယ်၊ လျှပ်စစ်ကားနဲ့ လေရဟတ် သံလိုက်တွေမှာ သုံးတဲ့ ရှားပါးမြေသတ္တုနဲ့ ရွှေ ပါ။",
      "my_split": "မြစ်ညာမှာ | သတ္တုတွင်း နှစ်မျိုး ရှိတယ်လို့ | သတင်းတွေက ဆိုတယ်၊ | လျှပ်စစ်ကားနဲ့ လေရဟတ် | သံလိုက်တွေမှာ သုံးတဲ့ | ရှားပါးမြေသတ္တုနဲ့ | ရွှေ ပါ။",
      "evidence": "ATTRIBUTED",
-     "source": "Reuters · Thai officials, 2025"
+     "source": "Reuters · Thai officials, 2025",
+     "max_pause": 0.3,
+     "pause": -0.3
     }
    ],
    "evidence_pos": "top",
@@ -1319,7 +1329,9 @@
      "my_split": "အစောပိုင်း သတင်းတွေက | ရှားပါးမြေသတ္တုကို အာရုံစိုက်ခဲ့တယ်။ | ၂၀၂၅ ပထမ ခန့်မှန်းချက်ကလည်း | Kok ညစ်ညမ်းမှု အများစုကို | အဲဒါနဲ့ ဆက်စပ်ခဲ့တယ်။",
      "say": "Most early reports focused on rare earths. A first estimate, in twenty twenty-five, linked most of the Kok River's pollution to them.",
      "evidence": "ATTRIBUTED",
-     "source": "Naresuan University team, via SBS and The Diplomat, 2025"
+     "source": "Naresuan University team, via SBS and The Diplomat, 2025",
+     "max_pause": 0.3,
+     "pause": -0.3
     }
    ],
    "evidence_top": 1000,
@@ -1358,7 +1370,9 @@
      "my_split": "၂၀၂၆ နှောင်းပိုင်းမှာ | ထိုင်း သုတေသီတွေက | မြစ်ရေ နမူနာ | အဟောင်းနဲ့ အသစ်တွေကို | အာဆင်းနစ် တစ်ခုတည်းအတွက် | နှိုင်းယှဉ်ခဲ့တယ်။",
      "say": "Then, in late twenty twenty-six, Thai researchers compared old and new river samples, looking at arsenic alone.",
      "evidence": "ATTRIBUTED",
-     "source": "The Nation · Thai Examiner, Dec 2026"
+     "source": "The Nation · Thai Examiner, Dec 2026",
+     "max_pause": 0.3,
+     "pause": -0.3
     }
    ],
    "evidence_pos": "top",
@@ -1395,10 +1409,13 @@
      "my_split": "Sai က ပိုလျှံ အာဆင်းနစ်ရဲ့ | သုံးပုံနှစ်ပုံလောက်ဟာ | ရွှေ ဒါမှမဟုတ် ကန့်ဓာတ်ပါ သတ္တုရိုင်း | တူးဖော်ရေးနဲ့ ကိုက်ညီတယ်။",
      "evidence": "ATTRIBUTED",
      "source": "Thai government-commissioned research, Nov 2026 (via The Nation)",
+     "max_pause": 0.3,
+     "pause": -0.3,
      "say": "In the Sigh, about two-thirds of the extra arsenic matched gold or sulphide-ore mining."
     }
    ],
    "max": 100,
+   "rows_top": 590,
    "scale_note": "middle of each range · 0–100%",
    "ref": {
     "value": 50,
@@ -1407,7 +1424,6 @@
    },
    "evidence_pos": "top",
    "evidence_top": 350,
-   "rows_top": 520,
    "hook_pill": true
   },
   {
@@ -1438,10 +1454,13 @@
      "my": "Kok မြစ်မှာတော့ ရွှေ လက္ခဏာက တစ်ဝက်လောက် ဒါမှမဟုတ် ပိုများတယ်။",
      "my_split": "Kok မြစ်မှာတော့ | ရွှေ လက္ခဏာက | တစ်ဝက်လောက် | ဒါမှမဟုတ် ပိုများတယ်။",
      "evidence": "ATTRIBUTED",
-     "source": "The Nation, Nov–Dec 2026"
+     "source": "The Nation, Nov–Dec 2026",
+     "max_pause": 0.3,
+     "pause": -0.3
     }
    ],
    "max": 100,
+   "rows_top": 590,
    "scale_note": "middle of each range · 0–100%",
    "ref": {
     "value": 50,
@@ -1450,7 +1469,6 @@
    },
    "evidence_pos": "top",
    "evidence_top": 350,
-   "rows_top": 520,
    "hook_pill": true
   },
   {
@@ -1468,7 +1486,9 @@
      "my": "ဒါတွေဟာ ဒေသအလိုက် ခန့်မှန်းချက်တွေပါ၊ ဘယ် သတ္တုတွင်းကိုမှ စွပ်စွဲတဲ့ သက်သေ မဟုတ်ပါဘူး။ သုတေသီတွေက ရွှေတူးဖော်ရာ ဒေသ နှစ်ခုကို ပထမဆုံး စစ်ဆေးဖို့ အကြံပြုခဲ့တယ်။",
      "my_split": "ဒါတွေဟာ ဒေသအလိုက် | ခန့်မှန်းချက်တွေပါ၊ | ဘယ် သတ္တုတွင်းကိုမှ | စွပ်စွဲတဲ့ သက်သေ မဟုတ်ပါဘူး။ | သုတေသီတွေက | ရွှေတူးဖော်ရာ ဒေသ နှစ်ခုကို | ပထမဆုံး စစ်ဆေးဖို့ | အကြံပြုခဲ့တယ်။",
      "evidence": "UNCERTAIN",
-     "source": "The Nation, Nov 2026"
+     "source": "The Nation, Nov 2026",
+     "max_pause": 0.3,
+     "pause": -0.3
     }
    ],
    "evidence_top": 1000,
@@ -1538,7 +1558,9 @@
      "my_split": "ထိုင်းကလည်း | ကွင်းဆက်ထဲမှာ ပါခဲ့တယ်။ | ၂၀၂၆ နိုဝင်ဘာ ၃၀ အထိ | ရှားပါးမြေသတ္တု ထုတ်ရာမှာ သုံးတဲ့ | ဓာတုပစ္စည်း လေးမျိုးကို | ထိုင်း နယ်စပ် မြို့နယ်တွေကနေ | အထူး ထိန်းချုပ်မှု မရှိဘဲ | ပို့နိုင်ခဲ့တယ်။",
      "say": "And Thailand was part of the chain too. Until the thirtieth of November twenty twenty-six, four chemicals used to leach rare earths could be sent from Thai border districts without special controls.",
      "evidence": "ESTABLISHED",
-     "source": "The Nation · The Star, 1 Dec 2026"
+     "source": "The Nation · The Star, 1 Dec 2026",
+     "max_pause": 0.3,
+     "pause": -0.3
     }
    ],
    "evidence_pos": "top",
@@ -1559,7 +1581,8 @@
     {
      "en": "When minerals cross so many borders, who should answer for the water they leave behind? Subscribe for more untold stories from Southeast Asia.",
      "my": "သတ္တုတွေက နယ်စပ် အများကြီးကို ဖြတ်သွားရင် ကျန်ခဲ့တဲ့ ရေအတွက် ဘယ်သူ တာဝန်ယူသင့်သလဲ။ အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။",
-     "my_split": "သတ္တုတွေက | နယ်စပ် အများကြီးကို ဖြတ်သွားရင် | ကျန်ခဲ့တဲ့ ရေအတွက် | ဘယ်သူ တာဝန်ယူသင့်သလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။"
+     "my_split": "သတ္တုတွေက | နယ်စပ် အများကြီးကို ဖြတ်သွားရင် | ကျန်ခဲ့တဲ့ ရေအတွက် | ဘယ်သူ တာဝန်ယူသင့်သလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။",
+     "max_pause": 0.3
     }
    ],
    "overlays": [
@@ -1636,7 +1659,7 @@
   {
    "id": "short-fingerprints",
    "title": "Not Only Rare Earths: What the Arsenic Fingerprints Showed",
-   "hook": "Blamed *one* kind of mine. Fingerprints pointed *more* to another.",
+   "hook": "What the *fingerprints* showed",
    "scenes": [
     21,
     22,

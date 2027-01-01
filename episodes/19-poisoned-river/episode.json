@@ -204,8 +204,8 @@
      "kind": "img",
      "src": "/home/user/Education-video/episodes/19-poisoned-river/art/tap_off.svg",
      "at": "@turned off",
-     "x": 1420,
-     "y": 180,
+     "x": 1060,
+     "y": 220,
      "w": 300,
      "frame": false,
      "label": "illustration",
@@ -1540,7 +1540,7 @@
      "kind": "chip",
      "text": "north bank · Tachileik, Myanmar",
      "at": "@Tachileik",
-     "x": 1100,
+     "x": 64,
      "y": 150,
      "size": 32,
      "color": "#C9A66B"
@@ -1549,19 +1549,10 @@
      "kind": "chip",
      "text": "south bank · Mae Sai, Thailand",
      "at": "@Mae Sai",
-     "x": 1100,
+     "x": 560,
      "y": 650,
      "size": 32,
      "color": "#E5A0B8"
-    },
-    {
-     "kind": "chip",
-     "text": "fingerprints",
-     "at": 0,
-     "x": 1690,
-     "y": 176,
-     "size": 22,
-     "color": "#E3B04B"
     }
    ]
   },
@@ -1612,15 +1603,6 @@
      "x": 64,
      "y": 150,
      "size": 76
-    },
-    {
-     "kind": "chip",
-     "text": "fingerprints",
-     "at": 0,
-     "x": 1690,
-     "y": 176,
-     "size": 22,
-     "color": "#E3B04B"
     }
    ]
   },
@@ -5417,7 +5399,7 @@
      "at": "@could not be free",
      "tag": "ATTRIBUTED",
      "x": 120,
-     "y": 620,
+     "y": 662,
      "size": 28
     },
     {
@@ -5425,7 +5407,7 @@
      "text": "April 2026: Min Aung Hlaing becomes president",
      "at": "@In April",
      "x": 120,
-     "y": 690,
+     "y": 722,
      "size": 32
     },
     {
@@ -6435,23 +6417,9 @@
      "kind": "img",
      "src": "/home/user/Education-video/episodes/19-poisoned-river/art/envelope_sealed.svg",
      "at": 0.2,
-     "x": 1380,
-     "y": 160,
-     "w": 380,
-     "frame": false,
-     "label": "illustration",
-     "label_at": [
-      0,
-      -56
-     ]
-    },
-    {
-     "kind": "img",
-     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/jars.svg",
-     "at": "@old river samples",
-     "x": 820,
-     "y": 330,
-     "w": 620,
+     "x": 1460,
+     "y": 240,
+     "w": 340,
      "frame": false,
      "label": "illustration",
      "label_at": [
@@ -6490,15 +6458,6 @@
      "x": 110,
      "y": 520,
      "size": 24
-    },
-    {
-     "kind": "chip",
-     "text": "fingerprints",
-     "at": 0,
-     "x": 1690,
-     "y": 176,
-     "size": 22,
-     "color": "#E3B04B"
     }
    ],
    "lines": [
@@ -7404,9 +7363,9 @@
      "kind": "img",
      "src": "/home/user/Education-video/episodes/19-poisoned-river/art/drafts.svg",
      "at": 0.2,
-     "x": 380,
-     "y": 60,
-     "w": 1500,
+     "x": 760,
+     "y": 170,
+     "w": 1060,
      "frame": false,
      "out": "@dropped"
     },
@@ -7414,9 +7373,9 @@
      "kind": "img",
      "src": "/home/user/Education-video/episodes/19-poisoned-river/art/drafts_struck.svg",
      "at": "@dropped",
-     "x": 380,
-     "y": 60,
-     "w": 1500,
+     "x": 760,
+     "y": 170,
+     "w": 1060,
      "frame": false
     },
     {
@@ -8378,7 +8337,7 @@
     "title": "ACROSS|THE *BORDER*",
     "size": 130,
     "reconstruction": null,
-    "credit": "Map: RBS · schematic, not to scale"
+    "credit": null
    }
   ]
  },
