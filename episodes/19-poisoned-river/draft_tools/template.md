@@ -5,7 +5,7 @@ Storytelling agent (`rbs-storytelling`) · 31 Dec 2026 · inputs: `BRIEF.md` (th
 `docs/BRAND.md`, `docs/FORMAT.md`, `docs/ENGINE.md`, `analytics/LEARNINGS.md`, `GLOSSARY.md`,
 `research/shorts-ideas/FORMULA.md`. House style and tooling: episode 18.
 
-**Status: DRAFT for the owner. Not approved. Script-stage fixes S1–S15 applied; changed lines re-checked: PASS (31 Dec 2026).** The
+**Status: Owner approved 1 Jan 2027 ("Yes": all defaults kept, including subtitle, opening, Burmese terms, MEASURED tag, thumbnail WHOSE ARSENIC?; news photos credited "Photo via <site>"; dusk aerial left out). Script-stage fixes S1–S15 applied; changed lines re-checked: PASS (31 Dec 2026).** The
 script-stage fixes (FACTCHECK "Script stage (31 Dec 2026)") are listed in "Script-stage fixes applied", with the changed
 scene and line ids. All 23 research-stage fixes are applied or deliberately left out, as listed in "FACTCHECK fixes applied". `lines.py` matches this file line for line
 ({{NDOC}} documentary entries and {{NSHORT}} Short entries). Both files are generated from one source
