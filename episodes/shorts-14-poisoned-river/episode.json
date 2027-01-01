@@ -1,0 +1,1691 @@
+{
+ "id": "shorts-14-poisoned-river",
+ "title": "Shorts pack 14: The Poisoned River",
+ "channel_html": "Research Based Story <b>· RBS</b>",
+ "theme": "arsenic",
+ "evidence_style": "rail",
+ "author_intro": false,
+ "standard_outro": false,
+ "short_endcard_kicker": "Research Based Story",
+ "short_cta": "Subscribe for more untold stories from Southeast Asia",
+ "short_endcard_len": 2.0,
+ "music": {
+  "style": "orchestral",
+  "level_lufs": -29
+ },
+ "subtitle_pop": true,
+ "subtitle_my_bold": true,
+ "subtitle_my_pop": false,
+ "subtitle_my_box": false,
+ "subtitle_chunk": 22,
+ "subtitle_en_chunk": 30,
+ "subtitle_my_min": 2.0,
+ "subtitle_my_cap": 50,
+ "subtitle_my_latin_scale": 0.64,
+ "subtitle_my_pack": 950,
+ "subtitle_my_cross": 0.7,
+ "subtitle_scale": 1.25,
+ "subtitle_my_scale": 2.3,
+ "subtitle_v_margins": [
+  606,
+  400
+ ],
+ "subtitle_my_top": 1338,
+ "ai_voice": {
+  "voice": "soft",
+  "blend": {
+   "am_michael": 0.6,
+   "am_onyx": 0.4
+  },
+  "lang": "en-us",
+  "speed": 1.13,
+  "gap_scale": 0.5,
+  "lead": 0.2,
+  "fx": "highpass=f=70,lowpass=f=9500,equalizer=f=180:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2"
+ },
+ "people": {},
+ "scenes": [
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/tap_off_v.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "reconstruction": "illustration"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/images/o_sampling_boat_fb.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "reconstruction": "example",
+     "at": 1.4,
+     "cut": "whip",
+     "credit": "Photo via Thai PBS"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Why were the taps turned off in 14 villages?",
+     "my": "ရွာ ၁၄ ရွာမှာ ပိုက်ရေကို ဘာလို့ ပိတ်လိုက်ရတာလဲ။",
+     "my_split": "ရွာ ၁၄ ရွာမှာ | ပိုက်ရေကို | ဘာလို့ ပိတ်လိုက်ရတာလဲ။",
+     "say": "Why were the taps turned off in fourteen villages?"
+    }
+   ],
+   "cut_in": true,
+   "hook_pill": true,
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "Why were the taps *turned off*?",
+     "at": -0.6,
+     "pos": "title",
+     "size": 104
+    }
+   ]
+  },
+  {
+   "type": "map",
+   "focus": [
+    97.5,
+    17.0,
+    102.0,
+    22.2
+   ],
+   "labels": false,
+   "neighbours": true,
+   "rivers": [
+    "Mekong"
+   ],
+   "river_color": "#CFE3EC",
+   "country_hl": {
+    "Myanmar": "#C9A66B",
+    "Thailand": "#E5A0B8",
+    "Laos": "#B9A3E8"
+   },
+   "country_opacity": 0.22,
+   "lines": [
+    {
+     "en": "It happened in November 2026 in Mae Sai, a town in northern Thailand, on the border with Myanmar, also called Burma.",
+     "my": "၂၀၂၆ နိုဝင်ဘာမှာ ဗမာပြည်လို့လည်း ခေါ်တဲ့ မြန်မာနဲ့ နယ်စပ်ချင်း ထိစပ်နေတဲ့ ထိုင်း မြောက်ပိုင်းက Mae Sai မြို့မှာ ဖြစ်ခဲ့တာပါ။",
+     "my_split": "၂၀၂၆ နိုဝင်ဘာမှာ | ဗမာပြည်လို့လည်း ခေါ်တဲ့ | မြန်မာနဲ့ နယ်စပ်ချင်း ထိစပ်နေတဲ့ | ထိုင်း မြောက်ပိုင်းက | Mae Sai မြို့မှာ | ဖြစ်ခဲ့တာပါ။",
+     "say": "It happened in November twenty twenty-six in May Sigh, a town in northern Thailand, on the border with Myanmar, also called Burma.",
+     "evidence": "ESTABLISHED",
+     "source": "Thai government, Nov 2026"
+    }
+   ],
+   "markers": [
+    {
+     "lon": 99.883,
+     "lat": 20.43,
+     "name": "Mae Sai",
+     "color": "#E5A0B8",
+     "at": "@Mae Sai"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "northern Thailand",
+     "at": "@northern Thailand",
+     "y": 250,
+     "x": 330,
+     "size": 40
+    },
+    {
+     "kind": "chip",
+     "text": "Myanmar (Burma)",
+     "at": "@also called Burma",
+     "y": 330,
+     "x": 350,
+     "size": 40
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/images/o_sampling_boat_fb.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "Example image: officials sampling river water · Photo via Thai PBS",
+     "reconstruction": "example"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Arsenic in the river water feeding the local plant had reached about 30 times the safe limit.",
+     "my": "ရေသန့်စက်ရုံကို ရေပေးတဲ့ မြစ်ရေထဲက အာဆင်းနစ်ဟာ အန္တရာယ်ကင်း ကန့်သတ်ချက်ရဲ့ ၃၀ ဆလောက်အထိ ရောက်နေခဲ့တယ်။",
+     "my_split": "ရေသန့်စက်ရုံကို ရေပေးတဲ့ | မြစ်ရေထဲက အာဆင်းနစ်ဟာ | အန္တရာယ်ကင်း ကန့်သတ်ချက်ရဲ့ | ၃၀ ဆလောက်အထိ | ရောက်နေခဲ့တယ်။",
+     "say": "Arsenic in the river water feeding the local plant had reached about thirty times the safe limit.",
+     "evidence": "MEASURED",
+     "source": "Thai government, via Reuters/AFP, 18 Nov 2026"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "≈ *30×* the limit",
+     "at": "@thirty times",
+     "y": 250,
+     "x": 200,
+     "size": 120
+    },
+    {
+     "kind": "note",
+     "text": "river water at the plant · not tap water",
+     "at": "@local plant",
+     "y": 420,
+     "x": 150,
+     "size": 32
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "value": "20,000+",
+     "label": "households · government figure"
+    }
+   ],
+   "lines": [
+    {
+     "en": "The government says more than 20,000 households live in those villages.",
+     "my": "အဲဒီ ရွာတွေမှာ အိမ်ထောင်စု ၂၀,၀၀၀ ကျော် နေတယ်လို့ အစိုးရက ဆိုပါတယ်။",
+     "my_split": "အဲဒီ ရွာတွေမှာ | အိမ်ထောင်စု ၂၀,၀၀၀ ကျော် | နေတယ်လို့ | အစိုးရက ဆိုပါတယ်။",
+     "say": "The government says more than twenty thousand households live in those villages.",
+     "evidence": "ESTABLISHED",
+     "source": "Thai government, Nov 2026"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/sai_schematic_v.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "size": "100% auto",
+     "pos": "50% 72%",
+     "reconstruction": "illustration"
+    }
+   ],
+   "lines": [
+    {
+     "en": "The river is the Sai. It is the border itself, and it rises in the hills of Myanmar's Shan State.",
+     "my": "အဲဒီ မြစ်က Sai ပါ။ နယ်စပ် ကိုယ်တိုင် ဖြစ်ပြီး မြန်မာ့ ရှမ်းပြည်နယ်က တောင်တန်းတွေကနေ မြစ်ဖျားခံပါတယ်။",
+     "my_split": "အဲဒီ မြစ်က Sai ပါ။ | နယ်စပ် ကိုယ်တိုင် ဖြစ်ပြီး | မြန်မာ့ ရှမ်းပြည်နယ်က | တောင်တန်းတွေကနေ | မြစ်ဖျားခံပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Map: RBS · schematic, not to scale",
+     "say": "The river is the Sigh. It is the border itself, and it rises in the hills of Myanmar's Shahn State."
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "The *border* itself",
+     "at": "@border itself",
+     "y": 250,
+     "x": 240,
+     "size": 96
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/tap_on.svg",
+     "at": "@back",
+     "x": 390,
+     "y": 480,
+     "w": 300,
+     "frame": false,
+     "label": "illustration",
+     "label_at": [
+      0,
+      -56
+     ]
+    },
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/icon_truck.svg",
+     "at": 0.2,
+     "x": 420,
+     "y": 860,
+     "w": 240,
+     "frame": false
+    },
+    {
+     "kind": "text",
+     "text": "Trucks · then taps *back*",
+     "at": 0.2,
+     "y": 250,
+     "x": 150,
+     "size": 90
+    }
+   ],
+   "lines": [
+    {
+     "en": "Water trucks filled the gaps, and much of the supply was back within days.",
+     "my": "ရေသယ်ကားတွေက ကွက်လပ် ဖြည့်ပေးပြီး ရက်ပိုင်းအတွင်း ရေ အများစု ပြန်ရလာတယ်။",
+     "my_split": "ရေသယ်ကားတွေက | ကွက်လပ် ဖြည့်ပေးပြီး | ရက်ပိုင်းအတွင်း | ရေ အများစု ပြန်ရလာတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "The Nation · Reuters/AFP, Nov 2026"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 395,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "bars",
+   "title": "The Sai: ≈*25–30×*",
+   "kicker": "November 2026",
+   "bars": [
+    {
+     "label": "The limit",
+     "note": "0.01 mg/L",
+     "value": 1,
+     "display": "1×",
+     "color": "#DDE6EC",
+     "at": 0.3
+    },
+    {
+     "label": "Sai",
+     "note": "Nov 2026",
+     "value": 30,
+     "display": "≈25–30×",
+     "tag": "MEASURED",
+     "color": "#4FD1A5",
+     "at": "@twenty-five"
+    }
+   ],
+   "lines": [
+    {
+     "en": "But the tests kept coming back high. In November, the Sai carried about 25 to 30 times the limit.",
+     "my": "ဒါပေမဲ့ စမ်းသပ်မှုတွေက မြင့်နေဆဲပါ။ နိုဝင်ဘာမှာ Sai မြစ်ဟာ ကန့်သတ်ချက်ရဲ့ ၂၅ ဆကနေ ၃၀ ဆလောက် ရှိခဲ့တယ်။",
+     "my_split": "ဒါပေမဲ့ စမ်းသပ်မှုတွေက | မြင့်နေဆဲပါ။ | နိုဝင်ဘာမှာ Sai မြစ်ဟာ | ကန့်သတ်ချက်ရဲ့ | ၂၅ ဆကနေ ၃၀ ဆလောက် ရှိခဲ့တယ်။",
+     "say": "But the tests kept coming back high. In November, the Sigh carried about twenty-five to thirty times the limit.",
+     "evidence": "MEASURED",
+     "source": "Al Jazeera · Reuters/AFP, Nov 2026"
+    }
+   ],
+   "scale_note": "To scale · Sai bar: top of the range",
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "rows_top": 520,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/images/o_fishers_boat_fb.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "Example image: fishers on a river in Thailand · Photographer unknown",
+     "reconstruction": "example"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/animals_row_v.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "at": "@ten kinds",
+     "cut": "wipe",
+     "reconstruction": "illustration"
+    }
+   ],
+   "lines": [
+    {
+     "en": "On the nearby Kok River, ten kinds of riverbed animals, like prawns and snails, had toxins above safety limits.",
+     "my": "အနီးက Kok မြစ်မှာ ပုစွန်၊ ခရုလို မြစ်ကြမ်းပြင်က သတ္တဝါ ဆယ်မျိုးမှာ ဘေးကင်းရေး ကန့်သတ်ချက်ထက် ကျော်တဲ့ အဆိပ် တွေ့ခဲ့တယ်။",
+     "my_split": "အနီးက Kok မြစ်မှာ | ပုစွန်၊ ခရုလို | မြစ်ကြမ်းပြင်က သတ္တဝါ | ဆယ်မျိုးမှာ | ဘေးကင်းရေး ကန့်သတ်ချက်ထက် | ကျော်တဲ့ အဆိပ် တွေ့ခဲ့တယ်။",
+     "evidence": "MEASURED",
+     "source": "Thai Department of Fisheries, 23 Nov 2026"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "*10* riverbed kinds",
+     "at": "@ten kinds",
+     "y": 250,
+     "x": 240,
+     "size": 100
+    },
+    {
+     "kind": "note",
+     "text": "toxins above safety limits · toxin not named",
+     "at": "@toxins",
+     "y": 400,
+     "x": 180,
+     "size": 30
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "versus",
+   "vs": false,
+   "topic": "Whose *arsenic*?",
+   "at": [
+    0.2,
+    "@Myanmar says"
+   ],
+   "card_h": 420,
+   "head_colors": [
+    "#E5A0B8",
+    "#C9A66B"
+   ],
+   "left": {
+    "head": "Thailand",
+    "text": "*33* suspected sites",
+    "text_size": 56
+   },
+   "right": {
+    "head": "Myanmar",
+    "text": "tests *within* limits · not published",
+    "text_size": 48
+   },
+   "lines": [
+    {
+     "en": "Thailand suspects mines across the border, and has listed 33 suspected sites. Myanmar says its own tests were within its national limits, but has not published them.",
+     "my": "ထိုင်းက နယ်စပ်ဟိုဘက်က သတ္တုတွင်းတွေကို သံသယရှိပြီး နေရာ ၃၃ ခုကို စာရင်း ပြုစုထားတယ်။ မြန်မာကတော့ ကိုယ်ပိုင် စမ်းသပ်မှုတွေ ကန့်သတ်ချက်အတွင်း ရှိတယ် ဆိုပေမဲ့ မထုတ်ပြန်ရသေးဘူး။",
+     "my_split": "ထိုင်းက နယ်စပ်ဟိုဘက်က | သတ္တုတွင်းတွေကို သံသယရှိပြီး | နေရာ ၃၃ ခုကို | စာရင်း ပြုစုထားတယ်။ | မြန်မာကတော့ | ကိုယ်ပိုင် စမ်းသပ်မှုတွေ | ကန့်သတ်ချက်အတွင်း ရှိတယ် ဆိုပေမဲ့ | မထုတ်ပြန်ရသေးဘူး။",
+     "say": "Thailand suspects mines across the border, and has listed thirty-three suspected sites. Myanmar says its own tests were within its national limits, but has not published them.",
+     "evidence": "DISPUTED",
+     "source": "Thai government · Myanmar delegation, Nov–Dec 2026"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 410,
+   "card_top": 520,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Illness linked to the rivers: *none so far*",
+     "size": 92
+    }
+   ],
+   "lines": [
+    {
+     "en": "Officials have not linked any illness to the rivers so far.",
+     "my": "ဘယ် ရောဂါကိုမှ မြစ်တွေနဲ့ အရာရှိတွေက အခုထိ မချိတ်ဆက်ရသေးပါဘူး။",
+     "my_split": "ဘယ် ရောဂါကိုမှ | မြစ်တွေနဲ့ | အရာရှိတွေက | အခုထိ မချိတ်ဆက်ရသေးပါဘူး။",
+     "evidence": "UNCERTAIN",
+     "source": "Thai Ministry of Public Health, Nov 2026"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Whose water is it to *protect*?",
+     "small": "Subscribe for more untold stories from Southeast Asia",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "If the source of your water lies in another country, who should protect it? Subscribe for more untold stories from Southeast Asia.",
+     "my": "ကိုယ့် ရေရဲ့ ရင်းမြစ်က တခြား နိုင်ငံမှာ ရှိနေရင် ဘယ်သူက ကာကွယ်ပေးသင့်သလဲ။ အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။",
+     "my_split": "ကိုယ့် ရေရဲ့ ရင်းမြစ်က | တခြား နိုင်ငံမှာ ရှိနေရင် | ဘယ်သူက | ကာကွယ်ပေးသင့်သလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/icon_bell.svg",
+     "at": "@#0+0.4",
+     "x": 440,
+     "y": 1000,
+     "w": 200,
+     "frame": false
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/images/o_sampling_boat_fb.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "reconstruction": "example",
+     "credit": "Photo via Thai PBS"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/images/o_mine_satellite.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "reconstruction": "example",
+     "at": 1.6,
+     "cut": "whip",
+     "credit": "Image via Shan Herald Agency for News · Google imagery"
+    }
+   ],
+   "lines": [
+    {
+     "en": "This river tests positive for arsenic. But whose arsenic is it?",
+     "my": "ဒီမြစ်မှာ အာဆင်းနစ် တွေ့ပါတယ်။ ဒါပေမဲ့ ဘယ်သူ့ အာဆင်းနစ်လဲ။",
+     "my_split": "ဒီမြစ်မှာ | အာဆင်းနစ် တွေ့ပါတယ်။ | ဒါပေမဲ့ | ဘယ်သူ့ အာဆင်းနစ်လဲ။"
+    }
+   ],
+   "cut_in": true,
+   "hook_pill": true,
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "Whose *arsenic* is it?",
+     "at": -0.6,
+     "pos": "title",
+     "size": 104
+    }
+   ]
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/19-poisoned-river/map",
+   "cam": [
+    [
+     99.7,
+     20.3,
+     0.55,
+     20,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Three small rivers, the Kok, the Sai and the Ruak, flow from Shan State in Myanmar, also called Burma, into northern Thailand and the Mekong.",
+     "my": "Kok၊ Sai နဲ့ Ruak ဆိုတဲ့ မြစ်ငယ် သုံးစင်းဟာ ဗမာပြည်လို့လည်း ခေါ်တဲ့ မြန်မာရဲ့ ရှမ်းပြည်နယ်ကနေ ထိုင်း မြောက်ပိုင်းနဲ့ မဲခေါင်ထဲ စီးဝင်ပါတယ်။",
+     "my_split": "Kok၊ Sai နဲ့ Ruak ဆိုတဲ့ | မြစ်ငယ် သုံးစင်းဟာ | ဗမာပြည်လို့လည်း ခေါ်တဲ့ | မြန်မာရဲ့ ရှမ်းပြည်နယ်ကနေ | ထိုင်း မြောက်ပိုင်းနဲ့ | မဲခေါင်ထဲ စီးဝင်ပါတယ်။",
+     "evidence": "ESTABLISHED",
+     "source": "Map: RBS · elevation: AWS Terrain Tiles · borders: Natural Earth · Kok, Sai, Ruak drawn approximately",
+     "say": "Three small rivers, the Kok, the Sigh and the Roo-ak, flow from Shahn State in Myanmar, also called Burma, into northern Thailand and the May-kong."
+    }
+   ],
+   "tilt_safe_out": true,
+   "dim": 0.22,
+   "dim_others": false,
+   "label_scale": 1.5,
+   "countries": {
+    "China": "#8FA3D9",
+    "Myanmar": "#C9A66B",
+    "Laos": "#B9A3E8",
+    "Thailand": "#E5A0B8"
+   },
+   "country_opacity": 0.14,
+   "rivers": [
+    {
+     "name": "Mekong",
+     "at": 0,
+     "width": 8,
+     "color": "#CFE3EC"
+    }
+   ],
+   "routes": [
+    {
+     "coords": [
+      [
+       98.95,
+       20.95
+      ],
+      [
+       99.1,
+       20.7
+      ],
+      [
+       99.25,
+       20.45
+      ],
+      [
+       99.33,
+       20.2
+      ],
+      [
+       99.36,
+       20.06
+      ],
+      [
+       99.55,
+       19.97
+      ],
+      [
+       99.83,
+       19.92
+      ],
+      [
+       99.95,
+       20.05
+      ],
+      [
+       100.05,
+       20.15
+      ],
+      [
+       100.12,
+       20.22
+      ],
+      [
+       100.145,
+       20.24
+      ]
+     ],
+     "color": "#6FC3DF",
+     "at": "@the Kok",
+     "width": 9,
+     "mask_id": 1942
+    },
+    {
+     "coords": [
+      [
+       99.74,
+       20.49
+      ],
+      [
+       99.8,
+       20.45
+      ],
+      [
+       99.85,
+       20.43
+      ],
+      [
+       99.89,
+       20.424
+      ],
+      [
+       99.93,
+       20.418
+      ],
+      [
+       99.955,
+       20.415
+      ]
+     ],
+     "color": "#4FD1A5",
+     "at": "@the Sai",
+     "width": 9,
+     "mask_id": 1943
+    },
+    {
+     "coords": [
+      [
+       99.9,
+       20.7
+      ],
+      [
+       99.93,
+       20.56
+      ],
+      [
+       99.955,
+       20.415
+      ],
+      [
+       100.004,
+       20.38
+      ],
+      [
+       100.06,
+       20.35
+      ],
+      [
+       100.097,
+       20.343
+      ]
+     ],
+     "color": "#A8C66C",
+     "at": "@the Ruak",
+     "width": 9,
+     "mask_id": 1944
+    }
+   ],
+   "labels": [
+    {
+     "lon": 99.55,
+     "lat": 19.97,
+     "text": "Kok",
+     "at": "@the Kok",
+     "kind": "side",
+     "color": "#6FC3DF"
+    },
+    {
+     "lon": 99.75,
+     "lat": 20.5,
+     "text": "Sai",
+     "at": "@the Sai",
+     "kind": "sidel",
+     "color": "#4FD1A5"
+    },
+    {
+     "lon": 99.93,
+     "lat": 20.6,
+     "text": "Ruak",
+     "at": "@the Ruak",
+     "kind": "side",
+     "color": "#A8C66C"
+    },
+    {
+     "lon": 99.1,
+     "lat": 20.9,
+     "text": "Shan State",
+     "at": "@Shan State",
+     "kind": "town"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "board",
+   "title": "Three *kinds*",
+   "rows": [
+    {
+     "tag": "MEASURED",
+     "text": "what has been measured",
+     "at": "@measured"
+    },
+    {
+     "tag": "ATTRIBUTED",
+     "text": "what is suspected",
+     "at": "@suspected"
+    },
+    {
+     "tag": "UNCERTAIN",
+     "text": "what nobody knows yet",
+     "at": "@nobody knows"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Here is what has been measured, what is suspected, and what nobody knows yet.",
+     "my": "တိုင်းတာပြီးတာ၊ သံသယ ရှိတာနဲ့ ဘယ်သူမှ မသိသေးတာကို ခွဲကြည့်ရအောင်။",
+     "my_split": "တိုင်းတာပြီးတာ၊ | သံသယ ရှိတာနဲ့ | ဘယ်သူမှ မသိသေးတာကို | ခွဲကြည့်ရအောင်။"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 400,
+   "hook_pill": true
+  },
+  {
+   "type": "bars",
+   "title": "*Measured*",
+   "kicker": "arsenic · × the limit",
+   "bars": [
+    {
+     "label": "The limit",
+     "note": "0.01 mg/L",
+     "value": 1,
+     "display": "1×",
+     "color": "#DDE6EC",
+     "at": 0.3
+    },
+    {
+     "label": "Sai",
+     "note": "Nov 2026",
+     "value": 30,
+     "display": "up to ≈30×",
+     "tag": "MEASURED",
+     "color": "#4FD1A5",
+     "at": "@thirty times"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Measured: Thai tests have found arsenic above the limit in all three rivers at times, up to about 30 times the limit in the Sai.",
+     "my": "တိုင်းတာပြီးတာ၊ ထိုင်း စမ်းသပ်မှုတွေက မြစ် သုံးစင်းလုံးမှာ တစ်ခါတစ်ရံ ကန့်သတ်ချက် ကျော်တာ တွေ့ခဲ့ပြီး Sai မှာ ၃၀ ဆလောက်အထိ ရှိခဲ့တယ်။",
+     "my_split": "တိုင်းတာပြီးတာ၊ | ထိုင်း စမ်းသပ်မှုတွေက | မြစ် သုံးစင်းလုံးမှာ | တစ်ခါတစ်ရံ | ကန့်သတ်ချက် ကျော်တာ တွေ့ခဲ့ပြီး | Sai မှာ ၃၀ ဆလောက်အထိ | ရှိခဲ့တယ်။",
+     "say": "Measured: Thai tests have found arsenic above the limit in all three rivers at times, up to about thirty times the limit in the Sigh.",
+     "evidence": "MEASURED",
+     "source": "PCD 2025–26 · Reuters/AFP, Nov 2026"
+    }
+   ],
+   "scale_note": "To scale",
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "rows_top": 520,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/images/o_sediment_sampling_fb.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "caption": "Example image: researchers sampling riverbed mud · Photographer unknown",
+     "reconstruction": "example"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In 2026, arsenic in the Mekong's riverbed mud near Chiang Saen reached about nine times the danger level for river life.",
+     "my": "၂၀၂၆ မှာ Chiang Saen အနီး မဲခေါင် ရွှံ့နုန်းထဲက အာဆင်းနစ်ဟာ မြစ်နေ သတ္တဝါတွေအတွက် အန္တရာယ် အဆင့်ရဲ့ ၉ ဆလောက် ရှိခဲ့တယ်။",
+     "my_split": "၂၀၂၆ မှာ | Chiang Saen အနီး | မဲခေါင် ရွှံ့နုန်းထဲက အာဆင်းနစ်ဟာ | မြစ်နေ သတ္တဝါတွေအတွက် | အန္တရာယ် အဆင့်ရဲ့ | ၉ ဆလောက် ရှိခဲ့တယ်။",
+     "say": "In twenty twenty-six, arsenic in the May-kong's riverbed mud near Chyang Sen reached about nine times the danger level for river life.",
+     "evidence": "MEASURED",
+     "source": "Thai PCD, Apr 2026, via Mongabay and AFP"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "≈ *9×*",
+     "at": "@nine times",
+     "y": 250,
+     "x": 380,
+     "size": 150,
+     "color": "#F0775E"
+    },
+    {
+     "kind": "note",
+     "text": "the danger level for river life · Mekong mud near Chiang Saen",
+     "at": "@danger",
+     "y": 430,
+     "x": 120,
+     "size": 30
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/images/o_mine_satellite.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.08
+     ],
+     "caption": "Example image: satellite view of a mining camp beside a river · Image via Shan Herald Agency for News · Google imagery",
+     "reconstruction": "example"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Suspected: Thailand links the arsenic to mining upstream, and has listed 33 suspected mining sites in Myanmar.",
+     "my": "သံသယ ရှိတာ၊ ထိုင်းက အာဆင်းနစ်ကို မြစ်ညာ သတ္တုတွင်းတွေနဲ့ ဆက်စပ်ပြီး မြန်မာဘက်က နေရာ ၃၃ ခုကို စာရင်း ပြုစုထားတယ်။",
+     "my_split": "သံသယ ရှိတာ၊ | ထိုင်းက အာဆင်းနစ်ကို | မြစ်ညာ သတ္တုတွင်းတွေနဲ့ ဆက်စပ်ပြီး | မြန်မာဘက်က | နေရာ ၃၃ ခုကို | စာရင်း ပြုစုထားတယ်။",
+     "say": "Suspected: Thailand links the arsenic to mining upstream, and has listed thirty-three suspected mining sites in Myanmar.",
+     "evidence": "ATTRIBUTED",
+     "source": "Thai government, Dec 2026"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "*Suspected*: 33 sites",
+     "at": "@Suspected",
+     "y": 250,
+     "x": 180,
+     "size": 96
+    }
+   ],
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/hills_mines.svg",
+     "at": 0.2,
+     "x": 60,
+     "y": 520,
+     "w": 960,
+     "frame": false,
+     "label": "illustration",
+     "label_at": [
+      0,
+      -56
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Rare earths · *gold*",
+     "at": 0.2,
+     "y": 250,
+     "x": 200,
+     "size": 90
+    }
+   ],
+   "lines": [
+    {
+     "en": "Researchers and reporters point to rare-earth and gold mines in those hills.",
+     "my": "သုတေသီနဲ့ သတင်းထောက်တွေက တောင်တန်းက ရှားပါးမြေသတ္တုနဲ့ ရွှေတွင်းတွေကို ထောက်ပြကြတယ်။",
+     "my_split": "သုတေသီနဲ့ သတင်းထောက်တွေက | တောင်တန်းက ရှားပါးမြေသတ္တုနဲ့ | ရွှေတွင်းတွေကို ထောက်ပြကြတယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "Reuters · Shan Human Rights Foundation · Thai officials, 2025–26"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 395,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Which mines? *Unknown*",
+     "small": "no samples from the mines published · 31 Dec 2026",
+     "size": 100
+    }
+   ],
+   "lines": [
+    {
+     "en": "Unknown: which individual mines are responsible. As of the end of 2026, no one had published samples from the mines themselves.",
+     "my": "မသိသေးတာက ဘယ် သတ္တုတွင်းမှာ တာဝန်ရှိသလဲ ဆိုတာပါ။ ၂၀၂၆ အကုန်အထိ သတ္တုတွင်းတွေဆီက နမူနာကို ဘယ်သူမှ မထုတ်ပြန်ရသေးပါဘူး။",
+     "my_split": "မသိသေးတာက | ဘယ် သတ္တုတွင်းမှာ | တာဝန်ရှိသလဲ ဆိုတာပါ။ | ၂၀၂၆ အကုန်အထိ | သတ္တုတွင်းတွေဆီက | နမူနာကို | ဘယ်သူမှ မထုတ်ပြန်ရသေးပါဘူး။",
+     "say": "Unknown: which individual mines are responsible. As of the end of twenty twenty-six, no one had published samples from the mines themselves.",
+     "evidence": "UNCERTAIN",
+     "source": "as of 31 Dec 2026"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/well_rock.svg",
+     "at": 0.2,
+     "x": 190,
+     "y": 520,
+     "w": 700,
+     "frame": false,
+     "label": "illustration",
+     "label_at": [
+      0,
+      -56
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Natural in some *wells*",
+     "at": 0.2,
+     "y": 250,
+     "x": 150,
+     "size": 88
+    },
+    {
+     "kind": "tag",
+     "text": "Myanmar: own tests within limits · not published",
+     "at": "@Myanmar says",
+     "tag": "DISPUTED",
+     "x": 80,
+     "y": 1120,
+     "size": 30
+    }
+   ],
+   "lines": [
+    {
+     "en": "Arsenic also occurs naturally in some northern Thai well water. And Myanmar says its own tests were within its national limits, but has not published them.",
+     "my": "ထိုင်း မြောက်ပိုင်းက ရေတွင်း တချို့မှာ အာဆင်းနစ် သဘာဝအတိုင်း ရှိတယ်။ မြန်မာကလည်း ကိုယ်ပိုင် စမ်းသပ်မှုတွေဟာ ကန့်သတ်ချက်အတွင်း ရှိတယ်လို့ ဆိုပေမဲ့ မထုတ်ပြန်ရသေးပါဘူး။",
+     "my_split": "ထိုင်း မြောက်ပိုင်းက | ရေတွင်း တချို့မှာ | အာဆင်းနစ် သဘာဝအတိုင်း ရှိတယ်။ | မြန်မာကလည်း | ကိုယ်ပိုင် စမ်းသပ်မှုတွေဟာ | ကန့်သတ်ချက်အတွင်း ရှိတယ်လို့ | ဆိုပေမဲ့ | မထုတ်ပြန်ရသေးပါဘူး။",
+     "evidence": "UNCERTAIN",
+     "source": "Thai Dept of Groundwater Resources · Myanmar delegation, 2026"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 395,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Who has to *prove* it?",
+     "small": "Subscribe for more untold stories from Southeast Asia",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "When a river crosses a border, who should have to prove where the poison came from? Subscribe for more untold stories from Southeast Asia.",
+     "my": "မြစ်က နယ်စပ်ကို ဖြတ်လာရင် အဆိပ် ဘယ်က လာသလဲ ဆိုတာ ဘယ်သူက သက်သေပြရမလဲ။ အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။",
+     "my_split": "မြစ်က နယ်စပ်ကို ဖြတ်လာရင် | အဆိပ် ဘယ်က လာသလဲ ဆိုတာ | ဘယ်သူက | သက်သေပြရမလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/icon_bell.svg",
+     "at": "@#0+0.4",
+     "x": 440,
+     "y": 1000,
+     "w": 200,
+     "frame": false
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "reel",
+   "first_trans": false,
+   "shots": [
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/envelope_v.svg",
+     "fit": true,
+     "zoom": [
+      1.0,
+      1.04
+     ],
+     "reconstruction": "illustration"
+    },
+    {
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/images/o_mine_satellite.jpg",
+     "fit": true,
+     "size": "100% auto",
+     "pos": "50% 45%",
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "reconstruction": "example",
+     "at": 1.6,
+     "cut": "whip",
+     "credit": "Image via Shan Herald Agency for News · Google imagery"
+    }
+   ],
+   "lines": [
+    {
+     "en": "Most early reports blamed one kind of mine. The latest chemical fingerprints pointed more to another.",
+     "my": "အစောပိုင်း သတင်း အများစုက သတ္တုတွင်း တစ်မျိုးကို အပြစ်တင်ခဲ့ကြတယ်။ နောက်ဆုံး ဓာတုဗေဒ လက်ဗွေရာက တခြား တစ်မျိုးကို ပိုပြီး ညွှန်ပြတယ်။",
+     "my_split": "အစောပိုင်း သတင်း အများစုက | သတ္တုတွင်း တစ်မျိုးကို | အပြစ်တင်ခဲ့ကြတယ်။ | နောက်ဆုံး ဓာတုဗေဒ လက်ဗွေရာက | တခြား တစ်မျိုးကို | ပိုပြီး ညွှန်ပြတယ်။"
+    }
+   ],
+   "cut_in": true,
+   "hook_pill": true,
+   "overlays": [
+    {
+     "kind": "text",
+     "text": "Blamed *one* kind of mine. Fingerprints pointed *more* to another.",
+     "at": -0.6,
+     "pos": "title",
+     "size": 76
+    }
+   ]
+  },
+  {
+   "type": "terrain",
+   "map": "/home/user/Education-video/episodes/19-poisoned-river/map",
+   "cam": [
+    [
+     99.7,
+     20.3,
+     0.55,
+     20,
+     0
+    ]
+   ],
+   "lines": [
+    {
+     "en": "Since 2025, Thai tests have found arsenic above the limit in rivers flowing from Shan State in Myanmar, also called Burma, into northern Thailand.",
+     "my": "၂၀၂၅ ကစပြီး ဗမာပြည်လို့လည်း ခေါ်တဲ့ မြန်မာရဲ့ ရှမ်းပြည်နယ်ကနေ ထိုင်း မြောက်ပိုင်းကို စီးဝင်တဲ့ မြစ်တွေမှာ ကန့်သတ်ချက် ကျော်တဲ့ အာဆင်းနစ်ကို ထိုင်း စမ်းသပ်မှုတွေက တွေ့ခဲ့တယ်။",
+     "my_split": "၂၀၂၅ ကစပြီး | ဗမာပြည်လို့လည်း ခေါ်တဲ့ | မြန်မာရဲ့ ရှမ်းပြည်နယ်ကနေ | ထိုင်း မြောက်ပိုင်းကို | စီးဝင်တဲ့ မြစ်တွေမှာ | ကန့်သတ်ချက် ကျော်တဲ့ | အာဆင်းနစ်ကို | ထိုင်း စမ်းသပ်မှုတွေက | တွေ့ခဲ့တယ်။",
+     "say": "Since twenty twenty-five, Thai tests have found arsenic above the limit in rivers flowing from Shahn State in Myanmar, also called Burma, into northern Thailand.",
+     "evidence": "MEASURED",
+     "source": "PCD · MRC, 2025–26"
+    }
+   ],
+   "tilt_safe_out": true,
+   "dim": 0.22,
+   "dim_others": false,
+   "label_scale": 1.5,
+   "countries": {
+    "China": "#8FA3D9",
+    "Myanmar": "#C9A66B",
+    "Laos": "#B9A3E8",
+    "Thailand": "#E5A0B8"
+   },
+   "country_opacity": 0.14,
+   "rivers": [
+    {
+     "name": "Mekong",
+     "at": 0,
+     "width": 8,
+     "color": "#CFE3EC"
+    }
+   ],
+   "routes": [
+    {
+     "coords": [
+      [
+       98.95,
+       20.95
+      ],
+      [
+       99.1,
+       20.7
+      ],
+      [
+       99.25,
+       20.45
+      ],
+      [
+       99.33,
+       20.2
+      ],
+      [
+       99.36,
+       20.06
+      ],
+      [
+       99.55,
+       19.97
+      ],
+      [
+       99.83,
+       19.92
+      ],
+      [
+       99.95,
+       20.05
+      ],
+      [
+       100.05,
+       20.15
+      ],
+      [
+       100.12,
+       20.22
+      ],
+      [
+       100.145,
+       20.24
+      ]
+     ],
+     "color": "#F0775E",
+     "at": 0.2,
+     "width": 9,
+     "mask_id": 1945
+    },
+    {
+     "coords": [
+      [
+       99.74,
+       20.49
+      ],
+      [
+       99.8,
+       20.45
+      ],
+      [
+       99.85,
+       20.43
+      ],
+      [
+       99.89,
+       20.424
+      ],
+      [
+       99.93,
+       20.418
+      ],
+      [
+       99.955,
+       20.415
+      ]
+     ],
+     "color": "#F0775E",
+     "at": 0.4,
+     "width": 9,
+     "mask_id": 1946
+    },
+    {
+     "coords": [
+      [
+       99.9,
+       20.7
+      ],
+      [
+       99.93,
+       20.56
+      ],
+      [
+       99.955,
+       20.415
+      ],
+      [
+       100.004,
+       20.38
+      ],
+      [
+       100.06,
+       20.35
+      ],
+      [
+       100.097,
+       20.343
+      ]
+     ],
+     "color": "#A8C66C",
+     "at": 0.6000000000000001,
+     "width": 9,
+     "mask_id": 1947
+    }
+   ],
+   "labels": [
+    {
+     "lon": 99.1,
+     "lat": 20.9,
+     "text": "Shan State",
+     "at": "@Shan State",
+     "kind": "town"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "chip",
+     "text": "above the limit",
+     "at": "@above the limit",
+     "y": 250,
+     "x": 330,
+     "size": 40,
+     "color": "#F0775E"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/hills_mines.svg",
+     "at": 0.2,
+     "x": 60,
+     "y": 520,
+     "w": 960,
+     "frame": false,
+     "label": "illustration",
+     "label_at": [
+      0,
+      -56
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Rare earths · *gold*",
+     "at": 0.2,
+     "y": 250,
+     "x": 200,
+     "size": 90
+    }
+   ],
+   "lines": [
+    {
+     "en": "Reports point to two kinds of mines upstream: rare earths, used in magnets for electric cars and wind turbines, and gold.",
+     "my": "မြစ်ညာမှာ သတ္တုတွင်း နှစ်မျိုး ရှိတယ်လို့ သတင်းတွေက ဆိုတယ်၊ လျှပ်စစ်ကားနဲ့ လေရဟတ် သံလိုက်တွေမှာ သုံးတဲ့ ရှားပါးမြေသတ္တုနဲ့ ရွှေ ပါ။",
+     "my_split": "မြစ်ညာမှာ | သတ္တုတွင်း နှစ်မျိုး ရှိတယ်လို့ | သတင်းတွေက ဆိုတယ်၊ | လျှပ်စစ်ကားနဲ့ လေရဟတ် | သံလိုက်တွေမှာ သုံးတဲ့ | ရှားပါးမြေသတ္တုနဲ့ | ရွှေ ပါ။",
+     "evidence": "ATTRIBUTED",
+     "source": "Reuters · Thai officials, 2025"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 395,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "2025: mostly *rare earths*",
+     "small": "a first estimate · the Kok · heavy metals in general",
+     "size": 96
+    }
+   ],
+   "lines": [
+    {
+     "en": "Most early reports focused on rare earths. A first estimate, in 2025, linked most of the Kok River's pollution to them.",
+     "my": "အစောပိုင်း သတင်းတွေက ရှားပါးမြေသတ္တုကို အာရုံစိုက်ခဲ့တယ်။ ၂၀၂၅ ပထမ ခန့်မှန်းချက်ကလည်း Kok ညစ်ညမ်းမှု အများစုကို အဲဒါနဲ့ ဆက်စပ်ခဲ့တယ်။",
+     "my_split": "အစောပိုင်း သတင်းတွေက | ရှားပါးမြေသတ္တုကို အာရုံစိုက်ခဲ့တယ်။ | ၂၀၂၅ ပထမ ခန့်မှန်းချက်ကလည်း | Kok ညစ်ညမ်းမှု အများစုကို | အဲဒါနဲ့ ဆက်စပ်ခဲ့တယ်။",
+     "say": "Most early reports focused on rare earths. A first estimate, in twenty twenty-five, linked most of the Kok River's pollution to them.",
+     "evidence": "ATTRIBUTED",
+     "source": "Naresuan University team, via SBS and The Diplomat, 2025"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/jars.svg",
+     "at": 0.2,
+     "x": 130,
+     "y": 520,
+     "w": 820,
+     "frame": false,
+     "label": "illustration",
+     "label_at": [
+      0,
+      -56
+     ]
+    },
+    {
+     "kind": "text",
+     "text": "Arsenic *alone*",
+     "at": 0.2,
+     "y": 250,
+     "x": 250,
+     "size": 96
+    }
+   ],
+   "lines": [
+    {
+     "en": "Then, in late 2026, Thai researchers compared old and new river samples, looking at arsenic alone.",
+     "my": "၂၀၂၆ နှောင်းပိုင်းမှာ ထိုင်း သုတေသီတွေက မြစ်ရေ နမူနာ အဟောင်းနဲ့ အသစ်တွေကို အာဆင်းနစ် တစ်ခုတည်းအတွက် နှိုင်းယှဉ်ခဲ့တယ်။",
+     "my_split": "၂၀၂၆ နှောင်းပိုင်းမှာ | ထိုင်း သုတေသီတွေက | မြစ်ရေ နမူနာ | အဟောင်းနဲ့ အသစ်တွေကို | အာဆင်းနစ် တစ်ခုတည်းအတွက် | နှိုင်းယှဉ်ခဲ့တယ်။",
+     "say": "Then, in late twenty twenty-six, Thai researchers compared old and new river samples, looking at arsenic alone.",
+     "evidence": "ATTRIBUTED",
+     "source": "The Nation · Thai Examiner, Dec 2026"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 395,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "bars",
+   "title": "Sai: ≈*⅔* gold",
+   "kicker": "share of the extra arsenic · model estimate",
+   "bars": [
+    {
+     "label": "gold / sulphide ore",
+     "value": 67.5,
+     "display": "≈67–68%",
+     "tag": "ATTRIBUTED",
+     "color": "#F2C94C",
+     "at": "@two-thirds"
+    },
+    {
+     "label": "rare earths",
+     "value": 32.5,
+     "display": "≈32–33%",
+     "tag": "ATTRIBUTED",
+     "color": "#C58CF0",
+     "at": "@two-thirds+0.4"
+    }
+   ],
+   "lines": [
+    {
+     "en": "In the Sai, about two-thirds of the extra arsenic matched gold or sulphide-ore mining.",
+     "my": "Sai က ပိုလျှံ အာဆင်းနစ်ရဲ့ သုံးပုံနှစ်ပုံလောက်ဟာ ရွှေ ဒါမှမဟုတ် ကန့်ဓာတ်ပါ သတ္တုရိုင်း တူးဖော်ရေးနဲ့ ကိုက်ညီတယ်။",
+     "my_split": "Sai က ပိုလျှံ အာဆင်းနစ်ရဲ့ | သုံးပုံနှစ်ပုံလောက်ဟာ | ရွှေ ဒါမှမဟုတ် ကန့်ဓာတ်ပါ သတ္တုရိုင်း | တူးဖော်ရေးနဲ့ ကိုက်ညီတယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "Thai government-commissioned research, Nov 2026 (via The Nation)",
+     "say": "In the Sigh, about two-thirds of the extra arsenic matched gold or sulphide-ore mining."
+    }
+   ],
+   "max": 100,
+   "scale_note": "middle of each range · 0–100%",
+   "ref": {
+    "value": 50,
+    "label": "half",
+    "at": 0.2
+   },
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "rows_top": 520,
+   "hook_pill": true
+  },
+  {
+   "type": "bars",
+   "title": "Kok: *half* or more",
+   "kicker": "share of the extra arsenic · model estimate",
+   "bars": [
+    {
+     "label": "gold / sulphide ore",
+     "value": 55.5,
+     "display": "≈50–61%",
+     "tag": "ATTRIBUTED",
+     "color": "#F2C94C",
+     "at": 0.3
+    },
+    {
+     "label": "rare earths",
+     "value": 44.5,
+     "display": "≈39–50%",
+     "tag": "ATTRIBUTED",
+     "color": "#C58CF0",
+     "at": 0.7
+    }
+   ],
+   "lines": [
+    {
+     "en": "In the Kok, the gold signal was about half or more.",
+     "my": "Kok မြစ်မှာတော့ ရွှေ လက္ခဏာက တစ်ဝက်လောက် ဒါမှမဟုတ် ပိုများတယ်။",
+     "my_split": "Kok မြစ်မှာတော့ | ရွှေ လက္ခဏာက | တစ်ဝက်လောက် | ဒါမှမဟုတ် ပိုများတယ်။",
+     "evidence": "ATTRIBUTED",
+     "source": "The Nation, Nov–Dec 2026"
+    }
+   ],
+   "max": 100,
+   "scale_note": "middle of each range · 0–100%",
+   "ref": {
+    "value": 50,
+    "label": "half",
+    "at": 0.2
+   },
+   "evidence_pos": "top",
+   "evidence_top": 350,
+   "rows_top": 520,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Areas, not single *mines*",
+     "small": "inspect 2 gold-mining areas first",
+     "size": 100
+    }
+   ],
+   "lines": [
+    {
+     "en": "These are estimates for areas, not proof against any single mine. The researchers recommended inspecting two gold-mining areas first.",
+     "my": "ဒါတွေဟာ ဒေသအလိုက် ခန့်မှန်းချက်တွေပါ၊ ဘယ် သတ္တုတွင်းကိုမှ စွပ်စွဲတဲ့ သက်သေ မဟုတ်ပါဘူး။ သုတေသီတွေက ရွှေတူးဖော်ရာ ဒေသ နှစ်ခုကို ပထမဆုံး စစ်ဆေးဖို့ အကြံပြုခဲ့တယ်။",
+     "my_split": "ဒါတွေဟာ ဒေသအလိုက် | ခန့်မှန်းချက်တွေပါ၊ | ဘယ် သတ္တုတွင်းကိုမှ | စွပ်စွဲတဲ့ သက်သေ မဟုတ်ပါဘူး။ | သုတေသီတွေက | ရွှေတူးဖော်ရာ ဒေသ နှစ်ခုကို | ပထမဆုံး စစ်ဆေးဖို့ | အကြံပြုခဲ့တယ်။",
+     "evidence": "UNCERTAIN",
+     "source": "The Nation, Nov 2026"
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  },
+  {
+   "type": "view",
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/icon_chem.svg",
+     "at": 0.2,
+     "x": 420,
+     "y": 480,
+     "w": 240,
+     "frame": false
+    },
+    {
+     "kind": "text",
+     "text": "Thailand in the *chain*",
+     "at": 0.2,
+     "y": 250,
+     "x": 150,
+     "size": 90
+    },
+    {
+     "kind": "chip",
+     "text": "ammonium sulphate",
+     "at": "@four chemicals+0.0",
+     "x": 110,
+     "y": 800,
+     "size": 40,
+     "color": "#F3EEE4"
+    },
+    {
+     "kind": "chip",
+     "text": "oxalic acid",
+     "at": "@four chemicals+0.3",
+     "x": 110,
+     "y": 880,
+     "size": 40,
+     "color": "#F3EEE4"
+    },
+    {
+     "kind": "chip",
+     "text": "ammonium nitrate",
+     "at": "@four chemicals+0.6",
+     "x": 110,
+     "y": 960,
+     "size": 40,
+     "color": "#F3EEE4"
+    },
+    {
+     "kind": "chip",
+     "text": "sulphuric acid",
+     "at": "@four chemicals+0.9",
+     "x": 110,
+     "y": 1040,
+     "size": 40,
+     "color": "#F3EEE4"
+    }
+   ],
+   "lines": [
+    {
+     "en": "And Thailand was part of the chain too. Until 30 November 2026, four chemicals used to leach rare earths could be sent from Thai border districts without special controls.",
+     "my": "ထိုင်းကလည်း ကွင်းဆက်ထဲမှာ ပါခဲ့တယ်။ ၂၀၂၆ နိုဝင်ဘာ ၃၀ အထိ ရှားပါးမြေသတ္တု ထုတ်ရာမှာ သုံးတဲ့ ဓာတုပစ္စည်း လေးမျိုးကို ထိုင်း နယ်စပ် မြို့နယ်တွေကနေ အထူး ထိန်းချုပ်မှု မရှိဘဲ ပို့နိုင်ခဲ့တယ်။",
+     "my_split": "ထိုင်းကလည်း | ကွင်းဆက်ထဲမှာ ပါခဲ့တယ်။ | ၂၀၂၆ နိုဝင်ဘာ ၃၀ အထိ | ရှားပါးမြေသတ္တု ထုတ်ရာမှာ သုံးတဲ့ | ဓာတုပစ္စည်း လေးမျိုးကို | ထိုင်း နယ်စပ် မြို့နယ်တွေကနေ | အထူး ထိန်းချုပ်မှု မရှိဘဲ | ပို့နိုင်ခဲ့တယ်။",
+     "say": "And Thailand was part of the chain too. Until the thirtieth of November twenty twenty-six, four chemicals used to leach rare earths could be sent from Thai border districts without special controls.",
+     "evidence": "ESTABLISHED",
+     "source": "The Nation · The Star, 1 Dec 2026"
+    }
+   ],
+   "evidence_pos": "top",
+   "evidence_top": 395,
+   "evidence_src_w": 880,
+   "hook_pill": true
+  },
+  {
+   "type": "story",
+   "items": [
+    {
+     "big": "Who answers for the *water*?",
+     "small": "Subscribe for more untold stories from Southeast Asia",
+     "size": 84
+    }
+   ],
+   "lines": [
+    {
+     "en": "When minerals cross so many borders, who should answer for the water they leave behind? Subscribe for more untold stories from Southeast Asia.",
+     "my": "သတ္တုတွေက နယ်စပ် အများကြီးကို ဖြတ်သွားရင် ကျန်ခဲ့တဲ့ ရေအတွက် ဘယ်သူ တာဝန်ယူသင့်သလဲ။ အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။",
+     "my_split": "သတ္တုတွေက | နယ်စပ် အများကြီးကို ဖြတ်သွားရင် | ကျန်ခဲ့တဲ့ ရေအတွက် | ဘယ်သူ တာဝန်ယူသင့်သလဲ။ | အရှေ့တောင်အာရှရဲ့ မကြားဖူးတဲ့ | ဇာတ်လမ်း ထပ်ရဖို့ စာရင်းသွင်းပါ။"
+    }
+   ],
+   "overlays": [
+    {
+     "kind": "img",
+     "src": "/home/user/Education-video/episodes/19-poisoned-river/art/icon_bell.svg",
+     "at": "@#0+0.4",
+     "x": 440,
+     "y": 1000,
+     "w": 200,
+     "frame": false
+    }
+   ],
+   "evidence_top": 1000,
+   "hook_pill": true
+  }
+ ],
+ "shorts": [
+  {
+   "id": "short-taps",
+   "title": "Why Were the Taps Turned Off?",
+   "hook": "Why were the taps *turned off*?",
+   "scenes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "caption": "In November 2026, the taps were turned off in 14 villages on Thailand's border with Myanmar. Why? #Arsenic #Thailand #SoutheastAsia",
+   "hashtags": [
+    "#Arsenic",
+    "#Mekong",
+    "#Myanmar",
+    "#Thailand",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Poisoned River",
+   "end_hold": 1.0
+  },
+  {
+   "id": "short-measured",
+   "title": "Measured, Suspected, Unknown: A Poisoned River",
+   "hook": "Whose *arsenic* is it?",
+   "scenes": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "caption": "Arsenic in three border rivers: what was measured, what is suspected, what nobody knows yet. #Arsenic #Mekong #SoutheastAsia",
+   "hashtags": [
+    "#Arsenic",
+    "#Mekong",
+    "#Myanmar",
+    "#Thailand",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Poisoned River",
+   "end_hold": 1.0
+  },
+  {
+   "id": "short-fingerprints",
+   "title": "Not Only Rare Earths: What the Arsenic Fingerprints Showed",
+   "hook": "Blamed *one* kind of mine. Fingerprints pointed *more* to another.",
+   "scenes": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+   ],
+   "caption": "Early reports blamed rare-earth mines. The latest arsenic fingerprints pointed more to gold. #Arsenic #Myanmar #SoutheastAsia",
+   "hashtags": [
+    "#Arsenic",
+    "#Mekong",
+    "#Myanmar",
+    "#Thailand",
+    "#ResearchBasedStory"
+   ],
+   "endcard_title": "The Poisoned River",
+   "end_hold": 1.0,
+   "after_documentary": true
+  }
+ ],
+ "sources": [
+  "Every claim and its source: episodes/19-poisoned-river/FACTCHECK.md and RESEARCH.md."
+ ],
+ "upload": {
+  "titles": [
+   "The Poisoned River: Three Shorts"
+  ],
+  "description": "Three standalone Shorts. See the Shorts section for each caption. Some photos are examples only and may not show the exact places described.",
+  "footer": "Narration: AI voice. Music: original. Photos: the owner's, captioned on screen, faces blurred. Maps and drawings: RBS.",
+  "tags": [
+   "arsenic",
+   "Mae Sai",
+   "Mekong",
+   "Myanmar",
+   "Thailand",
+   "Southeast Asia",
+   "rivers",
+   "documentary"
+  ],
+  "hashtags": [
+   "#Arsenic",
+   "#Mekong",
+   "#Myanmar",
+   "#Thailand"
+  ]
+ }
+}

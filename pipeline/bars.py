@@ -95,6 +95,7 @@ def scene_bars(s, v, state):
         note = s.get("scale_note") or f"Scale broken above {_fmt(cut, unit)}: cut bars are not to scale"
         grid, gpos = [], []
     else:
+        vmax = float(s.get("max") or vmax)   # ep19 (opt-in): a fixed scale end, e.g. 100 for shares in per cent
         frac = [x / vmax for x in vals]
         note = s.get("scale_note") or "To scale"
         grid, gpos = [], []
@@ -128,7 +129,10 @@ def scene_bars(s, v, state):
         if scale == "broken" and vals[i] > float(s.get("break_at") or 0) > 0:
             cut_mark = "<span class='bcut'></span>"
         inside = frac[i] > 0.62
-        val = (f"<span class='bval{' in' if inside else ''}' style='--at:{at + .55:.2f}s;{'right:18px' if inside else f'left:{w + 16:.0f}px'}'>"
+        pos = 'right:18px' if inside else f'left:{w + 16:.0f}px'
+        if inside and s.get("max"):   # opt-in (a fixed "max" leaves bars shorter than the track): the value sits at the bar's own end
+            pos = f'left:{w - 18:.0f}px;transform:translate(-100%,-50%)'
+        val = (f"<span class='bval{' in' if inside else ''}' style='--at:{at + .55:.2f}s;{pos}'>"
                f"{e(b.get('display', _fmt(vals[i], unit)))}</span>")
         tag = EV.tag_html(b["tag"], cls="evtag btag", style=f"--at:{at + .75:.2f}s;") if b.get("tag") else ""
         lab = (f"<div class='blab' style='--at:{at:.2f}s'><b>{e(b.get('label', ''))}</b>"
@@ -173,6 +177,19 @@ def scene_bars(s, v, state):
             x = track_x0 + p * tw
             gridh += (f"<div class='bgrid' style='left:{x:.0f}px;top:{ys[0]:.0f}px;height:{ys[1] - ys[0]:.0f}px'>"
                       f"<span>{e(_fmt(g, unit))}</span></div>")
+    if s.get("ref") and scale != "log":   # ep19 (opt-in): a dashed reference line, e.g. the 1x limit, across every track
+        rf = s["ref"]
+        rv = float(rf["value"])
+        rfrac = (min(rv, cut) / cut * 0.82) if scale == "broken" else rv / vmax
+        x = track_x0 + rfrac * tw
+        y0, y1 = top - (46 if v else 40), top + n * rh
+        ra = float(rf.get("at", base[0])) - t0
+        gridh += (f"<div class='bref' style='left:{x:.0f}px;top:{y0:.0f}px;height:{y1 - y0:.0f}px;--at:{ra:.2f}s'>"
+                  f"<span>{e(rf.get('label', ''))}</span></div>"
+                  f"<style>.bref {{ position:absolute; z-index:3; width:0; border-left:4px dashed {rf.get('color', '#FFFFFF')}; "
+                  f"animation:bfade .5s ease-out var(--at) both; }} .bref span {{ position:absolute; top:-8px; left:12px; white-space:nowrap; "
+                  f"font-family:Inter,sans-serif; font-weight:800; font-size:{24 if v else 21}px; letter-spacing:.06em; text-transform:uppercase; "
+                  f"color:{rf.get('color', '#FFFFFF')}; }}</style>")
     title = ""
     if s.get("title"):
         kick = f"<div class='bkick'>{e(s['kicker'])}</div>" if s.get("kicker") else ""

@@ -3,7 +3,9 @@
 Elevation: Terrarium tiles from the AWS Terrain Tiles open dataset (s3.amazonaws.com/elevation-tiles-prod), built from
 SRTM and other public sources. Rivers and lakes: Natural Earth 1:10m (public domain).
 
-Usage: python3 relief.py OUT_DIR [zoom]
+Usage: python3 relief.py OUT_DIR [zoom] [W,S,E,N]
+(ep19, opt-in: the optional bbox builds a detailed relief of a smaller area, e.g. 97.8,18.4,101.0,21.6 at zoom 10;
+without it the default Myanmar bbox is used exactly as before.)
 Writes OUT_DIR/relief.jpg (Web Mercator, zoom-level pixels) and OUT_DIR/relief.json (bbox in pixels + zoom), plus
 OUT_DIR/rivers.json (river polylines in the same pixel space).
 """
@@ -140,7 +142,11 @@ def build(out_dir, z=8):
     dem, origin = elevation(z)
     im = render(dem, z, (BBOX[1] + BBOX[3]) / 2)
     # rivers drawn into the basemap (main rivers wider)
-    rv = rivers(z, origin, im.size)
+    try:
+        rv = rivers(z, origin, im.size)
+    except ImportError:   # ep19: pyshp not installed here; scenes draw their rivers from pipeline/data instead
+        print("pyshp missing: no Natural Earth rivers in the basemap")
+        rv = []
     dr = ImageDraw.Draw(im)
     for r in rv:
         w = 5 if r["rank"] <= 3 else 3 if r["rank"] <= 6 else 2
@@ -155,4 +161,6 @@ def build(out_dir, z=8):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 3:   # ep19 (opt-in): a custom bbox "W,S,E,N"
+        BBOX = tuple(float(x) for x in sys.argv[3].split(","))
     build(sys.argv[1], int(sys.argv[2]) if len(sys.argv) > 2 else 8)

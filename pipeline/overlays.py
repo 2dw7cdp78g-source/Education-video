@@ -157,8 +157,10 @@ def overlays_html(scene, v, ctx):
                 inner = (f"<style>{EV.css(v)}</style><div style='position:relative'>{inner}<div style='position:absolute;"
                          f"left:{lx}px;top:{ly}px'>{EV.recon_html(EV.recon_label(o['label']))}</div></div>")
         elif kind == "img":   # a framed inset photo (src absolute path), w px wide; optional caption under it
-            capn = f"<div class='ovnote' style='font-size:{22 if not v else 26}px;margin-top:8px'>{e(o['caption'])}</div>" if o.get("caption") else ""
-            inner = (f"<div style='background:#f4f1ea;padding:10px;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6);transform:rotate({o.get('rot', -1.5)}deg)'>"
+            capn = (f"<div class='ovnote' style='font-size:{22 if not v else 26}px;margin-top:8px"
+                    + (f";max-width:{o.get('w', 520) + 20}px" if o.get("tight") else "") + f"'>{e(o['caption'])}</div>") if o.get("caption") else ""
+            tight = ";width:fit-content" if o.get("tight") else ""   # opt-in: the paper frame hugs the photo (else it runs to the right edge)
+            inner = (f"<div style='background:#f4f1ea;padding:10px;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.6);transform:rotate({o.get('rot', -1.5)}deg){tight}'>"
                      f"<img src=\"file://{o['src']}\" style='display:block;width:{o.get('w', 520)}px;height:{o.get('h', 'auto') if isinstance(o.get('h'), str) else str(o.get('h')) + 'px' if o.get('h') else 'auto'};object-fit:cover;object-position:{o.get('pos', 'center')}'></div>{capn}")
         elif kind == "stamp":
             size = o.get("size", 64 if v else 60)

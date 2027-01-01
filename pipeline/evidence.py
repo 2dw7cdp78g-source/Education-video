@@ -36,8 +36,12 @@ TAGS = {
     "ATTRIBUTED": ("#b8c2cc", "#121820"),   # reported by a named source, not independently verified (BLUEPRINT §5)
     "LEGEND": ("#ff7ab8", "#2e0718"),
     "RECONSTRUCTION": ("#ece6da", "#151018"),
+    # episode 19 (owner's rule: measured / suspected / unknown). New words only: older episodes never use them.
+    "MEASURED": ("#2fd4c4", "#032421"),     # a test result from a named tester and date (it says what, not where from)
+    "UNCERTAIN": ("#ffd166", "#2a2000"),    # not known yet, or not proven either way
 }
-RECON = {"ai": "AI reconstruction", "illustration": "Illustration"}
+RECON = {"ai": "AI reconstruction", "illustration": "Illustration",
+         "example": "Example image"}   # ep19 (opt-in): a real photo that stands for the kind of place, not the exact place
 
 # where the rail sits (px); the 16:9 logo is 104 px at 22 px from the top-right corner, the 9:16 logo 96 px at 18 px
 RAIL_V_TOP = 740
@@ -66,7 +70,7 @@ def recon_label(val):
         return RECON[k]
     if k in ("ai reconstruction", "reconstruction"):
         return RECON["ai"]
-    raise SystemExit(f"Unknown reconstruction value {val!r}: use \"ai\" or \"illustration\".")
+    raise SystemExit(f"Unknown reconstruction value {val!r}: use \"ai\", \"illustration\" or \"example\".")
 
 
 def source_text(src):

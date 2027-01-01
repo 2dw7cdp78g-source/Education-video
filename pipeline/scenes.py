@@ -1559,6 +1559,15 @@ THEMES["mekong"]["colors"] = dict(THEMES["pyu"]["colors"], **{
     "power": "#F2C94C", "rain": "#9FB8D0", "salt": "#F3EEE4", "dam": "#A7B3BF"})
 THEMES["mekong"]["art"] = dict(THEMES["pyu"]["art"], RED="#E8A33D")
 
+# Episode 19 (VISUALS §2.2): "arsenic" is "pyu" plus the episode's fixed colour meanings. Red ("warning") is a soft coral
+# used ONLY for a reading above the limit; no country ever carries it. Opt-in: only episodes with theme "arsenic" see it.
+THEMES["arsenic"] = dict(THEMES["pyu"])
+THEMES["arsenic"]["colors"] = dict(THEMES["pyu"]["colors"], **{
+    "red": "#F0775E", "above": "#F0775E", "within": "#DDE6EC", "river": "#6FC3DF", "water": "#6FC3DF", "mud": "#B48A57",
+    "kok": "#6FC3DF", "sai": "#4FD1A5", "ruak": "#A8C66C", "mekong": "#CFE3EC", "goldmine": "#F2C94C", "rareearth": "#C58CF0",
+    "chem": "#F3EEE4", "unknown": "#8C98A4"})
+THEMES["arsenic"]["art"] = dict(THEMES["pyu"]["art"], RED="#F0775E")
+
 # ---------------------------------------------------------------- story: full-bleed photo, one beat per narration line
 def _swords(text, d0=0.0, step=0.07):
     """Kinetic words for story beats; *word* gets a yellow marker stroke that draws in."""
