@@ -883,3 +883,38 @@ Carry-overs, not script blockers:
     missing;
   - the description must carry the "Some photos are examples only" line.
 - **If publication slips into 2027:** re-check the status lines in scenes 62, 83, 91, 97 and 98.
+
+---
+
+# Publication re-check (1 Jan 2027)
+
+Fact-checking agent · The owner has approved the script, and publication falls in 2027. I re-checked the time-sensitive status lines
+against news searches up to 1 Jan 2027 (search summaries only; no page or PDF opened).
+
+## Verdict: **PASS**. No wording change is needed
+
+| Line | Status claim | Finding (to 1 Jan 2027) | Result |
+|---|---|---|---|
+| 62 | Min Aung Hlaing became president in April 2026 | Still president: he held the 27 Dec Guilin talks and announced the Christmas pause (Al Jazeera, 23–24 Dec; Nation 40075106). No change found | ✅ |
+| 83 (and on screen "reportedly until 31 Jan 2027") | Four chemicals under export controls in 15 border districts | Still in force. I found no extension, lapse or widening. Reports of a broader "ban" or of new import lists describe plans from late November (The Star, 1 Dec; Nation 40074123), not new measures | ✅ **Re-check if publication slips past 31 Jan 2027** |
+| 91; Short 2 line 8; carousel 6 ("before"); FB post | No published samples from the suspected mines (dated "end of 2026") | None published. The British Geological Survey's mine-fingerprint work is still planned | ✅ (dated) |
+| 97 | Myanmar agreed to a joint review and to sampling at six sites, but not to a halt | Joint sampling is still "provisionally" due in Dec 2026–Jan 2027, and no report says it has begun. I found no Myanmar agreement to a halt. Thailand's fallback proposal (suspend if joint tests confirm exceedances) is still under consideration (Nation 40074099, 40073968) | ✅ |
+| 98 | No mine confirmed stopped (dated "at the end of 2026") | None confirmed. The latest Wa step is still the 12 Dec department upgrade (Khaosod). The Nation's analysis (40074840) doubts that any Wa suspension will come soon | ✅ (dated) |
+| 6, 96; Short 1 line 9; Short 2 line 6; carousel 5 | 33 suspected sites; the suspension request | On 29 Dec, Deputy PM Yodchanan said Thailand had shared the locations of 33 mines with Myanmar, Laos and China, with five sites for Myanmar to act on first (Nation 40075257; Reuters via Kitco). This is consistent with the script | ✅ |
+| 7, 94; Short 1 line 9; Short 2 line 9; carousel 5; FB post | Myanmar says its own tests were within its national limits, and has not published them | No Myanmar publication of its data found | ✅ |
+
+**New since 29 Dec:** only Thailand's 29 Dec statement on sharing the 33 locations with Myanmar, Laos and China. It adds nothing the
+script needs. It could optionally appear in the upload description; it is not needed in the film.
+
+I found no new Myanmar action.
+
+One search summary repeats an older framing, "rare earths the larger contributor in the Kok". The Nation's ranges (Kok gold or
+sulphide-ore 50–61%) stand, and the reveal is unchanged.
+
+Sources (via search):
+- https://www.nationthailand.com/news/general/40075257
+- https://www.kitco.com/news/off-the-wire/2026-12-29/thailand-hands-myanmar-report-33-sites-tied-river-pollution
+- https://www.nationthailand.com/news/40074840
+- https://khaosodenglish.com/politics/2026/12/12/wa-upgrades-mining-oversight-amid-thai-pressure-over-arsenic-contamination
+- https://www.nationthailand.com/news/40074099
+- https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/01/thailand-curbs-four-mining-chemicals-plans-myanmar-ore-checks
