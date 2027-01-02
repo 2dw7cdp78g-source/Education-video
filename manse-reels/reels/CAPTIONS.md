@@ -133,3 +133,13 @@ Team kimchi? Drop a ❤️
 📍 MANSE Korean Food, [your area]
 #kimchi #homemadekimchi #กิมจิ #ManseKoreanFood #KoreanFood #อาหารเกาหลี #ร้านอาหารเกาหลี #KoreanFoodThailand #ของอร่อย #reels
 ```
+
+## 11 — Google Maps reviews (ad)
+
+⭐ 4.9 on Google Maps from 55 happy customers! 🇰🇷🔥
+Don't just take our word for it — here's what our customers say about our Kimchi Jjigae, Bulgogi, Buldak Omelete, Bibimbap and more.
+
+📍 MANSE - Korean Food · Lanna Square (behind Zoe In Yellow), Chiang Mai · opens 6 PM
+Real Korean taste at friendly prices 💛
+
+#MANSE #KoreanFood #ChiangMai #ChiangMaiFood #LannaSquare #Bibimbap #Bulgogi #KimchiJjigae #Tteokbokki #GoogleReviews #อาหารเกาหลี #เชียงใหม่
